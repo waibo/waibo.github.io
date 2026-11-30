@@ -34,16 +34,16 @@
     <article class="card" data-lang="zh-Hans">
       <h1>帮助与支持</h1>
       <h3>1. 为什么有的照片不显示拍摄参数？</h3>
-      <p>拍摄参数来自照片里的 EXIF 信息。截图、从微信等聊天软件保存的图片（未选“原图”）、部分修图 App 导出的图片通常不含 EXIF，本 App 会隐藏参数栏并给出提示。请尽量选择相机或手机直接拍摄的原片。</p>
+      <p>拍摄参数来自照片里的 EXIF 信息。截图、从微信等聊天软件保存的图片（未选“原图”）、部分修图 App 导出的图片通常不含 EXIF，本 App 会隐藏参数栏并给出提示。请尽量选择相机或手机直接拍摄的原片。可以手填 EXIF 缺失的拍摄参数，已有值保留。随照片导出手填参数需 Pro。</p>
 
       <h3>2. 怎么切换成拍立得风格？</h3>
       <p>在“边框”设置最上方的“样式”里选“拍立得”。之后可以调相纸颜色、颗粒强度和颗粒粗细，在“文字”里换字体。选深色相纸时，文字会自动变成白色。</p>
 
-      <h3>3. 怎么带着边框拍照？</h3>
-      <p>点首页或右上角的相机按钮。取景框里就是加好边框的效果，点底部的倍数按键可以切换镜头和变焦。拍完后照片会直接进入编辑页面，可以继续调整再保存。</p>
+      <div class="ios-only"><h3>3. 怎么带着边框拍照？</h3>
+      <p>在首页点「拍照」，或在编辑器的「更换照片」菜单中选择「拍照」。取景框里就是加好边框的效果，点底部的倍数按键可以切换镜头和变焦。拍完后照片会直接进入编辑页面，可以继续调整再保存。</p></div>
 
-      <h3>4. 打不开相机怎么办？</h3>
-      <p>打开“设置 › 隐私与安全性 › 相机”，打开“白边相框”的开关。</p>
+      <div class="ios-only"><h3>4. 打不开相机怎么办？</h3>
+      <p>打开“设置 › 隐私与安全性 › 相机”，打开“白边相框”的开关。</p></div>
 
       <h3>5. 模板和批量导出怎么用？</h3>
       <p>调好边框和参数后，点设置栏旁边的模板按钮，选“将当前设置存为模板”。点模板就能一键套用；在模板上向右滑或长按，可以用它批量导出：一次选最多 50 张照片，按同样的样式依次保存到相册。批量导出是 Pro 功能。</p>
@@ -55,7 +55,8 @@
       <p>本 App 只在加载 Pro 价格、购买和恢复购买，以及通过 iCloud 同步模板、字体和自定义滤镜时，使用 Apple 的服务联网。编辑和保存照片不需要网络。如果你之前选了“不允许”，可以在“设置 › 白边相框 › 无线数据”中修改。</p>
 
       <h3>8. 免费版有什么限制？</h3>
-      <p>免费版可以使用全部边框样式、相框、排列方式和内置滤镜与光线调整，每天可以导出 3 张图片（App 与扩展共用，按设备本地日期计算，每天 0 点重置），最多保存 3 个模板、导入 1 个自定义字体和 1 个自定义滤镜（LUT）。升级 Pro 后不限导出次数、模板、字体和自定义滤镜数量，还可以使用模板批量导出以及手动填写拍摄参数。</p>
+      <p>免费版包含所有边框样式、布局和内置滤镜，每天可导出 3 张（App 和扩展共用额度，按设备当地时间午夜重置），最多存 3 个模板、导入 1 个字体和 1 个 LUT。Pro 可不限次数导出、批量套用模板导出，并支持导出更多编辑效果。</p>
+      <p>编辑时可免费试用光线调整并预览效果。导出时保留调整需 Pro。导出页并排显示当前效果与重置后的效果。可一键重置 Pro 效果后，在免费额度内继续导出。可以手填 EXIF 缺失的拍摄参数，已有值保留。随照片导出手填参数需 Pro。</p>
 
       <h3>9. 导出的照片会保留原来的 EXIF 吗？</h3>
       <p>会。导出的图片保留原照片的拍摄参数；GPS 位置只有在你开启“拍摄位置”选项时才会保留。</p>
@@ -87,27 +88,34 @@
       <h3>18. 怎么导入自己的 LUT 滤镜？</h3>
       <p>在「滤镜」列表末尾点「导入 LUT」，从「文件」（Mac 上为访达）选择一个 .cube 或 Adobe Lightroom 增强配置文件 .xmp 文件（最大 20 MB，支持 65³ 高精度 .cube）。文件会拷进 App 并在本机解析，不上传任何数据；导入后与内置滤镜并排显示，在主 App、「照片」编辑扩展和分享菜单里都能直接用。免费版可以导入 1 个（再导入可替换），Pro 最多 50 个，通过 iCloud 在你自己的设备之间同步。外部 LUT 通常调到 40–60% 强度更自然。</p>
 
-      <h3>19. 拍照时怎么同时保存原片或 RAW？</h3>
-      <p>在「设置 › 相机 › 同时保存原片」里选择「原片」或「RAW」。选「原片」时，每次拍照会同时保存带边框成图与一张无边框、无滤镜的高效 HEIC 原片（保留完整 EXIF、Display P3 广色域与 HDR 信息），支持 12MP / 48MP 切换；选「RAW」时会同时保存原始 DNG（Pro 机型为 ProRAW，跟随 12MP / 48MP；非 Pro 机型为 12MP 标准 RAW，后置各物理镜头各自 1× 拍摄）。该功能免费开放，成图与原片 / DNG 一起存只算 1 次免费保存额度。</p>
+      <div class="ios-only"><h3>19. 拍照时怎么同时保存原片或 RAW？</h3>
+      <p>在「设置 › 相机 › 同时保存原片」里选择「原片」或「RAW」。选「原片」时，每次拍照会同时保存带边框成图与一张无边框、无滤镜的高效 HEIC 原片（保留完整 EXIF、Display P3 广色域与 HDR 信息），支持 12MP / 48MP 切换。在支持 RAW 的设备上，RAW 模式会同时保存 12MP 标准 DNG 和 12MP 带框成图。该功能免费开放，成图与原片 / DNG 一起存只算 1 次免费保存额度。</p></div>
 
       <h3>20. 怎么在 iPhone、iPad 和 Mac 之间用 Handoff 接力编辑？</h3>
       <p>确保两台设备登录同一个 Apple 账户，并开启蓝牙、Wi-Fi 与系统「接力」。在 iPhone 或 iPad 拍完照或正在编辑时，Mac 程序坞上会出现白边相框的接力图标（在 Mac 编辑时，iPhone / iPad 多任务切换器底部也会出现接力条）。点一下即可通过苹果原生本地点对点加密通道直传全分辨率原图（完整保留 EXIF、Display P3 广色域与 HDR）及当前边框、参数、滤镜与光线设置，不经过 iCloud 或任何服务器。接力期间请保持原设备的白边相框处于打开状态。</p>
+
+      <h3>21. 支持哪些 RAW 格式？</h3>
+      <p class="ios-only">从「照片」或「文件」导入相机 RAW（RAF、CR3、ARW、NEF、DNG）。</p>
+      <p>在 Finder 中打开相机 RAW（RAF、CR3、ARW、NEF、DNG），或拖放到 App 中。先显示内嵌预览，再在后台以 16 位显影并匹配机内照片的亮度。导出保留 EXIF 和 Display P3 广色域，位置仍由你控制。每种 RAW 都有配套滤镜。「机内原片」可按免费额度导出，保留其他 RAW 专属风格需 Pro。</p>
+
+      <h3>22. 怎样导出无边框照片？</h3>
+      <p>在「边框」面板的「样式」里选「无边框」。选择「无边框」即可导出纯照片，保留滤镜、颗粒、光线调整和 EXIF。切回有边框的样式时，原设置仍在。</p>
 
       <p class="meta">找不到答案？如有任何问题，可在 App Store 的白边相框页面通过「App 支持」联系我们。</p>
     </article>
     <article class="card" data-lang="zh-Hant">
       <h1>說明與支援</h1>
       <h3>1. 為什麼有的照片不顯示拍攝參數？</h3>
-      <p>拍攝參數來自照片裡的 EXIF 資訊。截圖、從 LINE 等聊天 App 儲存的圖片（未選「原始畫質」）、部分修圖 App 匯出的圖片通常不含 EXIF，本 App 會隱藏參數列並給出提示。請盡量選擇相機或手機直接拍攝的原始照片。</p>
+      <p>拍攝參數來自照片裡的 EXIF 資訊。截圖、從 LINE 等聊天 App 儲存的圖片（未選「原始畫質」）、部分修圖 App 匯出的圖片通常不含 EXIF，本 App 會隱藏參數列並給出提示。請盡量選擇相機或手機直接拍攝的原始照片。可手動補填 EXIF 缺少的拍攝參數，保留已有資料。隨照片輸出手填資料需 Pro。</p>
 
       <h3>2. 怎麼切換成拍立得風格？</h3>
       <p>在「邊框」設定最上方的「樣式」裡選「拍立得」。之後可以調整相紙顏色、顆粒強度和顆粒粗細，在「文字」裡換字體。選深色相紙時，文字會自動變成白色。</p>
 
-      <h3>3. 怎麼帶著邊框拍照？</h3>
-      <p>點首頁或右上角的相機按鈕。取景框裡就是加好邊框的效果，點底部的倍率按鍵可以切換鏡頭和變焦。拍完後照片會直接進入編輯頁面，可以繼續調整再儲存。</p>
+      <div class="ios-only"><h3>3. 怎麼帶著邊框拍照？</h3>
+      <p>在首頁點選「拍照」，或在編輯器的「更換照片」選單裡選擇「拍照」。取景框裡就是加好邊框的效果，點底部的倍率按鍵可以切換鏡頭和變焦。拍完後照片會直接進入編輯頁面，可以繼續調整再儲存。</p></div>
 
-      <h3>4. 打不開相機怎麼辦？</h3>
-      <p>打開「設定 › 隱私權與安全性 › 相機」，開啟「白邊相框」。</p>
+      <div class="ios-only"><h3>4. 打不開相機怎麼辦？</h3>
+      <p>打開「設定 › 隱私權與安全性 › 相機」，開啟「白邊相框」。</p></div>
 
       <h3>5. 範本和批次匯出怎麼用？</h3>
       <p>調好邊框和參數後，點設定分頁旁邊的範本按鈕，選「將目前設定存為範本」。點範本就能一鍵套用；在範本上向右滑或長按，可以用它批次匯出：一次選最多 50 張照片，按同樣的樣式依序儲存到相簿。批次匯出是 Pro 功能。</p>
@@ -119,7 +127,8 @@
       <p>本 App 只在載入 Pro 價格、購買和回復購買，以及透過 iCloud 同步範本、字型和自訂濾鏡時，使用 Apple 的服務連網。編輯和儲存照片不需要網路。如果你之前選了「不允許」，可以在「設定 › 白邊相框 › 無線資料」中修改。</p>
 
       <h3>8. 免費版有什麼限制？</h3>
-      <p>免費版可以使用全部邊框樣式、相框、排列方式和內建濾鏡與光線調整，每天可以匯出 3 張圖片（App 與擴充功能共用，按裝置本機日期計算，每天 0 點重設），最多儲存 3 個範本、匯入 1 個自訂字型和 1 個自訂濾鏡（LUT）。升級 Pro 後不限匯出次數、範本、字型和自訂濾鏡數量，還可以使用範本批次匯出以及手動填寫拍攝參數。</p>
+      <p>免費版包含所有邊框樣式、版型和內建濾鏡，每天可輸出 3 張（App 和延伸功能共用額度，依裝置當地時間午夜重置），最多儲存 3 個範本、匯入 1 個字體和 1 個 LUT。Pro 可不限次數輸出、套用範本批次輸出，並保留更多編輯效果。</p>
+      <p>編輯時可免費試用光線調整並預覽效果。輸出時保留調整需 Pro。輸出畫面會並排顯示目前與重置後的效果。可一鍵重置 Pro 效果，在免費額度內繼續輸出。可手動補填 EXIF 缺少的拍攝參數，保留已有資料。隨照片輸出手填資料需 Pro。</p>
 
       <h3>9. 匯出的照片會保留原本的 EXIF 嗎？</h3>
       <p>會。匯出的圖片保留原照片的拍攝參數；GPS 位置只有在你開啟「拍攝位置」選項時才會保留。</p>
@@ -151,27 +160,34 @@
       <h3>18. 怎麼匯入自己的 LUT 濾鏡？</h3>
       <p>在「濾鏡」列表尾端點「匯入 LUT」，從「檔案」（Mac 上為 Finder）選擇一個 .cube 或 Adobe Lightroom 增強設定檔 .xmp 檔案（最大 20 MB，支援 65³ 高精度 .cube）。檔案會複製進 App 並在本機解析，不上傳任何資料；匯入後與內建濾鏡並列顯示，在主 App、「照片」編輯延伸功能和分享選單裡都能直接用。免費版可以匯入 1 個（再匯入可替換），Pro 最多 50 個，透過 iCloud 在你自己的裝置之間同步。外部 LUT 通常調到 40–60% 強度更自然。</p>
 
-      <h3>19. 拍照時怎麼同時儲存原片或 RAW？</h3>
-      <p>在「設定 › 相機 › 同時儲存原片」裡選擇「原片」或「RAW」。選「原片」時，每次拍照會同時儲存帶邊框成圖與一張無邊框、無濾鏡的 HEIC 原片（保留完整 EXIF、Display P3 廣色域與 HDR 資訊），支援 12MP / 48MP 切換；選「RAW」時會同時儲存原始 DNG（Pro 機型為 ProRAW，跟隨 12MP / 48MP；非 Pro 機型為 12MP 標準 RAW，後置各實體鏡頭各自 1× 拍攝）。此功能免費開放，成圖與原片 / DNG 一起存只算 1 次免費儲存額度。</p>
+      <div class="ios-only"><h3>19. 拍照時怎麼同時儲存原片或 RAW？</h3>
+      <p>在「設定 › 相機 › 同時儲存原片」裡選擇「原片」或「RAW」。選「原片」時，每次拍照會同時儲存帶邊框成圖與一張無邊框、無濾鏡的 HEIC 原片（保留完整 EXIF、Display P3 廣色域與 HDR 資訊），支援 12MP / 48MP 切換。在支援 RAW 的裝置上，RAW 模式會同時儲存 12MP 標準 DNG 和 12MP 帶框成品。此功能免費開放，成圖與原片 / DNG 一起存只算 1 次免費儲存額度。</p></div>
 
       <h3>20. 怎麼在 iPhone、iPad 和 Mac 之間使用 Handoff 接力編輯？</h3>
       <p>請確認兩台裝置登入同一個 Apple 帳號，並開啟藍牙、Wi-Fi 與系統「接力」。在 iPhone 或 iPad 拍完照或正在編輯時，Mac Dock 上會出現白邊相框的接力圖示（在 Mac 編輯時，iPhone / iPad 多工切換器底部也會出現接力橫幅）。點一下即可透過 Apple 原生本機點對點加密通道直傳全解析度原圖（完整保留 EXIF、Display P3 廣色域與 HDR）及目前的邊框、參數、濾鏡與光線設定，不經過 iCloud 或任何伺服器。接力期間請保持原裝置的白邊相框處於開啟狀態。</p>
+
+      <h3>21. 支援哪些 RAW 格式？</h3>
+      <p class="ios-only">從「照片」或「檔案」匯入相機 RAW（RAF、CR3、ARW、NEF、DNG）。</p>
+      <p>在 Finder 中開啟相機 RAW（RAF、CR3、ARW、NEF、DNG），或拖放到 App 中。先顯示內嵌預覽，再於背景以 16 位元顯影並配合機內照片的亮度。輸出保留 EXIF 和 Display P3 廣色域，位置仍由你控制。各類 RAW 都有配套濾鏡。「機內原片」可依免費額度輸出，保留其他 RAW 專屬風格需 Pro。</p>
+
+      <h3>22. 如何輸出無邊框照片？</h3>
+      <p>在「邊框」面板的「樣式」中選擇「無邊框」。選擇「無邊框」即可輸出純照片，保留濾鏡、顆粒、光線調整和 EXIF。切回有邊框的樣式時，原設定仍在。</p>
 
       <p class="meta">找不到答案？如有任何問題，可在 App Store 的白邊相框頁面透過「App 支援」聯絡我們。</p>
     </article>
     <article class="card" data-lang="en">
       <h1>Help &amp; Support</h1>
       <h3>1. Why don’t some photos show shooting info?</h3>
-      <p>Shooting info comes from the photo’s EXIF data. Screenshots, images saved from chat apps (without “original quality”) and exports from some editing apps usually have no EXIF, so the App hides the info line and tells you why. Pick original photos straight from your camera or phone when possible.</p>
+      <p>Shooting info comes from the photo’s EXIF data. Screenshots, images saved from chat apps (without “original quality”) and exports from some editing apps usually have no EXIF, so the App hides the info line and tells you why. Pick original photos straight from your camera or phone when possible. Fill only missing EXIF fields and keep existing values. Exporting manually entered shooting info requires Pro.</p>
 
       <h3>2. How do I switch to the Instant style?</h3>
       <p>Under Border, choose Instant in Style at the top. You can then adjust Paper Color, Grain Strength and Grain Size, and pick a font under Text. On dark paper, the text turns white automatically.</p>
 
-      <h3>3. How do I shoot with the frame?</h3>
-      <p>Tap the camera button on the home screen or at the top right. The viewfinder shows the framed result; tap the zoom buttons at the bottom to switch lenses and zoom. After you take the photo, it opens in the editor so you can fine-tune it before saving.</p>
+      <div class="ios-only"><h3>3. How do I shoot with the frame?</h3>
+      <p>Tap Take Photo on the home screen or choose it from the editor’s Change Photo menu. The viewfinder shows the framed result; tap the zoom buttons at the bottom to switch lenses and zoom. After you take the photo, it opens in the editor so you can fine-tune it before saving.</p></div>
 
-      <h3>4. The camera won’t open</h3>
-      <p>Go to Settings › Privacy &amp; Security › Camera and turn on PhotoBorder.</p>
+      <div class="ios-only"><h3>4. The camera won’t open</h3>
+      <p>Go to Settings › Privacy &amp; Security › Camera and turn on PhotoBorder.</p></div>
 
       <h3>5. How do templates and batch export work?</h3>
       <p>Once your border and shot info look right, tap the templates button next to the settings tabs and choose “Save Current Settings as Template”. Tap a template to apply it. Swipe right on a template, or touch and hold it, to batch export with it: pick up to 50 photos and they are saved to your library in the same style, one by one. Batch export is a Pro feature.</p>
@@ -183,7 +199,8 @@
       <p>The App only goes online through Apple’s services to load Pro prices, to purchase or restore, and to sync templates, fonts and custom filters with iCloud. Editing and saving photos work offline. If you chose “Don’t Allow”, change it in Settings › PhotoBorder › Cellular Data.</p>
 
       <h3>8. What does the free version include?</h3>
-      <p>The free version includes all border styles, picture frames, layouts, built-in filters and light adjustments, with 3 exports per day (shared between the app and extensions; follows your device’s local date and resets at midnight), up to 3 saved templates, 1 custom font and 1 custom filter (LUT). Pro removes those limits and unlocks batch export with templates and manual shooting parameters.</p>
+      <p>The free version includes all border styles, layouts and built-in filters, with 3 exports per day shared by the app and extensions. The quota resets at midnight on your device. Free also includes 3 templates, 1 custom font and 1 LUT. Pro adds unlimited exports, template-based batch export and the option to keep more edits on export.</p>
+      <p>Light adjustments are free to try and preview while editing. Keeping them in an export requires Pro. Export shows the current and reset previews side by side. Reset Pro effects in one tap to continue within the free allowance. Fill only missing EXIF fields and keep existing values. Exporting manually entered shooting info requires Pro.</p>
 
       <h3>9. Do exported photos keep their EXIF?</h3>
       <p>Yes. Exported images keep the original shooting info. GPS location is kept only when the Location option is turned on.</p>
@@ -215,27 +232,34 @@
       <h3>18. How do I import my own LUT filter?</h3>
       <p>Tap “Import LUT” at the end of the Filters strip and pick a .cube or Adobe Lightroom Enhanced Profile (.xmp) file from Files (or Finder on Mac), up to 20 MB (including 65³ .cube files). The file is copied into the app and parsed locally with no uploads; it appears alongside the built-in filters and works in the app, the Photos editing extension and the Share menu. Free includes 1 custom LUT (replace it anytime) and Pro supports up to 50, synced between your devices via iCloud. External LUTs often look best around 40–60% strength.</p>
 
-      <h3>19. How do I save the original photo or RAW when shooting?</h3>
-      <p>Open Settings › Camera › Also Save Original and choose Photo or RAW. Photo saves your bordered image plus an unframed, unfiltered original HEIC (full EXIF, Display P3 and HDR) at 12MP or 48MP. RAW saves the bordered image plus the original DNG (ProRAW at 12MP or 48MP on Pro models; 12MP standard RAW on each rear lens at 1× on other iPhones). Free to use: both files together count as one of your 3 daily free saves.</p>
+      <div class="ios-only"><h3>19. How do I save the original photo or RAW when shooting?</h3>
+      <p>Open Settings › Camera › Also Save Original and choose Photo or RAW. Photo saves your bordered image plus an unframed, unfiltered original HEIC (full EXIF, Display P3 and HDR) at 12MP or 48MP. On devices that support RAW capture, RAW mode saves a 12MP standard DNG and a 12MP bordered image. Free to use: both files together count as one of your 3 daily free saves.</p></div>
 
       <h3>20. How do I use Handoff between iPhone, iPad and Mac?</h3>
       <p>Sign in with the same Apple Account on both devices and make sure Bluetooth, Wi-Fi and Handoff are turned on. While shooting or editing on iPhone or iPad, a PhotoBorder Handoff icon appears in your Mac Dock (and when editing on Mac, a Handoff banner appears in the iPhone/iPad App Switcher). Click or tap it to transfer the full-resolution photo (preserving EXIF, Display P3 and HDR) along with your current border, shot info, filter and light adjustments over Apple’s encrypted local peer-to-peer stream — with no iCloud or server uploads. Keep PhotoBorder open on the sending device until the transfer finishes.</p>
+
+      <h3>21. Which RAW formats can I open?</h3>
+      <p class="ios-only">Import camera RAW files (RAF, CR3, ARW, NEF, DNG) from Photos or Files.</p>
+      <p>Open camera RAW files (RAF, CR3, ARW, NEF, DNG) from Finder or drag them into the app. See an embedded preview right away while 16-bit development matches the in-camera brightness. Exports retain EXIF and Display P3, with GPS controlled by Location. Each RAW type has its own styles. Camera Original counts toward the free export allowance. Exporting with another camera RAW style requires Pro.</p>
+
+      <h3>22. How do I export a photo without a border?</h3>
+      <p>In the Border panel, choose No Border under Style. Choose No Border to export just the photo, with your filters, grain, light adjustments and EXIF. Switch back to pick up your previous border settings.</p>
 
       <p class="meta">Can’t find an answer? Questions? Contact us through “App Support” on the PhotoBorder page in the App Store.</p>
     </article>
     <article class="card" data-lang="ja">
       <h1>ヘルプとサポート</h1>
       <h3>1. 撮影情報が表示されない写真があるのはなぜですか？</h3>
-      <p>撮影情報は写真の EXIF データから読み取ります。スクリーンショット、チャットアプリから保存した画像（オリジナル画質でないもの）、一部の編集アプリで書き出した画像には通常 EXIF がないため、本アプリは情報欄を隠して理由をお知らせします。できるだけカメラやスマートフォンで撮ったままの写真を選んでください。</p>
+      <p>撮影情報は写真の EXIF データから読み取ります。スクリーンショット、チャットアプリから保存した画像（オリジナル画質でないもの）、一部の編集アプリで書き出した画像には通常 EXIF がないため、本アプリは情報欄を隠して理由をお知らせします。できるだけカメラやスマートフォンで撮ったままの写真を選んでください。EXIF にない撮影情報だけを補えます。既存の値は保持され、手入力した情報を書き出すには Pro が必要です。</p>
 
       <h3>2. インスタントスタイルに切り替えるには？</h3>
       <p>「フチ」の一番上にある「スタイル」で「インスタント」を選びます。台紙の色、粒子の強さ、粒子の大きさを調整でき、「テキスト」でフォントも変えられます。暗い台紙を選ぶと、文字は自動で白になります。</p>
 
-      <h3>3. フチ付きで撮影するには？</h3>
-      <p>ホーム画面または右上のカメラボタンをタップします。ファインダーにはフチ付きの仕上がりが表示され、下のズームボタンでレンズとズームを切り替えられます。撮影した写真はそのまま編集画面で開くので、調整してから保存できます。</p>
+      <div class="ios-only"><h3>3. フチ付きで撮影するには？</h3>
+      <p>ホームの撮影ボタンをタップするか、編集画面の写真を変更するメニューで撮影を選びます。ファインダーにはフチ付きの仕上がりが表示され、下のズームボタンでレンズとズームを切り替えられます。撮影した写真はそのまま編集画面で開くので、調整してから保存できます。</p></div>
 
-      <h3>4. カメラが開きません</h3>
-      <p>「設定 › プライバシーとセキュリティ › カメラ」で、フォトボーダーをオンにしてください。</p>
+      <div class="ios-only"><h3>4. カメラが開きません</h3>
+      <p>「設定 › プライバシーとセキュリティ › カメラ」で、フォトボーダーをオンにしてください。</p></div>
 
       <h3>5. テンプレートと一括書き出しの使い方は？</h3>
       <p>フチと撮影情報を整えたら、設定タブの横にあるテンプレートボタンをタップし、「現在の設定をテンプレートとして保存」を選びます。テンプレートをタップすると適用されます。テンプレートを右にスワイプするか長押しすると、そのテンプレートで一括書き出しできます。最大 50 枚の写真を選ぶと、同じスタイルで 1 枚ずつライブラリに保存されます。一括書き出しは Pro の機能です。</p>
@@ -247,7 +271,8 @@
       <p>本アプリがインターネットに接続するのは、Pro の価格を読み込むとき、購入または復元するとき、そして iCloud でテンプレート、フォント、カスタムフィルターを同期するときです（いずれも Apple のサービス経由）。編集と保存はオフラインで使えます。「許可しない」を選んだ場合は、「設定 › フォトボーダー › モバイルデータ通信」で変更できます。</p>
 
       <h3>8. 無料版でできることは？</h3>
-      <p>無料版ではすべてのフチ・フレーム、レイアウト、内蔵フィルター、ライト調整を使え、1 日 3 枚まで書き出せます（App と拡張機能で共通、デバイスの日付で数え毎日 0 時にリセット）。テンプレートは最大 3 件、自分のフォントは 1 つ、カスタムフィルター（LUT）は 1 つまで保存できます。Pro にするとこれらの制限がなくなり、一括書き出し、撮影情報の手入力も使えます。</p>
+      <p>無料版ではすべてのフチスタイル、レイアウト、内蔵フィルターが使えます。書き出しはアプリと拡張機能を合わせて 1 日 3 枚まで。端末の現地時刻の午前 0 時にリセットされます。テンプレート 3 個、カスタムフォントと LUT は各 1 個まで。Pro では書き出し無制限、テンプレートでの一括書き出し、追加の編集効果を残した書き出しができます。</p>
+      <p>編集中は光の調整を無料で試し、プレビューできます。調整を残して書き出すには Pro が必要です。書き出し画面で現在とリセット後の画像を並べて比較できます。Pro の効果をワンタップでリセットすると無料枠で書き出せます。EXIF にない撮影情報だけを補えます。既存の値は保持され、手入力した情報を書き出すには Pro が必要です。</p>
 
       <h3>9. 書き出した写真に EXIF は残りますか？</h3>
       <p>はい。書き出した画像には元の撮影情報が残ります。GPS の位置情報は「撮影場所」をオンにした場合にだけ残ります。</p>
@@ -279,27 +304,34 @@
       <h3>18. 自分の LUT フィルターを読み込むには？</h3>
       <p>「フィルター」一覧の最後にある「LUT を読み込む」をタップし、「ファイル」（Mac は Finder）から 20 MB 以下の .cube または Adobe Lightroom エンハンスドプロファイル（.xmp）ファイルを選びます（65³ .cube にも対応）。ファイルはアプリ内にコピーされ本機のみで処理され、アップロードされません。内蔵フィルターと並んで表示され、本体だけでなく「写真」編集拡張や共有メニューでも使えます。無料版は 1 つ（入れ替え可能）、Pro は最大 50 個まで対応し、iCloud でデバイス間に同期されます。外部 LUT は 40〜60% 程度の強さが自然になじみます。</p>
 
-      <h3>19. 撮影時に元の写真や RAW も一緒に保存するには？</h3>
-      <p>「設定 › カメラ › オリジナルも保存」で「写真」または「RAW」を選びます。「写真」はフチ付き写真と一緒にフチ・フィルターなしの HEIC 原版（EXIF・Display P3・HDR 保持）を 12MP / 48MP で保存。「RAW」は元の DNG も保存します（Pro モデルは 12MP / 48MP の ProRAW、非 Pro モデルは各背面レンズ 1× の 12MP 標準 RAW）。無料で使え、2 枚セットで無料保存 1 回分としてカウントされます。</p>
+      <div class="ios-only"><h3>19. 撮影時に元の写真や RAW も一緒に保存するには？</h3>
+      <p>「設定 › カメラ › オリジナルも保存」で「写真」または「RAW」を選びます。「写真」はフチ付き写真と一緒にフチ・フィルターなしの HEIC 原版（EXIF・Display P3・HDR 保持）を 12MP / 48MP で保存。RAW 撮影に対応する端末では、RAW モードで 12MP の標準 DNG と 12MP の枠付き写真を保存します。無料で使え、2 枚セットで無料保存 1 回分としてカウントされます。</p></div>
 
       <h3>20. iPhone、iPad、Mac の間で Handoff を使うには？</h3>
       <p>両方のデバイスで同じ Apple アカウントにサインインし、Bluetooth・Wi-Fi・Handoff をオンにしてください。iPhone や iPad で撮影・編集している間、Mac の Dock に PhotoBorder の Handoff アイコンが表示されます（Mac で編集中は iPhone / iPad の App スイッチャー下部に表示されます）。クリックまたはタップすると、Apple 標準のローカル暗号化通信でフル解像度の原本（EXIF・Display P3・HDR を保持）と現在のフチ・パラメーター・フィルター・光の調整をまとめて転送します。iCloud や外部サーバーは経由しません。転送が終わるまで送信側のアプリを開いたままにしてください。</p>
+
+      <h3>21. どの RAW 形式に対応していますか？</h3>
+      <p class="ios-only">「写真」や「ファイル」からカメラの RAW（RAF、CR3、ARW、NEF、DNG）を読み込めます。</p>
+      <p>カメラの RAW（RAF、CR3、ARW、NEF、DNG）を Finder から開くか、アプリにドラッグできます。まず埋め込みプレビューを表示し、カメラ内の画像の明るさに合わせてバックグラウンドで 16 ビット現像します。書き出し時も EXIF と Display P3 を保持し、位置情報は設定に従います。RAW の種類ごとに専用スタイルがあります。カメラオリジナルは無料枠で書き出せます。他の RAW スタイルを適用した書き出しには Pro が必要です。</p>
+
+      <h3>22. 枠なしで書き出すには？</h3>
+      <p>フチパネル上部のスタイルで「枠なし」を選びます。「枠なし」ならフィルター、粒子、光の調整、EXIF を保ったまま写真だけを書き出せます。フチありに戻すと以前の設定が復元されます。</p>
 
       <p class="meta">答えが見つからない場合：ご質問は、App Store のフォトボーダーのページにある「Appサポート」からお問い合わせください。</p>
     </article>
     <article class="card" data-lang="ko">
       <h1>도움말 및 지원</h1>
       <h3>1. 일부 사진에 촬영 정보가 표시되지 않는 이유는 무엇인가요?</h3>
-      <p>촬영 정보는 사진의 EXIF 데이터에서 가져옵니다. 스크린샷, 채팅 앱에서 저장한 이미지(원본 화질이 아닌 경우), 일부 편집 앱에서 내보낸 이미지에는 보통 EXIF가 없어서, 앱은 정보 줄을 숨기고 이유를 알려 드립니다. 가능하면 카메라나 휴대폰으로 찍은 원본 사진을 선택해 주세요.</p>
+      <p>촬영 정보는 사진의 EXIF 데이터에서 가져옵니다. 스크린샷, 채팅 앱에서 저장한 이미지(원본 화질이 아닌 경우), 일부 편집 앱에서 내보낸 이미지에는 보통 EXIF가 없어서, 앱은 정보 줄을 숨기고 이유를 알려 드립니다. 가능하면 카메라나 휴대폰으로 찍은 원본 사진을 선택해 주세요. EXIF에 없는 촬영 정보만 직접 입력할 수 있습니다. 기존 값은 유지되며, 직접 입력한 정보를 포함해 내보내려면 Pro가 필요합니다.</p>
 
       <h3>2. 인스턴트 스타일로 바꾸려면?</h3>
       <p>‘테두리’ 맨 위의 ‘스타일’에서 ‘인스턴트’를 선택하세요. 인화지 색상, 입자 강도, 입자 크기를 조절할 수 있고 ‘텍스트’에서 글꼴을 바꿀 수 있습니다. 어두운 인화지를 고르면 글자가 자동으로 흰색이 됩니다.</p>
 
-      <h3>3. 테두리를 보며 촬영하려면?</h3>
-      <p>홈 화면이나 오른쪽 위의 카메라 버튼을 탭하세요. 뷰파인더에 테두리가 적용된 결과가 보이며, 아래의 줌 버튼으로 렌즈와 배율을 바꿀 수 있습니다. 촬영한 사진은 바로 편집 화면에서 열리므로 조정한 뒤 저장할 수 있습니다.</p>
+      <div class="ios-only"><h3>3. 테두리를 보며 촬영하려면?</h3>
+      <p>홈에서 촬영을 누르거나 편집 화면의 사진 변경 메뉴에서 촬영을 선택하세요. 뷰파인더에 테두리가 적용된 결과가 보이며, 아래의 줌 버튼으로 렌즈와 배율을 바꿀 수 있습니다. 촬영한 사진은 바로 편집 화면에서 열리므로 조정한 뒤 저장할 수 있습니다.</p></div>
 
-      <h3>4. 카메라가 열리지 않아요</h3>
-      <p>설정 › 개인정보 보호 및 보안 › 카메라에서 포토보더를 켜 주세요.</p>
+      <div class="ios-only"><h3>4. 카메라가 열리지 않아요</h3>
+      <p>설정 › 개인정보 보호 및 보안 › 카메라에서 포토보더를 켜 주세요.</p></div>
 
       <h3>5. 템플릿과 일괄 내보내기는 어떻게 쓰나요?</h3>
       <p>테두리와 촬영 정보를 맞춘 뒤 설정 탭 옆의 템플릿 버튼을 탭하고 ‘현재 설정을 템플릿으로 저장’을 선택하세요. 템플릿을 탭하면 적용됩니다. 템플릿을 오른쪽으로 쓸어 넘기거나 길게 누르면 그 템플릿으로 일괄 내보내기를 할 수 있습니다. 사진을 최대 50장 고르면 같은 스타일로 한 장씩 보관함에 저장됩니다. 일괄 내보내기는 Pro 기능입니다.</p>
@@ -311,7 +343,8 @@
       <p>앱은 Pro 가격을 불러오거나 구입·복원할 때, 그리고 iCloud로 템플릿, 글꼴, 사용자 지정 필터를 동기화할 때 Apple의 서비스를 통해 인터넷에 연결합니다. 편집과 저장은 오프라인에서도 됩니다. ‘허용 안 함’을 선택했다면 설정 › 포토보더 › 셀룰러 데이터에서 바꿀 수 있습니다.</p>
 
       <h3>8. 무료 버전에는 무엇이 포함되나요?</h3>
-      <p>무료 버전에서는 모든 테두리 스타일, 액자, 레이아웃, 내장 필터, 빛 조절을 쓸 수 있으며 하루 3장까지 내보낼 수 있습니다(앱과 확장 기능 합산, 기기 날짜 기준 매일 자정 초기화). 템플릿은 최대 3개, 내 글꼴은 1개, 사용자 지정 필터(LUT)는 1개까지 저장됩니다. Pro로 업그레이드하면 이 제한이 없어지고 템플릿 일괄 내보내기, 촬영 정보 직접 입력도 쓸 수 있습니다.</p>
+      <p>무료 버전은 모든 테두리 스타일, 레이아웃과 기본 필터를 제공합니다. 내보내기는 앱과 확장 기능을 합쳐 하루 3장까지이며, 기기 현지 시간 자정에 초기화됩니다. 템플릿 3개와 사용자 지정 서체 및 LUT 각 1개를 사용할 수 있습니다. Pro는 무제한 내보내기, 템플릿 일괄 내보내기, 추가 편집 효과를 적용한 내보내기를 지원합니다.</p>
+      <p>편집 중에는 빛 조절과 미리보기가 무료입니다. 조절한 효과를 유지하여 내보내려면 Pro가 필요합니다. 내보내기 화면에서 현재 효과와 초기화한 효과를 나란히 비교하세요. Pro 효과를 한 번에 초기화하면 무료 한도 내에서 계속 내보낼 수 있습니다. EXIF에 없는 촬영 정보만 직접 입력할 수 있습니다. 기존 값은 유지되며, 직접 입력한 정보를 포함해 내보내려면 Pro가 필요합니다.</p>
 
       <h3>9. 내보낸 사진에 EXIF가 남나요?</h3>
       <p>네. 내보낸 이미지에는 원본 촬영 정보가 남습니다. GPS 위치는 ‘촬영 위치’ 옵션을 켠 경우에만 남습니다.</p>
@@ -343,27 +376,34 @@
       <h3>18. 나만의 LUT 필터는 어떻게 가져오나요?</h3>
       <p>‘필터’ 목록 끝의 ‘LUT 가져오기’를 눌러 파일 앱(Mac은 Finder)에서 20 MB 이하의 .cube 또는 Adobe Lightroom 향상된 프로필(.xmp) 파일을 선택하세요(65³ .cube 지원). 파일은 앱에 복사되어 기기에서만 처리되며 업로드되지 않습니다. 기본 필터와 나란히 표시되고 앱 본체, 사진 편집 확장, 공유 메뉴에서 모두 사용할 수 있습니다. 무료 버전은 1개(교체 가능), Pro는 최대 50개까지 iCloud로 기기 간 동기화됩니다. 외부 LUT는 보통 40–60% 강도가 자연스럽습니다.</p>
 
-      <h3>19. 촬영할 때 원본 사진이나 RAW도 함께 저장하려면?</h3>
-      <p>‘설정 › 카메라 › 원본도 함께 저장’에서 ‘원본’ 또는 ‘RAW’를 선택하세요. ‘원본’은 테두리 사진과 함께 테두리·필터 없는 원본 HEIC(EXIF, Display P3, HDR 유지)를 12MP 또는 48MP로 저장합니다. ‘RAW’는 원본 DNG를 함께 저장합니다(Pro 모델은 12MP / 48MP ProRAW, 일반 모델은 후면 각 렌즈 1× 기준 12MP 표준 RAW). 무료로 사용할 수 있으며 두 파일을 함께 저장해도 하루 무료 횟수 1회로 계산됩니다.</p>
+      <div class="ios-only"><h3>19. 촬영할 때 원본 사진이나 RAW도 함께 저장하려면?</h3>
+      <p>‘설정 › 카메라 › 원본도 함께 저장’에서 ‘원본’ 또는 ‘RAW’를 선택하세요. ‘원본’은 테두리 사진과 함께 테두리·필터 없는 원본 HEIC(EXIF, Display P3, HDR 유지)를 12MP 또는 48MP로 저장합니다. RAW 촬영을 지원하는 기기에서 RAW 모드는 12MP 표준 DNG와 12MP 테두리 사진을 함께 저장합니다. 무료로 사용할 수 있으며 두 파일을 함께 저장해도 하루 무료 횟수 1회로 계산됩니다.</p></div>
 
       <h3>20. iPhone, iPad, Mac 간 Handoff는 어떻게 사용하나요?</h3>
       <p>두 기기에서 같은 Apple 계정으로 로그인하고 Bluetooth, Wi-Fi 및 Handoff가 켜져 있는지 확인하세요. iPhone이나 iPad에서 촬영하거나 편집 중이면 Mac Dock에 PhotoBorder Handoff 아이콘이 나타납니다(Mac에서 편집 중이면 iPhone·iPad 앱 전환기 하단에 표시). 클릭하거나 탭하면 Apple 기본 로컬 암호화 스트림으로 원본 해상도 사진(EXIF, Display P3, HDR 유지)과 현재 테두리·파라미터·필터·빛 보정 설정이 바로 전달되며 iCloud나 서버를 거치지 않습니다. 전송이 끝날 때까지 보내는 기기에서 앱을 열어 두세요.</p>
+
+      <h3>21. 어떤 RAW 형식을 지원하나요?</h3>
+      <p class="ios-only">사진 또는 파일 앱에서 카메라 RAW(RAF, CR3, ARW, NEF, DNG)를 가져오세요.</p>
+      <p>Finder에서 카메라 RAW(RAF, CR3, ARW, NEF, DNG)를 열거나 앱으로 드래그하세요. 내장 미리보기가 먼저 열리고 백그라운드에서 카메라 원본의 밝기에 맞춰 16비트로 현상합니다. 내보낼 때 EXIF와 Display P3를 유지하며 위치는 설정에 따릅니다. RAW 유형별 전용 스타일을 제공합니다. 카메라 원본은 무료 한도 내에서 내보낼 수 있으며, 다른 RAW 스타일을 적용해 내보내려면 Pro가 필요합니다.</p>
+
+      <h3>22. 테두리 없이 내보내려면 어떻게 하나요?</h3>
+      <p>테두리 패널의 스타일에서 ‘테두리 없음’을 선택하세요. ‘테두리 없음’으로 필터, 그레인, 빛 조절과 EXIF를 유지한 채 사진만 내보낼 수 있습니다. 테두리 스타일로 돌아가면 기존 설정이 복원됩니다.</p>
 
       <p class="meta">답을 찾지 못하셨나요? 문의 사항은 App Store의 포토보더 페이지에서 ‘앱 지원’을 통해 연락해 주세요.</p>
     </article>
     <article class="card" data-lang="fr">
       <h1>Aide et assistance</h1>
       <h3>1. Pourquoi certaines photos n’affichent-elles pas d’infos de prise de vue ?</h3>
-      <p>Les infos proviennent des données EXIF de la photo. Les captures d’écran, les images enregistrées depuis une messagerie (sans « qualité originale ») et les exports de certaines apps de retouche n’en contiennent généralement pas ; l’app masque alors la ligne d’infos et vous en indique la raison. Choisissez de préférence des photos originales issues de votre appareil ou de votre téléphone.</p>
+      <p>Les infos proviennent des données EXIF de la photo. Les captures d’écran, les images enregistrées depuis une messagerie (sans « qualité originale ») et les exports de certaines apps de retouche n’en contiennent généralement pas ; l’app masque alors la ligne d’infos et vous en indique la raison. Choisissez de préférence des photos originales issues de votre appareil ou de votre téléphone. Complétez uniquement les champs EXIF manquants. Pour exporter les données saisies à la main, il faut Pro.</p>
 
       <h3>2. Comment passer au style Instantané ?</h3>
       <p>Dans Bordure, choisissez Instantané dans Style, tout en haut. Vous pouvez ensuite régler la couleur du papier, l’intensité et la taille du grain, et choisir une police dans Texte. Sur un papier foncé, le texte passe automatiquement en blanc.</p>
 
-      <h3>3. Comment photographier avec le cadre ?</h3>
-      <p>Touchez le bouton appareil photo sur l’écran d’accueil ou en haut à droite. Le viseur affiche le résultat encadré ; touchez les boutons de zoom en bas pour changer d’objectif et de zoom. Une fois prise, la photo s’ouvre dans l’éditeur pour que vous puissiez l’ajuster avant de l’enregistrer.</p>
+      <div class="ios-only"><h3>3. Comment photographier avec le cadre ?</h3>
+      <p>Touchez le bouton de prise de vue sur l’accueil ou choisissez-le dans le menu de changement de photo de l’éditeur. Le viseur affiche le résultat encadré ; touchez les boutons de zoom en bas pour changer d’objectif et de zoom. Une fois prise, la photo s’ouvre dans l’éditeur pour que vous puissiez l’ajuster avant de l’enregistrer.</p></div>
 
-      <h3>4. L’appareil photo ne s’ouvre pas</h3>
-      <p>Allez dans Réglages › Confidentialité et sécurité › Appareil photo et activez PhotoBorder.</p>
+      <div class="ios-only"><h3>4. L’appareil photo ne s’ouvre pas</h3>
+      <p>Allez dans Réglages › Confidentialité et sécurité › Appareil photo et activez PhotoBorder.</p></div>
 
       <h3>5. Comment fonctionnent les modèles et l’export par lot ?</h3>
       <p>Une fois la bordure et les infos réglées, touchez le bouton des modèles à côté des onglets de réglages et choisissez « Enregistrer les réglages actuels comme modèle ». Touchez un modèle pour l’appliquer. Balayez un modèle vers la droite, ou maintenez le doigt dessus, pour lancer un export par lot : choisissez jusqu’à 50 photos, elles sont enregistrées une à une dans le même style. L’export par lot est une fonction Pro.</p>
@@ -375,7 +415,8 @@
       <p>L’app ne se connecte que via les services d’Apple, pour charger les prix Pro, acheter ou restaurer, et synchroniser modèles, polices et filtres personnalisés avec iCloud. Retoucher et enregistrer fonctionnent hors ligne. Si vous avez refusé, modifiez ce choix dans Réglages › PhotoBorder › Données cellulaires.</p>
 
       <h3>8. Que comprend la version gratuite ?</h3>
-      <p>La version gratuite inclut tous les styles de bordure, les cadres, les dispositions, les filtres intégrés et les réglages de lumière, avec 3 exports par jour (partagés entre l’app et les extensions ; le compteur suit la date locale de l’appareil et se remet à zéro à minuit), jusqu’à 3 modèles, 1 police personnalisée et 1 filtre personnalisé (LUT). Pro supprime ces limites et débloque l’export par lot et la saisie manuelle des paramètres de prise de vue.</p>
+      <p>La version gratuite inclut tous les styles de bordure, dispositions et filtres intégrés. Les 3 exports quotidiens sont partagés avec les extensions et réinitialisés à minuit, heure locale de l’appareil. Vous disposez aussi de 3 modèles, d’une police et d’une LUT personnalisées. Pro permet les exports illimités, l’export par lot avec un modèle et la conservation d’autres effets à l’export.</p>
+      <p>Essayez et prévisualisez gratuitement les réglages de lumière. Pour les conserver à l’export, il faut Pro. Comparez le rendu actuel et le rendu réinitialisé côte à côte à l’export. Réinitialisez les effets Pro en un geste pour continuer dans le quota gratuit. Complétez uniquement les champs EXIF manquants. Pour exporter les données saisies à la main, il faut Pro.</p>
 
       <h3>9. Les photos exportées conservent-elles leurs EXIF ?</h3>
       <p>Oui. Les images exportées conservent les infos de prise de vue d’origine. La position GPS n’est conservée que si l’option Lieu est activée.</p>
@@ -407,27 +448,34 @@
       <h3>18. Comment importer mon propre filtre LUT ?</h3>
       <p>Touchez « Importer une LUT » au bout de la barre des filtres et choisissez un fichier .cube ou un profil amélioré Adobe Lightroom (.xmp) dans Fichiers (ou le Finder sur Mac), jusqu’à 20 Mo (y compris les .cube 65³). Le fichier est copié dans l’app et traité localement, sans aucun envoi ; il s’affiche avec les filtres intégrés et fonctionne dans l’app, l’extension Photos et le menu Partager. La version gratuite inclut 1 LUT (remplaçable à tout moment) et Pro jusqu’à 50, synchronisées via iCloud. Les LUT externes rendent souvent mieux autour de 40–60 % d’intensité.</p>
 
-      <h3>19. Comment enregistrer aussi la photo originale ou le RAW ?</h3>
-      <p>Ouvrez Réglages › Appareil photo › Enregistrer aussi l’original et choisissez Photo ou RAW. Photo enregistre votre image encadrée plus l’original HEIC sans bordure ni filtre (EXIF complet, Display P3 et HDR) en 12 ou 48 MP. RAW enregistre aussi le DNG original (ProRAW en 12 ou 48 MP sur les modèles Pro ; RAW standard 12 MP sur chaque objectif arrière en 1× sur les autres iPhone). Gratuit : les deux fichiers comptent pour un seul des 3 exports gratuits par jour.</p>
+      <div class="ios-only"><h3>19. Comment enregistrer aussi la photo originale ou le RAW ?</h3>
+      <p>Ouvrez Réglages › Appareil photo › Enregistrer aussi l’original et choisissez Photo ou RAW. Photo enregistre votre image encadrée plus l’original HEIC sans bordure ni filtre (EXIF complet, Display P3 et HDR) en 12 ou 48 MP. Sur un appareil compatible, le mode RAW enregistre un DNG standard de 12 MP et une image encadrée de 12 MP. Gratuit : les deux fichiers comptent pour un seul des 3 exports gratuits par jour.</p></div>
 
       <h3>20. Comment utiliser Handoff entre iPhone, iPad et Mac ?</h3>
       <p>Connectez vos appareils au même compte Apple et activez le Bluetooth, le Wi-Fi et Handoff. Lorsque vous photographiez ou retouchez sur iPhone ou iPad, une icône Handoff PhotoBorder apparaît dans le Dock du Mac (et inversement dans le sélecteur d’apps sur iPhone/iPad). Cliquez ou touchez l’icône pour transférer la photo en pleine résolution (EXIF, Display P3 et HDR intacts) avec vos réglages de bordure, paramètres, filtre et lumière via le flux local chiffré d’Apple, sans passer par iCloud ni aucun serveur. Gardez PhotoBorder ouvert sur l’appareil d’origine jusqu’à la fin du transfert.</p>
+
+      <h3>21. Quels formats RAW puis-je ouvrir ?</h3>
+      <p class="ios-only">Importez les RAW (RAF, CR3, ARW, NEF, DNG) depuis Photos ou Fichiers.</p>
+      <p>Ouvrez les RAW (RAF, CR3, ARW, NEF, DNG) dans le Finder ou déposez-les dans l’app. L’aperçu intégré s’affiche d’emblée. Le développement 16 bits s’aligne sur la luminosité de l’appareil. L’export conserve les EXIF et le Display P3. Vous contrôlez le GPS. Chaque type de RAW a ses styles. L’original de l’appareil est exportable dans le quota gratuit. L’export des autres styles RAW nécessite Pro.</p>
+
+      <h3>22. Comment exporter une photo sans bordure ?</h3>
+      <p>Dans le panneau Bordure, choisissez Sans bordure sous Style. Le mode Sans bordure conserve les filtres, le grain, les réglages de lumière et les EXIF. Vos réglages de bordure restent disponibles.</p>
 
       <p class="meta">Vous ne trouvez pas de réponse ? Une question ? Contactez-nous via « Assistance de l’app » sur la page PhotoBorder de l’App Store.</p>
     </article>
     <article class="card" data-lang="es">
       <h1>Ayuda y soporte</h1>
       <h3>1. ¿Por qué algunas fotos no muestran los datos de la toma?</h3>
-      <p>Los datos proceden del EXIF de la foto. Las capturas de pantalla, las imágenes guardadas desde apps de mensajería (sin «calidad original») y las exportadas desde algunas apps de edición no suelen tener EXIF, así que la app oculta la línea de datos y te explica el motivo. Siempre que puedas, elige fotos originales de tu cámara o tu teléfono.</p>
+      <p>Los datos proceden del EXIF de la foto. Las capturas de pantalla, las imágenes guardadas desde apps de mensajería (sin «calidad original») y las exportadas desde algunas apps de edición no suelen tener EXIF, así que la app oculta la línea de datos y te explica el motivo. Siempre que puedas, elige fotos originales de tu cámara o tu teléfono. Rellena solo los campos EXIF que faltan. Exportar datos de toma añadidos a mano requiere Pro.</p>
 
       <h3>2. ¿Cómo cambio al estilo Instantánea?</h3>
       <p>En Borde, elige Instantánea en Estilo, arriba del todo. Después puedes ajustar el color del papel, la intensidad y el tamaño del grano, y elegir una fuente en Texto. Con papel oscuro, el texto pasa a blanco automáticamente.</p>
 
-      <h3>3. ¿Cómo hago fotos con el marco?</h3>
-      <p>Toca el botón de cámara en la pantalla de inicio o arriba a la derecha. El visor muestra el resultado enmarcado; toca los botones de zoom de abajo para cambiar de objetivo y de zoom. Al tomar la foto, se abre en el editor para que la ajustes antes de guardarla.</p>
+      <div class="ios-only"><h3>3. ¿Cómo hago fotos con el marco?</h3>
+      <p>Pulsa el botón de la cámara en el inicio o elige la opción de hacer una foto en el menú para cambiar de foto en el editor. El visor muestra el resultado enmarcado; toca los botones de zoom de abajo para cambiar de objetivo y de zoom. Al tomar la foto, se abre en el editor para que la ajustes antes de guardarla.</p></div>
 
-      <h3>4. La cámara no se abre</h3>
-      <p>Ve a Ajustes › Privacidad y seguridad › Cámara y activa PhotoBorder.</p>
+      <div class="ios-only"><h3>4. La cámara no se abre</h3>
+      <p>Ve a Ajustes › Privacidad y seguridad › Cámara y activa PhotoBorder.</p></div>
 
       <h3>5. ¿Cómo funcionan las plantillas y la exportación por lotes?</h3>
       <p>Cuando el borde y los datos estén a tu gusto, toca el botón de plantillas junto a las pestañas de ajustes y elige «Guardar los ajustes actuales como plantilla». Toca una plantilla para aplicarla. Desliza una plantilla hacia la derecha, o mantenla pulsada, para exportar por lotes con ella: elige hasta 50 fotos y se guardarán una a una con el mismo estilo. La exportación por lotes es una función Pro.</p>
@@ -439,7 +487,8 @@
       <p>La app solo se conecta a través de los servicios de Apple para cargar los precios de Pro, comprar o restaurar, y sincronizar plantillas, fuentes y filtros personalizados con iCloud. Editar y guardar funcionan sin conexión. Si elegiste «No permitir», cámbialo en Ajustes › PhotoBorder › Datos móviles.</p>
 
       <h3>8. ¿Qué incluye la versión gratuita?</h3>
-      <p>La versión gratuita incluye todos los estilos de borde, los marcos, las disposiciones, los filtros integrados y los ajustes de luz, con 3 exportaciones al día (compartidas entre la app y las extensiones; el contador sigue la fecha local del dispositivo y se reinicia a medianoche), hasta 3 plantillas, 1 fuente personalizada y 1 filtro personalizado (LUT). Pro elimina estos límites y desbloquea la exportación por lotes y la entrada manual de datos de la toma.</p>
+      <p>La versión gratuita incluye todos los estilos de borde, las disposiciones y los filtros integrados. Las 3 exportaciones diarias se comparten con las extensiones y se reinician a medianoche, según la hora local del dispositivo. También incluye 3 plantillas, 1 fuente personalizada y 1 LUT. Pro permite exportar sin límite, exportar por lotes con plantillas y conservar más efectos de edición.</p>
+      <p>Prueba y previsualiza gratis los ajustes de luz al editar. Para conservarlos al exportar hace falta Pro. Compara el resultado actual con el restablecido al exportar. Restablece los efectos Pro con un toque para seguir dentro del cupo gratuito. Rellena solo los campos EXIF que faltan. Exportar datos de toma añadidos a mano requiere Pro.</p>
 
       <h3>9. ¿Las fotos exportadas conservan el EXIF?</h3>
       <p>Sí. Las imágenes exportadas conservan los datos de la toma originales. La ubicación GPS solo se conserva si la opción Ubicación está activada.</p>
@@ -471,27 +520,34 @@
       <h3>18. ¿Cómo importo mi propio filtro LUT?</h3>
       <p>Toca «Importar LUT» al final de la barra de filtros y elige un archivo .cube o un perfil mejorado de Adobe Lightroom (.xmp) en Archivos (o en el Finder en Mac), de hasta 20 MB (incluidos .cube 65³). El archivo se copia en la app y se procesa localmente sin subirse a ningún servidor; aparece junto a los filtros integrados y funciona en la app, la extensión de Fotos y el menú Compartir. La versión gratis incluye 1 LUT (reemplazable cuando quieras) y Pro admite hasta 50, sincronizados por iCloud. Muchos LUT externos quedan mejor entre el 40 y el 60 % de intensidad.</p>
 
-      <h3>19. ¿Cómo guardo también la foto original o el RAW al disparar?</h3>
-      <p>Abre Ajustes › Cámara › Guardar también el original y elige Foto o RAW. Foto guarda la imagen con borde más el original HEIC sin borde ni filtro (con EXIF completo, Display P3 y HDR) en 12 MP o 48 MP. RAW guarda también el DNG original (ProRAW en 12 MP o 48 MP en modelos Pro; RAW estándar de 12 MP en cada objetivo trasero a 1× en otros iPhone). Es gratis: ambos archivos cuentan como uno solo de tus 3 guardados diarios gratuitos.</p>
+      <div class="ios-only"><h3>19. ¿Cómo guardo también la foto original o el RAW al disparar?</h3>
+      <p>Abre Ajustes › Cámara › Guardar también el original y elige Foto o RAW. Foto guarda la imagen con borde más el original HEIC sin borde ni filtro (con EXIF completo, Display P3 y HDR) en 12 MP o 48 MP. En dispositivos compatibles, el modo RAW guarda un DNG estándar de 12 MP y una imagen con borde de 12 MP. Es gratis: ambos archivos cuentan como uno solo de tus 3 guardados diarios gratuitos.</p></div>
 
       <h3>20. ¿Cómo uso Handoff entre iPhone, iPad y Mac?</h3>
       <p>Inicia sesión con la misma cuenta de Apple en ambos dispositivos y activa Bluetooth, Wi-Fi y Handoff. Al disparar o editar en iPhone o iPad, aparece el icono de Handoff de PhotoBorder en el Dock del Mac (y al editar en Mac, aparece un aviso en el selector de apps de iPhone/iPad). Tócalo o haz clic para transferir la foto a resolución completa (con EXIF, Display P3 y HDR intactos) junto con tus ajustes de borde, parámetros, filtro y luz mediante el canal local cifrado de Apple, sin iCloud ni servidores. Mantén PhotoBorder abierto en el dispositivo de origen hasta que termine la transferencia.</p>
+
+      <h3>21. ¿Qué formatos RAW se pueden abrir?</h3>
+      <p class="ios-only">Importa archivos RAW (RAF, CR3, ARW, NEF, DNG) desde Fotos o Archivos.</p>
+      <p>Abre archivos RAW (RAF, CR3, ARW, NEF, DNG) en Finder o arrástralos a la app. La vista previa integrada se abre al instante y el revelado de 16 bits iguala la luminosidad de cámara. La exportación conserva EXIF y Display P3. Tú controlas el GPS. Cada tipo de RAW tiene sus estilos. El original de cámara entra en el cupo gratuito. Para exportar con otro estilo RAW hace falta Pro.</p>
+
+      <h3>22. ¿Cómo exporto una foto sin borde?</h3>
+      <p>En el panel Borde, elige Sin borde en Estilo. Sin borde conserva los filtros, el grano, los ajustes de luz y el EXIF. Al volver a un estilo con borde se recuperan los ajustes anteriores.</p>
 
       <p class="meta">¿No encuentras la respuesta? ¿Tienes alguna pregunta? Contáctanos desde «Soporte de la app» en la página de PhotoBorder en el App Store.</p>
     </article>
     <article class="card" data-lang="es-MX">
       <h1>Ayuda y soporte</h1>
       <h3>1. ¿Por qué algunas fotos no muestran los datos de la toma?</h3>
-      <p>Los datos proceden del EXIF de la foto. Las capturas de pantalla, las imágenes guardadas desde apps de mensajería (sin “calidad original”) y las exportadas desde algunas apps de edición no suelen tener EXIF, así que la app oculta la línea de datos y te explica el motivo. Siempre que puedas, elige fotos originales de tu cámara o tu teléfono.</p>
+      <p>Los datos proceden del EXIF de la foto. Las capturas de pantalla, las imágenes guardadas desde apps de mensajería (sin “calidad original”) y las exportadas desde algunas apps de edición no suelen tener EXIF, así que la app oculta la línea de datos y te explica el motivo. Siempre que puedas, elige fotos originales de tu cámara o tu teléfono. Rellena solo los campos EXIF que faltan. Exportar datos de toma añadidos a mano requiere Pro.</p>
 
       <h3>2. ¿Cómo cambio al estilo Instantánea?</h3>
       <p>En Borde, elige Instantánea en Estilo, hasta arriba. Después puedes ajustar el color del papel, la intensidad y el tamaño del grano, y elegir una fuente en Texto. Con papel oscuro, el texto pasa a blanco automáticamente.</p>
 
-      <h3>3. ¿Cómo tomo fotos con el marco?</h3>
-      <p>Toca el botón de cámara en la pantalla de inicio o arriba a la derecha. El visor muestra el resultado enmarcado; toca los botones de zoom de abajo para cambiar de lente y de zoom. Al tomar la foto, se abre en el editor para que la ajustes antes de guardarla.</p>
+      <div class="ios-only"><h3>3. ¿Cómo tomo fotos con el marco?</h3>
+      <p>Pulsa el botón de la cámara en el inicio o elige la opción de hacer una foto en el menú para cambiar de foto en el editor. El visor muestra el resultado enmarcado; toca los botones de zoom de abajo para cambiar de lente y de zoom. Al tomar la foto, se abre en el editor para que la ajustes antes de guardarla.</p></div>
 
-      <h3>4. La cámara no se abre</h3>
-      <p>Ve a Configuración › Privacidad y seguridad › Cámara y activa PhotoBorder.</p>
+      <div class="ios-only"><h3>4. La cámara no se abre</h3>
+      <p>Ve a Configuración › Privacidad y seguridad › Cámara y activa PhotoBorder.</p></div>
 
       <h3>5. ¿Cómo funcionan las plantillas y la exportación por lotes?</h3>
       <p>Cuando el borde y los datos estén a tu gusto, toca el botón de plantillas junto a las pestañas de ajustes y elige “Guardar los ajustes actuales como plantilla”. Toca una plantilla para aplicarla. Desliza una plantilla hacia la derecha, o mantenla presionada, para exportar por lotes con ella: elige hasta 50 fotos y se guardarán una a una con el mismo estilo. La exportación por lotes es una función Pro.</p>
@@ -503,7 +559,8 @@
       <p>La app solo se conecta a través de los servicios de Apple para cargar los precios de Pro, comprar o restaurar, y sincronizar plantillas, fuentes y filtros personalizados con iCloud. Editar y guardar funcionan sin conexión. Si elegiste “No permitir”, cámbialo en Configuración › PhotoBorder › Datos celulares.</p>
 
       <h3>8. ¿Qué incluye la versión gratuita?</h3>
-      <p>La versión gratuita incluye todos los estilos de borde, los marcos, las disposiciones, los filtros integrados y los ajustes de luz, con 3 exportaciones al día (compartidas entre la app y las extensiones; el contador sigue la fecha local del dispositivo y se reinicia a medianoche), hasta 3 plantillas, 1 fuente personalizada y 1 filtro personalizado (LUT). Pro elimina estos límites y desbloquea la exportación por lotes y la entrada manual de datos de la toma.</p>
+      <p>La versión gratuita incluye todos los estilos de borde, las disposiciones y los filtros integrados. Las 3 exportaciones diarias se comparten con las extensiones y se reinician a medianoche, según la hora local del dispositivo. También incluye 3 plantillas, 1 fuente personalizada y 1 LUT. Pro permite exportar sin límite, exportar por lotes con plantillas y conservar más efectos de edición.</p>
+      <p>Prueba y previsualiza gratis los ajustes de luz al editar. Para conservarlos al exportar hace falta Pro. Compara el resultado actual con el restablecido al exportar. Restablece los efectos Pro con un toque para seguir dentro del cupo gratuito. Rellena solo los campos EXIF que faltan. Exportar datos de toma añadidos a mano requiere Pro.</p>
 
       <h3>9. ¿Las fotos exportadas conservan el EXIF?</h3>
       <p>Sí. Las imágenes exportadas conservan los datos de la toma originales. La ubicación GPS solo se conserva si la opción Ubicación está activada.</p>
@@ -535,27 +592,34 @@
       <h3>18. ¿Cómo importo mi propio filtro LUT?</h3>
       <p>Toca “Importar LUT” al final de la barra de filtros y elige un archivo .cube o un perfil mejorado de Adobe Lightroom (.xmp) en Archivos (o en el Finder en Mac), de hasta 20 MB (incluidos .cube 65³). El archivo se copia en la app y se procesa localmente sin subirse a ningún servidor; aparece junto a los filtros integrados y funciona en la app, la extensión de Fotos y el menú Compartir. La versión gratis incluye 1 LUT (reemplazable cuando quieras) y Pro admite hasta 50, sincronizados por iCloud. Muchos LUT externos quedan mejor entre el 40 y el 60 % de intensidad.</p>
 
-      <h3>19. ¿Cómo guardo también la foto original o el RAW al disparar?</h3>
-      <p>Abre Configuración › Cámara › Guardar también el original y elige Foto o RAW. Foto guarda la imagen con borde más el original HEIC sin borde ni filtro (con EXIF completo, Display P3 y HDR) en 12 MP o 48 MP. RAW guarda también el DNG original (ProRAW en 12 MP o 48 MP en modelos Pro; RAW estándar de 12 MP en cada lente trasero a 1× en otros iPhone). Es gratis: ambos archivos cuentan como uno solo de tus 3 guardados diarios gratuitos.</p>
+      <div class="ios-only"><h3>19. ¿Cómo guardo también la foto original o el RAW al disparar?</h3>
+      <p>Abre Configuración › Cámara › Guardar también el original y elige Foto o RAW. Foto guarda la imagen con borde más el original HEIC sin borde ni filtro (con EXIF completo, Display P3 y HDR) en 12 MP o 48 MP. En dispositivos compatibles, el modo RAW guarda un DNG estándar de 12 MP y una imagen con borde de 12 MP. Es gratis: ambos archivos cuentan como uno solo de tus 3 guardados diarios gratuitos.</p></div>
 
       <h3>20. ¿Cómo uso Handoff entre iPhone, iPad y Mac?</h3>
       <p>Inicia sesión con la misma cuenta de Apple en ambos dispositivos y activa Bluetooth, Wi-Fi y Handoff. Al disparar o editar en iPhone o iPad, aparece el icono de Handoff de PhotoBorder en el Dock del Mac (y al editar en Mac, aparece un aviso en el selector de apps de iPhone/iPad). Tócalo o haz clic para transferir la foto a resolución completa (con EXIF, Display P3 y HDR intactos) junto con tus ajustes de borde, parámetros, filtro y luz mediante el canal local cifrado de Apple, sin iCloud ni servidores. Mantén PhotoBorder abierto en el dispositivo de origen hasta que termine la transferencia.</p>
+
+      <h3>21. ¿Qué formatos RAW se pueden abrir?</h3>
+      <p class="ios-only">Importa archivos RAW (RAF, CR3, ARW, NEF, DNG) desde Fotos o Archivos.</p>
+      <p>Abre archivos RAW (RAF, CR3, ARW, NEF, DNG) en Finder o arrástralos a la app. La vista previa integrada se abre al instante y el revelado de 16 bits iguala la luminosidad de cámara. La exportación conserva EXIF y Display P3. Tú controlas el GPS. Cada tipo de RAW tiene sus estilos. El original de cámara entra en el cupo gratuito. Para exportar con otro estilo RAW hace falta Pro.</p>
+
+      <h3>22. ¿Cómo exporto una foto sin borde?</h3>
+      <p>En el panel Borde, elige Sin borde en Estilo. Sin borde conserva los filtros, el grano, los ajustes de luz y el EXIF. Al volver a un estilo con borde se recuperan los ajustes anteriores.</p>
 
       <p class="meta">¿No encuentras la respuesta? ¿Tienes alguna pregunta? Contáctanos desde “Soporte de la app” en la página de PhotoBorder en el App Store.</p>
     </article>
     <article class="card" data-lang="de">
       <h1>Hilfe &amp; Support</h1>
       <h3>1. Warum zeigen manche Fotos keine Aufnahmedaten?</h3>
-      <p>Die Aufnahmedaten stammen aus den EXIF-Daten des Fotos. Bildschirmfotos, aus Chat-Apps gesicherte Bilder (ohne „Originalqualität“) und Exporte mancher Bearbeitungs-Apps haben meist keine EXIF-Daten. Die App blendet die Infozeile dann aus und sagt dir, warum. Wähle nach Möglichkeit Originalfotos direkt aus Kamera oder Smartphone.</p>
+      <p>Die Aufnahmedaten stammen aus den EXIF-Daten des Fotos. Bildschirmfotos, aus Chat-Apps gesicherte Bilder (ohne „Originalqualität“) und Exporte mancher Bearbeitungs-Apps haben meist keine EXIF-Daten. Die App blendet die Infozeile dann aus und sagt dir, warum. Wähle nach Möglichkeit Originalfotos direkt aus Kamera oder Smartphone. Ergänze nur fehlende EXIF-Felder. Der Export manuell eingetragener Aufnahmedaten erfordert Pro.</p>
 
       <h3>2. Wie wechsle ich zum Sofortbild-Stil?</h3>
       <p>Wähle unter Rahmen ganz oben bei Stil „Sofortbild“. Dann kannst du Papierfarbe, Körnungsstärke und Körnungsgröße einstellen und unter Text eine Schrift wählen. Auf dunklem Papier wird der Text automatisch weiß.</p>
 
-      <h3>3. Wie fotografiere ich mit dem Rahmen?</h3>
-      <p>Tippe auf die Kamerataste auf dem Startbildschirm oder oben rechts. Der Sucher zeigt das gerahmte Ergebnis; mit den Zoomtasten unten wechselst du Objektiv und Zoom. Nach der Aufnahme öffnet sich das Foto im Editor, damit du es vor dem Sichern anpassen kannst.</p>
+      <div class="ios-only"><h3>3. Wie fotografiere ich mit dem Rahmen?</h3>
+      <p>Tippe auf dem Startbildschirm auf die Kamerataste oder wähle die Aufnahme im Menü zum Fotowechsel im Editor. Der Sucher zeigt das gerahmte Ergebnis; mit den Zoomtasten unten wechselst du Objektiv und Zoom. Nach der Aufnahme öffnet sich das Foto im Editor, damit du es vor dem Sichern anpassen kannst.</p></div>
 
-      <h3>4. Die Kamera öffnet sich nicht</h3>
-      <p>Öffne Einstellungen › Datenschutz &amp; Sicherheit › Kamera und schalte PhotoBorder ein.</p>
+      <div class="ios-only"><h3>4. Die Kamera öffnet sich nicht</h3>
+      <p>Öffne Einstellungen › Datenschutz &amp; Sicherheit › Kamera und schalte PhotoBorder ein.</p></div>
 
       <h3>5. Wie funktionieren Vorlagen und Stapelexport?</h3>
       <p>Wenn Rahmen und Aufnahmedaten passen, tippe auf die Vorlagentaste neben den Einstellungs-Tabs und wähle „Aktuelle Einstellungen als Vorlage sichern“. Tippe auf eine Vorlage, um sie anzuwenden. Wische auf einer Vorlage nach rechts oder halte sie gedrückt, um damit einen Stapelexport zu starten: Wähle bis zu 50 Fotos, und sie werden nacheinander im selben Stil gesichert. Der Stapelexport ist eine Pro-Funktion.</p>
@@ -567,7 +631,8 @@
       <p>Die App geht nur über Apples Dienste online, um Pro-Preise zu laden, zu kaufen oder wiederherzustellen und Vorlagen, Schriften und eigene Filter mit iCloud zu synchronisieren. Bearbeiten und Sichern funktionieren offline. Wenn du „Nicht erlauben“ gewählt hast, ändere das unter Einstellungen › PhotoBorder › Mobile Daten.</p>
 
       <h3>8. Was bietet die kostenlose Version?</h3>
-      <p>Die kostenlose Version enthält alle Rahmenstile, Bilderrahmen, Layouts, integrierten Filter und Lichtanpassungen, mit 3 Exporten pro Tag (gemeinsam für App und Erweiterungen; zählt nach dem lokalen Datum des Geräts und wird um Mitternacht zurückgesetzt), bis zu 3 Vorlagen, 1 eigenen Schrift und 1 eigenen Filter (LUT). Pro hebt diese Limits auf und schaltet Stapelexport und manuelle Aufnahmedaten frei.</p>
+      <p>In der Gratisversion sind alle Rahmenstile, Layouts und integrierten Filter enthalten. Die 3 täglichen Exporte gelten zusammen für App und Erweiterungen. Das Limit wird um Mitternacht nach Gerätezeit zurückgesetzt. Gratis sind auch 3 Vorlagen, 1 eigene Schrift und 1 LUT enthalten. Pro ermöglicht unbegrenzte Exporte, Stapelexport mit Vorlagen und den Export mit weiteren Bearbeitungseffekten.</p>
+      <p>Lichtanpassungen kannst du beim Bearbeiten kostenlos ausprobieren und in der Vorschau sehen. Beim Export bleiben sie mit Pro erhalten. Beim Export stehen aktuelle und zurückgesetzte Vorschau nebeneinander. Setze Pro-Effekte mit einem Tipp zurück, um im Gratislimit zu exportieren. Ergänze nur fehlende EXIF-Felder. Der Export manuell eingetragener Aufnahmedaten erfordert Pro.</p>
 
       <h3>9. Behalten exportierte Fotos ihre EXIF-Daten?</h3>
       <p>Ja. Exportierte Bilder behalten die ursprünglichen Aufnahmedaten. Der GPS-Standort bleibt nur erhalten, wenn die Option „Ort“ eingeschaltet ist.</p>
@@ -599,27 +664,34 @@
       <h3>18. Wie importiere ich meinen eigenen LUT-Filter?</h3>
       <p>Tippe am Ende der Filterleiste auf „LUT importieren“ und wähle eine .cube-Datei oder ein Adobe Lightroom Enhanced Profile (.xmp) bis 20 MB (inkl. 65³-.cube) aus „Dateien“ (am Mac im Finder). Die Datei wird lokal in die App kopiert und ohne Upload ausgewertet; sie steht neben den integrierten Filtern und funktioniert in der App, der Fotos-Erweiterung und im Teilen-Menü. Gratis ist 1 eigener LUT enthalten (jederzeit ersetzbar), Pro unterstützt bis zu 50, per iCloud synchronisiert. Externe LUTs wirken oft bei 40–60 % Stärke am natürlichsten.</p>
 
-      <h3>19. Wie speichere ich beim Fotografieren auch das Original oder RAW mit?</h3>
-      <p>Öffne Einstellungen › Kamera › Original mitspeichern und wähle Foto oder RAW. „Foto“ sichert das gerahmte Bild plus ein ungerahmtes, ungefiltertes Original-HEIC (mit vollständigem EXIF, Display P3 und HDR) in 12 oder 48 MP. „RAW“ sichert zusätzlich das Original-DNG (ProRAW in 12 oder 48 MP auf Pro-Modellen; 12 MP Standard-RAW auf jedem Rückobjektiv bei 1× auf anderen iPhones). Kostenlos: Beide Dateien zusammen zählen als ein einziger deiner 3 täglichen Gratis-Exporte.</p>
+      <div class="ios-only"><h3>19. Wie speichere ich beim Fotografieren auch das Original oder RAW mit?</h3>
+      <p>Öffne Einstellungen › Kamera › Original mitspeichern und wähle Foto oder RAW. „Foto“ sichert das gerahmte Bild plus ein ungerahmtes, ungefiltertes Original-HEIC (mit vollständigem EXIF, Display P3 und HDR) in 12 oder 48 MP. Auf kompatiblen Geräten speichert der RAW-Modus ein Standard-DNG und ein gerahmtes Bild, beide mit 12 MP. Kostenlos: Beide Dateien zusammen zählen als ein einziger deiner 3 täglichen Gratis-Exporte.</p></div>
 
       <h3>20. Wie nutze ich Handoff zwischen iPhone, iPad und Mac?</h3>
       <p>Melde beide Geräte mit demselben Apple-Account an und aktiviere Bluetooth, WLAN und Handoff. Beim Fotografieren oder Bearbeiten auf iPhone oder iPad erscheint das PhotoBorder-Handoff-Symbol im Mac-Dock (beim Bearbeiten am Mac im App-Umschalter von iPhone/iPad). Ein Klick überträgt das Foto in voller Auflösung (inkl. EXIF, Display P3 und HDR) samt Rahmen-, Parameter-, Filter- und Lichteinstellungen über Apples lokal verschlüsselte Direktverbindung – ohne iCloud oder Server. Lass PhotoBorder auf dem sendenden Gerät geöffnet, bis die Übertragung abgeschlossen ist.</p>
+
+      <h3>21. Welche RAW-Formate kann ich öffnen?</h3>
+      <p class="ios-only">Importiere Kamera-RAWs (RAF, CR3, ARW, NEF, DNG) aus Fotos oder Dateien.</p>
+      <p>Öffne Kamera-RAWs (RAF, CR3, ARW, NEF, DNG) im Finder oder ziehe sie in die App. Die eingebettete Vorschau erscheint sofort. Die 16-Bit-Entwicklung richtet sich nach der Helligkeit des Kamerabilds. EXIF und Display P3 bleiben beim Export erhalten. GPS bleibt optional. Für jeden RAW-Typ gibt es eigene Looks. Das Kameraoriginal lässt sich im Gratislimit exportieren. Andere RAW-Looks erfordern beim Export Pro.</p>
+
+      <h3>22. Wie exportiere ich ein Foto ohne Rahmen?</h3>
+      <p>Wähle im Bereich Rahmen unter Stil die Option Ohne Rand. Ohne Rand behält Filter, Körnung, Lichtanpassungen und EXIF bei. Beim Wechsel zurück sind deine Rahmeneinstellungen wieder da.</p>
 
       <p class="meta">Keine Antwort gefunden? Fragen? Kontaktiere uns über „App-Support“ auf der PhotoBorder-Seite im App Store.</p>
     </article>
     <article class="card" data-lang="pt-BR">
       <h1>Ajuda e suporte</h1>
       <h3>1. Por que algumas fotos não mostram os dados da foto?</h3>
-      <p>Os dados vêm do EXIF da foto. Capturas de tela, imagens salvas de apps de mensagem (sem “qualidade original”) e exportações de alguns apps de edição geralmente não têm EXIF; nesse caso o app oculta a linha de dados e explica o motivo. Sempre que possível, escolha fotos originais da câmera ou do celular.</p>
+      <p>Os dados vêm do EXIF da foto. Capturas de tela, imagens salvas de apps de mensagem (sem “qualidade original”) e exportações de alguns apps de edição geralmente não têm EXIF; nesse caso o app oculta a linha de dados e explica o motivo. Sempre que possível, escolha fotos originais da câmera ou do celular. Preencha apenas os campos EXIF ausentes. Exportar dados inseridos manualmente exige Pro.</p>
 
       <h3>2. Como mudo para o estilo Instantânea?</h3>
       <p>Em Borda, escolha Instantânea em Estilo, no topo. Depois você pode ajustar a cor do papel, a intensidade e o tamanho do grão e escolher uma fonte em Texto. Em papel escuro, o texto fica branco automaticamente.</p>
 
-      <h3>3. Como fotografo com a moldura?</h3>
-      <p>Toque no botão da câmera na tela inicial ou no canto superior direito. O visor mostra o resultado com a borda; toque nos botões de zoom embaixo para trocar de lente e de zoom. Depois de tirar a foto, ela abre no editor para você ajustar antes de salvar.</p>
+      <div class="ios-only"><h3>3. Como fotografo com a moldura?</h3>
+      <p>Toque no botão da câmera na tela inicial ou escolha a opção de tirar foto no menu de trocar foto do editor. O visor mostra o resultado com a borda; toque nos botões de zoom embaixo para trocar de lente e de zoom. Depois de tirar a foto, ela abre no editor para você ajustar antes de salvar.</p></div>
 
-      <h3>4. A câmera não abre</h3>
-      <p>Vá em Ajustes › Privacidade e Segurança › Câmera e ative o PhotoBorder.</p>
+      <div class="ios-only"><h3>4. A câmera não abre</h3>
+      <p>Vá em Ajustes › Privacidade e Segurança › Câmera e ative o PhotoBorder.</p></div>
 
       <h3>5. Como funcionam os modelos e a exportação em lote?</h3>
       <p>Quando a borda e os dados estiverem do seu jeito, toque no botão de modelos ao lado das abas de ajustes e escolha “Salvar ajustes atuais como modelo”. Toque em um modelo para aplicá-lo. Deslize um modelo para a direita, ou mantenha-o pressionado, para exportar em lote com ele: escolha até 50 fotos e elas serão salvas uma a uma no mesmo estilo. A exportação em lote é um recurso Pro.</p>
@@ -631,7 +703,8 @@
       <p>O app só se conecta pelos serviços da Apple para carregar os preços do Pro, comprar ou restaurar, e sincronizar modelos, fontes e filtros personalizados com o iCloud. Editar e salvar funcionam offline. Se você escolheu “Não Permitir”, altere em Ajustes › PhotoBorder › Dados Celulares.</p>
 
       <h3>8. O que a versão gratuita inclui?</h3>
-      <p>A versão gratuita inclui todos os estilos de borda, molduras, layouts, filtros integrados e ajustes de luz, com 3 exportações por dia (compartilhadas entre o app e as extensões; a contagem segue a data local do dispositivo e zera à meia-noite), até 3 modelos, 1 fonte personalizada e 1 filtro personalizado (LUT). O Pro remove esses limites e libera a exportação em lote e os dados da foto manuais.</p>
+      <p>A versão grátis inclui todos os estilos de borda, layouts e filtros integrados. O limite de 3 exportações diárias é compartilhado entre o app e as extensões e reinicia à meia-noite no horário do aparelho. Também inclui 3 modelos, 1 fonte personalizada e 1 LUT. O Pro libera exportações ilimitadas, exportação em lote por modelo e a opção de manter mais efeitos na exportação.</p>
+      <p>Experimente e visualize os ajustes de luz de graça ao editar. Para mantê-los na exportação, você precisa do Pro. Na exportação, compare lado a lado a imagem atual e a redefinida. Redefina os efeitos Pro com um toque para usar a cota grátis. Preencha apenas os campos EXIF ausentes. Exportar dados inseridos manualmente exige Pro.</p>
 
       <h3>9. As fotos exportadas mantêm o EXIF?</h3>
       <p>Sim. As imagens exportadas mantêm os dados originais da foto. A localização GPS só é mantida quando a opção Local está ativada.</p>
@@ -663,27 +736,34 @@
       <h3>18. Como importo meu próprio filtro LUT?</h3>
       <p>Toque em “Importar LUT” no fim da barra de filtros e escolha um arquivo .cube ou Perfil Aprimorado do Adobe Lightroom (.xmp) em Arquivos (ou no Finder no Mac), de até 20 MB (incluindo .cube 65³). O arquivo é copiado para o app e processado localmente sem nenhum envio; aparece ao lado dos filtros integrados e funciona no app, na extensão do Fotos e no menu Compartilhar. A versão grátis inclui 1 LUT (substituível quando quiser) e o Pro aceita até 50, sincronizados pelo iCloud. LUTs externos costumam ficar melhores entre 40% e 60% de intensidade.</p>
 
-      <h3>19. Como salvo também a foto original ou o RAW ao fotografar?</h3>
-      <p>Abra Ajustes › Câmera › Salvar original também e escolha Foto ou RAW. Foto salva a imagem com borda mais o original HEIC sem borda nem filtro (com EXIF completo, Display P3 e HDR) em 12 MP ou 48 MP. RAW salva também o DNG original (ProRAW em 12 MP ou 48 MP nos modelos Pro; RAW padrão de 12 MP em cada lente traseira a 1× nos outros iPhones). É grátis: os dois arquivos juntos contam como apenas 1 dos 3 salvamentos diários gratuitos.</p>
+      <div class="ios-only"><h3>19. Como salvo também a foto original ou o RAW ao fotografar?</h3>
+      <p>Abra Ajustes › Câmera › Salvar original também e escolha Foto ou RAW. Foto salva a imagem com borda mais o original HEIC sem borda nem filtro (com EXIF completo, Display P3 e HDR) em 12 MP ou 48 MP. Em aparelhos compatíveis, o modo RAW salva um DNG padrão de 12 MP e uma imagem com borda de 12 MP. É grátis: os dois arquivos juntos contam como apenas 1 dos 3 salvamentos diários gratuitos.</p></div>
 
       <h3>20. Como usar o Handoff entre iPhone, iPad e Mac?</h3>
       <p>Entre com a mesma Conta Apple nos dois aparelhos e ative Bluetooth, Wi-Fi e Handoff. Ao fotografar ou editar no iPhone ou iPad, um ícone do Handoff do PhotoBorder aparece no Dock do Mac (e ao editar no Mac, um banner aparece no Seletor de Apps do iPhone/iPad). Clique ou toque para transferir a foto em resolução original (mantendo EXIF, Display P3 e HDR) junto com borda, parâmetros, filtro e ajustes de luz pela conexão local criptografada da Apple, sem iCloud nem servidores. Mantenha o PhotoBorder aberto no aparelho de origem até o fim do envio.</p>
+
+      <h3>21. Quais formatos RAW posso abrir?</h3>
+      <p class="ios-only">Importe RAWs de câmera (RAF, CR3, ARW, NEF, DNG) pelo Fotos ou Arquivos.</p>
+      <p>Abra RAWs de câmera (RAF, CR3, ARW, NEF, DNG) pelo Finder ou arraste-os para o app. A prévia incorporada abre na hora, enquanto a revelação em 16 bits iguala o brilho da câmera. A exportação preserva EXIF e Display P3. O GPS é opcional. Cada tipo de RAW tem estilos próprios. O original da câmera entra na cota grátis. Exportar com outro estilo RAW exige Pro.</p>
+
+      <h3>22. Como exporto uma foto sem borda?</h3>
+      <p>No painel Borda, escolha Sem borda em Estilo. O modo Sem borda mantém filtros, granulação, ajustes de luz e EXIF. Ao voltar, você recupera as configurações de borda anteriores.</p>
 
       <p class="meta">Não encontrou a resposta? Dúvidas? Fale com a gente pelo “Suporte do app” na página do PhotoBorder na App Store.</p>
     </article>
     <article class="card" data-lang="it">
       <h1>Aiuto e supporto</h1>
       <h3>1. Perché alcune foto non mostrano i dati di scatto?</h3>
-      <p>I dati di scatto provengono dagli EXIF della foto. Screenshot, immagini salvate da app di messaggistica (senza “qualità originale”) ed esportazioni di alcune app di fotoritocco di solito non hanno EXIF, quindi l’app nasconde la riga dei dati e ti spiega perché. Quando puoi, scegli foto originali dalla fotocamera o dal telefono.</p>
+      <p>I dati di scatto provengono dagli EXIF della foto. Screenshot, immagini salvate da app di messaggistica (senza “qualità originale”) ed esportazioni di alcune app di fotoritocco di solito non hanno EXIF, quindi l’app nasconde la riga dei dati e ti spiega perché. Quando puoi, scegli foto originali dalla fotocamera o dal telefono. Compila solo i campi EXIF mancanti. Esportare i dati di scatto inseriti a mano richiede Pro.</p>
 
       <h3>2. Come passo allo stile Istantanea?</h3>
       <p>In Cornice, scegli Istantanea in Stile, in alto. Puoi poi regolare il colore della carta, l’intensità e la dimensione della grana e scegliere un font in Testo. Con la carta scura, il testo diventa bianco in automatico.</p>
 
-      <h3>3. Come scatto con la cornice?</h3>
-      <p>Tocca il pulsante della fotocamera nella schermata iniziale o in alto a destra. Il mirino mostra il risultato incorniciato; tocca i pulsanti di zoom in basso per cambiare obiettivo e zoom. Dopo lo scatto la foto si apre nell’editor, così puoi ritoccarla prima di salvarla.</p>
+      <div class="ios-only"><h3>3. Come scatto con la cornice?</h3>
+      <p>Tocca il pulsante della fotocamera sulla schermata iniziale oppure scegli di scattare una foto nel menu per cambiare foto nell’editor. Il mirino mostra il risultato incorniciato; tocca i pulsanti di zoom in basso per cambiare obiettivo e zoom. Dopo lo scatto la foto si apre nell’editor, così puoi ritoccarla prima di salvarla.</p></div>
 
-      <h3>4. La fotocamera non si apre</h3>
-      <p>Vai in Impostazioni › Privacy e sicurezza › Fotocamera e attiva PhotoBorder.</p>
+      <div class="ios-only"><h3>4. La fotocamera non si apre</h3>
+      <p>Vai in Impostazioni › Privacy e sicurezza › Fotocamera e attiva PhotoBorder.</p></div>
 
       <h3>5. Come funzionano i modelli e l’esportazione in blocco?</h3>
       <p>Quando bordo e dati di scatto ti convincono, tocca il pulsante dei modelli accanto alle schede delle impostazioni e scegli “Salva le impostazioni attuali come modello”. Tocca un modello per applicarlo. Scorri un modello verso destra, o tienilo premuto, per esportare in blocco: scegli fino a 50 foto e verranno salvate una alla volta con lo stesso stile. L’esportazione in blocco è una funzione Pro.</p>
@@ -695,7 +775,8 @@
       <p>L’app si connette solo tramite i servizi di Apple per caricare i prezzi di Pro, acquistare o ripristinare e sincronizzare modelli, font e filtri personalizzati con iCloud. Modificare e salvare funzionano offline. Se hai scelto “Non consentire”, cambialo in Impostazioni › PhotoBorder › Dati cellulare.</p>
 
       <h3>8. Cosa include la versione gratuita?</h3>
-      <p>La versione gratuita include tutti gli stili di bordo, le cornici, i layout, i filtri integrati e le regolazioni della luce, con 3 esportazioni al giorno (condivise tra l’app e le estensioni; il conteggio segue la data locale del dispositivo e si azzera a mezzanotte), fino a 3 modelli, 1 font personalizzato e 1 filtro personalizzato (LUT). Pro rimuove questi limiti e sblocca l’esportazione in blocco e l’inserimento manuale dei dati di scatto.</p>
+      <p>La versione gratuita include tutti gli stili di bordo, i layout e i filtri integrati. Le 3 esportazioni giornaliere sono condivise tra app ed estensioni e si azzerano a mezzanotte, secondo l’ora del dispositivo. Sono inclusi 3 modelli, 1 font personalizzato e 1 LUT. Pro aggiunge esportazioni illimitate, esportazione in blocco con modelli e la possibilità di conservare più effetti all’esportazione.</p>
+      <p>Prova e visualizza gratis le regolazioni della luce durante la modifica. Per mantenerle nell’esportazione serve Pro. Prima di esportare, confronta il risultato attuale e quello ripristinato. Azzera gli effetti Pro con un tocco per usare la quota gratuita. Compila solo i campi EXIF mancanti. Esportare i dati di scatto inseriti a mano richiede Pro.</p>
 
       <h3>9. Le foto esportate mantengono gli EXIF?</h3>
       <p>Sì. Le immagini esportate mantengono i dati di scatto originali. La posizione GPS viene mantenuta solo se l’opzione Luogo è attiva.</p>
@@ -727,27 +808,34 @@
       <h3>18. Come importo il mio filtro LUT?</h3>
       <p>Tocca “Importa LUT” in fondo alla barra dei filtri e scegli un file .cube o un profilo migliorato di Adobe Lightroom (.xmp) da File (o dal Finder su Mac), fino a 20 MB (inclusi .cube 65³). Il file viene copiato nell’app ed elaborato localmente senza alcun caricamento; appare accanto ai filtri integrati e funziona nell’app, nell’estensione di Foto e nel menu Condividi. La versione gratuita include 1 LUT (sostituibile quando vuoi) e Pro fino a 50, sincronizzati via iCloud. I LUT esterni rendono spesso al meglio intorno al 40–60% di intensità.</p>
 
-      <h3>19. Come salvo anche la foto originale o il RAW quando scatto?</h3>
-      <p>Apri Impostazioni › Fotocamera › Salva anche l’originale e scegli Foto o RAW. Foto salva l’immagine con bordo più l’originale HEIC senza cornice né filtro (con EXIF completo, Display P3 e HDR) a 12 o 48 MP. RAW salva anche il DNG originale (ProRAW a 12 o 48 MP sui modelli Pro; RAW standard da 12 MP su ogni obiettivo posteriore a 1× sugli altri iPhone). È gratuito: entrambi i file contano come uno solo dei 3 salvataggi giornalieri gratuiti.</p>
+      <div class="ios-only"><h3>19. Come salvo anche la foto originale o il RAW quando scatto?</h3>
+      <p>Apri Impostazioni › Fotocamera › Salva anche l’originale e scegli Foto o RAW. Foto salva l’immagine con bordo più l’originale HEIC senza cornice né filtro (con EXIF completo, Display P3 e HDR) a 12 o 48 MP. Sui dispositivi compatibili, la modalità RAW salva un DNG standard e un’immagine con bordo, entrambi da 12 MP. È gratuito: entrambi i file contano come uno solo dei 3 salvataggi giornalieri gratuiti.</p></div>
 
       <h3>20. Come uso Handoff tra iPhone, iPad e Mac?</h3>
       <p>Accedi con lo stesso account Apple su entrambi i dispositivi e attiva Bluetooth, Wi-Fi e Handoff. Mentre scatti o modifichi su iPhone o iPad, nel Dock del Mac compare l’icona Handoff di PhotoBorder (e mentre modifichi su Mac, appare un banner nello switcher app di iPhone/iPad). Fai clic o tocca per trasferire la foto a piena risoluzione (con EXIF, Display P3 e HDR intatti) insieme a bordo, parametri, filtro e regolazioni luce tramite connessione locale cifrata Apple, senza iCloud né server. Tieni aperto PhotoBorder sul dispositivo di origine fino al termine del trasferimento.</p>
+
+      <h3>21. Quali formati RAW posso aprire?</h3>
+      <p class="ios-only">Importa i RAW della fotocamera (RAF, CR3, ARW, NEF, DNG) da Foto o File.</p>
+      <p>Apri i RAW della fotocamera (RAF, CR3, ARW, NEF, DNG) dal Finder o trascinali nell’app. L’anteprima incorporata appare subito. Lo sviluppo a 16 bit riprende la luminosità della fotocamera. L’esportazione conserva EXIF e Display P3. Il GPS è facoltativo. Ogni tipo di RAW ha stili dedicati. L’originale della fotocamera rientra nella quota gratuita. Esportare con altri stili RAW richiede Pro.</p>
+
+      <h3>22. Come esporto una foto senza bordo?</h3>
+      <p>Nel pannello Bordo, scegli Senza bordo sotto Stile. Senza bordo conserva filtri, grana, regolazioni della luce ed EXIF. Tornando a uno stile con bordo ritrovi le impostazioni di prima.</p>
 
       <p class="meta">Non trovi la risposta? Domande? Contattaci tramite “Supporto app” nella pagina di PhotoBorder su App Store.</p>
     </article>
     <article class="card" data-lang="ru">
       <h1>Помощь и поддержка</h1>
       <h3>1. Почему на некоторых фото нет данных съёмки?</h3>
-      <p>Данные съёмки берутся из EXIF фото. В скриншотах, изображениях, сохранённых из мессенджеров (не в исходном качестве), и экспортах некоторых редакторов EXIF обычно нет, поэтому приложение скрывает строку данных и объясняет причину. По возможности выбирайте исходные снимки с камеры или телефона.</p>
+      <p>Данные съёмки берутся из EXIF фото. В скриншотах, изображениях, сохранённых из мессенджеров (не в исходном качестве), и экспортах некоторых редакторов EXIF обычно нет, поэтому приложение скрывает строку данных и объясняет причину. По возможности выбирайте исходные снимки с камеры или телефона. Дополняйте только отсутствующие поля EXIF. Для экспорта данных, введённых вручную, нужен Pro.</p>
 
       <h3>2. Как переключиться на стиль «Моментальное фото»?</h3>
       <p>В разделе «Рамка» выберите «Моментальное фото» в пункте «Стиль» в самом верху. Затем можно настроить цвет бумаги, силу и размер зерна, а в разделе «Текст» — выбрать шрифт. На тёмной бумаге текст автоматически становится белым.</p>
 
-      <h3>3. Как снимать с рамкой?</h3>
-      <p>Нажмите кнопку камеры на главном экране или в правом верхнем углу. В видоискателе виден результат с рамкой; кнопки зума внизу переключают объективы и увеличение. Снятое фото сразу открывается в редакторе, где его можно доработать перед сохранением.</p>
+      <div class="ios-only"><h3>3. Как снимать с рамкой?</h3>
+      <p>Нажмите кнопку съёмки на главном экране или выберите съёмку в меню смены фотографии в редакторе. В видоискателе виден результат с рамкой; кнопки зума внизу переключают объективы и увеличение. Снятое фото сразу открывается в редакторе, где его можно доработать перед сохранением.</p></div>
 
-      <h3>4. Камера не открывается</h3>
-      <p>Откройте «Настройки» › «Конфиденциальность и безопасность» › «Камера» и включите PhotoBorder.</p>
+      <div class="ios-only"><h3>4. Камера не открывается</h3>
+      <p>Откройте «Настройки» › «Конфиденциальность и безопасность» › «Камера» и включите PhotoBorder.</p></div>
 
       <h3>5. Как работают шаблоны и пакетный экспорт?</h3>
       <p>Настроив рамку и данные съёмки, нажмите кнопку шаблонов рядом с вкладками настроек и выберите «Сохранить текущие настройки как шаблон». Нажмите на шаблон, чтобы применить его. Смахните шаблон вправо или нажмите и удерживайте его, чтобы запустить пакетный экспорт: выберите до 50 фото, и они по очереди сохранятся в том же стиле. Пакетный экспорт — функция Pro.</p>
@@ -759,7 +847,8 @@
       <p>Приложение подключается только через сервисы Apple — чтобы загрузить цены Pro, купить или восстановить покупки и синхронизировать шаблоны, шрифты и свои фильтры с iCloud. Редактирование и сохранение работают без сети. Если вы выбрали «Не разрешать», измените это в «Настройки» › PhotoBorder › «Сотовые данные».</p>
 
       <h3>8. Что есть в бесплатной версии?</h3>
-      <p>Бесплатная версия включает все стили рамок, багеты, макеты, встроенные фильтры и настройки света, плюс 3 экспорта в день (общий счётчик для приложения и расширений; идёт по местной дате устройства и сбрасывается в полночь), до 3 шаблонов, 1 свой шрифт и 1 свой фильтр (LUT). Pro снимает эти ограничения и открывает пакетный экспорт и ручной ввод параметров съёмки.</p>
+      <p>В бесплатной версии доступны все стили рамок, варианты оформления и встроенные фильтры. Лимит в 3 экспорта в день общий для приложения и расширений и обновляется в полночь по местному времени устройства. Также доступны 3 шаблона, 1 свой шрифт и 1 LUT. Pro добавляет неограниченный и пакетный экспорт по шаблону, а также сохранение дополнительных эффектов при экспорте.</p>
+      <p>Настройки света можно бесплатно попробовать и посмотреть при редактировании. Для экспорта с ними нужен Pro. При экспорте сравните текущее и сброшенное изображения рядом. Сбросьте эффекты Pro одним нажатием, чтобы продолжить в пределах бесплатного лимита. Дополняйте только отсутствующие поля EXIF. Для экспорта данных, введённых вручную, нужен Pro.</p>
 
       <h3>9. Сохраняют ли экспортированные фото EXIF?</h3>
       <p>Да. Экспортированные изображения сохраняют исходные данные съёмки. GPS-координаты сохраняются, только если включена опция «Место».</p>
@@ -791,27 +880,34 @@
       <h3>18. Как импортировать свой LUT-фильтр?</h3>
       <p>Нажмите «Импортировать LUT» в конце списка фильтров и выберите файл .cube или расширенный профиль Adobe Lightroom (.xmp) в «Файлах» (или в Finder на Mac) размером до 20 МБ (включая 65³ .cube). Файл копируется в приложение и обрабатывается локально без загрузки в сеть; он появляется рядом со встроенными фильтрами и работает в приложении, расширении «Фото» и меню «Поделиться». Бесплатно доступен 1 LUT (можно заменить в любой момент), в Pro — до 50, с синхронизацией через iCloud. Сторонние LUT обычно лучше смотрятся при силе 40–60%.</p>
 
-      <h3>19. Как сохранять оригинал фото или RAW при съёмке?</h3>
-      <p>Откройте «Настройки › Камера › Сохранять также оригинал» и выберите «Фото» или «RAW». «Фото» сохраняет снимок с рамкой и исходный HEIC без рамки и фильтра (полный EXIF, Display P3 и HDR) в 12 Мп или 48 Мп. «RAW» сохраняет также исходный DNG (ProRAW 12 Мп или 48 Мп на моделях Pro; стандартный RAW 12 Мп на каждом тыловом объективе в 1× на остальных iPhone). Функция бесплатна: оба файла вместе считаются как 1 из 3 бесплатных сохранений в день.</p>
+      <div class="ios-only"><h3>19. Как сохранять оригинал фото или RAW при съёмке?</h3>
+      <p>Откройте «Настройки › Камера › Сохранять также оригинал» и выберите «Фото» или «RAW». «Фото» сохраняет снимок с рамкой и исходный HEIC без рамки и фильтра (полный EXIF, Display P3 и HDR) в 12 Мп или 48 Мп. На совместимых устройствах режим RAW сохраняет стандартный DNG и фото с рамкой, оба по 12 Мп. Функция бесплатна: оба файла вместе считаются как 1 из 3 бесплатных сохранений в день.</p></div>
 
       <h3>20. Как пользоваться Handoff между iPhone, iPad и Mac?</h3>
       <p>Войдите в одну учётную запись Apple на обоих устройствах и включите Bluetooth, Wi-Fi и Handoff. Во время съёмки или редактирования на iPhone или iPad в Dock на Mac появится значок Handoff приложения PhotoBorder (а при редактировании на Mac — баннер в переключателе приложений на iPhone/iPad). Нажмите на него, чтобы передать фото в полном разрешении (с EXIF, Display P3 и HDR) вместе с настройками рамки, параметров, фильтра и света по локальному зашифрованному каналу Apple, без iCloud и серверов. Не закрывайте PhotoBorder на исходном устройстве до завершения передачи.</p>
+
+      <h3>21. Какие форматы RAW можно открыть?</h3>
+      <p class="ios-only">Импортируйте RAW (RAF, CR3, ARW, NEF, DNG) из «Фото» или «Файлов».</p>
+      <p>Открывайте RAW (RAF, CR3, ARW, NEF, DNG) из Finder или перетаскивайте их в приложение. Сразу откроется встроенное превью, а 16-битная проявка подстроит яркость под снимок камеры. При экспорте сохраняются EXIF и Display P3. Запись GPS настраивается. Для каждого типа RAW есть свои стили. Оригинал камеры входит в бесплатный лимит экспорта. Для экспорта с другими стилями RAW нужен Pro.</p>
+
+      <h3>22. Как экспортировать фото без рамки?</h3>
+      <p>На панели рамки выберите стиль «Без рамки». Режим «Без рамки» сохраняет фильтры, зерно, настройки света и EXIF. При возврате к рамке восстанавливаются прежние настройки.</p>
 
       <p class="meta">Не нашли ответа? Есть вопросы? Свяжитесь с нами через «Поддержка приложения» на странице PhotoBorder в App Store.</p>
     </article>
     <article class="card" data-lang="ar">
       <h1>المساعدة والدعم</h1>
       <h3>1. لماذا لا تظهر معلومات التصوير في بعض الصور؟</h3>
-      <p>تأتي معلومات التصوير من بيانات EXIF في الصورة. لقطات الشاشة والصور المحفوظة من تطبيقات الدردشة (دون «الجودة الأصلية») والصور المُصدَّرة من بعض تطبيقات التحرير لا تحتوي عادةً على EXIF، فيُخفي التطبيق سطر المعلومات ويوضح السبب. اختر الصور الأصلية مباشرةً من الكاميرا أو الهاتف كلما أمكن.</p>
+      <p>تأتي معلومات التصوير من بيانات EXIF في الصورة. لقطات الشاشة والصور المحفوظة من تطبيقات الدردشة (دون «الجودة الأصلية») والصور المُصدَّرة من بعض تطبيقات التحرير لا تحتوي عادةً على EXIF، فيُخفي التطبيق سطر المعلومات ويوضح السبب. اختر الصور الأصلية مباشرةً من الكاميرا أو الهاتف كلما أمكن. أكمل فقط حقول EXIF الناقصة. يتطلب تصدير معلومات التصوير التي تُدخل يدويًا Pro.</p>
 
       <h3>2. كيف أنتقل إلى النمط الفوري؟</h3>
       <p>في «الإطار»، اختر «فوري» من «النمط» في الأعلى. بعدها يمكنك ضبط لون الورق وشدة الحبيبات وحجم الحبيبات، واختيار خط من «النص». على الورق الداكن يصبح النص أبيض تلقائيًا.</p>
 
-      <h3>3. كيف ألتقط صورة مع الإطار؟</h3>
-      <p>اضغط زر الكاميرا في الشاشة الرئيسية أو في أعلى الشاشة. يعرض المعين النتيجة بإطارها؛ اضغط أزرار التكبير في الأسفل لتبديل العدسات والتكبير. بعد الالتقاط تُفتح الصورة في المحرر لتضبطها قبل الحفظ.</p>
+      <div class="ios-only"><h3>3. كيف ألتقط صورة مع الإطار؟</h3>
+      <p>اضغط زر التصوير في الشاشة الرئيسية أو اختر التصوير من قائمة تغيير الصورة في المحرر. يعرض المعين النتيجة بإطارها؛ اضغط أزرار التكبير في الأسفل لتبديل العدسات والتكبير. بعد الالتقاط تُفتح الصورة في المحرر لتضبطها قبل الحفظ.</p></div>
 
-      <h3>4. الكاميرا لا تفتح</h3>
-      <p>انتقل إلى الإعدادات › الخصوصية والأمن › الكاميرا وفعّل PhotoBorder.</p>
+      <div class="ios-only"><h3>4. الكاميرا لا تفتح</h3>
+      <p>انتقل إلى الإعدادات › الخصوصية والأمن › الكاميرا وفعّل PhotoBorder.</p></div>
 
       <h3>5. كيف تعمل القوالب وتصدير الدفعات؟</h3>
       <p>عندما يصبح الإطار ومعلومات التصوير كما تريد، اضغط زر القوالب بجانب علامات تبويب الإعدادات واختر «حفظ الإعدادات الحالية كقالب». اضغط قالبًا لتطبيقه. اسحب قالبًا إلى اليمين، أو المسه مع الاستمرار، للتصدير به دفعة واحدة: اختر حتى 50 صورة فتُحفظ في مكتبتك بالنمط نفسه واحدة تلو الأخرى. تصدير الدفعات ميزة في Pro.</p>
@@ -823,7 +919,8 @@
       <p>لا يتصل التطبيق بالإنترنت إلا عبر خدمات Apple لتحميل أسعار Pro والشراء أو الاستعادة، ولمزامنة القوالب والخطوط والفلاتر المخصصة مع iCloud. يعمل تحرير الصور وحفظها دون اتصال. إذا اخترت «عدم السماح»، فغيّر ذلك من الإعدادات › PhotoBorder › البيانات الخلوية.</p>
 
       <h3>8. ماذا يتضمن الإصدار المجاني؟</h3>
-      <p>يتضمن الإصدار المجاني جميع أنماط الإطارات والبراويز والتخطيطات والفلاتر المدمجة وتعديلات الإضاءة، مع 3 عمليات تصدير يوميًا (مشتركة بين التطبيق والإضافات؛ يتبع العدد التاريخ المحلي لجهازك ويُعاد ضبطه عند منتصف الليل)، وما يصل إلى 3 قوالب وخط مخصص واحد وفلتر مخصص واحد (LUT). يزيل Pro هذه الحدود ويفتح تصدير الدفعات وإدخال بيانات التصوير يدويًا.</p>
+      <p>يشمل الإصدار المجاني كل أنماط الإطارات والتخطيطات والفلاتر المدمجة. حصة التصدير 3 مرات يوميًا، مشتركة بين التطبيق والامتدادات، وتُعاد عند منتصف الليل حسب توقيت الجهاز. يشمل أيضًا 3 قوالب وخطًا مخصصًا واحدًا وجدول LUT واحدًا. يتيح Pro التصدير بلا حد والتصدير على دفعات باستخدام القوالب والاحتفاظ بمزيد من التأثيرات عند التصدير.</p>
+      <p>يمكن تجربة تعديلات الإضاءة ومعاينتها مجانًا أثناء التحرير. يلزم Pro لتصدير الصورة مع هذه التعديلات. قارن عند التصدير النتيجة الحالية والنتيجة بعد إعادة الضبط جنبًا إلى جنب. أعد ضبط تأثيرات Pro بضغطة للمتابعة ضمن الحصة المجانية. أكمل فقط حقول EXIF الناقصة. يتطلب تصدير معلومات التصوير التي تُدخل يدويًا Pro.</p>
 
       <h3>9. هل تحتفظ الصور المُصدَّرة ببيانات EXIF؟</h3>
       <p>نعم. تحتفظ الصور المُصدَّرة بمعلومات التصوير الأصلية. ولا يُحتفظ بموقع GPS إلا عند تفعيل خيار «الموقع».</p>
@@ -855,27 +952,34 @@
       <h3>18. كيف أستورد فلتر LUT الخاص بي؟</h3>
       <p>اضغط «استيراد LUT» في نهاية شريط الفلاتر واختر ملف ‎.cube أو ملف تعريف Adobe Lightroom المحسّن (‎.xmp) من «الملفات» (أو Finder على Mac) بحجم يصل إلى 20 ميغابايت (بما في ذلك 65³). يُنسخ الملف إلى التطبيق ويُعالج محليًا دون رفع أي بيانات؛ يظهر بجانب الفلاتر المدمجة ويعمل في التطبيق وامتداد الصور وقائمة المشاركة. يتضمن الإصدار المجاني فلتر LUT واحدًا (يمكن استبداله في أي وقت) ويدعم Pro حتى 50 فلترًا مع المزامنة عبر iCloud. غالبًا ما تبدو فلاتر LUT الخارجية أجمل عند شدة 40–60%.</p>
 
-      <h3>19. كيف أحفظ الصورة الأصلية أو RAW عند التصوير؟</h3>
-      <p>افتح «الإعدادات › الكاميرا › حفظ الأصل أيضًا» واختر «صورة» أو «RAW». يحفظ خيار «صورة» الصورة المؤطّرة مع ملف HEIC أصلي بلا إطار ولا فلتر (مع كامل EXIF وDisplay P3 وHDR) بدقة 12MP أو 48MP. ويحفظ خيار «RAW» ملف DNG الأصلي أيضًا (ProRAW بدقة 12MP أو 48MP على أجهزة Pro؛ وRAW قياسي 12MP على كل عدسة خلفية عند 1× على بقية أجهزة iPhone). الميزة مجانية ويُحتسب الملفان معًا كعملية حفظ واحدة من بين 3 عمليات مجانية يوميًا.</p>
+      <div class="ios-only"><h3>19. كيف أحفظ الصورة الأصلية أو RAW عند التصوير؟</h3>
+      <p>افتح «الإعدادات › الكاميرا › حفظ الأصل أيضًا» واختر «صورة» أو «RAW». يحفظ خيار «صورة» الصورة المؤطّرة مع ملف HEIC أصلي بلا إطار ولا فلتر (مع كامل EXIF وDisplay P3 وHDR) بدقة 12MP أو 48MP. على الأجهزة التي تدعم الالتقاط بصيغة RAW، يحفظ هذا الوضع ملف DNG قياسيًا وصورة مؤطّرة، بدقة 12 ميغابكسل لكل منهما. الميزة مجانية ويُحتسب الملفان معًا كعملية حفظ واحدة من بين 3 عمليات مجانية يوميًا.</p></div>
 
       <h3>20. كيف أستخدم Handoff بين iPhone وiPad وMac؟</h3>
       <p>سجّل الدخول بحساب Apple نفسه على الجهازين وتأكد من تفعيل Bluetooth وWi-Fi وميزة Handoff. أثناء التصوير أو التعديل على iPhone أو iPad، تظهر أيقونة Handoff لتطبيق PhotoBorder في Dock على Mac (وعند التعديل على Mac يظهر شريط Handoff في مبدّل التطبيقات على iPhone وiPad). انقر عليها لنقل الصورة بالدقة الكاملة (مع EXIF وDisplay P3 وHDR) مع إعدادات الإطار والمعلومات والفلتر والإضاءة عبر اتصال محلي مشفّر من Apple دون iCloud أو خوادم. أبقِ PhotoBorder مفتوحًا على الجهاز المُرسِل حتى يكتمل النقل.</p>
+
+      <h3>21. ما صيغ RAW التي يمكن فتحها؟</h3>
+      <p class="ios-only">استورد ملفات RAW ‏(RAF وCR3 وARW وNEF وDNG) من تطبيقي الصور أو الملفات.</p>
+      <p>افتح ملفات RAW ‏(RAF وCR3 وARW وNEF وDNG) من Finder أو اسحبها إلى التطبيق. تظهر المعاينة المضمّنة فورًا، ويطابق التحميض بعمق 16 بت سطوع صورة الكاميرا. يحتفظ التصدير ببيانات EXIF وDisplay P3. حفظ بيانات GPS اختياري. لكل نوع RAW أنماطه. يمكن تصدير أصل الكاميرا ضمن الحصة المجانية. يتطلب تصدير سائر أنماط RAW اشتراك Pro أو شراءه.</p>
+
+      <h3>22. كيف أصدّر صورة بلا إطار؟</h3>
+      <p>في لوحة الإطار، اختر «بلا إطار» من خيارات النمط. يحافظ وضع «بلا إطار» على الفلاتر والحبيبات وتعديلات الإضاءة وبيانات EXIF. تعود إعدادات الإطار السابقة عند الرجوع إليه.</p>
 
       <p class="meta">لم تجد إجابة؟ لديك سؤال؟ تواصل معنا عبر «دعم التطبيق» في صفحة PhotoBorder على App Store.</p>
     </article>
     <article class="card" data-lang="th">
       <h1>ความช่วยเหลือและการสนับสนุน</h1>
       <h3>1. ทำไมบางรูปไม่แสดงข้อมูลการถ่าย</h3>
-      <p>ข้อมูลการถ่ายมาจาก EXIF ของรูป ภาพหน้าจอ รูปที่บันทึกจากแอปแชต (ที่ไม่ได้เลือก “คุณภาพต้นฉบับ”) และรูปที่ส่งออกจากแอปแต่งรูปบางแอปมักไม่มี EXIF แอปจึงซ่อนบรรทัดข้อมูลและบอกเหตุผล หากเป็นไปได้ให้เลือกรูปต้นฉบับจากกล้องหรือโทรศัพท์โดยตรง</p>
+      <p>ข้อมูลการถ่ายมาจาก EXIF ของรูป ภาพหน้าจอ รูปที่บันทึกจากแอปแชต (ที่ไม่ได้เลือก “คุณภาพต้นฉบับ”) และรูปที่ส่งออกจากแอปแต่งรูปบางแอปมักไม่มี EXIF แอปจึงซ่อนบรรทัดข้อมูลและบอกเหตุผล หากเป็นไปได้ให้เลือกรูปต้นฉบับจากกล้องหรือโทรศัพท์โดยตรง กรอกเองได้เฉพาะช่อง EXIF ที่ขาด การส่งออกพร้อมข้อมูลการถ่ายที่กรอกเองต้องใช้ Pro</p>
 
       <h3>2. จะเปลี่ยนเป็นสไตล์อินสแตนต์ได้อย่างไร</h3>
       <p>ในแท็บ “กรอบ” เลือก “อินสแตนต์” ที่ “สไตล์” ด้านบน จากนั้นปรับสีกระดาษ ความเข้มเกรน และขนาดเกรนได้ และเลือกแบบอักษรได้ที่ “ข้อความ” บนกระดาษสีเข้ม ข้อความจะเปลี่ยนเป็นสีขาวอัตโนมัติ</p>
 
-      <h3>3. จะถ่ายรูปพร้อมกรอบได้อย่างไร</h3>
-      <p>แตะปุ่มกล้องที่หน้าแรกหรือมุมขวาบน ช่องมองภาพจะแสดงผลลัพธ์พร้อมกรอบ แตะปุ่มซูมด้านล่างเพื่อสลับเลนส์และซูม หลังถ่าย รูปจะเปิดในตัวแก้ไขให้ปรับได้ก่อนบันทึก</p>
+      <div class="ios-only"><h3>3. จะถ่ายรูปพร้อมกรอบได้อย่างไร</h3>
+      <p>แตะปุ่มถ่ายรูปบนหน้าหลัก หรือเลือกถ่ายรูปในเมนูเปลี่ยนรูปของหน้าแก้ไข ช่องมองภาพจะแสดงผลลัพธ์พร้อมกรอบ แตะปุ่มซูมด้านล่างเพื่อสลับเลนส์และซูม หลังถ่าย รูปจะเปิดในตัวแก้ไขให้ปรับได้ก่อนบันทึก</p></div>
 
-      <h3>4. เปิดกล้องไม่ได้</h3>
-      <p>ไปที่การตั้งค่า › ความเป็นส่วนตัวและความปลอดภัย › กล้อง แล้วเปิด PhotoBorder</p>
+      <div class="ios-only"><h3>4. เปิดกล้องไม่ได้</h3>
+      <p>ไปที่การตั้งค่า › ความเป็นส่วนตัวและความปลอดภัย › กล้อง แล้วเปิด PhotoBorder</p></div>
 
       <h3>5. เทมเพลตและการส่งออกหลายรูปทำงานอย่างไร</h3>
       <p>เมื่อกรอบและข้อมูลการถ่ายเป็นแบบที่ต้องการแล้ว แตะปุ่มเทมเพลตข้างแท็บการตั้งค่า แล้วเลือก “บันทึกการตั้งค่าปัจจุบันเป็นเทมเพลต” แตะเทมเพลตเพื่อใช้ ปัดขวาบนเทมเพลตหรือแตะค้างไว้เพื่อส่งออกหลายรูปด้วยเทมเพลตนั้น: เลือกได้สูงสุด 50 รูป แล้วรูปจะถูกบันทึกลงคลังรูปภาพในสไตล์เดียวกันทีละรูป การส่งออกหลายรูปเป็นฟีเจอร์ Pro</p>
@@ -887,7 +991,8 @@
       <p>แอปออนไลน์ผ่านบริการของ Apple เท่านั้น เพื่อโหลดราคา Pro ซื้อหรือกู้คืนการซื้อ และซิงค์เทมเพลต ฟอนต์ และฟิลเตอร์กำหนดเองผ่าน iCloud การแต่งและบันทึกรูปใช้งานได้แบบออฟไลน์ หากคุณเลือก “ไม่อนุญาต” ไว้ ให้เปลี่ยนที่การตั้งค่า › PhotoBorder › ข้อมูลเซลลูลาร์</p>
 
       <h3>8. เวอร์ชันฟรีมีอะไรบ้าง</h3>
-      <p>เวอร์ชันฟรีใช้ได้ครบทุกสไตล์กรอบ กรอบรูป การจัดวาง ฟิลเตอร์ในตัว และการปรับแสง ส่งออกได้วันละ 3 ครั้ง (นับรวมทั้งแอปและส่วนขยาย ตามวันที่ในอุปกรณ์และรีเซ็ตตอนเที่ยงคืน) บันทึกเทมเพลตได้สูงสุด 3 รายการ เพิ่มฟอนต์ของตัวเองได้ 1 ฟอนต์ และฟิลเตอร์กำหนดเอง (LUT) ได้ 1 ฟิลเตอร์ Pro จะปลดล็อกขีดจำกัดทั้งหมด พร้อมการส่งออกหลายรูปด้วยเทมเพลต และการกรอกข้อมูลการถ่ายเอง</p>
+      <p>เวอร์ชันฟรีใช้กรอบได้ทุกสไตล์ รวมทั้งเลย์เอาต์และฟิลเตอร์ในตัว ส่งออกได้วันละ 3 ครั้งโดยใช้โควตาร่วมกับส่วนขยาย โควตาจะรีเซ็ตตอนเที่ยงคืนตามเวลาของอุปกรณ์ บันทึกได้ 3 เทมเพลต ใช้ฟอนต์และ LUT ที่นำเข้าได้อย่างละ 1 รายการ ส่วน Pro ส่งออกได้ไม่จำกัด ส่งออกหลายรูปด้วยเทมเพลต และคงเอฟเฟ็กต์เพิ่มเติมไว้ตอนส่งออกได้</p>
+      <p>ลองปรับแสงและดูตัวอย่างได้ฟรีระหว่างแก้ไข หากต้องการคงการปรับแสงไว้เมื่อส่งออกต้องใช้ Pro เทียบผลปัจจุบันกับผลหลังรีเซ็ตแบบเคียงกันในหน้าส่งออก แตะครั้งเดียวเพื่อรีเซ็ตเอฟเฟ็กต์ Pro แล้วส่งออกในโควตาฟรีต่อได้ กรอกเองได้เฉพาะช่อง EXIF ที่ขาด การส่งออกพร้อมข้อมูลการถ่ายที่กรอกเองต้องใช้ Pro</p>
 
       <h3>9. รูปที่ส่งออกยังมี EXIF อยู่ไหม</h3>
       <p>มี รูปที่ส่งออกจะเก็บข้อมูลการถ่ายเดิมไว้ ส่วนตำแหน่ง GPS จะเก็บไว้เฉพาะเมื่อเปิดตัวเลือก “ตำแหน่ง”</p>
@@ -919,27 +1024,34 @@
       <h3>18. นำเข้าฟิลเตอร์ LUT ของตัวเองได้อย่างไร?</h3>
       <p>แตะ “นำเข้า LUT” ที่ท้ายแถบฟิลเตอร์แล้วเลือกไฟล์ .cube หรือโปรไฟล์ Adobe Lightroom (.xmp) จากแอปไฟล์ (หรือ Finder บน Mac) ขนาดไม่เกิน 20 MB (รองรับ .cube 65³) ไฟล์จะถูกคัดลอกเข้าแอปและประมวลผลบนเครื่องโดยไม่อัปโหลด ใช้ได้ทั้งในแอป ส่วนขยายแอปรูปภาพ และเมนูแชร์ เวอร์ชันฟรีนำเข้าได้ 1 ฟิลเตอร์ (เปลี่ยนแทนได้ทุกเมื่อ) และ Pro สูงสุด 50 ฟิลเตอร์ ซิงค์ข้ามอุปกรณ์ผ่าน iCloud ฟิลเตอร์ LUT ภายนอกมักดูเป็นธรรมชาติที่ความเข้มประมาณ 40–60%</p>
 
-      <h3>19. บันทึกรูปต้นฉบับหรือ RAW พร้อมกันตอนถ่ายรูปได้อย่างไร?</h3>
-      <p>ไปที่การตั้งค่า › กล้อง › บันทึกต้นฉบับด้วย แล้วเลือก “รูปต้นฉบับ” หรือ “RAW” แบบรูปต้นฉบับจะบันทึกภาพมีกรอบคู่กับไฟล์ HEIC ต้นฉบับไร้กรอบไร้ฟิลเตอร์ (เก็บ EXIF ครบ พร้อม Display P3 และ HDR) ที่ 12MP หรือ 48MP แบบ RAW จะบันทึกไฟล์ DNG ต้นฉบับคู่กัน (ProRAW 12MP หรือ 48MP บนรุ่น Pro และ RAW มาตรฐาน 12MP ที่ 1× ของแต่ละเลนส์หลังบน iPhone รุ่นอื่น) ใช้ฟรี โดยทั้งสองไฟล์นับเป็นเพียง 1 ครั้งจากสิทธิ์ฟรีวันละ 3 ครั้ง</p>
+      <div class="ios-only"><h3>19. บันทึกรูปต้นฉบับหรือ RAW พร้อมกันตอนถ่ายรูปได้อย่างไร?</h3>
+      <p>ไปที่การตั้งค่า › กล้อง › บันทึกต้นฉบับด้วย แล้วเลือก “รูปต้นฉบับ” หรือ “RAW” แบบรูปต้นฉบับจะบันทึกภาพมีกรอบคู่กับไฟล์ HEIC ต้นฉบับไร้กรอบไร้ฟิลเตอร์ (เก็บ EXIF ครบ พร้อม Display P3 และ HDR) ที่ 12MP หรือ 48MP ในอุปกรณ์ที่รองรับการถ่าย RAW โหมดนี้จะบันทึก DNG มาตรฐานและรูปที่มีกรอบที่ความละเอียด 12 MP ทั้งคู่ ใช้ฟรี โดยทั้งสองไฟล์นับเป็นเพียง 1 ครั้งจากสิทธิ์ฟรีวันละ 3 ครั้ง</p></div>
 
       <h3>20. ใช้งาน Handoff ระหว่าง iPhone, iPad และ Mac อย่างไร?</h3>
       <p>ลงชื่อเข้าใช้ด้วย Apple Account เดียวกันบนทั้งสองเครื่อง และเปิด Bluetooth, Wi-Fi และ Handoff ขณะถ่ายหรือแต่งภาพบน iPhone หรือ iPad ไอคอน Handoff ของ PhotoBorder จะปรากฏบน Dock ของ Mac (และเมื่อแต่งภาพบน Mac แถบ Handoff จะขึ้นในตัวสลับแอปบน iPhone/iPad) แตะหรือคลิกเพื่อส่งภาพความละเอียดเต็ม (เก็บ EXIF, Display P3 และ HDR ครบ) พร้อมการตั้งค่ากรอบ พารามิเตอร์ ฟิลเตอร์ และแสงผ่านการเชื่อมต่อเข้ารหัสเฉพาะเครื่องของ Apple โดยไม่ผ่าน iCloud หรือเซิร์ฟเวอร์ โปรดเปิดแอป PhotoBorder บนเครื่องต้นทางไว้จนกว่าจะส่งเสร็จ</p>
+
+      <h3>21. เปิดไฟล์ RAW รูปแบบไหนได้บ้าง?</h3>
+      <p class="ios-only">นำเข้าไฟล์ RAW จากกล้อง (RAF, CR3, ARW, NEF, DNG) ผ่านแอปรูปภาพหรือไฟล์</p>
+      <p>เปิดไฟล์ RAW จากกล้อง (RAF, CR3, ARW, NEF, DNG) จาก Finder หรือลากลงในแอป ดูตัวอย่างที่ฝังมาได้ทันที พร้อมประมวลผล RAW แบบ 16 บิตให้ความสว่างใกล้เคียงภาพจากกล้อง การส่งออกคง EXIF และ Display P3 และเลือกเก็บ GPS ได้ RAW แต่ละประเภทมีสไตล์เฉพาะ ส่งออกภาพต้นฉบับจากกล้องได้ในโควตาฟรี ส่วนสไตล์ RAW อื่นต้องใช้ Pro ในการส่งออก</p>
+
+      <h3>22. ส่งออกรูปแบบไม่ใส่กรอบอย่างไร?</h3>
+      <p>ไปที่แผงกรอบ แล้วเลือกไม่มีขอบในตัวเลือกสไตล์ โหมดไม่มีขอบยังคงฟิลเตอร์ เกรน การปรับแสง และ EXIF เมื่อลองแล้วสลับกลับ การตั้งค่ากรอบเดิมยังอยู่</p>
 
       <p class="meta">ไม่พบคำตอบใช่ไหม มีคำถามไหม ติดต่อเราได้ทาง “การสนับสนุนแอป” ในหน้า PhotoBorder บน App Store</p>
     </article>
     <article class="card" data-lang="nl">
       <h1>Hulp en ondersteuning</h1>
       <h3>1. Waarom tonen sommige foto's geen opnamegegevens?</h3>
-      <p>Opnamegegevens komen uit de EXIF-gegevens van de foto. Schermafbeeldingen, afbeeldingen uit chatapps (zonder ‘originele kwaliteit’) en exports uit sommige bewerkingsapps hebben meestal geen EXIF. De app verbergt dan de informatieregel en legt uit waarom. Kies waar mogelijk originele foto's rechtstreeks van je camera of telefoon.</p>
+      <p>Opnamegegevens komen uit de EXIF-gegevens van de foto. Schermafbeeldingen, afbeeldingen uit chatapps (zonder ‘originele kwaliteit’) en exports uit sommige bewerkingsapps hebben meestal geen EXIF. De app verbergt dan de informatieregel en legt uit waarom. Kies waar mogelijk originele foto's rechtstreeks van je camera of telefoon. Vul alleen ontbrekende EXIF-velden in. Voor export met handmatig ingevulde opnamegegevens is Pro nodig.</p>
 
       <h3>2. Hoe schakel ik over naar de Instant-stijl?</h3>
       <p>Kies onder Rand bovenaan bij Stijl voor Instant. Daarna kun je Papierkleur, Korrelsterkte en Korrelgrootte instellen en onder Tekst een lettertype kiezen. Op donker papier wordt de tekst automatisch wit.</p>
 
-      <h3>3. Hoe fotografeer ik met rand?</h3>
-      <p>Tik op de cameraknop op het beginscherm of rechtsboven. De zoeker toont het resultaat met rand; tik op de zoomknoppen onderaan om van lens te wisselen en te zoomen. Na het maken van de foto opent hij in de editor, zodat je hem kunt bijstellen voordat je hem bewaart.</p>
+      <div class="ios-only"><h3>3. Hoe fotografeer ik met rand?</h3>
+      <p>Tik op de cameraknop op het beginscherm of kies fotograferen in het menu om van foto te wisselen in de editor. De zoeker toont het resultaat met rand; tik op de zoomknoppen onderaan om van lens te wisselen en te zoomen. Na het maken van de foto opent hij in de editor, zodat je hem kunt bijstellen voordat je hem bewaart.</p></div>
 
-      <h3>4. De camera gaat niet open</h3>
-      <p>Ga naar Instellingen › Privacy en beveiliging › Camera en zet PhotoBorder aan.</p>
+      <div class="ios-only"><h3>4. De camera gaat niet open</h3>
+      <p>Ga naar Instellingen › Privacy en beveiliging › Camera en zet PhotoBorder aan.</p></div>
 
       <h3>5. Hoe werken sjablonen en exporteren in bulk?</h3>
       <p>Als je rand en opnamegegevens goed staan, tik je op de sjabloonknop naast de instellingstabbladen en kies je ‘Bewaar huidige instellingen als sjabloon’. Tik op een sjabloon om het toe te passen. Veeg naar rechts over een sjabloon, of houd het ingedrukt, om ermee in bulk te exporteren: kies tot 50 foto's en ze worden één voor één in dezelfde stijl in je bibliotheek bewaard. Exporteren in bulk is een Pro-functie.</p>
@@ -951,7 +1063,8 @@
       <p>De app gaat alleen online via diensten van Apple, om de Pro-prijzen te laden, aankopen te doen of te herstellen en sjablonen, lettertypen en eigen filters met iCloud te synchroniseren. Foto's bewerken en bewaren werkt offline. Heb je ‘Sta niet toe’ gekozen, wijzig dit dan in Instellingen › PhotoBorder › Mobiele data.</p>
 
       <h3>8. Wat zit er in de gratis versie?</h3>
-      <p>De gratis versie bevat alle randstijlen, fotolijsten, indelingen, ingebouwde filters en lichtaanpassingen, met 3 exports per dag (gedeeld tussen de app en extensies; de teller volgt de lokale datum van je apparaat en begint om middernacht opnieuw), tot 3 sjablonen, 1 eigen lettertype en 1 eigen filter (LUT). Pro heft deze limieten op en ontgrendelt exporteren in bulk en handmatige opnamegegevens.</p>
+      <p>De gratis versie bevat alle randstijlen, indelingen en ingebouwde filters. De 3 dagelijkse exports worden gedeeld door de app en extensies en om middernacht gereset volgens de apparaatklok. Ook inbegrepen: 3 sjablonen, 1 eigen lettertype en 1 LUT. Pro biedt onbeperkt exporteren, bulkexport met sjablonen en behoud van meer effecten bij export.</p>
+      <p>Probeer lichtaanpassingen gratis uit tijdens het bewerken. Om ze bij export te behouden heb je Pro nodig. Vergelijk de huidige en herstelde versie naast elkaar bij het exporteren. Herstel Pro-effecten met één tik om binnen de gratis limiet door te gaan. Vul alleen ontbrekende EXIF-velden in. Voor export met handmatig ingevulde opnamegegevens is Pro nodig.</p>
 
       <h3>9. Behouden geëxporteerde foto's hun EXIF?</h3>
       <p>Ja. Geëxporteerde afbeeldingen behouden de oorspronkelijke opnamegegevens. De gps-locatie blijft alleen behouden als de optie Locatie aan staat.</p>
@@ -983,11 +1096,18 @@
       <h3>18. Hoe importeer ik mijn eigen LUT-filter?</h3>
       <p>Tik op ‘LUT importeren’ aan het einde van de filterbalk en kies een .cube-bestand of een Adobe Lightroom Enhanced Profile (.xmp) uit Bestanden (of de Finder op de Mac), tot 20 MB (inclusief 65³ .cube). Het bestand wordt naar de app gekopieerd en lokaal verwerkt zonder uploads; het staat naast de ingebouwde filters en werkt in de app, de Foto’s-extensie en het deelmenu. Gratis is 1 LUT inbegrepen (altijd te vervangen) en Pro ondersteunt tot 50, gesynchroniseerd via iCloud. Externe LUT’s ogen vaak het mooist rond 40–60% sterkte.</p>
 
-      <h3>19. Hoe bewaar ik ook de originele foto of RAW tijdens het fotograferen?</h3>
-      <p>Ga naar Instellingen › Camera › Origineel ook bewaren en kies Foto of RAW. Foto bewaart je foto met rand plus het originele HEIC zonder rand of filter (met volledige EXIF, Display P3 en HDR) in 12 of 48 MP. RAW bewaart ook het originele DNG (ProRAW in 12 of 48 MP op Pro-modellen; 12 MP standaard-RAW op elke achterlens op 1× op andere iPhones). Gratis te gebruiken: beide bestanden samen tellen als één van je 3 gratis exports per dag.</p>
+      <div class="ios-only"><h3>19. Hoe bewaar ik ook de originele foto of RAW tijdens het fotograferen?</h3>
+      <p>Ga naar Instellingen › Camera › Origineel ook bewaren en kies Foto of RAW. Foto bewaart je foto met rand plus het originele HEIC zonder rand of filter (met volledige EXIF, Display P3 en HDR) in 12 of 48 MP. Op geschikte apparaten slaat de RAW-modus een standaard-DNG en een foto met rand op, beide op 12 MP. Gratis te gebruiken: beide bestanden samen tellen als één van je 3 gratis exports per dag.</p></div>
 
       <h3>20. Hoe gebruik ik Handoff tussen iPhone, iPad en Mac?</h3>
       <p>Log op beide apparaten in met dezelfde Apple Account en schakel Bluetooth, wifi en Handoff in. Tijdens het fotograferen of bewerken op iPhone of iPad verschijnt het Handoff-icoon van PhotoBorder in het Mac-Dock (en bij bewerken op de Mac in de appkiezer op iPhone/iPad). Klik of tik erop om de foto op volledige resolutie (inclusief EXIF, Display P3 en HDR) met je huidige rand-, info-, filter- en lichtinstellingen rechtstreeks via Apple’s versleutelde lokale verbinding over te zetten — zonder iCloud of servers. Houd PhotoBorder open op het verzendende apparaat tot de overdracht klaar is.</p>
+
+      <h3>21. Welke RAW-formaten kan ik openen?</h3>
+      <p class="ios-only">Importeer camera-RAW’s (RAF, CR3, ARW, NEF, DNG) vanuit Foto’s of Bestanden.</p>
+      <p>Open camera-RAW’s (RAF, CR3, ARW, NEF, DNG) vanuit de Finder of sleep ze naar de app. De ingesloten voorvertoning opent meteen. De 16-bits ontwikkeling volgt de helderheid van de camerafoto. De export behoudt EXIF en Display P3. GPS is optioneel. Elk RAW-type heeft eigen stijlen. Het camera-origineel valt binnen de gratis exportlimiet. Voor export met andere RAW-stijlen is Pro nodig.</p>
+
+      <h3>22. Hoe exporteer ik een foto zonder rand?</h3>
+      <p>Kies in het paneel Rand bij Stijl voor Zonder rand. Zonder rand behoudt filters, korrel, lichtaanpassingen en EXIF. Schakel terug en je eerdere randinstellingen staan er nog.</p>
 
       <p class="meta">Geen antwoord gevonden? Vragen? Neem contact met ons op via ‘App-ondersteuning’ op de PhotoBorder-pagina in de App Store.</p>
     </article>
