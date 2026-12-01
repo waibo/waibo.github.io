@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>支持 - 本地翻译 LocalTranslate</title>
+  <meta name="description" content="LocalTranslate 常见问题与联系方式。">
+  <style>
+    :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --accent: #0071e3; --code: #f5f5f7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --accent: #2997ff; --code: #2c2c2e; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--fg);
+      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+    h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; }
+    h2 { font-size: 20px; margin: 32px 0 8px; }
+    h3 { font-size: 17px; margin: 20px 0 4px; }
+    p, li { margin: 6px 0; }
+    ul { padding-left: 1.3em; }
+    code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 14px; overflow-wrap: anywhere; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .lang { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 32px; }
+    a { color: var(--accent); }
+    nav { font-size: 14px; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="#zh">中文</a> · <a href="#en">English</a> · <a href="../privacy/">隐私政策 Privacy</a></nav>
+
+  <section id="zh" lang="zh-Hans">
+    <h1>本地翻译（LocalTranslate）支持</h1>
+    <p>本地翻译在你的 Mac 上用本机模型离线翻译，并在 127.0.0.1 提供兼容 OpenAI 的本地接口，供浏览器翻译插件调用。</p>
+    <p class="meta">遇到问题？发邮件到 <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>，请附上 Mac 型号、macOS 版本和所用模型。</p>
+
+    <h2>系统要求</h2>
+    <ul>
+      <li>搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更新版本。</li>
+      <li>建议内存 16 GB 及以上；模型需要 2–5 GB 磁盘空间。</li>
+    </ul>
+
+    <h2>常见问题</h2>
+    <h3>如何开始使用？</h3>
+    <p>打开「模型中心」下载一个模型（首次建议较小的模型），下载完成后即可在「快捷翻译」里翻译，或让浏览器插件调用本地接口。</p>
+
+    <h3>如何连接浏览器翻译插件（如沉浸式翻译）？</h3>
+    <p>在插件中选择「自定义 OpenAI 兼容」类服务，填写：</p>
+    <ul>
+      <li>接口地址：<code>http://127.0.0.1:18080/v1/chat/completions</code>（端口以 App 设置中显示的为准）</li>
+      <li>模型：<code>local-translate</code></li>
+      <li>API Key：任意填写即可，本地接口不校验。</li>
+    </ul>
+
+    <h3>端口被占用怎么办？</h3>
+    <p>在 App 设置中把端口改成 1024–65535 之间的其他值，改动立即生效，记得同步修改插件里的地址。</p>
+
+    <h3>模型下载很慢或失败？</h3>
+    <p>在「模型中心」切换下载源（Hugging Face 或 hf-mirror.com）后重试；下载支持断点续传。</p>
+
+    <h3>免费额度怎么计算？</h3>
+    <p>免费版每天有 10 分钟活跃翻译时长，只计算真正在翻译的时间，空闲不扣时，同时进行的多个请求不重复计时。升级 Pro 后不限时长。</p>
+
+    <h3>如何恢复购买或取消订阅？</h3>
+    <p>在 App 设置的订阅页点「恢复购买」。取消或管理订阅请在 App Store 的「账户 → 订阅」中操作。</p>
+
+    <h3>我的翻译内容会被上传吗？</h3>
+    <p>不会。原文和译文只在本机处理，不写入磁盘、不上传。详见<a href="../privacy/">隐私政策</a>。</p>
+  </section>
+
+  <section id="en" lang="en" class="lang">
+    <h1>LocalTranslate Support</h1>
+    <p>LocalTranslate translates offline on your Mac with on-device models and offers an OpenAI-compatible local interface at 127.0.0.1 for browser translation extensions.</p>
+    <p class="meta">Need help? Email <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> with your Mac model, macOS version and the model you use.</p>
+
+    <h2>Requirements</h2>
+    <ul>
+      <li>A Mac with Apple silicon (M-series) running macOS 14 or later.</li>
+      <li>16 GB of memory or more recommended; models need 2–5 GB of disk space.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+    <h3>How do I get started?</h3>
+    <p>Open the Model Center and download a model (a smaller one is a good first choice). Once it finishes, translate in Quick Translate or let a browser extension use the local interface.</p>
+
+    <h3>How do I connect a browser translation extension?</h3>
+    <p>In the extension, choose a custom OpenAI-compatible service and enter:</p>
+    <ul>
+      <li>Endpoint: <code>http://127.0.0.1:18080/v1/chat/completions</code> (use the port shown in the app's Settings)</li>
+      <li>Model: <code>local-translate</code></li>
+      <li>API key: anything; the local interface doesn't check it.</li>
+    </ul>
+
+    <h3>The port is already in use</h3>
+    <p>Change the port in Settings to any value from 1024 to 65535. It takes effect immediately; update the address in your extension too.</p>
+
+    <h3>Model downloads are slow or fail</h3>
+    <p>Switch the download source (Hugging Face or hf-mirror.com) in the Model Center and try again. Downloads resume where they left off.</p>
+
+    <h3>How is the free allowance counted?</h3>
+    <p>The free version includes 10 minutes of active translation time per day. Only time spent actually translating counts; idle time is free and overlapping requests are not counted twice. Pro removes the limit.</p>
+
+    <h3>How do I restore purchases or cancel a subscription?</h3>
+    <p>Click Restore Purchases on the subscription page in Settings. To cancel or manage a subscription, go to Account → Subscriptions in the App Store.</p>
+
+    <h3>Is my text uploaded?</h3>
+    <p>No. Source text and translations are processed only on your Mac and are never written to disk or uploaded. See the <a href="../privacy/">Privacy Policy</a>.</p>
+  </section>
+</div>
+</body>
+</html>
