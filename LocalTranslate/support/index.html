@@ -1,112 +1,401 @@
 <!doctype html>
-<html lang="zh-Hans">
+<html lang="zh-Hans" data-ui="zh-Hans" data-langs="zh-Hans zh-Hant en ja ko fr es es-MX de pt-BR it ru ar th nl vi id tr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>支持 - 本地翻译 LocalTranslate</title>
-  <meta name="description" content="LocalTranslate 常见问题与联系方式。">
-  <style>
-    :root { --bg: #ffffff; --fg: #1d1d1f; --muted: #6e6e73; --line: #d2d2d7; --accent: #0071e3; --code: #f5f5f7; }
-    @media (prefers-color-scheme: dark) {
-      :root { --bg: #1c1c1e; --fg: #f5f5f7; --muted: #a1a1a6; --line: #3a3a3c; --accent: #2997ff; --code: #2c2c2e; }
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--bg); color: var(--fg);
-      font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; }
-    .wrap { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
-    h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; }
-    h2 { font-size: 20px; margin: 32px 0 8px; }
-    h3 { font-size: 17px; margin: 20px 0 4px; }
-    p, li { margin: 6px 0; }
-    ul { padding-left: 1.3em; }
-    code { background: var(--code); padding: 1px 5px; border-radius: 4px; font-size: 14px; overflow-wrap: anywhere; }
-    .meta { color: var(--muted); font-size: 14px; }
-    .lang { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 32px; }
-    a { color: var(--accent); }
-    nav { font-size: 14px; margin-bottom: 24px; }
-  </style>
+  <title>帮助与支持 - 本地翻译</title>
+  <meta name="title-zh-Hans" content="帮助与支持 - 本地翻译">
+  <meta name="title-zh-Hant" content="說明與支援 - 本地翻譯">
+  <meta name="title-en" content="Help &amp; Support - LocalTranslate">
+  <meta name="title-ja" content="ヘルプとサポート - ローカル翻訳">
+  <meta name="title-ko" content="도움말 및 지원 - 로컬 번역">
+  <meta name="title-fr" content="Aide et assistance - Traduction Locale">
+  <meta name="title-es" content="Ayuda y soporte - Traducción Local">
+  <meta name="title-es-MX" content="Ayuda y soporte - Traducción Local">
+  <meta name="title-de" content="Hilfe &amp; Support - Lokale Übersetzung">
+  <meta name="title-pt-BR" content="Ajuda e suporte - Tradução Local">
+  <meta name="title-it" content="Aiuto e supporto - Traduzione Locale">
+  <meta name="title-ru" content="Помощь и поддержка - Локальный перевод">
+  <meta name="title-ar" content="المساعدة والدعم - الترجمة المحلية">
+  <meta name="title-th" content="ความช่วยเหลือและการสนับสนุน - แปลภาษาในเครื่อง">
+  <meta name="title-nl" content="Hulp en ondersteuning - Lokaal Vertalen">
+  <meta name="title-vi" content="Trợ giúp và hỗ trợ - Dịch Cục Bộ">
+  <meta name="title-id" content="Bantuan &amp; dukungan - Terjemahan Lokal">
+  <meta name="title-tr" content="Yardım ve Destek - Yerel Çeviri">
+  <meta name="description" content="Private offline translation for Apple Silicon. Power browser translation plugins locally with zero API fees, or use Quick Translate—your text never leaves your Mac.">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script src="/assets/lang.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <nav><a href="#zh">中文</a> · <a href="#en">English</a> · <a href="../privacy/">隐私政策 Privacy</a></nav>
-
-  <section id="zh" lang="zh-Hans">
-    <h1>本地翻译（LocalTranslate）支持</h1>
-    <p>本地翻译在你的 Mac 上用本机模型离线翻译，并在 127.0.0.1 提供兼容 OpenAI 的本地接口，供浏览器翻译插件调用。</p>
-    <p class="meta">遇到问题？发邮件到 <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>，请附上 Mac 型号、macOS 版本和所用模型。</p>
-
-    <h2>系统要求</h2>
-    <ul>
-      <li>搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更新版本。</li>
-      <li>建议内存 16 GB 及以上；模型需要 2–5 GB 磁盘空间。</li>
-    </ul>
-
-    <h2>常见问题</h2>
-    <h3>如何开始使用？</h3>
-    <p>打开「模型中心」下载一个模型（首次建议较小的模型），下载完成后即可在「快捷翻译」里翻译，或让浏览器插件调用本地接口。</p>
-
-    <h3>如何连接浏览器翻译插件（如沉浸式翻译）？</h3>
-    <p>在插件中选择「自定义 OpenAI 兼容」类服务，填写：</p>
-    <ul>
-      <li>接口地址：<code>http://127.0.0.1:18080/v1/chat/completions</code>（端口以 App 设置中显示的为准）</li>
-      <li>模型：<code>local-translate</code></li>
-      <li>API Key：任意填写即可，本地接口不校验。</li>
-    </ul>
-
-    <h3>端口被占用怎么办？</h3>
-    <p>在 App 设置中把端口改成 1024–65535 之间的其他值，改动立即生效，记得同步修改插件里的地址。</p>
-
-    <h3>模型下载很慢或失败？</h3>
-    <p>在「模型中心」切换下载源（Hugging Face 或 hf-mirror.com）后重试；下载支持断点续传。</p>
-
-    <h3>免费额度怎么计算？</h3>
-    <p>免费版每天有 10 分钟活跃翻译时长，只计算真正在翻译的时间，空闲不扣时，同时进行的多个请求不重复计时。升级 Pro 后不限时长。</p>
-
-    <h3>如何恢复购买或取消订阅？</h3>
-    <p>在 App 设置的订阅页点「恢复购买」。取消或管理订阅请在 App Store 的「账户 → 订阅」中操作。</p>
-
-    <h3>我的翻译内容会被上传吗？</h3>
-    <p>不会。原文和译文只在本机处理，不写入磁盘、不上传。详见<a href="../privacy/">隐私政策</a>。</p>
-  </section>
-
-  <section id="en" lang="en" class="lang">
-    <h1>LocalTranslate Support</h1>
-    <p>LocalTranslate translates offline on your Mac with on-device models and offers an OpenAI-compatible local interface at 127.0.0.1 for browser translation extensions.</p>
-    <p class="meta">Need help? Email <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> with your Mac model, macOS version and the model you use.</p>
-
-    <h2>Requirements</h2>
-    <ul>
-      <li>A Mac with Apple silicon (M-series) running macOS 14 or later.</li>
-      <li>16 GB of memory or more recommended; models need 2–5 GB of disk space.</li>
-    </ul>
-
-    <h2>FAQ</h2>
-    <h3>How do I get started?</h3>
-    <p>Open the Model Center and download a model (a smaller one is a good first choice). Once it finishes, translate in Quick Translate or let a browser extension use the local interface.</p>
-
-    <h3>How do I connect a browser translation extension?</h3>
-    <p>In the extension, choose a custom OpenAI-compatible service and enter:</p>
-    <ul>
-      <li>Endpoint: <code>http://127.0.0.1:18080/v1/chat/completions</code> (use the port shown in the app's Settings)</li>
-      <li>Model: <code>local-translate</code></li>
-      <li>API key: anything; the local interface doesn't check it.</li>
-    </ul>
-
-    <h3>The port is already in use</h3>
-    <p>Change the port in Settings to any value from 1024 to 65535. It takes effect immediately; update the address in your extension too.</p>
-
-    <h3>Model downloads are slow or fail</h3>
-    <p>Switch the download source (Hugging Face or hf-mirror.com) in the Model Center and try again. Downloads resume where they left off.</p>
-
-    <h3>How is the free allowance counted?</h3>
-    <p>The free version includes 10 minutes of active translation time per day. Only time spent actually translating counts; idle time is free and overlapping requests are not counted twice. Pro removes the limit.</p>
-
-    <h3>How do I restore purchases or cancel a subscription?</h3>
-    <p>Click Restore Purchases on the subscription page in Settings. To cancel or manage a subscription, go to Account → Subscriptions in the App Store.</p>
-
-    <h3>Is my text uploaded?</h3>
-    <p>No. Source text and translations are processed only on your Mac and are never written to disk or uploaded. See the <a href="../privacy/">Privacy Policy</a>.</p>
-  </section>
-</div>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/"><span data-lang="zh-Hans">本地翻译</span><span data-lang="zh-Hant">本地翻譯</span><span data-lang="en">LocalTranslate</span><span data-lang="ja">ローカル翻訳</span><span data-lang="ko">로컬 번역</span><span data-lang="fr">Traduction Locale</span><span data-lang="es">Traducción Local</span><span data-lang="es-MX">Traducción Local</span><span data-lang="de">Lokale Übersetzung</span><span data-lang="pt-BR">Tradução Local</span><span data-lang="it">Traduzione Locale</span><span data-lang="ru">Локальный перевод</span><span data-lang="ar">الترجمة المحلية</span><span data-lang="th">แปลภาษาในเครื่อง</span><span data-lang="nl">Lokaal Vertalen</span><span data-lang="vi">Dịch Cục Bộ</span><span data-lang="id">Terjemahan Lokal</span><span data-lang="tr">Yerel Çeviri</span></a>
+      <select class="lang-select" aria-label="Language"><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fr">Français</option><option value="es">Español (España)</option><option value="es-MX">Español (México)</option><option value="de">Deutsch</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="th">ไทย</option><option value="nl">Nederlands</option><option value="vi">Tiếng Việt</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option></select>
+    </header>
+    <article class="card" data-lang="zh-Hans">
+      <h1>帮助与支持</h1>
+      <p>遇到问题？发邮件到 <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>，请附上 Mac 型号、macOS 版本和所用模型。</p>
+      <h3>系统要求</h3>
+      <p>搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更新版本。建议内存 16 GB 及以上；每个模型需要 2–5 GB 磁盘空间。</p>
+      <h3>如何开始使用？</h3>
+      <p>打开「模型中心」下载一个模型（首次建议选较小的模型）。下载完成后即可在「快捷翻译」里翻译，或让浏览器翻译插件调用本地接口。</p>
+      <h3>如何连接浏览器翻译插件（如沉浸式翻译）？</h3>
+      <p>在插件中选择「自定义 OpenAI 兼容」类服务，接口地址填 <code>http://127.0.0.1:18080/v1/chat/completions</code>（端口以 App 设置中显示的为准），模型填 <code>local-translate</code>，API Key 任意填写即可，本地接口不校验。</p>
+      <h3>端口被占用怎么办？</h3>
+      <p>在 App 设置中把端口改成 1024–65535 之间的其他值，改动立即生效，记得同步修改插件里的地址。</p>
+      <h3>模型下载很慢或失败？</h3>
+      <p>在「模型中心」切换下载源（Hugging Face 或 hf-mirror.com）后重试，已下载完的文件会保留。</p>
+      <h3>免费额度怎么计算？</h3>
+      <p>免费版每天有 10 分钟活跃翻译时长，只计算真正在翻译的时间，空闲不扣时，同时进行的多个请求不重复计时，每天在本地时间午夜重置。升级 Pro 后不限时长。</p>
+      <h3>如何恢复购买、取消订阅或退款？</h3>
+      <p>在 App 设置的订阅页点「恢复购买」。取消订阅请在 App Store 的「账户 › 订阅」中操作。付款由 Apple 处理，退款请访问 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</p>
+      <h3>我的翻译内容会被上传吗？</h3>
+      <p>不会。原文和译文只在本机处理，不写入磁盘、不上传，详见<a href="/LocalTranslate/privacy/">隐私政策</a>。</p>
+    </article>
+    <article class="card" data-lang="zh-Hant">
+      <h1>說明與支援</h1>
+      <p>遇到問題？請寄信到 <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>，並附上 Mac 機型、macOS 版本和所用模型。</p>
+      <h3>系統需求</h3>
+      <p>搭載 Apple 晶片（M 系列）的 Mac，macOS 14 或以上版本。建議記憶體 16 GB 以上；每個模型需要 2–5 GB 磁碟空間。</p>
+      <h3>如何開始使用？</h3>
+      <p>打開「模型中心」下載一個模型（第一次建議選較小的模型）。下載完成後即可在「快速翻譯」中翻譯，或讓瀏覽器翻譯外掛呼叫本機介面。</p>
+      <h3>如何連接瀏覽器翻譯外掛（如沉浸式翻譯）？</h3>
+      <p>在外掛中選擇「自訂 OpenAI 相容」類服務，介面位址填 <code>http://127.0.0.1:18080/v1/chat/completions</code>（連接埠以 App 設定中顯示的為準），模型填 <code>local-translate</code>，API Key 隨意填寫即可，本機介面不會檢查。</p>
+      <h3>連接埠被佔用怎麼辦？</h3>
+      <p>在 App 設定中把連接埠改成 1024–65535 之間的其他值，變更立即生效，記得同步修改外掛中的位址。</p>
+      <h3>模型下載很慢或失敗？</h3>
+      <p>在「模型中心」切換下載來源（Hugging Face 或 hf-mirror.com）後重試，已下載完成的檔案會保留。</p>
+      <h3>免費額度怎麼計算？</h3>
+      <p>免費版每天有 10 分鐘活躍翻譯時長，只計算實際翻譯的時間，閒置不扣時，同時進行的多個請求不重複計時，每天在當地時間午夜重設。升級 Pro 後不限時長。</p>
+      <h3>如何回復購買、取消訂閱或退款？</h3>
+      <p>在 App 設定的訂閱頁點「回復購買」。取消訂閱請到 App Store 的「帳號 › 訂閱項目」。付款由 Apple 處理，退款請前往 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</p>
+      <h3>我的翻譯內容會被上傳嗎？</h3>
+      <p>不會。原文和譯文只在本機處理，不寫入磁碟、不上傳，詳見<a href="/LocalTranslate/privacy/">隱私權政策</a>。</p>
+    </article>
+    <article class="card" data-lang="en">
+      <h1>Help &amp; Support</h1>
+      <p>Need help? Email <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> with your Mac model, macOS version and the model you use.</p>
+      <h3>Requirements</h3>
+      <p>A Mac with Apple silicon (M-series) running macOS 14 or later. 16 GB of memory or more is recommended; each model needs 2–5 GB of disk space.</p>
+      <h3>How do I get started?</h3>
+      <p>Open the Model Center and download a model (a smaller one is a good first choice). Once it finishes, translate in Quick Translate or let a browser translation extension use the local interface.</p>
+      <h3>How do I connect a browser translation extension?</h3>
+      <p>In the extension, choose a custom OpenAI-compatible service. Set the endpoint to <code>http://127.0.0.1:18080/v1/chat/completions</code> (use the port shown in the app's Settings), the model to <code>local-translate</code>, and the API key to anything — the local interface doesn't check it.</p>
+      <h3>The port is already in use</h3>
+      <p>Change the port in Settings to any value from 1024 to 65535. It takes effect immediately; update the address in your extension too.</p>
+      <h3>Model downloads are slow or fail</h3>
+      <p>Switch the download source (Hugging Face or hf-mirror.com) in the Model Center and try again. Files that finished downloading are kept.</p>
+      <h3>How is the free allowance counted?</h3>
+      <p>The free version includes 10 minutes of active translation time per day. Only time spent actually translating counts; idle time is free and overlapping requests are counted once. It resets at local midnight. Pro removes the limit.</p>
+      <h3>Restore purchases, cancel or get a refund</h3>
+      <p>Click Restore Purchases on the subscription page in Settings. To cancel, go to Account › Subscriptions in the App Store. Payments are handled by Apple; request a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Is my text uploaded?</h3>
+      <p>No. Source text and translations are processed only on your Mac and are never written to disk or uploaded. See the <a href="/LocalTranslate/privacy/">Privacy Policy</a>.</p>
+    </article>
+    <article class="card" data-lang="ja">
+      <h1>ヘルプとサポート</h1>
+      <p>お困りの際は <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> までメールでお問い合わせください。Mac の機種、macOS のバージョン、使用中のモデルをお書き添えください。</p>
+      <h3>動作環境</h3>
+      <p>Apple シリコン（M シリーズ）搭載の Mac、macOS 14 以降。メモリは 16 GB 以上を推奨。モデルごとに 2〜5 GB のディスク容量が必要です。</p>
+      <h3>使い始めるには？</h3>
+      <p>「モデルセンター」でモデルを 1 つダウンロードします（最初は小さめのモデルがおすすめ）。完了後は「クイック翻訳」で翻訳するか、ブラウザ翻訳拡張からローカルインターフェースを呼び出せます。</p>
+      <h3>ブラウザ翻訳拡張（Immersive Translate など）との接続方法は？</h3>
+      <p>拡張機能で「カスタム OpenAI 互換」サービスを選び、エンドポイントに <code>http://127.0.0.1:18080/v1/chat/completions</code>（ポートはアプリの設定に表示される値）、モデルに <code>local-translate</code> を入力します。API キーは任意の文字列で構いません（ローカルでは検証しません）。</p>
+      <h3>ポートが使用中の場合は？</h3>
+      <p>アプリの設定でポートを 1024〜65535 の別の値に変更すると、すぐに反映されます。拡張機能側のアドレスも合わせて変更してください。</p>
+      <h3>モデルのダウンロードが遅い・失敗する</h3>
+      <p>「モデルセンター」でダウンロード元（Hugging Face または hf-mirror.com）を切り替えて再試行してください。ダウンロード済みのファイルは保持されます。</p>
+      <h3>無料枠の計算方法は？</h3>
+      <p>無料版では 1 日 10 分のアクティブ翻訳時間を利用できます。実際に翻訳している時間だけを数え、待機中は消費せず、同時のリクエストも重複して数えません。毎日現地時間の午前 0 時にリセットされます。Pro では無制限です。</p>
+      <h3>購入の復元・解約・返金</h3>
+      <p>アプリ設定のサブスクリプション画面で「購入を復元」をクリックします。解約は App Store の「アカウント › サブスクリプション」から行えます。支払いは Apple が処理しており、返金は <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> から申請できます。</p>
+      <h3>翻訳内容はアップロードされますか？</h3>
+      <p>いいえ。原文と訳文は Mac 上でのみ処理され、ディスクへの保存やアップロードは一切行いません。詳しくは<a href="/LocalTranslate/privacy/">プライバシーポリシー</a>をご覧ください。</p>
+    </article>
+    <article class="card" data-lang="ko">
+      <h1>도움말 및 지원</h1>
+      <p>문제가 있으면 <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>(으)로 이메일을 보내 주세요. Mac 모델, macOS 버전, 사용 중인 모델을 함께 알려 주세요.</p>
+      <h3>시스템 요구 사항</h3>
+      <p>Apple 실리콘(M 시리즈) Mac, macOS 14 이상. 메모리 16GB 이상을 권장하며, 모델마다 2~5GB의 디스크 공간이 필요합니다.</p>
+      <h3>어떻게 시작하나요?</h3>
+      <p>'모델 센터'에서 모델을 하나 다운로드하세요(처음에는 작은 모델을 권장합니다). 다운로드가 끝나면 '빠른 번역'에서 번역하거나 브라우저 번역 확장 프로그램이 로컬 인터페이스를 사용하게 할 수 있습니다.</p>
+      <h3>브라우저 번역 확장 프로그램은 어떻게 연결하나요?</h3>
+      <p>확장 프로그램에서 '사용자 지정 OpenAI 호환' 서비스를 선택하고, 엔드포인트에 <code>http://127.0.0.1:18080/v1/chat/completions</code>(포트는 앱 설정에 표시된 값), 모델에 <code>local-translate</code>을 입력하세요. API 키는 아무 값이나 입력해도 됩니다(로컬 인터페이스는 확인하지 않습니다).</p>
+      <h3>포트가 이미 사용 중이에요</h3>
+      <p>앱 설정에서 포트를 1024~65535 사이의 다른 값으로 바꾸면 바로 적용됩니다. 확장 프로그램의 주소도 함께 바꿔 주세요.</p>
+      <h3>모델 다운로드가 느리거나 실패해요</h3>
+      <p>'모델 센터'에서 다운로드 소스(Hugging Face 또는 hf-mirror.com)를 바꾼 뒤 다시 시도하세요. 이미 받은 파일은 유지됩니다.</p>
+      <h3>무료 사용량은 어떻게 계산되나요?</h3>
+      <p>무료 버전은 하루 10분의 활성 번역 시간을 제공합니다. 실제로 번역하는 시간만 계산하며, 대기 시간은 차감되지 않고 동시에 처리되는 요청도 중복으로 계산하지 않습니다. 매일 현지 시간 자정에 초기화됩니다. Pro는 제한이 없습니다.</p>
+      <h3>구매 복원, 구독 취소, 환불</h3>
+      <p>앱 설정의 구독 화면에서 '구매 복원'을 클릭하세요. 구독 취소는 App Store의 '계정 › 구독'에서 할 수 있습니다. 결제는 Apple이 처리하며, 환불은 <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>에서 요청하세요.</p>
+      <h3>번역 내용이 업로드되나요?</h3>
+      <p>아니요. 원문과 번역문은 Mac에서만 처리되며 디스크에 저장하거나 업로드하지 않습니다. 자세한 내용은 <a href="/LocalTranslate/privacy/">개인정보 처리방침</a>을 참고하세요.</p>
+    </article>
+    <article class="card" data-lang="fr">
+      <h1>Aide et assistance</h1>
+      <p>Besoin d’aide ? Écrivez à <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> en indiquant le modèle de votre Mac, la version de macOS et le modèle utilisé.</p>
+      <h3>Configuration requise</h3>
+      <p>Un Mac avec puce Apple (série M) sous macOS 14 ou ultérieur. 16 Go de mémoire ou plus recommandés ; chaque modèle occupe 2 à 5 Go d’espace disque.</p>
+      <h3>Comment commencer ?</h3>
+      <p>Ouvrez le Centre des modèles et téléchargez un modèle (un petit modèle est un bon début). Ensuite, traduisez dans Traduction rapide ou laissez une extension de traduction du navigateur utiliser l’interface locale.</p>
+      <h3>Comment connecter une extension de traduction ?</h3>
+      <p>Dans l’extension, choisissez un service personnalisé compatible OpenAI. Indiquez l’adresse <code>http://127.0.0.1:18080/v1/chat/completions</code> (avec le port affiché dans les réglages de l’app), le modèle <code>local-translate</code> et n’importe quelle clé API : l’interface locale ne la vérifie pas.</p>
+      <h3>Le port est déjà utilisé</h3>
+      <p>Dans les réglages, choisissez un autre port entre 1024 et 65535. Le changement s’applique immédiatement ; mettez aussi à jour l’adresse dans votre extension.</p>
+      <h3>Le téléchargement est lent ou échoue</h3>
+      <p>Changez de source (Hugging Face ou hf-mirror.com) dans le Centre des modèles et réessayez. Les fichiers déjà téléchargés sont conservés.</p>
+      <h3>Comment le quota gratuit est-il calculé ?</h3>
+      <p>La version gratuite offre 10 minutes de traduction active par jour. Seul le temps réellement passé à traduire compte : l’inactivité est gratuite et les requêtes simultanées ne sont comptées qu’une fois. Le quota se réinitialise à minuit, heure locale. Pro supprime la limite.</p>
+      <h3>Restaurer, résilier ou se faire rembourser</h3>
+      <p>Cliquez sur Restaurer les achats dans la page d’abonnement des réglages. Pour résilier, allez dans Compte › Abonnements dans l’App Store. Les paiements sont gérés par Apple ; demandez un remboursement sur <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Mon texte est-il envoyé en ligne ?</h3>
+      <p>Non. Le texte source et les traductions sont traités uniquement sur votre Mac, sans jamais être enregistrés sur disque ni envoyés. Voir la <a href="/LocalTranslate/privacy/">politique de confidentialité</a>.</p>
+    </article>
+    <article class="card" data-lang="es">
+      <h1>Ayuda y soporte</h1>
+      <p>¿Necesitas ayuda? Escribe a <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> indicando el modelo de tu Mac, la versión de macOS y el modelo que usas.</p>
+      <h3>Requisitos</h3>
+      <p>Un Mac con chip de Apple (serie M) y macOS 14 o posterior. Se recomiendan 16 GB de memoria o más; cada modelo ocupa entre 2 y 5 GB de disco.</p>
+      <h3>¿Cómo empiezo?</h3>
+      <p>Abre el Centro de modelos y descarga un modelo (uno pequeño es buena primera opción). Cuando termine, traduce en Traducción rápida o deja que una extensión de traducción del navegador use la interfaz local.</p>
+      <h3>¿Cómo conecto una extensión de traducción?</h3>
+      <p>En la extensión, elige un servicio personalizado compatible con OpenAI. Usa la dirección <code>http://127.0.0.1:18080/v1/chat/completions</code> (con el puerto que aparece en los ajustes de la app), el modelo <code>local-translate</code> y cualquier clave API: la interfaz local no la comprueba.</p>
+      <h3>El puerto ya está en uso</h3>
+      <p>Cambia el puerto en los ajustes a cualquier valor entre 1024 y 65535. Se aplica al instante; actualiza también la dirección en la extensión.</p>
+      <h3>La descarga de modelos es lenta o falla</h3>
+      <p>Cambia la fuente de descarga (Hugging Face o hf-mirror.com) en el Centro de modelos y vuelve a intentarlo. Los archivos ya descargados se conservan.</p>
+      <h3>¿Cómo se calcula el uso gratuito?</h3>
+      <p>La versión gratuita incluye 10 minutos de traducción activa al día. Solo cuenta el tiempo en que realmente se traduce: el tiempo inactivo no se descuenta y las solicitudes simultáneas se cuentan una sola vez. Se restablece a medianoche, hora local. Pro elimina el límite.</p>
+      <h3>Restaurar compras, cancelar o pedir un reembolso</h3>
+      <p>Haz clic en Restaurar compras en la página de suscripción de los ajustes. Para cancelar, ve a Cuenta › Suscripciones en el App Store. Los pagos los gestiona Apple; solicita reembolsos en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>¿Se sube mi texto?</h3>
+      <p>No. El texto original y las traducciones se procesan solo en tu Mac y nunca se guardan en disco ni se suben. Consulta la <a href="/LocalTranslate/privacy/">política de privacidad</a>.</p>
+    </article>
+    <article class="card" data-lang="es-MX">
+      <h1>Ayuda y soporte</h1>
+      <p>¿Necesitas ayuda? Escribe a <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> indicando el modelo de tu Mac, la versión de macOS y el modelo que usas.</p>
+      <h3>Requisitos</h3>
+      <p>Un Mac con chip de Apple (serie M) y macOS 14 o posterior. Se recomiendan 16 GB de memoria o más; cada modelo ocupa entre 2 y 5 GB de disco.</p>
+      <h3>¿Cómo empiezo?</h3>
+      <p>Abre el Centro de modelos y descarga un modelo (uno pequeño es buena primera opción). Cuando termine, traduce en Traducción rápida o deja que una extensión de traducción del navegador use la interfaz local.</p>
+      <h3>¿Cómo conecto una extensión de traducción?</h3>
+      <p>En la extensión, elige un servicio personalizado compatible con OpenAI. Usa la dirección <code>http://127.0.0.1:18080/v1/chat/completions</code> (con el puerto que aparece en los ajustes de la app), el modelo <code>local-translate</code> y cualquier clave API: la interfaz local no la comprueba.</p>
+      <h3>El puerto ya está en uso</h3>
+      <p>Cambia el puerto en los ajustes a cualquier valor entre 1024 y 65535. Se aplica al instante; actualiza también la dirección en la extensión.</p>
+      <h3>La descarga de modelos es lenta o falla</h3>
+      <p>Cambia la fuente de descarga (Hugging Face o hf-mirror.com) en el Centro de modelos y vuelve a intentarlo. Los archivos ya descargados se conservan.</p>
+      <h3>¿Cómo se calcula el uso gratuito?</h3>
+      <p>La versión gratuita incluye 10 minutos de traducción activa al día. Solo cuenta el tiempo en que realmente se traduce: el tiempo inactivo no se descuenta y las solicitudes simultáneas se cuentan una sola vez. Se restablece a medianoche, hora local. Pro elimina el límite.</p>
+      <h3>Restaurar compras, cancelar o pedir un reembolso</h3>
+      <p>Haz clic en Restaurar compras en la página de suscripción de los ajustes. Para cancelar, ve a Cuenta › Suscripciones en el App Store. Los pagos los gestiona Apple; solicita reembolsos en <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>¿Se sube mi texto?</h3>
+      <p>No. El texto original y las traducciones se procesan solo en tu Mac y nunca se guardan en disco ni se suben. Consulta la <a href="/LocalTranslate/privacy/">política de privacidad</a>.</p>
+    </article>
+    <article class="card" data-lang="de">
+      <h1>Hilfe &amp; Support</h1>
+      <p>Brauchst du Hilfe? Schreib an <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> und nenne dein Mac-Modell, die macOS-Version und das verwendete Modell.</p>
+      <h3>Systemvoraussetzungen</h3>
+      <p>Ein Mac mit Apple Chip (M-Serie) und macOS 14 oder neuer. Empfohlen sind 16 GB Arbeitsspeicher oder mehr; jedes Modell braucht 2–5 GB Speicherplatz.</p>
+      <h3>Wie fange ich an?</h3>
+      <p>Öffne das Modellcenter und lade ein Modell (für den Anfang ein kleineres). Danach kannst du in „Schnellübersetzung“ übersetzen oder eine Browser-Übersetzungserweiterung die lokale Schnittstelle nutzen lassen.</p>
+      <h3>Wie verbinde ich eine Browser-Übersetzungserweiterung?</h3>
+      <p>Wähle in der Erweiterung einen benutzerdefinierten OpenAI-kompatiblen Dienst. Trage als Adresse <code>http://127.0.0.1:18080/v1/chat/completions</code> ein (Port wie in den App-Einstellungen angezeigt), als Modell <code>local-translate</code> und einen beliebigen API-Schlüssel – die lokale Schnittstelle prüft ihn nicht.</p>
+      <h3>Der Port ist belegt</h3>
+      <p>Ändere den Port in den Einstellungen auf einen Wert zwischen 1024 und 65535. Das gilt sofort; passe auch die Adresse in der Erweiterung an.</p>
+      <h3>Modelldownload ist langsam oder schlägt fehl</h3>
+      <p>Wechsle im Modellcenter die Downloadquelle (Hugging Face oder hf-mirror.com) und versuche es erneut. Bereits geladene Dateien bleiben erhalten.</p>
+      <h3>Wie wird das Gratiskontingent berechnet?</h3>
+      <p>Die Gratisversion bietet 10 Minuten aktive Übersetzungszeit pro Tag. Gezählt wird nur die Zeit, in der tatsächlich übersetzt wird; Leerlauf kostet nichts, gleichzeitige Anfragen zählen nur einmal. Das Kontingent wird um Mitternacht Ortszeit zurückgesetzt. Pro hebt das Limit auf.</p>
+      <h3>Käufe wiederherstellen, kündigen oder erstatten</h3>
+      <p>Klicke auf der Abo-Seite in den Einstellungen auf „Käufe wiederherstellen“. Kündigen kannst du im App Store unter Account › Abonnements. Zahlungen wickelt Apple ab; Erstattungen beantragst du unter <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Wird mein Text hochgeladen?</h3>
+      <p>Nein. Ausgangstext und Übersetzungen werden nur auf deinem Mac verarbeitet und weder gespeichert noch hochgeladen. Siehe <a href="/LocalTranslate/privacy/">Datenschutzerklärung</a>.</p>
+    </article>
+    <article class="card" data-lang="pt-BR">
+      <h1>Ajuda e suporte</h1>
+      <p>Precisa de ajuda? Escreva para <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> informando o modelo do seu Mac, a versão do macOS e o modelo que você usa.</p>
+      <h3>Requisitos</h3>
+      <p>Um Mac com chip Apple (série M) e macOS 14 ou posterior. Recomendam-se 16 GB de memória ou mais; cada modelo ocupa de 2 a 5 GB de disco.</p>
+      <h3>Como começar?</h3>
+      <p>Abra a Central de modelos e baixe um modelo (um menor é uma boa primeira escolha). Depois, traduza em Tradução rápida ou deixe uma extensão de tradução do navegador usar a interface local.</p>
+      <h3>Como conectar uma extensão de tradução?</h3>
+      <p>Na extensão, escolha um serviço personalizado compatível com OpenAI. Use o endereço <code>http://127.0.0.1:18080/v1/chat/completions</code> (com a porta mostrada nos ajustes do app), o modelo <code>local-translate</code> e qualquer chave de API — a interface local não a verifica.</p>
+      <h3>A porta já está em uso</h3>
+      <p>Altere a porta nos ajustes para qualquer valor entre 1024 e 65535. A mudança vale na hora; atualize também o endereço na extensão.</p>
+      <h3>O download do modelo está lento ou falha</h3>
+      <p>Troque a fonte de download (Hugging Face ou hf-mirror.com) na Central de modelos e tente de novo. Os arquivos já baixados são mantidos.</p>
+      <h3>Como a cota gratuita é contada?</h3>
+      <p>A versão gratuita inclui 10 minutos de tradução ativa por dia. Só conta o tempo em que algo está sendo traduzido: tempo ocioso não é descontado e solicitações simultâneas contam uma só vez. A cota reinicia à meia-noite, no horário local. O Pro remove o limite.</p>
+      <h3>Restaurar compras, cancelar ou pedir reembolso</h3>
+      <p>Clique em Restaurar compras na página de assinatura dos ajustes. Para cancelar, vá em Conta › Assinaturas na App Store. Os pagamentos são processados pela Apple; peça reembolso em <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Meu texto é enviado para a internet?</h3>
+      <p>Não. O texto original e as traduções são processados apenas no seu Mac e nunca são gravados em disco nem enviados. Veja a <a href="/LocalTranslate/privacy/">Política de privacidade</a>.</p>
+    </article>
+    <article class="card" data-lang="it">
+      <h1>Aiuto e supporto</h1>
+      <p>Serve aiuto? Scrivi a <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> indicando il modello del Mac, la versione di macOS e il modello che usi.</p>
+      <h3>Requisiti</h3>
+      <p>Un Mac con chip Apple (serie M) e macOS 14 o successivo. Consigliati 16 GB di memoria o più; ogni modello richiede 2–5 GB di spazio su disco.</p>
+      <h3>Come inizio?</h3>
+      <p>Apri il Centro modelli e scarica un modello (per iniziare va bene uno piccolo). Al termine traduci in Traduzione rapida oppure lascia che un’estensione di traduzione del browser usi l’interfaccia locale.</p>
+      <h3>Come collego un’estensione di traduzione?</h3>
+      <p>Nell’estensione scegli un servizio personalizzato compatibile con OpenAI. Inserisci l’indirizzo <code>http://127.0.0.1:18080/v1/chat/completions</code> (con la porta mostrata nelle impostazioni dell’app), il modello <code>local-translate</code> e una chiave API qualsiasi: l’interfaccia locale non la controlla.</p>
+      <h3>La porta è già in uso</h3>
+      <p>Cambia la porta nelle impostazioni con un valore tra 1024 e 65535. La modifica vale subito; aggiorna anche l’indirizzo nell’estensione.</p>
+      <h3>Il download del modello è lento o non riesce</h3>
+      <p>Cambia la sorgente di download (Hugging Face o hf-mirror.com) nel Centro modelli e riprova. I file già scaricati vengono conservati.</p>
+      <h3>Come si calcola la quota gratuita?</h3>
+      <p>La versione gratuita include 10 minuti di traduzione attiva al giorno. Conta solo il tempo in cui si traduce davvero: l’inattività non viene scalata e le richieste simultanee contano una sola volta. Si azzera a mezzanotte, ora locale. Pro rimuove il limite.</p>
+      <h3>Ripristinare, annullare o chiedere un rimborso</h3>
+      <p>Fai clic su Ripristina acquisti nella pagina dell’abbonamento nelle impostazioni. Per annullare vai in Account › Abbonamenti nell’App Store. I pagamenti sono gestiti da Apple; chiedi un rimborso su <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Il mio testo viene caricato online?</h3>
+      <p>No. Testo originale e traduzioni vengono elaborati solo sul tuo Mac e non vengono mai salvati su disco né caricati. Vedi l’<a href="/LocalTranslate/privacy/">Informativa sulla privacy</a>.</p>
+    </article>
+    <article class="card" data-lang="ru">
+      <h1>Помощь и поддержка</h1>
+      <p>Нужна помощь? Напишите на <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>, указав модель Mac, версию macOS и используемую модель перевода.</p>
+      <h3>Системные требования</h3>
+      <p>Mac с чипом Apple (серия M) и macOS 14 или новее. Рекомендуется 16 ГБ памяти и больше; каждой модели нужно 2–5 ГБ на диске.</p>
+      <h3>С чего начать?</h3>
+      <p>Откройте «Центр моделей» и загрузите модель (для начала подойдёт небольшая). После загрузки переводите в «Быстром переводе» или подключите браузерное расширение-переводчик к локальному интерфейсу.</p>
+      <h3>Как подключить браузерное расширение-переводчик?</h3>
+      <p>В расширении выберите пользовательский сервис, совместимый с OpenAI. Укажите адрес <code>http://127.0.0.1:18080/v1/chat/completions</code> (порт — как в настройках приложения), модель <code>local-translate</code> и любой ключ API — локальный интерфейс его не проверяет.</p>
+      <h3>Порт уже занят</h3>
+      <p>Смените порт в настройках на любой в диапазоне 1024–65535. Изменение применяется сразу; не забудьте обновить адрес в расширении.</p>
+      <h3>Модель загружается медленно или с ошибкой</h3>
+      <p>Смените источник загрузки (Hugging Face или hf-mirror.com) в «Центре моделей» и повторите попытку. Уже загруженные файлы сохраняются.</p>
+      <h3>Как считается бесплатный лимит?</h3>
+      <p>Бесплатная версия даёт 10 минут активного перевода в день. Учитывается только время, когда идёт перевод: простой не списывается, а одновременные запросы считаются один раз. Лимит обновляется в полночь по местному времени. В Pro ограничений нет.</p>
+      <h3>Восстановление покупок, отмена и возврат</h3>
+      <p>Нажмите «Восстановить покупки» на странице подписки в настройках. Отменить подписку можно в App Store: «Учётная запись › Подписки». Платежи обрабатывает Apple; запросить возврат можно на <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Загружается ли мой текст в сеть?</h3>
+      <p>Нет. Исходный текст и перевод обрабатываются только на вашем Mac, не сохраняются на диск и никуда не отправляются. Подробнее — в <a href="/LocalTranslate/privacy/">Политике конфиденциальности</a>.</p>
+    </article>
+    <article class="card" data-lang="ar">
+      <h1>المساعدة والدعم</h1>
+      <p>هل تحتاج إلى مساعدة؟ راسلنا على <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> مع ذكر طراز جهاز Mac وإصدار macOS والنموذج الذي تستخدمه.</p>
+      <h3>متطلبات النظام</h3>
+      <p>جهاز Mac بشريحة Apple (سلسلة M) يعمل بنظام macOS 14 أو أحدث. يُنصح بذاكرة 16 غيغابايت أو أكثر، ويحتاج كل نموذج إلى 2–5 غيغابايت من مساحة القرص.</p>
+      <h3>كيف أبدأ؟</h3>
+      <p>افتح «مركز النماذج» ونزّل نموذجاً (يُفضَّل نموذج صغير في البداية). بعد اكتمال التنزيل يمكنك الترجمة في «الترجمة السريعة» أو جعل إضافة ترجمة في المتصفح تستخدم الواجهة المحلية.</p>
+      <h3>كيف أوصل إضافة ترجمة في المتصفح؟</h3>
+      <p>اختر في الإضافة خدمة مخصصة متوافقة مع OpenAI، واكتب العنوان <code>http://127.0.0.1:18080/v1/chat/completions</code> (استخدم المنفذ الظاهر في إعدادات التطبيق)، والنموذج <code>local-translate</code>، وأي مفتاح API؛ فالواجهة المحلية لا تتحقق منه.</p>
+      <h3>المنفذ مستخدم بالفعل</h3>
+      <p>غيّر المنفذ في الإعدادات إلى أي قيمة بين 1024 و65535. يسري التغيير فوراً؛ وحدّث العنوان في الإضافة أيضاً.</p>
+      <h3>تنزيل النموذج بطيء أو يفشل</h3>
+      <p>بدّل مصدر التنزيل (Hugging Face أو hf-mirror.com) في «مركز النماذج» ثم أعد المحاولة. يُحتفظ بالملفات التي اكتمل تنزيلها.</p>
+      <h3>كيف تُحسب الحصة المجانية؟</h3>
+      <p>تتضمن النسخة المجانية 10 دقائق من الترجمة الفعلية يومياً. يُحتسب فقط الوقت الذي تجري فيه الترجمة فعلاً؛ وقت الخمول مجاني والطلبات المتزامنة تُحتسب مرة واحدة. تُعاد الحصة عند منتصف الليل بالتوقيت المحلي. يلغي Pro هذا الحد.</p>
+      <h3>استعادة المشتريات أو الإلغاء أو الاسترداد</h3>
+      <p>انقر على «استعادة المشتريات» في صفحة الاشتراك ضمن الإعدادات. للإلغاء انتقل إلى الحساب › الاشتراكات في App Store. تتولى Apple معالجة المدفوعات؛ اطلب الاسترداد عبر <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>هل يُرفع النص الذي أترجمه؟</h3>
+      <p>لا. يُعالَج النص الأصلي والترجمة على جهاز Mac فقط، ولا يُحفظان على القرص ولا يُرفعان إلى أي مكان. راجع <a href="/LocalTranslate/privacy/">سياسة الخصوصية</a>.</p>
+    </article>
+    <article class="card" data-lang="th">
+      <h1>ความช่วยเหลือและการสนับสนุน</h1>
+      <p>ต้องการความช่วยเหลือ? ส่งอีเมลถึง <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> พร้อมระบุรุ่น Mac เวอร์ชัน macOS และโมเดลที่ใช้</p>
+      <h3>ความต้องการของระบบ</h3>
+      <p>Mac ที่ใช้ชิป Apple (ซีรีส์ M) และ macOS 14 ขึ้นไป แนะนำหน่วยความจำ 16 GB ขึ้นไป แต่ละโมเดลใช้พื้นที่ดิสก์ 2–5 GB</p>
+      <h3>เริ่มใช้งานอย่างไร?</h3>
+      <p>เปิด «ศูนย์โมเดล» แล้วดาวน์โหลดโมเดลหนึ่งตัว (ครั้งแรกแนะนำโมเดลขนาดเล็ก) เมื่อดาวน์โหลดเสร็จ ใช้ «แปลด่วน» ได้ทันที หรือให้ส่วนขยายแปลภาษาในเบราว์เซอร์เรียกใช้อินเทอร์เฟซในเครื่อง</p>
+      <h3>เชื่อมต่อส่วนขยายแปลภาษาในเบราว์เซอร์อย่างไร?</h3>
+      <p>ในส่วนขยาย เลือกบริการแบบกำหนดเองที่เข้ากันได้กับ OpenAI ใส่ที่อยู่ <code>http://127.0.0.1:18080/v1/chat/completions</code> (ใช้พอร์ตตามที่แสดงในการตั้งค่าของแอป) โมเดล <code>local-translate</code> และคีย์ API อะไรก็ได้ เพราะอินเทอร์เฟซในเครื่องไม่ตรวจสอบ</p>
+      <h3>พอร์ตถูกใช้งานอยู่แล้ว</h3>
+      <p>เปลี่ยนพอร์ตในการตั้งค่าเป็นค่าใดก็ได้ระหว่าง 1024–65535 มีผลทันที และอย่าลืมแก้ที่อยู่ในส่วนขยายด้วย</p>
+      <h3>ดาวน์โหลดโมเดลช้าหรือไม่สำเร็จ</h3>
+      <p>สลับแหล่งดาวน์โหลด (Hugging Face หรือ hf-mirror.com) ใน «ศูนย์โมเดล» แล้วลองใหม่ ไฟล์ที่ดาวน์โหลดเสร็จแล้วจะถูกเก็บไว้</p>
+      <h3>โควตาฟรีคิดอย่างไร?</h3>
+      <p>เวอร์ชันฟรีมีเวลาแปลจริง 10 นาทีต่อวัน นับเฉพาะเวลาที่กำลังแปลอยู่จริง เวลาว่างไม่ถูกหัก และคำขอที่ทำพร้อมกันนับครั้งเดียว รีเซ็ตทุกเที่ยงคืนตามเวลาท้องถิ่น Pro ไม่จำกัดเวลา</p>
+      <h3>กู้คืนการซื้อ ยกเลิก หรือขอคืนเงิน</h3>
+      <p>คลิก «กู้คืนการซื้อ» ในหน้าการสมัครสมาชิกในการตั้งค่า ยกเลิกได้ที่ บัญชี › การสมัครรับ ใน App Store การชำระเงินดำเนินการโดย Apple ขอคืนเงินได้ที่ <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a></p>
+      <h3>ข้อความของฉันถูกอัปโหลดหรือไม่?</h3>
+      <p>ไม่ ข้อความต้นฉบับและคำแปลประมวลผลบน Mac ของคุณเท่านั้น ไม่บันทึกลงดิสก์และไม่อัปโหลด ดู<a href="/LocalTranslate/privacy/">นโยบายความเป็นส่วนตัว</a></p>
+    </article>
+    <article class="card" data-lang="nl">
+      <h1>Hulp en ondersteuning</h1>
+      <p>Hulp nodig? Mail naar <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> en vermeld je Mac-model, macOS-versie en het model dat je gebruikt.</p>
+      <h3>Systeemvereisten</h3>
+      <p>Een Mac met Apple-chip (M-serie) en macOS 14 of nieuwer. 16 GB geheugen of meer aanbevolen; elk model neemt 2–5 GB schijfruimte in.</p>
+      <h3>Hoe begin ik?</h3>
+      <p>Open het Modelcentrum en download een model (een kleiner model is een goed begin). Daarna vertaal je in Snel vertalen of laat je een vertaalextensie in de browser de lokale interface gebruiken.</p>
+      <h3>Hoe koppel ik een vertaalextensie?</h3>
+      <p>Kies in de extensie een aangepaste OpenAI-compatibele dienst. Vul als adres <code>http://127.0.0.1:18080/v1/chat/completions</code> in (met de poort uit de instellingen van de app), als model <code>local-translate</code> en een willekeurige API-sleutel — de lokale interface controleert die niet.</p>
+      <h3>De poort is al in gebruik</h3>
+      <p>Wijzig de poort in de instellingen naar een waarde tussen 1024 en 65535. Dit werkt direct; pas ook het adres in je extensie aan.</p>
+      <h3>Model downloaden gaat traag of mislukt</h3>
+      <p>Wissel van downloadbron (Hugging Face of hf-mirror.com) in het Modelcentrum en probeer opnieuw. Al gedownloade bestanden blijven bewaard.</p>
+      <h3>Hoe wordt het gratis tegoed berekend?</h3>
+      <p>De gratis versie biedt 10 minuten actieve vertaaltijd per dag. Alleen de tijd waarin echt vertaald wordt telt; inactiviteit is gratis en gelijktijdige verzoeken tellen één keer. Het tegoed wordt om middernacht lokale tijd vernieuwd. Pro heft de limiet op.</p>
+      <h3>Aankopen herstellen, opzeggen of terugbetaling</h3>
+      <p>Klik op Herstel aankopen op de abonnementspagina in de instellingen. Opzeggen doe je in de App Store via Account › Abonnementen. Betalingen lopen via Apple; vraag een terugbetaling aan via <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Wordt mijn tekst geüpload?</h3>
+      <p>Nee. Brontekst en vertalingen worden alleen op je Mac verwerkt en nooit op schijf opgeslagen of geüpload. Zie het <a href="/LocalTranslate/privacy/">privacybeleid</a>.</p>
+    </article>
+    <article class="card" data-lang="vi">
+      <h1>Trợ giúp và hỗ trợ</h1>
+      <p>Cần trợ giúp? Gửi email tới <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a>, kèm theo dòng máy Mac, phiên bản macOS và mô hình bạn đang dùng.</p>
+      <h3>Yêu cầu hệ thống</h3>
+      <p>Máy Mac dùng chip Apple (dòng M) chạy macOS 14 trở lên. Khuyến nghị bộ nhớ từ 16 GB; mỗi mô hình cần 2–5 GB dung lượng ổ đĩa.</p>
+      <h3>Bắt đầu như thế nào?</h3>
+      <p>Mở «Trung tâm mô hình» và tải một mô hình (lần đầu nên chọn mô hình nhỏ). Sau khi tải xong, hãy dịch trong «Dịch nhanh» hoặc để tiện ích dịch trên trình duyệt dùng giao diện cục bộ.</p>
+      <h3>Kết nối tiện ích dịch trên trình duyệt thế nào?</h3>
+      <p>Trong tiện ích, chọn dịch vụ tùy chỉnh tương thích OpenAI. Nhập địa chỉ <code>http://127.0.0.1:18080/v1/chat/completions</code> (dùng cổng hiển thị trong phần cài đặt của ứng dụng), mô hình <code>local-translate</code> và khóa API bất kỳ — giao diện cục bộ không kiểm tra khóa.</p>
+      <h3>Cổng đã bị chiếm dụng</h3>
+      <p>Đổi cổng trong cài đặt sang giá trị bất kỳ từ 1024 đến 65535. Thay đổi có hiệu lực ngay; nhớ cập nhật địa chỉ trong tiện ích.</p>
+      <h3>Tải mô hình chậm hoặc thất bại</h3>
+      <p>Đổi nguồn tải (Hugging Face hoặc hf-mirror.com) trong «Trung tâm mô hình» rồi thử lại. Các tệp đã tải xong sẽ được giữ lại.</p>
+      <h3>Hạn mức miễn phí được tính thế nào?</h3>
+      <p>Bản miễn phí có 10 phút dịch thực tế mỗi ngày. Chỉ tính thời gian thực sự đang dịch: thời gian chờ không bị trừ và các yêu cầu đồng thời chỉ tính một lần. Hạn mức đặt lại lúc nửa đêm theo giờ địa phương. Pro không giới hạn.</p>
+      <h3>Khôi phục giao dịch, hủy hoặc hoàn tiền</h3>
+      <p>Nhấp «Khôi phục giao dịch mua» trong trang gói đăng ký ở phần cài đặt. Để hủy, vào Tài khoản › Đăng ký trong App Store. Thanh toán do Apple xử lý; yêu cầu hoàn tiền tại <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Văn bản của tôi có bị tải lên không?</h3>
+      <p>Không. Văn bản gốc và bản dịch chỉ được xử lý trên máy Mac của bạn, không lưu vào ổ đĩa và không tải lên đâu cả. Xem <a href="/LocalTranslate/privacy/">Chính sách quyền riêng tư</a>.</p>
+    </article>
+    <article class="card" data-lang="id">
+      <h1>Bantuan &amp; dukungan</h1>
+      <p>Butuh bantuan? Kirim email ke <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> dengan menyertakan model Mac, versi macOS, dan model yang Anda gunakan.</p>
+      <h3>Persyaratan sistem</h3>
+      <p>Mac dengan chip Apple (seri M) dan macOS 14 atau lebih baru. Disarankan memori 16 GB atau lebih; setiap model membutuhkan 2–5 GB ruang disk.</p>
+      <h3>Bagaimana cara memulai?</h3>
+      <p>Buka Pusat Model dan unduh satu model (model kecil cocok untuk permulaan). Setelah selesai, terjemahkan di Terjemahan Cepat atau biarkan ekstensi terjemahan browser memakai antarmuka lokal.</p>
+      <h3>Bagaimana menghubungkan ekstensi terjemahan browser?</h3>
+      <p>Di ekstensi, pilih layanan kustom yang kompatibel dengan OpenAI. Isi alamat <code>http://127.0.0.1:18080/v1/chat/completions</code> (gunakan port yang ditampilkan di pengaturan aplikasi), model <code>local-translate</code>, dan kunci API apa saja — antarmuka lokal tidak memeriksanya.</p>
+      <h3>Port sudah dipakai</h3>
+      <p>Ubah port di pengaturan ke nilai mana pun antara 1024 dan 65535. Perubahan langsung berlaku; perbarui juga alamat di ekstensi.</p>
+      <h3>Unduhan model lambat atau gagal</h3>
+      <p>Ganti sumber unduhan (Hugging Face atau hf-mirror.com) di Pusat Model lalu coba lagi. File yang sudah selesai diunduh tetap disimpan.</p>
+      <h3>Bagaimana kuota gratis dihitung?</h3>
+      <p>Versi gratis mencakup 10 menit waktu terjemahan aktif per hari. Hanya waktu saat benar-benar menerjemahkan yang dihitung: waktu diam tidak dipotong dan permintaan bersamaan dihitung sekali. Kuota diatur ulang pada tengah malam waktu setempat. Pro tanpa batas.</p>
+      <h3>Pulihkan pembelian, batalkan, atau minta pengembalian dana</h3>
+      <p>Klik Pulihkan Pembelian di halaman langganan pada pengaturan. Untuk membatalkan, buka Akun › Langganan di App Store. Pembayaran ditangani Apple; ajukan pengembalian dana di <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <h3>Apakah teks saya diunggah?</h3>
+      <p>Tidak. Teks sumber dan terjemahan hanya diproses di Mac Anda, tidak pernah disimpan ke disk atau diunggah. Lihat <a href="/LocalTranslate/privacy/">Kebijakan Privasi</a>.</p>
+    </article>
+    <article class="card" data-lang="tr">
+      <h1>Yardım ve Destek</h1>
+      <p>Yardım mı gerekiyor? Mac modelinizi, macOS sürümünüzü ve kullandığınız modeli belirterek <a href="mailto:support@nicerhythm.net">support@nicerhythm.net</a> adresine yazın.</p>
+      <h3>Sistem gereksinimleri</h3>
+      <p>Apple çipli (M serisi) ve macOS 14 veya üstü çalışan bir Mac. 16 GB veya daha fazla bellek önerilir; her model 2–5 GB disk alanı gerektirir.</p>
+      <h3>Nasıl başlarım?</h3>
+      <p>Model Merkezi’ni açıp bir model indirin (başlangıç için küçük bir model uygundur). İndirme bitince Hızlı Çeviri’de çeviri yapın ya da tarayıcı çeviri eklentisinin yerel arayüzü kullanmasını sağlayın.</p>
+      <h3>Tarayıcı çeviri eklentisini nasıl bağlarım?</h3>
+      <p>Eklentide OpenAI uyumlu özel bir hizmet seçin. Adres olarak <code>http://127.0.0.1:18080/v1/chat/completions</code> (uygulama ayarlarında gösterilen bağlantı noktasıyla), model olarak <code>local-translate</code> girin; API anahtarı herhangi bir şey olabilir, yerel arayüz bunu denetlemez.</p>
+      <h3>Bağlantı noktası kullanımda</h3>
+      <p>Ayarlarda bağlantı noktasını 1024 ile 65535 arasında başka bir değere değiştirin. Değişiklik hemen geçerli olur; eklentideki adresi de güncelleyin.</p>
+      <h3>Model indirme yavaş veya başarısız</h3>
+      <p>Model Merkezi’nde indirme kaynağını (Hugging Face veya hf-mirror.com) değiştirip yeniden deneyin. İndirilmesi biten dosyalar korunur.</p>
+      <h3>Ücretsiz kota nasıl hesaplanır?</h3>
+      <p>Ücretsiz sürüm günde 10 dakika etkin çeviri süresi sunar. Yalnızca gerçekten çeviri yapılan süre sayılır: boşta geçen süre düşülmez, eş zamanlı istekler bir kez sayılır. Kota yerel saatle gece yarısı sıfırlanır. Pro ile sınır yoktur.</p>
+      <h3>Satın alımları geri yükleme, iptal ve iade</h3>
+      <p>Ayarlardaki abonelik sayfasında Satın Alımları Geri Yükle’ye tıklayın. İptal için App Store’da Hesap › Abonelikler bölümüne gidin. Ödemeler Apple tarafından işlenir; iade talebi için <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> adresini kullanın.</p>
+      <h3>Metnim yükleniyor mu?</h3>
+      <p>Hayır. Kaynak metin ve çeviriler yalnızca Mac’inizde işlenir; diske kaydedilmez ve hiçbir yere yüklenmez. <a href="/LocalTranslate/privacy/">Gizlilik Politikası</a>’na bakın.</p>
+    </article>
+    <footer class="site">© 2026 NiceRhythm</footer>
+  </div>
 </body>
 </html>
