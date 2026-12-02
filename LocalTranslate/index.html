@@ -1,0 +1,1121 @@
+<!doctype html>
+<html lang="zh-Hans" data-ui="zh-Hans" data-langs="zh-Hans zh-Hant en ja ko fr es es-MX de pt-BR it ru ar th nl vi id tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>本地翻译：更少资源占用</title>
+  <meta name="title-zh-Hans" content="本地翻译：更少资源占用">
+  <meta name="title-zh-Hant" content="本地翻譯：更少資源佔用">
+  <meta name="title-en" content="LocalTranslate: Lightweight">
+  <meta name="title-ja" content="ローカル翻訳：軽量・省リソース">
+  <meta name="title-ko" content="로컬 번역: 적은 리소스 사용">
+  <meta name="title-fr" content="Traduction Locale : Légère">
+  <meta name="title-es" content="Traducción Local: Ligera">
+  <meta name="title-es-MX" content="Traducción Local: Ligera">
+  <meta name="title-de" content="Lokale Übersetzung: Sparsam">
+  <meta name="title-pt-BR" content="Tradução Local: Leve">
+  <meta name="title-it" content="Traduzione Locale: Leggera">
+  <meta name="title-ru" content="Локальный перевод: Лёгкий">
+  <meta name="title-ar" content="الترجمة المحلية: استهلاك أقل">
+  <meta name="title-th" content="แปลภาษาในเครื่อง: เบาเครื่อง">
+  <meta name="title-nl" content="Lokaal Vertalen: Zuinig">
+  <meta name="title-vi" content="Dịch Cục Bộ: Ít Tốn Tài Nguyên">
+  <meta name="title-id" content="Terjemahan Lokal: Ringan">
+  <meta name="title-tr" content="Yerel Çeviri: Hafif">
+  <meta name="description" content="Private offline translation for Apple Silicon. Power browser translation plugins locally with zero API fees, or use Quick Translate—your text never leaves your Mac.">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script src="/assets/lang.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/"><span data-lang="zh-Hans">首页</span><span data-lang="zh-Hant">首頁</span><span data-lang="en">Home</span><span data-lang="ja">ホーム</span><span data-lang="ko">홈</span><span data-lang="fr">Accueil</span><span data-lang="es">Inicio</span><span data-lang="es-MX">Inicio</span><span data-lang="de">Startseite</span><span data-lang="pt-BR">Início</span><span data-lang="it">Home</span><span data-lang="ru">Главная</span><span data-lang="ar">الرئيسية</span><span data-lang="th">หน้าแรก</span><span data-lang="nl">Home</span><span data-lang="vi">Trang chủ</span><span data-lang="id">Beranda</span><span data-lang="tr">Ana Sayfa</span></a>
+      <select class="lang-select" aria-label="Language"><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fr">Français</option><option value="es">Español (España)</option><option value="es-MX">Español (México)</option><option value="de">Deutsch</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="th">ไทย</option><option value="nl">Nederlands</option><option value="vi">Tiếng Việt</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option></select>
+    </header>
+    <div data-lang="zh-Hans">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>本地翻译</h1>
+        <p class="tagline">Apple Silicon 本机离线翻译</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">在 Mac App Store 下载</a>
+      </section>
+      <p class="lead">本地翻译（LocalTranslate）是一款专为 Apple Silicon Mac 打造的本机离线翻译应用。它既可以直接提供内置「快捷翻译」，也能在本机部署 OpenAI 兼容接口供翻译类浏览器插件调用——让你免去云端翻译 API 按量付费与额度限制，且原文与译文完全在本地处理，不离开你的设备。</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/zh-Hans/1_overview.webp" width="1440" height="900" alt="">
+      <h2>核心功能亮点</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>浏览器插件本地部署，省去云端 API 费用</h3>
+          <p>在 127.0.0.1 提供 OpenAI 兼容本地接口，兼容 OpenAI 接口的翻译类浏览器插件填入本机地址即可直接调用 Apple Silicon 本地模型，零 Token API 账单；对外固定模型别名 local-translate，切换模型无需改动插件配置，支持在设置中自定义端口（1024–65535）与并发解码数量。</p>
+        </div>
+        <div class="feature">
+          <h3>精选模型中心</h3>
+          <p>内置 6 款开源 MLX 翻译模型清单，按需下载模型权重，支持暂停与断点续传、国内镜像源切换及随时清理本地权重。</p>
+        </div>
+        <div class="feature">
+          <h3>内置「快捷翻译」工作台</h3>
+          <p>无需安装浏览器插件即可独立使用，支持源语言自动检测、多语种互译、流式输出与一键复制，并实时显示输出 Token、生成速度与首字延迟。</p>
+        </div>
+        <div class="feature">
+          <h3>本机实测性能数据</h3>
+          <p>按模型记录本机实测的平均、最高、最低生成速度与首字延迟（TTFT），在「模型中心」与菜单栏切换模型时直观呈现，并在「运行数据」中提供近 7 天速度趋势与近 15 分钟活跃吞吐图表。</p>
+        </div>
+        <div class="feature">
+          <h3>菜单栏常驻与开机自启</h3>
+          <p>从菜单栏快速查看运行状态与今日剩余免费额度、开关本地网关、一键切换已下载模型；支持登录时自动启动。</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud 跨重装续传</h3>
+          <p>通过 iCloud 自动同步使用统计与端口、模型偏好设置（不同步模型权重文件），重装应用或更换 Mac 后可无缝恢复。</p>
+        </div>
+        <div class="feature">
+          <h3>隐私优先</h3>
+          <p>绝不存储、绝不上传任何翻译原文与译文；本地仅记录脱敏的耗时与 Token 统计数据。</p>
+        </div>
+      </section>
+      <h2>截图</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/zh-Hans/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hans/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hans/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hans/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>免费额度与 Pro 订阅</h2>
+      <section class="card pro">
+        <ul>
+          <li>免费版每天提供 10 分钟活跃翻译时长，仅按实际发起请求与输出翻译的时间并集扣时，空闲挂机不扣时，并发请求不重复扣时；免费额度每天在本地时间午夜自动重置。</li>
+          <li>升级 Pro 可解锁无限活跃翻译时长、全模型无限制与 iCloud 同步: <ul><li>月度订阅：$0.99 / 月（含 7 天免费试用）</li><li>年度订阅：$8.99 / 年（含 7 天免费试用）</li><li>永久买断：$19.99（一次性买断）</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">帮助与支持</a>
+        <a href="/LocalTranslate/privacy/">隐私政策</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款（EULA）</a>
+      </div>
+    </div>
+    <div data-lang="zh-Hant">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>本地翻譯</h1>
+        <p class="tagline">Apple Silicon 本機離線翻譯</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">在 Mac App Store 下載</a>
+      </section>
+      <p class="lead">本地翻譯（LocalTranslate）是一款專為 Apple Silicon Mac 打造的本機離線翻譯應用。它既可以直接提供內建「快速翻譯」，也能在本機部署 OpenAI 相容介面供翻譯類瀏覽器外掛呼叫——讓你免去雲端翻譯 API 按量付費與額度限制，且原文與譯文完全在本地處理，不離開你的裝置。</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/zh-Hant/1_overview.webp" width="1440" height="900" alt="">
+      <h2>核心功能亮點</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>瀏覽器外掛本地部署，省去雲端 API 費用</h3>
+          <p>在 127.0.0.1 提供 OpenAI 相容本地介面，相容 OpenAI 介面的翻譯類瀏覽器外掛填入本機位址即可直接呼叫 Apple Silicon 本地模型，零 Token API 帳單；對外固定模型別名 local-translate，切換模型無需改動外掛設定，支援在設定中自訂連接埠（1024–65535）與並行解碼數量。</p>
+        </div>
+        <div class="feature">
+          <h3>精選模型中心</h3>
+          <p>內建 6 款開源 MLX 翻譯模型清單，按需下載模型權重，支援暫停與續傳、鏡像來源切換及隨時清理本地權重。</p>
+        </div>
+        <div class="feature">
+          <h3>內建「快速翻譯」工作台</h3>
+          <p>無需安裝瀏覽器外掛即可獨立使用，支援來源語言自動偵測、多語種互譯、串流輸出與一鍵複製，並即時顯示輸出 Token、生成速度與首字延遲。</p>
+        </div>
+        <div class="feature">
+          <h3>本機實測效能數據</h3>
+          <p>按模型記錄本機實測的平均、最高、最低生成速度與首字延遲（TTFT），在「模型中心」與選單列切換模型時直覺呈現，並在「運行數據」中提供近 7 天速度趨勢與近 15 分鐘活躍吞吐圖表。</p>
+        </div>
+        <div class="feature">
+          <h3>選單列常駐與登入時啟動</h3>
+          <p>從選單列快速查看運行狀態與今日剩餘免費額度、開關本地閘道、一鍵切換已下載模型；支援登入時自動啟動。</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud 跨重裝續傳</h3>
+          <p>透過 iCloud 自動同步使用統計與連接埠、模型偏好設定（不同步模型權重檔案），重裝應用或更換 Mac 後可無縫恢復。</p>
+        </div>
+        <div class="feature">
+          <h3>隱私優先</h3>
+          <p>絕不儲存、絕不上傳任何翻譯原文與譯文；本地僅記錄去識別化的耗時與 Token 統計數據。</p>
+        </div>
+      </section>
+      <h2>截圖</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/zh-Hant/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hant/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hant/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hant/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>免費額度與 Pro 訂閱</h2>
+      <section class="card pro">
+        <ul>
+          <li>免費版每天提供 10 分鐘活躍翻譯時長，僅按實際發起請求與輸出翻譯的時間聯集扣時，閒置掛機不扣時，並行請求不重複扣時；免費額度每天於本地時間午夜自動重置。</li>
+          <li>升級 Pro 可解鎖無限活躍翻譯時長、全模型無限制與 iCloud 同步: <ul><li>月度訂閱：$0.99 / 月（含 7 天免費試用）</li><li>年度訂閱：$8.99 / 年（含 7 天免費試用）</li><li>永久買斷：$19.99（一次性買斷）</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">說明與支援</a>
+        <a href="/LocalTranslate/privacy/">隱私權政策</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用條款（EULA）</a>
+      </div>
+    </div>
+    <div data-lang="en">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>LocalTranslate</h1>
+        <p class="tagline">Offline Translation for Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Download on the Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate brings fast, private, on-device translation to Apple Silicon Macs. Use it standalone with Quick Translate, or run it as a local OpenAI-compatible backend for browser translation plugins—saving on recurring cloud translation API fees while keeping every word on your Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/en/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Key Features</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Local Backend for Browser Plugins (Zero Cloud API Fees)</h3>
+          <p>Serves a localhost OpenAI-compatible endpoint on 127.0.0.1 so OpenAI-compatible browser translation plugins can translate directly on your Mac with no per-token cloud API bills. Uses a fixed model alias (local-translate), letting you switch models anytime without changing plugin settings, with customizable port (1024–65535) and decode concurrency.</p>
+        </div>
+        <div class="feature">
+          <h3>Curated Model Catalog</h3>
+          <p>Download any of 6 curated open-source MLX translation models on demand, with pause/resume support, Hugging Face or mirror source selection, and one-click local storage cleanup.</p>
+        </div>
+        <div class="feature">
+          <h3>Built-in Quick Translate</h3>
+          <p>Translate directly inside the app with no browser plugin required. Features automatic source language detection, multilingual translation, streaming output, one-click copy, and live token, speed, and TTFT readouts.</p>
+        </div>
+        <div class="feature">
+          <h3>Real On-Device Benchmarks</h3>
+          <p>Tracks actual average, maximum, and minimum token speed and time to first token (TTFT) per model on your Mac—shown inline in Models and the menu bar switcher, plus 7-day speed trends and 15-minute active throughput charts in Metrics.</p>
+        </div>
+        <div class="feature">
+          <h3>Menu Bar Utility &amp; Launch at Login</h3>
+          <p>Check gateway status and remaining daily free time, toggle the local server, and switch installed models directly from the menu bar, with native Launch at Login support.</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud Sync Across Reinstalls</h3>
+          <p>Syncs usage statistics and preferences (port, active model, download source) via iCloud—never multi-gigabyte model weights—so your history and settings restore automatically after a reinstall or on a new Mac.</p>
+        </div>
+        <div class="feature">
+          <h3>Privacy First</h3>
+          <p>Source text and translations are never stored on disk or uploaded anywhere. Only anonymized timing and token counts are saved locally.</p>
+        </div>
+      </section>
+      <h2>Screenshots</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/en/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/en/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/en/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/en/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Free Allowance &amp; Pro Plans</h2>
+      <section class="card pro">
+        <ul>
+          <li>Free tier includes 10 minutes of active translation time per day, measured strictly by the wall-clock union of active translation requests—idle time is never counted, and concurrent requests are not double-counted. Free time resets daily at local midnight.</li>
+          <li>Upgrade to Pro for unlimited active translation time, unrestricted model access, and iCloud sync:<ul><li>Monthly: $0.99 / month (includes a 7-day free trial)</li><li>Yearly: $8.99 / year (includes a 7-day free trial)</li><li>Lifetime: $19.99 (one-time purchase)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Help &amp; Support</a>
+        <a href="/LocalTranslate/privacy/">Privacy Policy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="ja">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>ローカル翻訳</h1>
+        <p class="tagline">Apple Silicon向けオフライン翻訳</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store でダウンロード</a>
+      </section>
+      <p class="lead">LocalTranslate は、Apple Silicon Mac のために設計されたオフライン翻訳アプリです。内蔵の「クイック翻訳」を単体で使えるほか、OpenAI 互換のローカルゲートウェイとしてブラウザ翻訳拡張機能に接続でき、クラウド翻訳 API の従量課金を抑えながら、すべての原文と訳文を Mac 内で完結させます。</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/ja/1_overview.webp" width="1440" height="900" alt="">
+      <h2>主な機能</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>ブラウザ翻訳拡張のローカル運用で API 料金を節約</h3>
+          <p>127.0.0.1 で OpenAI 互換エンドポイントを提供。OpenAI 互換の翻訳拡張機能からローカルモデルを直接呼び出せるため、クラウド API のトークン課金が不要です。固定モデルエイリアス（local-translate）により、拡張機能側の設定を変えずにモデルを切り替え可能。ポート（1024〜65535）や同時実行数も設定できます。</p>
+        </div>
+        <div class="feature">
+          <h3>厳選モデルカタログ</h3>
+          <p>6つのオープンソース MLX 翻訳モデルをオンデマンドでダウンロード。一時停止・再開、ダウンロード元（Hugging Face / ミラー）の切替、不要モデルのワンクリック削除に対応。</p>
+        </div>
+        <div class="feature">
+          <h3>内蔵「クイック翻訳」</h3>
+          <p>ブラウザ拡張なしで即座に翻訳可能。翻訳元の自動検出、多言語翻訳、ストリーミング出力、ワンクリックコピーに加え、トークン数・生成速度・TTFT をリアルタイム表示します。</p>
+        </div>
+        <div class="feature">
+          <h3>本機での実測ベンチマーク</h3>
+          <p>モデルごとの平均・最高・最低速度と初回トークン遅延（TTFT）を自動記録。「モデル」画面やメニューバー切替時に確認でき、「統計」画面では過去7日間の速度推移と直近15分のアクティブ処理量をグラフ表示します。</p>
+        </div>
+        <div class="feature">
+          <h3>メニューバー常駐・ログイン時起動</h3>
+          <p>稼働状態や無料枠の残り時間確認、ゲートウェイのオン／オフ、モデル切替をメニューバーから素早く操作可能。</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud 同期</h3>
+          <p>統計データと設定（ポート、使用モデル、ダウンロード元）を iCloud で同期（大容量のモデル重みファイルは同期しません）。再インストールや買い替え後もスムーズに復元できます。</p>
+        </div>
+        <div class="feature">
+          <h3>プライバシー最優先</h3>
+          <p>翻訳の原文・訳文は一切保存・送信しません。ローカルには匿名化された処理時間とトークン統計のみを記録します。</p>
+        </div>
+      </section>
+      <h2>スクリーンショット</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/ja/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ja/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ja/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ja/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>無料枠と Pro プラン</h2>
+      <section class="card pro">
+        <ul>
+          <li>無料版は毎日10分間のアクティブ翻訳時間を提供。実際に翻訳を実行・出力している時間の和集合のみを計測し、待機中や並行リクエストの重複はカウントしません。毎日現地時間の午前0時にリセットされます。</li>
+          <li>Pro にアップグレードすると、無制限のアクティブ翻訳時間、全モデル利用、iCloud 同期が有効になります: <ul><li>月額プラン：$0.99 / 月（7日間無料トライアル付き）</li><li>年額プラン：$8.99 / 年（7日間無料トライアル付き）</li><li>買い切り：$19.99（一度きりの購入）</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">ヘルプとサポート</a>
+        <a href="/LocalTranslate/privacy/">プライバシーポリシー</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約（EULA）</a>
+      </div>
+    </div>
+    <div data-lang="ko">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>로컬 번역</h1>
+        <p class="tagline">Apple Silicon 오프라인 로컬 번역</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store에서 다운로드</a>
+      </section>
+      <p class="lead">LocalTranslate는 Apple Silicon Mac을 위해 설계된 빠르고 안전한 오프라인 번역 앱입니다. 내장된 &#x27;빠른 번역&#x27;으로 단독 사용할 수 있을 뿐 아니라, OpenAI 호환 로컬 게이트웨이로 동작해 브라우저 번역 플러그인에 연결할 수 있어 클라우드 번역 API 비용을 절감하면서 모든 원문과 번역문을 Mac 안에만 보관합니다.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/ko/1_overview.webp" width="1440" height="900" alt="">
+      <h2>주요 기능</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>브라우저 번역 플러그인 로컬 배포 (클라우드 API 비용 절감)</h3>
+          <p>127.0.0.1에서 OpenAI 호환 로컬 엔드포인트를 제공합니다. OpenAI 호환 브라우저 번역 플러그인에 로컬 주소만 입력하면 토큰당 API 요금 없이 Apple Silicon 로컬 모델을 바로 사용할 수 있습니다. 고정 모델 별칭(local-translate) 덕분에 플러그인 설정을 바꾸지 않고 언제든 모델을 전환할 수 있으며, 포트(1024–65535)와 동시 처리 수도 자유롭게 설정할 수 있습니다.</p>
+        </div>
+        <div class="feature">
+          <h3>엄선된 모델 카탈로그</h3>
+          <p>6가지 오픈소스 MLX 번역 모델을 필요할 때 다운로드하며 일시정지·이어받기, 다운로드 소스 선택(Hugging Face / 미러) 및 원클릭 로컬 저장 공간 정리를 지원합니다.</p>
+        </div>
+        <div class="feature">
+          <h3>내장 &#x27;빠른 번역&#x27; 작업 공간</h3>
+          <p>브라우저 플러그인 없이도 앱 내에서 바로 번역할 수 있습니다. 원본 언어 자동 감지, 다국어 번역, 실시간 스트리밍 출력, 원클릭 복사 및 토큰 수·속도·TTFT 실시간 표시를 지원합니다.</p>
+        </div>
+        <div class="feature">
+          <h3>실제 로컬 벤치마크</h3>
+          <p>Mac에서 측정된 모델별 평균·최고·최저 속도와 첫 토큰 지연 시간(TTFT)을 기록하여 &#x27;모델&#x27; 화면과 메뉴 막대 전환 목록에 바로 표시하고, &#x27;성능 데이터&#x27;에서 최근 7일 속도 추세와 최근 15분 활성 처리량 차트를 제공합니다.</p>
+        </div>
+        <div class="feature">
+          <h3>메뉴 막대 유틸리티 및 로그인 시 실행</h3>
+          <p>메뉴 막대에서 게이트웨이 상태와 남은 무료 시간을 확인하고 로컬 서버 켜기/끄기 및 모델 전환을 빠르게 수행할 수 있습니다.</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud 동기화</h3>
+          <p>사용 통계와 설정(포트, 활성 모델, 다운로드 소스)만 iCloud로 동기화하며 대용량 모델 가중치 파일은 동기화하지 않습니다. 재설치나 새 Mac에서도 기록과 설정이 자동으로 복원됩니다.</p>
+        </div>
+        <div class="feature">
+          <h3>개인정보 보호 우선</h3>
+          <p>번역 원문과 번역문은 디스크에 저장되거나 외부로 전송되지 않습니다. 익명화된 소요 시간과 토큰 통계만 로컬에 기록됩니다.</p>
+        </div>
+      </section>
+      <h2>스크린샷</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/ko/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ko/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ko/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ko/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>무료 한도 및 Pro 플랜</h2>
+      <section class="card pro">
+        <ul>
+          <li>무료 버전은 매일 10분의 활성 번역 시간을 제공합니다. 실제 번역 요청과 출력이 진행되는 시간의 합집합만 계산하며, 대기 시간은 차감되지 않고 동시 요청도 중복 계산되지 않습니다. 매일 현지 시간 자정에 초기화됩니다.</li>
+          <li>Pro로 업그레이드하면 무제한 활성 번역 시간, 모든 모델 무제한 사용, iCloud 동기화가 잠금 해제됩니다:<ul><li>월간 구독: $0.99 / 월 (7일 무료 체험 포함)</li><li>연간 구독: $8.99 / 년 (7일 무료 체험 포함)</li><li>평생 소장: $19.99 (일회성 구매)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">도움말 및 지원</a>
+        <a href="/LocalTranslate/privacy/">개인정보 처리방침</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">이용 약관(EULA)</a>
+      </div>
+    </div>
+    <div data-lang="fr">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Traduction Locale</h1>
+        <p class="tagline">Traduction hors ligne sur Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Télécharger dans le Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate apporte une traduction rapide, privée et hors ligne aux Mac Apple Silicon. Utilisez l&#x27;outil intégré « Traduction rapide » ou exécutez l&#x27;app comme passerelle locale compatible OpenAI pour vos extensions de traduction dans le navigateur : vous évitez les frais récurrents d&#x27;API cloud tout en gardant chaque mot sur votre Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/fr/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Fonctionnalités clés</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Passerelle locale pour extensions navigateur (zéro frais d&#x27;API cloud)</h3>
+          <p>expose un point de terminaison local compatible OpenAI sur 127.0.0.1 pour connecter vos extensions de traduction compatibles OpenAI directement aux modèles sur votre Mac, sans facturation au jeton. L&#x27;alias de modèle fixe (local-translate) permet de changer de modèle à tout moment sans modifier les réglages de l&#x27;extension, avec port personnalisable (1024–65535) et concurrence réglable.</p>
+        </div>
+        <div class="feature">
+          <h3>Catalogue de modèles sélectionnés</h3>
+          <p>téléchargez à la demande 6 modèles de traduction MLX open source, avec mise en pause/reprise, choix de la source de téléchargement et suppression locale en un clic.</p>
+        </div>
+        <div class="feature">
+          <h3>Traduction rapide intégrée</h3>
+          <p>traduisez directement dans l&#x27;app sans aucune extension. Détection automatique de la langue source, traduction multilingue, affichage en continu, copie en un clic et indicateurs en direct (jetons, vitesse et TTFT).</p>
+        </div>
+        <div class="feature">
+          <h3>Mesures réelles sur votre Mac</h3>
+          <p>enregistre la vitesse moyenne, maximale et minimale ainsi que le temps jusqu&#x27;au premier jeton (TTFT) par modèle — affichés dans « Modèles » et la barre de menus, avec graphiques sur 7 jours et débit actif sur 15 minutes dans « Statistiques ».</p>
+        </div>
+        <div class="feature">
+          <h3>Barre de menus et ouverture automatique</h3>
+          <p>consultez l&#x27;état de la passerelle et votre temps gratuit restant, activez ou arrêtez le serveur local et changez de modèle depuis la barre de menus.</p>
+        </div>
+        <div class="feature">
+          <h3>Synchronisation iCloud</h3>
+          <p>synchronise vos statistiques et préférences (port, modèle actif, source) via iCloud — jamais les fichiers de poids de plusieurs Go — pour tout retrouver après une réinstallation.</p>
+        </div>
+        <div class="feature">
+          <h3>Confidentialité avant tout</h3>
+          <p>les textes sources et traductions ne sont jamais enregistrés sur disque ni envoyés vers un serveur distant. Seules des métriques anonymisées sont conservées localement.</p>
+        </div>
+      </section>
+      <h2>Captures d’écran</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/fr/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/fr/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/fr/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/fr/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Quota gratuit et formules Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>La version gratuite inclut 10 minutes de temps de traduction actif par jour, mesurées uniquement sur l&#x27;union réelle des requêtes actives : le temps d&#x27;inactivité n&#x27;est jamais décompté et les requêtes simultanées ne sont pas comptées deux fois. Réinitialisation chaque jour à minuit (heure locale).</li>
+          <li>Passez à Pro pour un temps illimité, tous les modèles sans restriction et la synchronisation iCloud :<ul><li>Mensuel : 0,99 $ / mois (essai gratuit de 7 jours inclus)</li><li>Annuel : 8,99 $ / an (essai gratuit de 7 jours inclus)</li><li>À vie : 19,99 $ (achat unique)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Aide et assistance</a>
+        <a href="/LocalTranslate/privacy/">Politique de confidentialité</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Conditions d’utilisation (CLUF)</a>
+      </div>
+    </div>
+    <div data-lang="es">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Traducción Local</h1>
+        <p class="tagline">Traducción sin conexión en Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Descargar en el Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate ofrece traducción rápida, privada y sin conexión para Mac con Apple Silicon. Úsala de forma independiente con «Traducción rápida» o ejecútala como servidor local compatible con OpenAI para plugins de traducción del navegador: ahorra en costes recurrentes de API en la nube mientras tus textos nunca salen de tu Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/es/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Funciones principales</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Servidor local para plugins de navegador (sin costes de API en la nube)</h3>
+          <p>ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable.</p>
+        </div>
+        <div class="feature">
+          <h3>Catálogo de modelos seleccionados</h3>
+          <p>descarga bajo demanda 6 modelos MLX de código abierto para traducción, con pausa/reanudación, selección de fuente de descarga y limpieza local en un clic.</p>
+        </div>
+        <div class="feature">
+          <h3>Traducción rápida integrada</h3>
+          <p>traduce directamente en la app sin instalar ningún plugin. Incluye detección automática del idioma de origen, traducción multilingüe, salida en streaming, copia en un clic y métricas en vivo de tokens, velocidad y TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Métricas reales en tu dispositivo</h3>
+          <p>registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en «Modelos» y la barra de menús, junto con gráficos de 7 días y rendimiento activo de 15 minutos en «Estadísticas».</p>
+        </div>
+        <div class="feature">
+          <h3>Barra de menús y apertura al iniciar sesión</h3>
+          <p>comprueba el estado y el tiempo gratuito restante, enciende o apaga el servidor local y cambia de modelo al instante desde la barra de menús.</p>
+        </div>
+        <div class="feature">
+          <h3>Sincronización con iCloud</h3>
+          <p>sincroniza estadísticas y preferencias (puerto, modelo activo, fuente) mediante iCloud — nunca los archivos pesados de modelos — para restaurarlo todo tras reinstalar.</p>
+        </div>
+        <div class="feature">
+          <h3>Privacidad ante todo</h3>
+          <p>ni el texto original ni las traducciones se guardan en disco ni se envían fuera de tu Mac. Solo se almacenan métricas anónimas de tiempo y tokens.</p>
+        </div>
+      </section>
+      <h2>Capturas de pantalla</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/es/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Cuota gratuita y planes Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>La versión gratuita incluye 10 minutos diarios de tiempo activo de traducción, calculados únicamente sobre la unión real de solicitudes activas: el tiempo inactivo nunca cuenta y las solicitudes simultáneas no se duplican. Se restablece cada medianoche (hora local).</li>
+          <li>Pasa a Pro para disfrutar de tiempo ilimitado, todos los modelos sin límites y sincronización con iCloud:<ul><li>Mensual: 0,99 $ / mes (incluye prueba gratis de 7 días)</li><li>Anual: 8,99 $ / año (incluye prueba gratis de 7 días)</li><li>De por vida: 19,99 $ (pago único)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Ayuda y soporte</a>
+        <a href="/LocalTranslate/privacy/">Política de privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Términos de uso (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="es-MX">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Traducción Local</h1>
+        <p class="tagline">Traducción sin conexión en Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Descargar en el Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate ofrece traducción rápida, privada y sin conexión para Mac con Apple Silicon. Úsala de forma independiente con “Traducción rápida” o ejecútala como servidor local compatible con OpenAI para plugins de traducción del navegador: ahorra en costes recurrentes de API en la nube mientras tus textos nunca salen de tu Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/es-MX/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Funciones principales</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Servidor local para plugins de navegador (sin costes de API en la nube)</h3>
+          <p>ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable.</p>
+        </div>
+        <div class="feature">
+          <h3>Catálogo de modelos seleccionados</h3>
+          <p>descarga bajo demanda 6 modelos MLX de código abierto para traducción, con pausa/reanudación, selección de fuente de descarga y limpieza local en un clic.</p>
+        </div>
+        <div class="feature">
+          <h3>Traducción rápida integrada</h3>
+          <p>traduce directamente en la app sin instalar ningún plugin. Incluye detección automática del idioma de origen, traducción multilingüe, salida en streaming, copia en un clic y métricas en vivo de tokens, velocidad y TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Métricas reales en tu dispositivo</h3>
+          <p>registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en “Modelos” y la barra de menús, junto con gráficos de 7 días y rendimiento activo de 15 minutos en “Estadísticas”.</p>
+        </div>
+        <div class="feature">
+          <h3>Barra de menús y apertura al iniciar sesión</h3>
+          <p>comprueba el estado y el tiempo gratuito restante, enciende o apaga el servidor local y cambia de modelo al instante desde la barra de menús.</p>
+        </div>
+        <div class="feature">
+          <h3>Sincronización con iCloud</h3>
+          <p>sincroniza estadísticas y preferencias (puerto, modelo activo, fuente) mediante iCloud — nunca los archivos pesados de modelos — para restaurarlo todo tras reinstalar.</p>
+        </div>
+        <div class="feature">
+          <h3>Privacidad ante todo</h3>
+          <p>ni el texto original ni las traducciones se guardan en disco ni se envían fuera de tu Mac. Solo se almacenan métricas anónimas de tiempo y tokens.</p>
+        </div>
+      </section>
+      <h2>Capturas de pantalla</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/es-MX/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es-MX/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es-MX/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es-MX/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Cuota gratuita y planes Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>La versión gratuita incluye 10 minutos diarios de tiempo activo de traducción, calculados únicamente sobre la unión real de solicitudes activas: el tiempo inactivo nunca cuenta y las solicitudes simultáneas no se duplican. Se restablece cada medianoche (hora local).</li>
+          <li>Pasa a Pro para disfrutar de tiempo ilimitado, todos los modelos sin límites y sincronización con iCloud:<ul><li>Mensual: 0,99 $ / mes (incluye prueba gratis de 7 días)</li><li>Anual: 8,99 $ / año (incluye prueba gratis de 7 días)</li><li>De por vida: 19,99 $ (pago único)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Ayuda y soporte</a>
+        <a href="/LocalTranslate/privacy/">Política de privacidad</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Términos de uso (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="de">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Lokale Übersetzung</h1>
+        <p class="tagline">Offline-Übersetzung für Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Im Mac App Store laden</a>
+      </section>
+      <p class="lead">LocalTranslate bringt schnelle, private Offline-Übersetzung auf Apple Silicon Macs. Nutzen Sie die integrierte „Schnellübersetzung“ direkt in der App oder betreiben Sie LocalTranslate als lokales OpenAI-kompatibles Backend für Browser-Übersetzungs-Plugins – so sparen Sie laufende Cloud-API-Gebühren, und kein einziges Wort verlässt Ihren Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/de/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Hauptfunktionen</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Lokales Backend für Browser-Plugins (keine Cloud-API-Kosten)</h3>
+          <p>Stellt unter 127.0.0.1 einen OpenAI-kompatiblen Endpunkt bereit, damit kompatible Übersetzungs-Plugins direkt auf lokale Modelle zugreifen können – ohne Token-Abrechnung. Dank festem Modell-Alias (local-translate) wechseln Sie Modelle jederzeit, ohne Plugin-Einstellungen zu ändern. Port (1024–65535) und Parallelität sind frei konfigurierbar.</p>
+        </div>
+        <div class="feature">
+          <h3>Kuratierter Modellkatalog</h3>
+          <p>Laden Sie 6 ausgewählte Open-Source-MLX-Übersetzungsmodelle bei Bedarf herunter – mit Pause/Fortsetzen, wählbarer Download-Quelle und Ein-Klick-Speicherbereinigung.</p>
+        </div>
+        <div class="feature">
+          <h3>Integrierte Schnellübersetzung</h3>
+          <p>Direkt in der App übersetzen, ganz ohne Browser-Plugin. Mit automatischer Spracherkennung, Streaming-Ausgabe, Ein-Klick-Kopie sowie Live-Anzeige von Token, Geschwindigkeit und TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Echte lokale Messwerte</h3>
+          <p>Erfasst Durchschnitts-, Maximal- und Minimalgeschwindigkeit sowie Time-to-First-Token (TTFT) pro Modell auf Ihrem Mac – direkt sichtbar unter „Modelle“ und in der Menüleiste, ergänzt durch 7-Tage-Verlauf und 15-Minuten-Durchsatz unter „Leistung“.</p>
+        </div>
+        <div class="feature">
+          <h3>Menüleiste &amp; Autostart</h3>
+          <p>Status, verbleibende Gratiszeit, Gateway-Schalter und Modellwechsel direkt in der Menüleiste sowie nativer Start bei der Anmeldung.</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud-Sync über Neuinstallationen</h3>
+          <p>Synchronisiert Statistiken und Einstellungen (Port, Modell, Download-Quelle) über iCloud – niemals große Modellgewichte – für nahtlose Wiederherstellung.</p>
+        </div>
+        <div class="feature">
+          <h3>Datenschutz zuerst</h3>
+          <p>Ausgangstexte und Übersetzungen werden weder gespeichert noch hochgeladen. Lokal werden nur anonymisierte Zeit- und Token-Kennzahlen erfasst.</p>
+        </div>
+      </section>
+      <h2>Bildschirmfotos</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/de/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/de/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/de/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/de/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Gratis-Kontingent &amp; Pro-Tarife</h2>
+      <section class="card pro">
+        <ul>
+          <li>Die kostenlose Version bietet täglich 10 Minuten aktive Übersetzungszeit, gemessen strikt an der realen Zeitspanne aktiver Anfragen: Leerlauf zählt nicht, parallele Anfragen werden nicht doppelt berechnet. Täglicher Reset um Mitternacht (Ortszeit).</li>
+          <li>Mit Pro erhalten Sie unbegrenzte aktive Übersetzungszeit, uneingeschränkten Zugriff auf alle Modelle und iCloud-Sync:<ul><li>Monatlich: 0,99 $ / Monat (inkl. 7 Tage kostenlos testen)</li><li>Jährlich: 8,99 $ / Jahr (inkl. 7 Tage kostenlos testen)</li><li>Lebenslang: 19,99 $ (Einmalkauf)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Hilfe &amp; Support</a>
+        <a href="/LocalTranslate/privacy/">Datenschutzerklärung</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Nutzungsbedingungen (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="pt-BR">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Tradução Local</h1>
+        <p class="tagline">Tradução offline para Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Baixar na Mac App Store</a>
+      </section>
+      <p class="lead">O LocalTranslate traz tradução rápida, privada e offline para Macs com Apple Silicon. Use de forma independente com a «Tradução Rápida» ou execute como backend local compatível com OpenAI para plugins de tradução no navegador — economizando em taxas recorrentes de API na nuvem enquanto seus textos nunca saem do seu Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/pt-BR/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Principais recursos</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Backend local para plugins de navegador (zero custos de API na nuvem)</h3>
+          <p>oferece um endpoint local compatível com OpenAI em 127.0.0.1 para que plugins de tradução compatíveis com OpenAI traduzam diretamente no seu Mac sem cobrança por token. Com alias de modelo fixo (local-translate), troque de modelo a qualquer momento sem alterar as configurações do plugin, com porta (1024–65535) e concorrência ajustáveis.</p>
+        </div>
+        <div class="feature">
+          <h3>Catálogo selecionado de modelos</h3>
+          <p>baixe sob demanda 6 modelos MLX de código aberto para tradução, com pausa/retomada, escolha da fonte de download e limpeza local em um clique.</p>
+        </div>
+        <div class="feature">
+          <h3>Tradução Rápida integrada</h3>
+          <p>traduza direto no app sem precisar de plugin. Inclui detecção automática de idioma, tradução multilíngue, saída em streaming, cópia com um clique e leitura em tempo real de tokens, velocidade e TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Métricas reais no dispositivo</h3>
+          <p>registra velocidade média, máxima e mínima e tempo até o primeiro token (TTFT) por modelo no seu Mac — exibidos em «Modelos» e na barra de menus, além de gráficos de 7 dias e taxa ativa de 15 minutos em «Métricas».</p>
+        </div>
+        <div class="feature">
+          <h3>Barra de menus e início automático</h3>
+          <p>acompanhe o status e o tempo grátis restante, ligue ou desligue o servidor local e troque de modelo rapidamente pela barra de menus.</p>
+        </div>
+        <div class="feature">
+          <h3>Sincronização via iCloud</h3>
+          <p>sincroniza estatísticas e preferências (porta, modelo ativo, fonte) pelo iCloud — nunca os arquivos pesados de pesos — restaurando tudo após reinstalar.</p>
+        </div>
+        <div class="feature">
+          <h3>Privacidade em primeiro lugar</h3>
+          <p>textos originais e traduções nunca são gravados em disco nem enviados para fora do Mac. Apenas contagens anônimas de tempo e tokens são salvas localmente.</p>
+        </div>
+      </section>
+      <h2>Capturas de tela</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/pt-BR/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/pt-BR/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/pt-BR/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/pt-BR/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Cota gratuita e planos Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>O plano gratuito oferece 10 minutos diários de tempo ativo de tradução, medido apenas pela união real das solicitações ativas: tempo ocioso não conta e pedidos simultâneos não são cobrados em dobro. Renovação diária à meia-noite local.</li>
+          <li>Assine o Pro para tempo ilimitado, todos os modelos sem restrições e sincronização iCloud:<ul><li>Mensal: US$ 0,99 / mês (inclui 7 dias grátis)</li><li>Anual: US$ 8,99 / ano (inclui 7 dias grátis)</li><li>Vitalício: US$ 19,99 (compra única)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Ajuda e suporte</a>
+        <a href="/LocalTranslate/privacy/">Política de privacidade</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Termos de uso (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="it">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Traduzione Locale</h1>
+        <p class="tagline">Traduzione offline per Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Scarica dal Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate porta traduzioni veloci, private e offline sui Mac con Apple Silicon. Usala in autonomia con «Traduzione rapida» oppure come backend locale compatibile OpenAI per i plugin di traduzione del browser: risparmi sui costi ricorrenti delle API cloud mantenendo ogni parola sul tuo Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/it/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Funzionalità principali</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Backend locale per plugin browser (zero costi API cloud)</h3>
+          <p>fornisce un endpoint locale compatibile OpenAI su 127.0.0.1 per collegare plugin di traduzione compatibili OpenAI ai modelli sul tuo Mac senza addebiti per token. L&#x27;alias fisso (local-translate) consente di cambiare modello senza modificare le impostazioni del plugin, con porta (1024–65535) e concorrenza personalizzabili.</p>
+        </div>
+        <div class="feature">
+          <h3>Catalogo di modelli selezionati</h3>
+          <p>scarica su richiesta 6 modelli MLX open source per la traduzione, con pausa/ripresa, scelta dell&#x27;origine di download e rimozione locale in un clic.</p>
+        </div>
+        <div class="feature">
+          <h3>Traduzione rapida integrata</h3>
+          <p>traduci direttamente nell&#x27;app senza plugin. Rilevamento automatico della lingua, traduzione multilingua, output in streaming, copia rapida e metriche live di token, velocità e TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Misurazioni reali sul dispositivo</h3>
+          <p>registra velocità media, massima e minima e tempo al primo token (TTFT) per modello sul tuo Mac — visibili in «Modelli» e nella barra dei menu, più grafici a 7 giorni e throughput attivo degli ultimi 15 minuti in «Statistiche».</p>
+        </div>
+        <div class="feature">
+          <h3>Barra dei menu e avvio al login</h3>
+          <p>controlla lo stato e il tempo gratuito residuo, attiva o disattiva il server locale e cambia modello direttamente dalla barra dei menu.</p>
+        </div>
+        <div class="feature">
+          <h3>Sincronizzazione iCloud</h3>
+          <p>sincronizza statistiche e preferenze (porta, modello attivo, origine) tramite iCloud — mai i file di peso multi-GB — per ripristinare tutto dopo una reinstallazione.</p>
+        </div>
+        <div class="feature">
+          <h3>Privacy prima di tutto</h3>
+          <p>testi originali e traduzioni non vengono mai salvati su disco né inviati in rete. Localmente restano solo metriche anonime di tempi e token.</p>
+        </div>
+      </section>
+      <h2>Schermate</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/it/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/it/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/it/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/it/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Quota gratuita e piani Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>Il piano gratuito include 10 minuti al giorno di traduzione attiva, calcolati solo sull&#x27;unione reale delle richieste attive: i tempi morti non vengono conteggiati e le richieste simultanee non si sommano. Si azzera ogni mezzanotte locale.</li>
+          <li>Passa a Pro per tempo illimitato, tutti i modelli senza limiti e sincronizzazione iCloud:<ul><li>Mensile: 0,99 $ / mese (prova gratuita di 7 giorni inclusa)</li><li>Annuale: 8,99 $ / anno (prova gratuita di 7 giorni inclusa)</li><li>A vita: 19,99 $ (acquisto unico)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Aiuto e supporto</a>
+        <a href="/LocalTranslate/privacy/">Informativa sulla privacy</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Termini d’uso (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="ru">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Локальный перевод</h1>
+        <p class="tagline">Офлайн-перевод для Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Загрузить в Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate — быстрый и приватный офлайн-переводчик для Mac на Apple Silicon. Пользуйтесь встроенным окном «Быстрый перевод» или разверните локальный OpenAI-совместимый шлюз для браузерных плагинов перевода — экономьте на облачных API, не отправляя ни слова за пределы вашего Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/ru/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Ключевые возможности</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Локальный шлюз для браузерных плагинов (без расходов на API)</h3>
+          <p>запускает локальный OpenAI-совместимый сервер на 127.0.0.1, чтобы совместимые плагины перевода работали на моделях вашего Mac без оплаты за токены. Фиксированный псевдоним модели (local-translate) позволяет менять модели без перенастройки плагина; порт (1024–65535) и параллельность настраиваются.</p>
+        </div>
+        <div class="feature">
+          <h3>Каталог проверенных моделей</h3>
+          <p>загружайте по требованию любую из 6 открытых моделей MLX с паузой и докачкой, выбором источника загрузки и удалением файлов в один клик.</p>
+        </div>
+        <div class="feature">
+          <h3>Встроенный «Быстрый перевод»</h3>
+          <p>переводите прямо в приложении без плагинов. Автоопределение языка, потоковый вывод, копирование в один клик и живые показатели токенов, скорости и TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Реальные локальные замеры</h3>
+          <p>отслеживает среднюю, максимальную и минимальную скорость и время до первого токена (TTFT) для каждой модели — данные видны в «Модели» и строке меню, а в «Статистике» доступны графики за 7 дней и активный поток за 15 минут.</p>
+        </div>
+        <div class="feature">
+          <h3>Строка меню и автозапуск</h3>
+          <p>проверяйте статус и остаток бесплатного времени, включайте/отключайте шлюз и меняйте модели прямо из строки меню.</p>
+        </div>
+        <div class="feature">
+          <h3>Синхронизация iCloud</h3>
+          <p>сохраняет статистику и настройки (порт, модель, источник) в iCloud без многогигабайтных весов моделей для быстрого восстановления после переустановки.</p>
+        </div>
+        <div class="feature">
+          <h3>Приватность прежде всего</h3>
+          <p>исходный текст и переводы никогда не записываются на диск и не передаются в сеть — сохраняются только обезличенные метрики времени и токенов.</p>
+        </div>
+      </section>
+      <h2>Снимки экрана</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/ru/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ru/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ru/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ru/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Бесплатный лимит и Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>Бесплатно доступно 10 минут активного перевода в день: учитывается только реальное время выполнения запросов (простой не расходует лимит, параллельные запросы не суммируются). Сброс в полночь по местному времени.</li>
+          <li>Pro открывает безлимитное время перевода, все модели без ограничений и синхронизацию iCloud:<ul><li>Ежемесячная: $0.99 / мес. (7 дней бесплатно)</li><li>Годовая: $8.99 / год (7 дней бесплатно)</li><li>Навсегда: $19.99 (единоразовая покупка)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Помощь и поддержка</a>
+        <a href="/LocalTranslate/privacy/">Политика конфиденциальности</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Условия использования (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="ar">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>الترجمة المحلية</h1>
+        <p class="tagline">ترجمة محلية دون إنترنت لـ Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">التنزيل من Mac App Store</a>
+      </section>
+      <p class="lead">يوفر LocalTranslate ترجمة سريعة وخاصة دون إنترنت لأجهزة Mac المزوّدة بشرائح Apple Silicon. استخدم «ترجمة سريعة» المدمجة مباشرة، أو شغّل التطبيق كبوابة محلية متوافقة مع OpenAI لإضافات الترجمة في المتصفح — لتوفير رسوم واجهات الترجمة السحابية مع إبقاء كل كلمة على جهازك.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/ar/1_overview.webp" width="1440" height="900" alt="">
+      <h2>المزايا الرئيسية</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>بوابة محلية لإضافات المتصفح دون رسوم API سحابية</h3>
+          <p>يوفّر نقطة اتصال محلية متوافقة مع OpenAI على العنوان 127.0.0.1 لتمكين إضافات الترجمة المتوافقة من استخدام النماذج المحلية على Mac دون فواتير لكل رمز. بفضل الاسم المستعار الثابت (local-translate) يمكنك تبديل النموذج في أي وقت دون تعديل إعدادات الإضافة، مع إمكانية تخصيص المنفذ (1024–65535) ومستوى التزامن.</p>
+        </div>
+        <div class="feature">
+          <h3>مكتبة نماذج مختارة</h3>
+          <p>نزّل أياً من 6 نماذج MLX مفتوحة المصدر عند الحاجة، مع دعم الإيقاف المؤقت والاستئناف واختيار مصدر التنزيل وحذف الملفات المحلية بنقرة واحدة.</p>
+        </div>
+        <div class="feature">
+          <h3>«ترجمة سريعة» مدمجة</h3>
+          <p>ترجم داخل التطبيق دون الحاجة لأي إضافة متصفح، مع اكتشاف تلقائي للغة المصدر، وترجمة متعددة اللغات، وعرض فوري، ونسخ بنقرة واحدة، وقراءات حية للرموز والسرعة وزمن أول رمز (TTFT).</p>
+        </div>
+        <div class="feature">
+          <h3>قياسات أداء حقيقية على جهازك</h3>
+          <p>يسجل متوسط وأعلى وأدنى سرعة وزمن أول رمز لكل نموذج — وتظهر مباشرة في «النماذج» وشريط القوائم، إلى جانب رسوم بيانية لآخر 7 أيام ومعدل الإنتاج النشط لآخر 15 دقيقة في «الإحصاءات».</p>
+        </div>
+        <div class="feature">
+          <h3>أداة شريط القوائم والتشغيل عند تسجيل الدخول</h3>
+          <p>راقب حالة البوابة والوقت المجاني المتبقي، وشغّل الخادم المحلي أو أوقفه، وبدّل النماذج مباشرة من شريط القوائم.</p>
+        </div>
+        <div class="feature">
+          <h3>مزامنة iCloud بعد إعادة التثبيت</h3>
+          <p>يزامن الإحصاءات والتفضيلات (المنفذ والنموذج ومصدر التنزيل) عبر iCloud دون رفع ملفات الأوزان الضخمة، لاستعادة إعداداتك تلقائياً.</p>
+        </div>
+        <div class="feature">
+          <h3>الخصوصية أولاً</h3>
+          <p>لا يتم حفظ النص الأصلي أو الترجمة على القرص أو رفعهما لأي خادم، وتُحفظ محلياً إحصاءات مجهولة للوقت والرموز فقط.</p>
+        </div>
+      </section>
+      <h2>لقطات الشاشة</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/ar/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ar/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ar/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ar/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>الحصة المجانية وخطط Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>تتضمن النسخة المجانية 10 دقائق يومياً من وقت الترجمة النشط، تُحسب فقط حسب المدة الفعلية للطلبات النشطة (وقت الخمول لا يُحتسب والطلبات المتزامنة لا تُضاعف)، وتُعاد يومياً عند منتصف الليل بالتوقيت المحلي.</li>
+          <li>قم بالترقية إلى Pro لوقت ترجمة غير محدود، واستخدام جميع النماذج، ومزامنة iCloud:<ul><li>شهري: $0.99 / شهر (يشمل تجربة مجانية لمدة 7 أيام)</li><li>سنوي: $8.99 / سنة (يشمل تجربة مجانية لمدة 7 أيام)</li><li>مدى الحياة: $19.99 (شراء لمرة واحدة)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">المساعدة والدعم</a>
+        <a href="/LocalTranslate/privacy/">سياسة الخصوصية</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">شروط الاستخدام (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="th">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>แปลภาษาในเครื่อง</h1>
+        <p class="tagline">แปลภาษาออฟไลน์บน Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">ดาวน์โหลดจาก Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate นำการแปลภาษาที่รวดเร็ว เป็นส่วนตัว และทำงานออฟไลน์มาสู่ Mac ที่ใช้ Apple Silicon ใช้งานได้ทันทีด้วยฟีเจอร์ «แปลด่วน» ในตัว หรือเปิดเป็นเกตเวย์โลคัลที่รองรับ OpenAI สำหรับปลั๊กอินแปลภาษาบนเบราว์เซอร์ ช่วยประหยัดค่า API บนคลาวด์โดยที่ข้อความของคุณไม่ออกจากเครื่อง</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/th/1_overview.webp" width="1440" height="900" alt="">
+      <h2>จุดเด่นหลัก</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>รันปลั๊กอินแปลภาษาบนเครื่อง ไม่เสียค่า API คลาวด์</h3>
+          <p>เปิดจุดเชื่อมต่อโลคัลที่รองรับ OpenAI บน 127.0.0.1 ให้ปลั๊กอินแปลภาษาที่รองรับเรียกใช้โมเดลบน Mac ได้โดยไม่ต้องจ่ายค่าโทเค็น ใช้ชื่อแทนโมเดลคงที่ (local-translate) เปลี่ยนโมเดลได้ทันทีโดยไม่ต้องแก้ค่าปลั๊กอิน พร้อมปรับพอร์ต (1024–65535) และการทำงานพร้อมกันได้</p>
+        </div>
+        <div class="feature">
+          <h3>คลังโมเดลคัดสรร</h3>
+          <p>ดาวน์โหลด 6 โมเดล MLX โอเพนซอร์สตามต้องการ รองรับการพัก/ดาวน์โหลดต่อ เลือกแหล่งดาวน์โหลด และลบไฟล์โมเดลในเครื่องได้ในคลิกเดียว</p>
+        </div>
+        <div class="feature">
+          <h3>«แปลด่วน» ในตัว</h3>
+          <p>แปลได้ทันทีในแอปโดยไม่ต้องลงปลั๊กอิน รองรับการตรวจจับภาษาอัตโนมัติ แปลหลายภาษา แสดงผลแบบสตรีม คัดลอกในคลิกเดียว พร้อมแสดงโทเค็น ความเร็ว และ TTFT แบบเรียลไทม์</p>
+        </div>
+        <div class="feature">
+          <h3>ผลวัดประสิทธิภาพจริงในเครื่อง</h3>
+          <p>บันทึกความเร็วเฉลี่ย สูงสุด ต่ำสุด และเวลาถึงโทเค็นแรก (TTFT) แยกตามโมเดล แสดงในหน้า «โมเดล» และแถบเมนู พร้อมกราฟ 7 วันและปริมาณงาน 15 นาทีล่าสุดในหน้า «สถิติ»</p>
+        </div>
+        <div class="feature">
+          <h3>แถบเมนูและเปิดเมื่อเข้าสู่ระบบ</h3>
+          <p>ดูสถานะและเวลาฟรีคงเหลือ เปิด/ปิดเกตเวย์ และสลับโมเดลได้จากแถบเมนูทันที</p>
+        </div>
+        <div class="feature">
+          <h3>ซิงก์ iCloud ข้ามการติดตั้งใหม่</h3>
+          <p>ซิงก์สถิติและการตั้งค่า (พอร์ต โมเดล แหล่งดาวน์โหลด) ผ่าน iCloud โดยไม่ซิงก์ไฟล์น้ำหนักโมเดลขนาดใหญ่</p>
+        </div>
+        <div class="feature">
+          <h3>ความเป็นส่วนตัวมาก่อน</h3>
+          <p>ไม่จัดเก็บและไม่อัปโหลดข้อความต้นฉบับหรือคำแปล บันทึกเฉพาะสถิติเวลาและโทเค็นที่ไม่ระบุตัวตนในเครื่องเท่านั้น</p>
+        </div>
+      </section>
+      <h2>ภาพหน้าจอ</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/th/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/th/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/th/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/th/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>โควตาฟรีและแพ็กเกจ Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>รุ่นฟรีใช้งานเวลาแปลจริงได้วันละ 10 นาที นับเฉพาะช่วงเวลาที่มีคำขอแปลจริง (เวลาว่างไม่ถูกหัก และคำขอพร้อมกันไม่นับซ้ำ) รีเซ็ตทุกเที่ยงคืนตามเวลาท้องถิ่น</li>
+          <li>อัปเกรดเป็น Pro เพื่อปลดล็อกเวลาแปลไม่จำกัด ใช้ได้ทุกโมเดล และซิงก์ iCloud:<ul><li>รายเดือน: $0.99 / เดือน (ทดลองใช้ฟรี 7 วัน)</li><li>รายปี: $8.99 / ปี (ทดลองใช้ฟรี 7 วัน)</li><li>ตลอดชีพ: $19.99 (ซื้อครั้งเดียว)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">ความช่วยเหลือและการสนับสนุน</a>
+        <a href="/LocalTranslate/privacy/">นโยบายความเป็นส่วนตัว</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">ข้อกำหนดการใช้งาน (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="nl">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Lokaal Vertalen</h1>
+        <p class="tagline">Offline vertalen voor Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Download in de Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate brengt snelle, privé offline vertaling naar Macs met Apple Silicon. Gebruik de ingebouwde functie &#x27;Snel vertalen&#x27; of draai de app als lokale OpenAI-compatibele backend voor vertaalplug-ins in je browser — zo bespaar je op terugkerende cloud-API-kosten terwijl je tekst je Mac nooit verlaat.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/nl/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Belangrijkste functies</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Lokale backend voor browserplug-ins (geen cloud-API-kosten)</h3>
+          <p>biedt een lokaal OpenAI-compatibel eindpunt op 127.0.0.1 zodat compatibele vertaalplug-ins rechtstreeks op je Mac vertalen zonder kosten per token. Met een vaste modelalias (local-translate) wissel je van model zonder plug-ininstellingen aan te passen; poort (1024–65535) en gelijktijdigheid zijn instelbaar.</p>
+        </div>
+        <div class="feature">
+          <h3>Geselecteerde modelcatalogus</h3>
+          <p>download 6 open-source MLX-vertaalmodellen op aanvraag, met pauzeren/hervatten, keuze van downloadbron en opruimen met één klik.</p>
+        </div>
+        <div class="feature">
+          <h3>Ingebouwd &#x27;Snel vertalen&#x27;</h3>
+          <p>vertaal direct in de app zonder browserplug-in. Inclusief automatische taaldetectie, meertalig vertalen, streaming uitvoer, snel kopiëren en live weergave van tokens, snelheid en TTFT.</p>
+        </div>
+        <div class="feature">
+          <h3>Echte lokale metingen</h3>
+          <p>houdt gemiddelde, maximale en minimale snelheid en tijd tot eerste token (TTFT) per model bij — zichtbaar in &#x27;Modellen&#x27; en de menubalk, plus 7-daagse trends en 15-minuten doorvoer onder &#x27;Statistieken&#x27;.</p>
+        </div>
+        <div class="feature">
+          <h3>Menubalk &amp; automatisch starten</h3>
+          <p>bekijk status en resterende gratis tijd, schakel de lokale server in of uit en wissel direct van model vanuit de menubalk.</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud-synchronisatie</h3>
+          <p>synchroniseert statistieken en voorkeuren (poort, actief model, bron) via iCloud — nooit de grote modelbestanden — zodat alles na herinstallatie wordt hersteld.</p>
+        </div>
+        <div class="feature">
+          <h3>Privacy voorop</h3>
+          <p>brontekst en vertalingen worden nooit opgeslagen of geüpload. Alleen geanonimiseerde tijd- en tokentellingen worden lokaal bewaard.</p>
+        </div>
+      </section>
+      <h2>Schermafbeeldingen</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/nl/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/nl/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/nl/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/nl/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Gratis tegoed &amp; Pro-abonnementen</h2>
+      <section class="card pro">
+        <ul>
+          <li>Gratis versie bevat 10 minuten actieve vertaaltijd per dag, strikt gemeten over de werkelijke duur van actieve aanvragen: inactieve tijd telt niet en gelijktijdige aanvragen worden niet dubbel gerekend. Reset dagelijks om middernacht lokale tijd.</li>
+          <li>Upgrade naar Pro voor onbeperkte actieve vertaaltijd, alle modellen en iCloud-sync:<ul><li>Maandelijks: $ 0,99 / maand (inclusief 7 dagen gratis proefperiode)</li><li>Jaarlijks: $ 8,99 / jaar (inclusief 7 dagen gratis proefperiode)</li><li>Levenslang: $ 19,99 (eenmalige aankoop)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Hulp en ondersteuning</a>
+        <a href="/LocalTranslate/privacy/">Privacybeleid</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Gebruiksvoorwaarden (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="vi">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Dịch Cục Bộ</h1>
+        <p class="tagline">Dịch ngoại tuyến cho Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Tải về trên Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate mang đến trải nghiệm dịch nhanh, riêng tư và ngoại tuyến cho máy Mac dùng Apple Silicon. Bạn có thể dùng độc lập tính năng «Dịch nhanh» tích hợp hoặc chạy như máy chủ cục bộ tương thích OpenAI cho các tiện ích dịch trên trình duyệt — tiết kiệm chi phí API đám mây mà văn bản không bao giờ rời khỏi máy Mac.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/vi/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Tính năng nổi bật</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Triển khai cục bộ cho tiện ích trình duyệt (không tốn phí API đám mây)</h3>
+          <p>cung cấp điểm cuối cục bộ tương thích OpenAI tại 127.0.0.1 để các tiện ích dịch tương thích gọi trực tiếp mô hình trên Mac mà không phát sinh hóa đơn theo token. Bí danh mô hình cố định (local-translate) giúp đổi mô hình bất cứ lúc nào không cần sửa cài đặt tiện ích; hỗ trợ tùy chỉnh cổng (1024–65535) và số luồng đồng thời.</p>
+        </div>
+        <div class="feature">
+          <h3>Danh mục mô hình chọn lọc</h3>
+          <p>tải theo nhu cầu 6 mô hình MLX mã nguồn mở, hỗ trợ tạm dừng/tiếp tục, chọn nguồn tải và dọn bộ nhớ cục bộ chỉ với một lần bấm.</p>
+        </div>
+        <div class="feature">
+          <h3>«Dịch nhanh» tích hợp sẵn</h3>
+          <p>dịch trực tiếp trong ứng dụng không cần cài tiện ích trình duyệt. Tự động nhận diện ngôn ngữ, dịch đa ngôn ngữ, hiển thị trực tiếp, sao chép một chạm và hiển thị Token, tốc độ, TTFT theo thời gian thực.</p>
+        </div>
+        <div class="feature">
+          <h3>Đo hiệu năng thực tế trên máy</h3>
+          <p>ghi nhận tốc độ trung bình, cao nhất, thấp nhất và TTFT cho từng mô hình — hiển thị ngay trong mục «Mô hình» và thanh menu, kèm biểu đồ 7 ngày và thông lượng hoạt động 15 phút trong «Thống kê».</p>
+        </div>
+        <div class="feature">
+          <h3>Tiện ích thanh menu &amp; mở khi đăng nhập</h3>
+          <p>xem trạng thái và thời gian miễn phí còn lại, bật/tắt cổng cục bộ và chuyển mô hình ngay từ thanh menu.</p>
+        </div>
+        <div class="feature">
+          <h3>Đồng bộ iCloud</h3>
+          <p>đồng bộ thống kê và tùy chọn (cổng, mô hình, nguồn tải) qua iCloud — không đồng bộ tệp trọng số dung lượng lớn — tự khôi phục khi cài lại máy.</p>
+        </div>
+        <div class="feature">
+          <h3>Ưu tiên quyền riêng tư</h3>
+          <p>không bao giờ lưu trữ hay tải lên văn bản gốc và bản dịch; chỉ lưu thống kê thời gian và token ẩn danh trên máy.</p>
+        </div>
+      </section>
+      <h2>Ảnh chụp màn hình</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/vi/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/vi/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/vi/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/vi/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Hạn mức miễn phí &amp; gói Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>Bản miễn phí có 10 phút dịch hoạt động mỗi ngày, chỉ tính theo khoảng thời gian thực tế xử lý yêu cầu (thời gian chờ không bị trừ, yêu cầu song song không bị tính gấp đôi), đặt lại lúc nửa đêm theo giờ địa phương.</li>
+          <li>Nâng cấp Pro để mở khóa thời gian dịch không giới hạn, toàn bộ mô hình và đồng bộ iCloud:<ul><li>Theo tháng: $0.99 / tháng (gồm 7 ngày dùng thử miễn phí)</li><li>Theo năm: $8.99 / năm (gồm 7 ngày dùng thử miễn phí)</li><li>Trọn đời: $19.99 (mua một lần)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Trợ giúp và hỗ trợ</a>
+        <a href="/LocalTranslate/privacy/">Chính sách quyền riêng tư</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Điều khoản sử dụng (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="id">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Terjemahan Lokal</h1>
+        <p class="tagline">Terjemahan Offline untuk Mac</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Unduh di Mac App Store</a>
+      </section>
+      <p class="lead">LocalTranslate menghadirkan terjemahan cepat, privat, dan offline untuk Mac dengan Apple Silicon. Gunakan langsung melalui fitur «Terjemahan Cepat» bawaan atau jalankan sebagai backend lokal yang kompatibel dengan OpenAI untuk plugin terjemahan browser — menghemat biaya API cloud berulang sekaligus menjaga setiap kata tetap di Mac Anda.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/id/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Fitur Utama</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Backend Lokal untuk Plugin Browser (Tanpa Biaya API Cloud)</h3>
+          <p>menyediakan endpoint lokal kompatibel OpenAI di 127.0.0.1 agar plugin terjemahan browser yang kompatibel dapat langsung menerjemahkan di Mac tanpa tagihan per token. Alias model tetap (local-translate) memungkinkan ganti model kapan saja tanpa mengubah pengaturan plugin, dengan port (1024–65535) dan konkurensi yang dapat disesuaikan.</p>
+        </div>
+        <div class="feature">
+          <h3>Katalog Model Pilihan</h3>
+          <p>unduh 6 model MLX sumber terbuka sesuai kebutuhan, lengkap dengan jeda/lanjutkan, pilihan sumber unduhan, dan pembersihan penyimpanan lokal satu klik.</p>
+        </div>
+        <div class="feature">
+          <h3>«Terjemahan Cepat» Bawaan</h3>
+          <p>terjemahkan langsung di aplikasi tanpa plugin browser. Mendukung deteksi bahasa otomatis, terjemahan multibahasa, keluaran streaming, salin satu klik, serta info Token, kecepatan, dan TTFT secara langsung.</p>
+        </div>
+        <div class="feature">
+          <h3>Tolok Ukur Nyata di Perangkat</h3>
+          <p>mencatat kecepatan rata-rata, maksimum, minimum, dan TTFT per model di Mac Anda — tampil di menu «Model» dan bilah menu, plus grafik tren 7 hari dan throughput aktif 15 menit di «Statistik».</p>
+        </div>
+        <div class="feature">
+          <h3>Utilitas Bilah Menu &amp; Jalankan saat Masuk</h3>
+          <p>pantau status dan sisa waktu gratis, nyalakan/matikan server lokal, dan ganti model langsung dari bilah menu.</p>
+        </div>
+        <div class="feature">
+          <h3>Sinkronisasi iCloud</h3>
+          <p>menyinkronkan statistik dan preferensi (port, model aktif, sumber) lewat iCloud — bukan file bobot model berukuran gigabita — agar otomatis pulih setelah instal ulang.</p>
+        </div>
+        <div class="feature">
+          <h3>Privasi Utama</h3>
+          <p>teks sumber dan terjemahan tidak pernah disimpan ke disk atau diunggah ke mana pun. Hanya metrik waktu dan token anonim yang tersimpan lokal.</p>
+        </div>
+      </section>
+      <h2>Tangkapan layar</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/id/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/id/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/id/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/id/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Kuota Gratis &amp; Paket Pro</h2>
+      <section class="card pro">
+        <ul>
+          <li>Paket gratis menyediakan 10 menit waktu terjemahan aktif per hari, dihitung hanya dari gabungan waktu permintaan aktif (waktu diam tidak dihitung, permintaan bersamaan tidak dihitung ganda). Direset setiap tengah malam waktu setempat.</li>
+          <li>Upgrade ke Pro untuk waktu terjemahan tak terbatas, akses semua model, dan sinkronisasi iCloud:<ul><li>Bulanan: $0.99 / bulan (termasuk uji coba gratis 7 hari)</li><li>Tahunan: $8.99 / tahun (termasuk uji coba gratis 7 hari)</li><li>Seumur Hidup: $19.99 (pembelian sekali bayar)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Bantuan &amp; dukungan</a>
+        <a href="/LocalTranslate/privacy/">Kebijakan Privasi</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Ketentuan Penggunaan (EULA)</a>
+      </div>
+    </div>
+    <div data-lang="tr">
+      <section class="hero">
+        <img class="icon" src="/LocalTranslate/icon.png" alt="">
+        <h1>Yerel Çeviri</h1>
+        <p class="tagline">Mac için Çevrimdışı Çeviri</p>
+        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store’dan İndirin</a>
+      </section>
+      <p class="lead">LocalTranslate, Apple Silicon Mac&#x27;ler için hızlı, gizli ve çevrimdışı çeviri sunar. Dahili «Hızlı Çeviri» ile tek başına kullanın ya da tarayıcı çeviri eklentileri için yerel OpenAI uyumlu bir arka uç olarak çalıştırın — bulut çeviri API ücretlerinden tasarruf ederken her kelimeyi Mac&#x27;inizde tutun.</p>
+      <img class="shot hero-shot" src="/LocalTranslate/img/tr/1_overview.webp" width="1440" height="900" alt="">
+      <h2>Öne Çıkan Özellikler</h2>
+      <section class="features">
+        <div class="feature">
+          <h3>Tarayıcı Eklentileri için Yerel Arka Uç (Sıfır Bulut API Ücreti)</h3>
+          <p>127.0.0.1 üzerinde OpenAI uyumlu yerel bir uç nokta sunar; böylece uyumlu tarayıcı çeviri eklentileri token başına bulut faturası olmadan doğrudan Mac&#x27;inizdeki modelleri kullanır. Sabit model takma adı (local-translate) sayesinde eklenti ayarlarını değiştirmeden model değiştirebilir, port (1024–65535) ve eşzamanlılığı özelleştirebilirsiniz.</p>
+        </div>
+        <div class="feature">
+          <h3>Seçkin Model Kataloğu</h3>
+          <p>6 açık kaynaklı MLX çeviri modelini isteğe bağlı indirin; duraklatma/devam etme, indirme kaynağı seçimi ve tek tıkla yerel depolama temizliği desteklenir.</p>
+        </div>
+        <div class="feature">
+          <h3>Dahili «Hızlı Çeviri»</h3>
+          <p>Tarayıcı eklentisi olmadan doğrudan uygulama içinde çeviri yapın. Otomatik dil algılama, çok dilli çeviri, anlık akış çıktısı, tek tıkla kopyalama ile canlı token, hız ve TTFT göstergeleri içerir.</p>
+        </div>
+        <div class="feature">
+          <h3>Gerçek Cihaz İçi Ölçümler</h3>
+          <p>Mac&#x27;inizde model başına ortalama, maksimum ve minimum hız ile ilk token süresini (TTFT) kaydeder — «Modeller» ve menü çubuğunda görünür; «İstatistikler» bölümünde 7 günlük hız eğilimleri ve son 15 dakikalık aktif işlem hacmi grafikleri sunar.</p>
+        </div>
+        <div class="feature">
+          <h3>Menü Çubuğu ve Otomatik Başlatma</h3>
+          <p>Durumu ve kalan ücretsiz süreyi görün, yerel sunucuyu açıp kapatın ve menü çubuğundan hızla model değiştirin.</p>
+        </div>
+        <div class="feature">
+          <h3>iCloud Eşzamanlama</h3>
+          <p>Kullanım istatistiklerini ve tercihleri (port, etkin model, kaynak) iCloud üzerinden eşzamanlar — büyük model dosyalarını asla yüklemez — yeniden kurulum sonrası ayarlarınızı geri getirir.</p>
+        </div>
+        <div class="feature">
+          <h3>Önce Gizlilik</h3>
+          <p>Kaynak metinler ve çeviriler asla diske kaydedilmez veya sunuculara gönderilmez. Yerel olarak yalnızca anonim süre ve token sayıları tutulur.</p>
+        </div>
+      </section>
+      <h2>Ekran Görüntüleri</h2>
+      <section class="shots">
+        <img class="shot" src="/LocalTranslate/img/tr/2_quick.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/tr/3_models.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/tr/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/tr/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+      </section>
+      <h2>Ücretsiz Kota ve Pro Planları</h2>
+      <section class="card pro">
+        <ul>
+          <li>Ücretsiz sürüm günlük 10 dakika aktif çeviri süresi sunar; yalnızca etkin isteklerin gerçek birleşim süresi sayılır (boşta bekleme sayılmaz, eşzamanlı istekler iki kez düşülmez). Yerel gece yarısında sıfırlanır.</li>
+          <li>Sınırsız aktif çeviri süresi, tüm modellere sınırsız erişim ve iCloud eşzamanlama için Pro&#x27;ya geçin:<ul><li>Aylık: $0.99 / ay (7 gün ücretsiz deneme dahil)</li><li>Yıllık: $8.99 / yıl (7 gün ücretsiz deneme dahil)</li><li>Ömür Boyu: $19.99 (tek seferlik ödeme)</li></ul></li>
+        </ul>
+      </section>
+      <div class="links">
+        <a href="/LocalTranslate/support/">Yardım ve Destek</a>
+        <a href="/LocalTranslate/privacy/">Gizlilik Politikası</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Kullanım Koşulları (EULA)</a>
+      </div>
+    </div>
+    <footer class="site">© 2026 NiceRhythm</footer>
+  </div>
+</body>
+</html>

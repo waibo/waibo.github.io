@@ -128,7 +128,7 @@ article li { margin: 4px 0; }
 .links { text-align: center; margin: 8px 0 32px; }
 .links a { margin: 0 10px; }
 
-.apps { margin: 24px 0 40px; }
+.apps { margin: 24px 0 40px; display: grid; gap: 12px; }
 .app-row {
   display: flex;
   gap: 16px;
@@ -167,7 +167,10 @@ html[data-ui="it"] [data-lang]:not([data-lang="it"]),
 html[data-ui="ru"] [data-lang]:not([data-lang="ru"]),
 html[data-ui="ar"] [data-lang]:not([data-lang="ar"]),
 html[data-ui="th"] [data-lang]:not([data-lang="th"]),
-html[data-ui="nl"] [data-lang]:not([data-lang="nl"]) { display: none !important; }
+html[data-ui="nl"] [data-lang]:not([data-lang="nl"]),
+html[data-ui="vi"] [data-lang]:not([data-lang="vi"]),
+html[data-ui="id"] [data-lang]:not([data-lang="id"]),
+html[data-ui="tr"] [data-lang]:not([data-lang="tr"]) { display: none !important; }
 
 html[lang="zh-Hant"] body { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif; }
 html[lang="ja"] body { font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; }
