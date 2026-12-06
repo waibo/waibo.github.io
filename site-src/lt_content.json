@@ -1,0 +1,1622 @@
+{
+  "en": {
+    "label": "English",
+    "home_label": "Home",
+    "brand": "LocalTranslate",
+    "index_title": "LocalTranslate: Lightweight",
+    "support_title": "Help & Support - LocalTranslate",
+    "privacy_title": "Privacy Policy - LocalTranslate",
+    "h1": "LocalTranslate",
+    "tagline": "Offline Translation for Mac",
+    "mac_btn": "Download on the Mac App Store",
+    "chrome_btn": "Add to Chrome",
+    "lead": "LocalTranslate brings fast, private, on-device translation to Apple Silicon Macs. Use it standalone with Quick Translate, or run it as a local OpenAI-compatible backend for browser translation plugins—saving on recurring cloud translation API fees while keeping every word on your Mac.",
+    "features_h2": "Key Features",
+    "shots_h2": "Screenshots",
+    "features": [
+      [
+        "Official Chrome &amp; Safari Bilingual Extensions",
+        "Translate webpages into 49 languages with bilingual or translation-only modes, 4 curated styles, faithful layout preservation, and a privacy-first hash-keyed local cache. Safari extension is built into LocalTranslate for Mac; the Chrome extension works both zero-config with LocalTranslate and standalone with Ollama, LM Studio, OpenAI, DeepSeek, or any OpenAI-compatible API."
+      ],
+      [
+        "Local Backend for Browser Plugins (Zero Cloud API Fees)",
+        "Serves a localhost OpenAI-compatible endpoint on 127.0.0.1:18081 so OpenAI-compatible browser translation plugins can translate directly on your Mac with no per-token cloud API bills. Uses a fixed model alias (local-translate), letting you switch models anytime without changing plugin settings, with customizable port (1024–65535) and decode concurrency (1–2 Free, 3–4 Pro)."
+      ],
+      [
+        "Curated Catalog &amp; Custom Hugging Face MLX Models",
+        "Download any of 7 curated open-source MLX translation models on demand (led by the ~1 GB starter model Hy-MT2 1.8B · 4-bit), with pause/resume and mirror source support. Pro lets you search and import any compatible Hugging Face MLX model and manage reusable prompt templates and stop sequences."
+      ],
+      [
+        "Built-in Quick Translate",
+        "Translate directly inside the app with no browser plugin required. Features automatic source language detection, multilingual translation, streaming output, one-click copy, and live token, speed, and TTFT readouts."
+      ],
+      [
+        "Real On-Device Benchmarks &amp; Data Reset",
+        "Tracks actual average, maximum, and minimum token speed and time to first token (TTFT) per model on your Mac—shown inline in Overview, Models, and the menu bar switcher, plus 7-day speed trends, 15-minute active throughput charts, and one-click metrics reset."
+      ],
+      [
+        "Menu Bar Utility &amp; Quick Switching",
+        "Switch installed models directly from the Overview page or menu bar (up to 6 models shown directly, scrollable beyond that), check gateway status and remaining daily free tokens, toggle the local server, and enable Launch at Login."
+      ],
+      [
+        "iCloud Sync Across Reinstalls",
+        "Syncs usage statistics and preferences (port, active model, download source) via iCloud—never multi-gigabyte model weights—so your history and settings restore automatically after a reinstall or on a new Mac."
+      ],
+      [
+        "Privacy First",
+        "Source text and translations are never stored on disk or uploaded anywhere. Only anonymized timing and token counts are saved locally."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/en/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Help &amp; Support",
+      "Privacy Policy",
+      "Terms of Use (EULA)"
+    ],
+    "support_body": "<h1>Help &amp; Support</h1>\n      <p>Need help? Email <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> with your Mac model, macOS version and the model you use.</p>\n      <h3>Requirements</h3>\n      <p>A Mac with Apple silicon (M-series) running macOS 14 or later. 16 GB of memory or more is recommended; each model needs 1–5 GB of disk space.</p>\n      <h3>How do I get started?</h3>\n      <p>Open the Model Center and download a model (a smaller one is a good first choice). Once it finishes, translate in Quick Translate or let a browser translation extension use the local interface.</p>\n      <h3>How do I use the official Chrome &amp; Safari browser extensions?</h3>\n      <p>The Safari extension is bundled with LocalTranslate for Mac (enable it in Safari › Settings › Extensions). The Chrome extension is also available standalone on the Chrome Web Store: it auto-connects to LocalTranslate on 127.0.0.1:18081 with zero setup, or click the footer engine toggle to switch to Custom API and connect Ollama, LM Studio, OpenAI, DeepSeek, or any OpenAI-compatible endpoint on macOS, Windows, or Linux. Press <code>Alt+A</code> (<code>Option+A</code>) to toggle bilingual or translation-only mode anytime.</p>\n      <h3>How do I connect a browser translation extension?</h3>\n      <p>In the extension, choose a custom OpenAI-compatible service. Set the endpoint to <code>http://127.0.0.1:18081/v1/chat/completions</code> (use the port shown in the app's Settings), the model to <code>local-translate</code>, and the API key to anything — the local interface doesn't check it.</p>\n      <h3>The port is already in use</h3>\n      <p>Change the port in Settings to any value from 1024 to 65535. It takes effect immediately; update the address in your extension too.</p>\n      <h3>Model downloads are slow or fail</h3>\n      <p>Switch the download source (Hugging Face or hf-mirror.com) in the Model Center and try again. Files that finished downloading are kept.</p>\n      <h3>How is the free allowance counted?</h3>\n      <p>The free version includes 18,888 free output tokens per day—fair across every Mac and model—resetting daily at local midnight, with 1–2 decode concurrency. Pro unlocks unlimited tokens, custom Hugging Face MLX models, prompt template management, 3–4 concurrency, and iCloud sync.</p>\n      <h3>Restore purchases, cancel or get a refund</h3>\n      <p>Click Restore Purchases on the subscription page in Settings. To cancel, go to Account › Subscriptions in the App Store. Payments are handled by Apple; request a refund at <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Is my text uploaded?</h3>\n      <p>No. Source text and translations are processed only on your Mac and are never written to disk or uploaded. See the <a href=\"/LocalTranslate/privacy/\">Privacy Policy</a>.</p>",
+    "privacy_body": "<h1>Privacy Policy</h1>\n      <p class=\"meta\">Effective date: December 5, 2026</p>\n      <p>LocalTranslate is a translation app that runs offline on your Mac. Our principle is simple: <strong>the text you translate is processed only on your Mac and is never sent to us or to any third party.</strong></p>\n      <h3>Translated content</h3>\n      <p>Source text and translations are processed in memory by a model running on your Mac and are discarded when the translation finishes. The app never writes them to disk and never uploads them to any server, including iCloud.</p>\n      <h3>Usage records stored on your Mac</h3>\n      <p>To show how fast each model runs on your Mac and to track the free daily allowance, the app stores, for each request, its time, the model used, token counts, duration, time to first token, result status and where the request came from. These records never contain translated content. The app also creates a random device identifier used only to tell your own Macs apart; it is not linked to your identity, hardware serial number or any advertising identifier.</p>\n      <h3>iCloud sync</h3>\n      <p>If your Mac is signed in to iCloud, the app saves the usage records above and its settings (port, selected model, etc.) to your own iCloud account so they carry over when you reinstall or switch Macs. We cannot read this data. You can turn off iCloud access for the app in System Settings.</p>\n      <h3>Model downloads</h3>\n      <p>Models are not bundled with the app. When you download a model in the Model Center, the app connects directly to the source you chose (Hugging Face or hf-mirror.com). Like any website, that source receives network information such as your IP address, and its own privacy policy applies. Apart from model downloads, the app does not connect to any other server on its own.</p>\n      <h3>Local interface</h3>\n      <p>The app offers a translation interface at the local address 127.0.0.1. Only programs on your own Mac (for example, a browser translation extension you installed) can reach it; other devices on your network or the internet cannot.</p>\n      <h3>Purchases</h3>\n      <p>Subscriptions and the lifetime purchase are handled by Apple through the App Store. We never receive your payment details; we only learn from Apple whether Pro is unlocked.</p>\n      <h3>Browser extensions (Chrome &amp; Safari)</h3>\n      <p>The official LocalTranslate browser extensions for Chrome and Safari follow the same zero-tracking principle: there are no developer servers, and browsing history or personal data is never collected or uploaded. Preferences (target language, display style, per-site auto-translate rules, and optional custom API settings) and the optional translation cache are stored strictly locally in the browser's storage.local (the cache uses 64-bit FNV-1a hash keys only, never stores raw source text, and can be toggled off or cleared anytime). By default the extension communicates only with 127.0.0.1 / localhost. If you explicitly configure an external OpenAI-compatible API endpoint (such as OpenAI, DeepSeek, or a self-hosted gateway), Chrome requests optional host permission for that single origin only, and webpage text is sent directly from your browser to the endpoint you chose (governed by that provider's privacy policy).</p>\n      <h3>What we don&#x27;t do</h3>\n      <p>We don't collect any personal information and no account is required. We don't use analytics, advertising or tracking tools, and we don't track you across apps or websites. We don't sell or share any data. The app collects no personal information from anyone, including children under 13.</p>\n      <h3>Deleting your data</h3>\n      <p>You can clear recorded benchmarks and charts anytime via Metrics › Reset Data (which clears both local records and this Mac's iCloud archive). Deleting the app removes all remaining data from your Mac, including downloaded models. Other synced records in iCloud can be removed in System Settings › Apple Account › iCloud › Manage.</p>\n      <h3>Changes and contact</h3>\n      <p>If this policy changes, we will update this page and its effective date. For privacy questions, email <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "zh-Hans": {
+    "label": "简体中文",
+    "home_label": "首页",
+    "brand": "本地翻译",
+    "index_title": "本地翻译：更少资源占用",
+    "support_title": "帮助与支持 - 本地翻译",
+    "privacy_title": "隐私政策 - 本地翻译",
+    "h1": "本地翻译",
+    "tagline": "Apple Silicon 本机离线翻译",
+    "mac_btn": "在 Mac App Store 下载",
+    "chrome_btn": "安装 Chrome 扩展",
+    "lead": "本地翻译（LocalTranslate）是一款专为 Apple Silicon Mac 打造的本机离线翻译应用。它既可以直接提供内置「快捷翻译」，也能在本机部署 OpenAI 兼容接口供翻译类浏览器插件调用——让你免去云端翻译 API 按量付费与额度限制，且原文与译文完全在本地处理，不离开你的设备。",
+    "features_h2": "核心功能亮点",
+    "shots_h2": "截图",
+    "features": [
+      [
+        "官方 Chrome / Safari 双语网页翻译扩展",
+        "支持 49 种目标语言、双语对照与仅看译文一键切换、4 款精选译文样式、尽量保持原排版与本地哈希缓存（不落盘原文）。Safari 扩展随 Mac 应用内置；Chrome 扩展除零配置连本机外，也开放支持 Ollama、LM Studio、OpenAI、DeepSeek 等任意 OpenAI 兼容接口。"
+      ],
+      [
+        "浏览器插件本地部署，省去云端 API 费用",
+        "在 127.0.0.1:18081 提供 OpenAI 兼容本地接口，兼容 OpenAI 接口的翻译类浏览器插件填入本机地址即可直接调用 Apple Silicon 本地模型，零 Token API 账单；对外固定模型别名 local-translate，切换模型无需改动插件配置，支持自定义端口（1024–65535）与并发解码数量（免费 1–2 槽，Pro 解锁 3–4 槽）。"
+      ],
+      [
+        "精选模型中心与自定义 MLX 模型",
+        "内置 7 款开源 MLX 翻译模型（默认推荐约 1 GB 的极速模型 Hy-MT2 1.8B · 4-bit），按需下载并支持暂停续传与镜像源切换；Pro 支持在线搜索与导入任意兼容的 Hugging Face MLX 模型，并可自由维护可复用的提示词模板与停止符。"
+      ],
+      [
+        "内置「快捷翻译」工作台",
+        "无需安装浏览器插件即可独立使用，支持源语言自动检测、多语种互译、流式输出与一键复制，并实时显示输出 Token、生成速度与首字延迟。"
+      ],
+      [
+        "本机实测性能数据与一键重置",
+        "按模型记录本机实测的平均、最高、最低生成速度与首字延迟（TTFT），在「服务概览」、「模型中心」与菜单栏切换模型时直观呈现，并在「运行数据」中提供近 7 天速度趋势、近 15 分钟活跃吞吐图表及一键重置数据功能。"
+      ],
+      [
+        "菜单栏常驻与一键快速切模",
+        "从菜单栏和服务概览均可一键切换已下载模型（菜单栏直铺最多 6 款，超出自动滚动），实时查看运行状态与今日剩余免费额度；支持登录时自动启动。"
+      ],
+      [
+        "iCloud 跨重装续传",
+        "通过 iCloud 自动同步使用统计与端口、模型偏好设置（不同步模型权重文件），重装应用或更换 Mac 后可无缝恢复。"
+      ],
+      [
+        "隐私优先",
+        "绝不存储、绝不上传任何翻译原文与译文；本地仅记录脱敏的耗时与 Token 统计数据。"
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hans/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "帮助与支持",
+      "隐私政策",
+      "使用条款（EULA）"
+    ],
+    "support_body": "<h1>帮助与支持</h1>\n      <p>遇到问题？发邮件到 <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>，请附上 Mac 型号、macOS 版本和所用模型。</p>\n      <h3>系统要求</h3>\n      <p>搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更新版本。建议内存 16 GB 及以上；每个模型需要 1–5 GB 磁盘空间。</p>\n      <h3>如何开始使用？</h3>\n      <p>打开「模型中心」下载一个模型（首次建议选较小的模型）。下载完成后即可在「快捷翻译」里翻译，或让浏览器翻译插件调用本地接口。</p>\n      <h3>如何使用官方 Chrome / Safari 浏览器扩展？</h3>\n      <p>Safari 扩展随 LocalTranslate Mac 应用内置（在「Safari 浏览器 › 设置 › 扩展」中勾选开启即可）；Chrome 扩展可从 Chrome 应用商店独立安装，既可零配置自动连接本机 LocalTranslate（127.0.0.1:18081），也可点击弹窗右下角端口按钮切换「自定义 API」，在 macOS / Windows / Linux 上直连 Ollama、LM Studio、OpenAI、DeepSeek 等任意 OpenAI 兼容接口。按 <code>Option+A</code>（<code>Alt+A</code>）一键切换双语对照 / 还原原文，并支持 4 款译文样式与本地哈希缓存。</p>\n      <h3>如何连接浏览器翻译插件（如沉浸式翻译）？</h3>\n      <p>在插件中选择「自定义 OpenAI 兼容」类服务，接口地址填 <code>http://127.0.0.1:18081/v1/chat/completions</code>（端口以 App 设置中显示的为准），模型填 <code>local-translate</code>，API Key 任意填写即可，本地接口不校验。</p>\n      <h3>端口被占用怎么办？</h3>\n      <p>在 App 设置中把端口改成 1024–65535 之间的其他值，改动立即生效，记得同步修改插件里的地址。</p>\n      <h3>模型下载很慢或失败？</h3>\n      <p>在「模型中心」切换下载源（Hugging Face 或 hf-mirror.com）后重试，已下载完的文件会保留。</p>\n      <h3>免费额度怎么计算？</h3>\n      <p>免费版每天提供 18,888 输出 Tokens 免费额度（全机型同等公平），每天在本地时间午夜自动重置，支持 1–2 槽并发。升级 Pro 可解锁无限翻译额度、自定义 Hugging Face MLX 模型、提示词模板管理、3–4 槽高吞吐并发与 iCloud 跨机同步。</p>\n      <h3>如何恢复购买、取消订阅或退款？</h3>\n      <p>在 App 设置的订阅页点「恢复购买」。取消订阅请在 App Store 的「账户 › 订阅」中操作。付款由 Apple 处理，退款请访问 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>。</p>\n      <h3>我的翻译内容会被上传吗？</h3>\n      <p>不会。原文和译文只在本机处理，不写入磁盘、不上传，详见<a href=\"/LocalTranslate/privacy/\">隐私政策</a>。</p>",
+    "privacy_body": "<h1>隐私政策</h1>\n      <p class=\"meta\">生效日期：2026 年 12 月 6 日</p>\n      <p>本地翻译是一款在你的 Mac 上离线运行的翻译 App。我们的原则很简单：<strong>你要翻译的内容只在你的 Mac 上处理，不会发送给我们或任何第三方。</strong></p>\n      <h3>翻译内容</h3>\n      <p>原文和译文只在本机内存中由本机模型处理，翻译完成后即丢弃。App 不会把原文或译文写入磁盘，也不会上传到任何服务器，包括 iCloud。</p>\n      <h3>本机保存的使用记录</h3>\n      <p>为了显示各模型在你这台 Mac 上的速度、计算每日免费 Token 额度，App 会在本机保存每次请求的时间、所用模型、Token 数量、耗时、首字延迟、结果状态和请求来源。这些记录不包含任何翻译内容。App 还会生成一个随机设备标识，只用来区分你自己多台 Mac 上的记录，与你的身份、硬件序列号或广告标识无关。</p>\n      <h3>iCloud 同步</h3>\n      <p>如果你的 Mac 登录了 iCloud，App 会把上述使用记录和 App 设置（端口、所选模型等）存到你自己的 iCloud 账户，方便重装或换机后继续使用。我们无法读取这些数据。你可以在「系统设置」中关闭本 App 的 iCloud 访问。</p>\n      <h3>模型下载</h3>\n      <p>模型不内置在 App 中。你在「模型中心」下载模型时，App 会直接连接你所选的下载源（Hugging Face 或 hf-mirror.com）。下载源会像访问任何网站一样获得你的 IP 地址等网络信息，适用其各自的隐私政策。除下载模型外，App 不会主动连接其他服务器。</p>\n      <h3>本地接口</h3>\n      <p>App 在本机地址 127.0.0.1 上提供翻译接口，只有本机的程序（例如你安装的浏览器翻译插件）能访问，局域网和互联网上的其他设备无法连接。</p>\n      <h3>购买</h3>\n      <p>订阅和买断通过 Apple 的 App Store 完成。我们不会收到你的付款信息，只会从 Apple 得知是否已解锁 Pro。</p>\n      <h3>浏览器扩展（Chrome 与 Safari）</h3>\n      <p>官方 Chrome 与 Safari 双语对照扩展同样遵循零追踪原则，没有开发者后端服务器，不收集或上传你的浏览记录与个人信息。扩展偏好（目标语言、译文样式、按域名自动翻译列表、可选自定义 API 参数）与可选本地译文缓存仅保存在浏览器本地 storage.local（缓存仅使用 64-bit FNV-1a 哈希键，不落盘原文，随时可关闭或一键清空）。默认情况下扩展仅与本机 127.0.0.1 / localhost 通信；仅当你主动配置外部 OpenAI 兼容接口（如 OpenAI、DeepSeek 或自托管服务）时，Chrome 才会按需向该单一域名申请可选主机权限，待翻译文本由浏览器直接发往你配置的接口（适用该服务商的隐私政策）。</p>\n      <h3>我们不做的事</h3>\n      <p>不收集任何个人信息，不需要注册账号；不使用任何统计、广告或追踪工具，不跨 App 或网站追踪你；不出售、不分享任何数据。本 App 也不收集包括 13 岁以下儿童在内的任何人的个人信息。</p>\n      <h3>删除数据</h3>\n      <p>可在 App 的「运行数据」中点击「重置数据」一键清空本机及本设备的 iCloud 测速统计；删除 App 即可移除本机上的全部数据（包括已下载的模型）。iCloud 中的其他同步记录可在「系统设置 › Apple 账户 › iCloud › 管理」中删除。</p>\n      <h3>政策变更与联系我们</h3>\n      <p>如本政策有更新，我们会修改本页面并更新生效日期。如有隐私方面的问题，请发邮件到 <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>。</p>"
+  },
+  "zh-Hant": {
+    "label": "繁體中文",
+    "home_label": "首頁",
+    "brand": "本地翻譯",
+    "index_title": "本地翻譯：更少資源佔用",
+    "support_title": "說明與支援 - 本地翻譯",
+    "privacy_title": "隱私權政策 - 本地翻譯",
+    "h1": "本地翻譯",
+    "tagline": "Apple Silicon 本機離線翻譯",
+    "mac_btn": "在 Mac App Store 下載",
+    "chrome_btn": "安裝 Chrome 擴充功能",
+    "lead": "本地翻譯（LocalTranslate）是一款專為 Apple Silicon Mac 打造的本機離線翻譯應用。它既可以直接提供內建「快速翻譯」，也能在本機部署 OpenAI 相容介面供翻譯類瀏覽器外掛呼叫——讓你免去雲端翻譯 API 按量付費與額度限制，且原文與譯文完全在本地處理，不離開你的裝置。",
+    "features_h2": "核心功能亮點",
+    "shots_h2": "截圖",
+    "features": [
+      [
+        "官方 Chrome / Safari 雙語網頁翻譯擴充功能",
+        "支援 49 種目標語言、雙語對照與僅看譯文一鍵切換、4 款精選譯文樣式、盡量保持原排版與本機雜湊快取（不儲存原文）。Safari 擴充功能隨 Mac 應用內建；Chrome 擴充功能除零設定連本機外，也開放支援 Ollama、LM Studio、OpenAI、DeepSeek 等任意 OpenAI 相容介面。"
+      ],
+      [
+        "瀏覽器外掛本地部署，省去雲端 API 費用",
+        "在 127.0.0.1:18081 提供 OpenAI 相容本地介面，相容 OpenAI 介面的翻譯類瀏覽器外掛填入本機位址即可直接呼叫 Apple Silicon 本地模型，零 Token API 帳單；對外固定模型別名 local-translate，切換模型無需改動外掛設定，支援自訂連接埠（1024–65535）與並行解碼數量（免費 1–2 槽，Pro 解鎖 3–4 槽）。"
+      ],
+      [
+        "精選模型中心與自訂 MLX 模型",
+        "內建 7 款開源 MLX 翻譯模型（預設推薦約 1 GB 的極速入門模型 Hy-MT2 1.8B · 4-bit），按需下載並支援暫停續傳與鏡像來源切換；Pro 支援線上搜尋並匯入任意相容的 Hugging Face MLX 模型，並可自由維護可重複使用的提示詞範本與停止符。"
+      ],
+      [
+        "內建「快速翻譯」工作台",
+        "無需安裝瀏覽器外掛即可獨立使用，支援來源語言自動偵測、多語種互譯、串流輸出與一鍵複製，並即時顯示輸出 Token、生成速度與首字延遲。"
+      ],
+      [
+        "本機實測效能數據與一鍵重置",
+        "按模型記錄本機實測的平均、最高、最低生成速度與首字延遲（TTFT），在「服務概覽」、「模型中心」與選單列切換模型時直覺呈現，並在「運行數據」中提供近 7 天速度趨勢、近 15 分鐘活躍吞吐圖表及一鍵重置數據功能。"
+      ],
+      [
+        "選單列常駐與一鍵快速切模",
+        "從選單列與服務概覽均可一鍵切換已下載模型（選單列直列最多 6 款，超出自動捲動），即時查看運行狀態與今日剩餘免費額度；支援登入時自動啟動。"
+      ],
+      [
+        "iCloud 跨重裝續傳",
+        "透過 iCloud 自動同步使用統計與連接埠、模型偏好設定（不同步模型權重檔案），重裝應用或更換 Mac 後可無縫恢復。"
+      ],
+      [
+        "隱私優先",
+        "絕不儲存、絕不上傳任何翻譯原文與譯文；本地僅記錄去識別化的耗時與 Token 統計數據。"
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/zh-Hant/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "說明與支援",
+      "隱私權政策",
+      "使用條款（EULA）"
+    ],
+    "support_body": "<h1>說明與支援</h1>\n      <p>遇到問題？請寄信到 <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>，並附上 Mac 機型、macOS 版本和所用模型。</p>\n      <h3>系統需求</h3>\n      <p>搭載 Apple 晶片（M 系列）的 Mac，macOS 14 或以上版本。建議記憶體 16 GB 以上；每個模型需要 1–5 GB 磁碟空間。</p>\n      <h3>如何開始使用？</h3>\n      <p>打開「模型中心」下載一個模型（第一次建議選較小的模型）。下載完成後即可在「快速翻譯」中翻譯，或讓瀏覽器翻譯外掛呼叫本機介面。</p>\n      <h3>如何使用官方 Chrome / Safari 瀏覽器擴充功能？</h3>\n      <p>Safari 擴充功能隨 LocalTranslate Mac 應用內建（在「Safari › 設定 › 擴充功能」中勾選即可）；Chrome 擴充功能可從 Chrome 線上應用程式商店獨立安裝，既可零設定自動連接本機 LocalTranslate（127.0.0.1:18081），也可點擊彈窗右下角切換「自訂 API」，在 macOS / Windows / Linux 上直連 Ollama、LM Studio、OpenAI、DeepSeek 等任意 OpenAI 相容介面。按 <code>Option+A</code>（<code>Alt+A</code>）一鍵切換雙語對照與還原原文。</p>\n      <h3>如何連接瀏覽器翻譯外掛（如沉浸式翻譯）？</h3>\n      <p>在外掛中選擇「自訂 OpenAI 相容」類服務，介面位址填 <code>http://127.0.0.1:18081/v1/chat/completions</code>（連接埠以 App 設定中顯示的為準），模型填 <code>local-translate</code>，API Key 隨意填寫即可，本機介面不會檢查。</p>\n      <h3>連接埠被佔用怎麼辦？</h3>\n      <p>在 App 設定中把連接埠改成 1024–65535 之間的其他值，變更立即生效，記得同步修改外掛中的位址。</p>\n      <h3>模型下載很慢或失敗？</h3>\n      <p>在「模型中心」切換下載來源（Hugging Face 或 hf-mirror.com）後重試，已下載完成的檔案會保留。</p>\n      <h3>免費額度怎麼計算？</h3>\n      <p>免費版每天提供 18,888 輸出 Tokens 免費額度（全機型同等公平），每天在當地時間午夜自動重設，支援 1–2 槽並行。升級 Pro 可解鎖無限翻譯額度、自訂 Hugging Face MLX 模型、提示詞範本管理、3–4 槽高吞吐並行與 iCloud 跨機同步。</p>\n      <h3>如何回復購買、取消訂閱或退款？</h3>\n      <p>在 App 設定的訂閱頁點「回復購買」。取消訂閱請到 App Store 的「帳號 › 訂閱項目」。付款由 Apple 處理，退款請前往 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>。</p>\n      <h3>我的翻譯內容會被上傳嗎？</h3>\n      <p>不會。原文和譯文只在本機處理，不寫入磁碟、不上傳，詳見<a href=\"/LocalTranslate/privacy/\">隱私權政策</a>。</p>",
+    "privacy_body": "<h1>隱私權政策</h1>\n      <p class=\"meta\">生效日期：2026 年 12 月 6 日</p>\n      <p>本地翻譯是一款在你的 Mac 上離線運作的翻譯 App。我們的原則很簡單：<strong>你要翻譯的內容只在你的 Mac 上處理，不會傳送給我們或任何第三方。</strong></p>\n      <h3>翻譯內容</h3>\n      <p>原文和譯文只在本機記憶體中由本機模型處理，翻譯完成後即捨棄。App 不會把原文或譯文寫入磁碟，也不會上傳到任何伺服器，包括 iCloud。</p>\n      <h3>本機保存的使用紀錄</h3>\n      <p>為了顯示各模型在你這台 Mac 上的速度、計算每日免費 Token 額度，App 會在本機保存每次請求的時間、所用模型、Token 數量、耗時、首字延遲、結果狀態和請求來源。這些紀錄不包含任何翻譯內容。App 也會產生一個隨機裝置識別碼，只用來區分你自己多台 Mac 上的紀錄，與你的身分、硬體序號或廣告識別碼無關。</p>\n      <h3>iCloud 同步</h3>\n      <p>如果你的 Mac 已登入 iCloud，App 會把上述使用紀錄和 App 設定（連接埠、所選模型等）存到你自己的 iCloud 帳號，方便重新安裝或換機後繼續使用。我們無法讀取這些資料。你可以在「系統設定」中關閉本 App 的 iCloud 存取。</p>\n      <h3>模型下載</h3>\n      <p>模型不內建於 App 中。你在「模型中心」下載模型時，App 會直接連線到你所選的下載來源（Hugging Face 或 hf-mirror.com）。下載來源會像造訪任何網站一樣取得你的 IP 位址等網路資訊，並適用其各自的隱私權政策。除下載模型外，App 不會主動連線其他伺服器。</p>\n      <h3>本機介面</h3>\n      <p>App 在本機位址 127.0.0.1 上提供翻譯介面，只有本機的程式（例如你安裝的瀏覽器翻譯外掛）能存取，區域網路和網際網路上的其他裝置無法連線。</p>\n      <h3>購買</h3>\n      <p>訂閱和買斷透過 Apple 的 App Store 完成。我們不會收到你的付款資訊，只會從 Apple 得知是否已解鎖 Pro。</p>\n      <h3>瀏覽器擴充功能（Chrome 與 Safari）</h3>\n      <p>官方 Chrome 與 Safari 雙語對照擴充功能同樣遵循零追蹤原則，沒有開發者後端伺服器，不收集或上傳你的瀏覽紀錄與個人資訊。偏好設定（目標語言、譯文樣式、按網域自動翻譯清單、選填自訂 API 參數）與選用本機譯文快取僅保存在瀏覽器本機 storage.local（快取僅使用 64-bit FNV-1a 雜湊鍵，不儲存原文，隨時可關閉或一鍵清除）。預設僅與本機 127.0.0.1 / localhost 通訊；僅當你主動設定外部 OpenAI 相容介面時，Chrome 才會按需向該單一網域申請選用主機權限，待翻譯文字由瀏覽器直接傳送至你指定的介面（適用該服務商的隱私權政策）。</p>\n      <h3>我們不做的事</h3>\n      <p>不收集任何個人資訊，不需要註冊帳號；不使用任何統計、廣告或追蹤工具，不跨 App 或網站追蹤你；不出售、不分享任何資料。本 App 也不收集包括 13 歲以下兒童在內的任何人的個人資訊。</p>\n      <h3>刪除資料</h3>\n      <p>可在 App 的「運行數據」中點擊「重設資料」一鍵清空本機及本裝置的 iCloud 測速統計；刪除 App 即可移除本機上的全部資料（包括已下載的模型）。iCloud 中的其他同步紀錄可在「系統設定 › Apple 帳號 › iCloud › 管理」中刪除。</p>\n      <h3>政策變更與聯絡我們</h3>\n      <p>如本政策有更新，我們會修改本頁面並更新生效日期。如有隱私方面的問題，請寄信到 <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>。</p>"
+  },
+  "ja": {
+    "label": "日本語",
+    "home_label": "ホーム",
+    "brand": "ローカル翻訳",
+    "index_title": "ローカル翻訳：軽量・省リソース",
+    "support_title": "ヘルプとサポート - ローカル翻訳",
+    "privacy_title": "プライバシーポリシー - ローカル翻訳",
+    "h1": "ローカル翻訳",
+    "tagline": "Apple Silicon向けオフライン翻訳",
+    "mac_btn": "Mac App Store でダウンロード",
+    "chrome_btn": "Chrome 拡張機能を追加",
+    "lead": "LocalTranslate は、Apple Silicon Mac のために設計されたオフライン翻訳アプリです。内蔵の「クイック翻訳」を単体で使えるほか、OpenAI 互換のローカルゲートウェイとしてブラウザ翻訳拡張機能に接続でき、クラウド翻訳 API の従量課金を抑えながら、すべての原文と訳文を Mac 内で完結させます。",
+    "features_h2": "主な機能",
+    "shots_h2": "スクリーンショット",
+    "features": [
+      [
+        "公式 Chrome / Safari バイリンガル翻訳拡張機能",
+        "49 言語対応、対訳・訳文のみの切替、4 種類のスタイル、レイアウト保持、原文を保存しないローカルハッシュキャッシュを搭載。Safari 拡張機能は Mac アプリに同梱、Chrome 拡張機能は Ollama・LM Studio・OpenAI・DeepSeek などの OpenAI 互換 API でも単体動作します。"
+      ],
+      [
+        "ブラウザ翻訳拡張のローカル運用で API 料金を節約",
+        "127.0.0.1:18081 で OpenAI 互換エンドポイントを提供。OpenAI 互換の翻訳拡張機能からローカルモデルを直接呼び出せるため、クラウド API のトークン課金が不要です。固定モデルエイリアス（local-translate）により、拡張機能側の設定を変えずにモデルを切り替え可能。ポート（1024〜65535）や同時実行数（無料 1〜2、Pro 3〜4）も設定できます。"
+      ],
+      [
+        "厳選モデルカタログ＆カスタム MLX モデル",
+        "約 1 GB の高速入門モデル「Hy-MT2 1.8B · 4-bit」を含む 7 つの厳選オープンソース MLX 翻訳モデルをオンデマンドでダウンロード。一時停止・再開、ミラー切替に対応し、Pro では互換性のある Hugging Face MLX モデルのオンライン検索・インポートや、再利用可能なプロンプトテンプレート・停止語の管理も利用できます。"
+      ],
+      [
+        "内蔵「クイック翻訳」",
+        "ブラウザ拡張なしで即座に翻訳可能。翻訳元の自動検出、多言語翻訳、ストリーミング出力、ワンクリックコピーに加え、トークン数・生成速度・TTFT をリアルタイム表示します。"
+      ],
+      [
+        "本機での実測ベンチマーク＆データリセット",
+        "モデルごとの平均・最高・最低速度と初回トークン遅延（TTFT）を自動記録。「概要」「モデル」画面やメニューバー切替時に確認でき、「統計」画面では過去7日間の速度推移と直近15分のアクティブ処理量グラフ、ワンクリックのデータリセットを提供します。"
+      ],
+      [
+        "メニューバー常駐＆ワンクリックモデル切替",
+        "概要画面やメニューバー（最大6モデルを直接表示、超過時はスクロール）からモデルを即座に切り替え、稼働状態や無料トークン残量の確認、ゲートウェイ操作、ログイン時起動を行えます。"
+      ],
+      [
+        "iCloud 同期",
+        "統計データと設定（ポート、使用モデル、ダウンロード元）を iCloud で同期（大容量のモデル重みファイルは同期しません）。再インストールや買い替え後もスムーズに復元できます。"
+      ],
+      [
+        "プライバシー最優先",
+        "翻訳の原文・訳文は一切保存・送信しません。ローカルには匿名化された処理時間とトークン統計のみを記録します。"
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ja/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "ヘルプとサポート",
+      "プライバシーポリシー",
+      "利用規約（EULA）"
+    ],
+    "support_body": "<h1>ヘルプとサポート</h1>\n      <p>お困りの際は <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> までメールでお問い合わせください。Mac の機種、macOS のバージョン、使用中のモデルをお書き添えください。</p>\n      <h3>動作環境</h3>\n      <p>Apple シリコン（M シリーズ）搭載の Mac、macOS 14 以降。メモリは 16 GB 以上を推奨。モデルごとに 2〜5 GB のディスク容量が必要です。</p>\n      <h3>使い始めるには？</h3>\n      <p>「モデルセンター」でモデルを 1 つダウンロードします（最初は小さめのモデルがおすすめ）。完了後は「クイック翻訳」で翻訳するか、ブラウザ翻訳拡張からローカルインターフェースを呼び出せます。</p>\n      <h3>公式 Chrome / Safari 拡張機能の使い方は？</h3>\n      <p>Safari 拡張機能は LocalTranslate Mac アプリに同梱されています（Safari › 設定 › 機能拡張で有効化）。Chrome 拡張機能は Chrome ウェブストアから単体でインストールでき、LocalTranslate（127.0.0.1:18081）へ自動接続できるほか、カスタム API モードで Ollama・LM Studio・OpenAI・DeepSeek などの OpenAI 互換 API にも接続できます。<code>Option+A</code>（<code>Alt+A</code>）で瞬時に翻訳・復元を切り替えられます。</p>\n      <h3>ブラウザ翻訳拡張（Immersive Translate など）との接続方法は？</h3>\n      <p>拡張機能で「カスタム OpenAI 互換」サービスを選び、エンドポイントに <code>http://127.0.0.1:18081/v1/chat/completions</code>（ポートはアプリの設定に表示される値）、モデルに <code>local-translate</code> を入力します。API キーは任意の文字列で構いません（ローカルでは検証しません）。</p>\n      <h3>ポートが使用中の場合は？</h3>\n      <p>アプリの設定でポートを 1024〜65535 の別の値に変更すると、すぐに反映されます。拡張機能側のアドレスも合わせて変更してください。</p>\n      <h3>モデルのダウンロードが遅い・失敗する</h3>\n      <p>「モデルセンター」でダウンロード元（Hugging Face または hf-mirror.com）を切り替えて再試行してください。ダウンロード済みのファイルは保持されます。</p>\n      <h3>無料枠の計算方法は？</h3>\n      <p>無料版では 1 日 18,888 出力トークンまで利用でき、毎日現地時間の午前 0 時にリセットされます（同時実行 1〜2）。Pro では無制限の翻訳、カスタム Hugging Face MLX モデル、プロンプトテンプレート管理、同時実行 3〜4、iCloud 同期が利用できます。</p>\n      <h3>購入の復元・解約・返金</h3>\n      <p>アプリ設定のサブスクリプション画面で「購入を復元」をクリックします。解約は App Store の「アカウント › サブスクリプション」から行えます。支払いは Apple が処理しており、返金は <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> から申請できます。</p>\n      <h3>翻訳内容はアップロードされますか？</h3>\n      <p>いいえ。原文と訳文は Mac 上でのみ処理され、ディスクへの保存やアップロードは一切行いません。詳しくは<a href=\"/LocalTranslate/privacy/\">プライバシーポリシー</a>をご覧ください。</p>",
+    "privacy_body": "<h1>プライバシーポリシー</h1>\n      <p class=\"meta\">発効日：2026 年 12 月 6 日</p>\n      <p>LocalTranslate は Mac 上でオフライン動作する翻訳アプリです。私たちの原則はシンプルです：<strong>翻訳する内容はお使いの Mac 上でのみ処理され、私たちや第三者に送信されることはありません。</strong></p>\n      <h3>翻訳内容</h3>\n      <p>原文と訳文は Mac 上のモデルによりメモリ内でのみ処理され、翻訳完了後に破棄されます。ディスクへの保存や、iCloud を含むサーバーへのアップロードは一切行いません。</p>\n      <h3>Mac に保存される利用記録</h3>\n      <p>各モデルの速度表示と 1 日の無料トークン枠の計算のため、リクエストごとに日時、使用モデル、トークン数、所要時間、最初のトークンまでの時間、結果の状態、リクエスト元を Mac に保存します。翻訳内容は含まれません。また、ご自身の複数の Mac を区別するためだけにランダムなデバイス識別子を作成します。これは個人、ハードウェアのシリアル番号、広告識別子とは関係ありません。</p>\n      <h3>iCloud 同期</h3>\n      <p>Mac が iCloud にサインインしている場合、上記の利用記録とアプリの設定（ポート、選択中のモデルなど）をご自身の iCloud アカウントに保存し、再インストールや Mac の買い替え後も引き継げるようにします。私たちがこのデータを読むことはできません。システム設定でこのアプリの iCloud アクセスをオフにできます。</p>\n      <h3>モデルのダウンロード</h3>\n      <p>モデルはアプリに同梱されていません。「モデルセンター」でダウンロードすると、選択したダウンロード元（Hugging Face または hf-mirror.com）に直接接続します。ダウンロード元は通常のウェブサイトと同様に IP アドレスなどを受け取り、それぞれのプライバシーポリシーが適用されます。モデルのダウンロード以外で、アプリが自ら他のサーバーに接続することはありません。</p>\n      <h3>ローカルインターフェース</h3>\n      <p>アプリはローカルアドレス 127.0.0.1 で翻訳インターフェースを提供します。アクセスできるのは同じ Mac 上のプログラム（インストールしたブラウザ翻訳拡張など）だけで、ネットワーク上の他のデバイスからは接続できません。</p>\n      <h3>購入</h3>\n      <p>サブスクリプションと買い切り購入は Apple の App Store を通じて行われます。支払い情報を私たちが受け取ることはなく、Apple から Pro が有効かどうかを知るだけです。</p>\n      <h3>ブラウザ拡張機能（Chrome・Safari）</h3>\n      <p>公式の Chrome / Safari 拡張機能も同様にゼロトラッキング原則に従い、開発者サーバーを持たず、閲覧履歴や個人情報を一切収集しません。設定（対象言語、表示スタイル、サイト別自動翻訳、任意のカスタム API 設定）および任意のローカルキャッシュはブラウザ内の storage.local にのみ保存されます（キャッシュは 64-bit FNV-1a ハッシュキーのみを使用し原文を保存しません。いつでもオフ・削除可能）。既定では 127.0.0.1 / localhost とのみ通信し、外部の OpenAI 互換 API を明示的に設定した場合のみその単一ドメインへ任意ホスト権限を要求し、ブラウザから直接送信します。</p>\n      <h3>私たちが行わないこと</h3>\n      <p>個人情報は一切収集せず、アカウント登録も不要です。分析・広告・トラッキングツールは使用せず、アプリやウェブサイトをまたいだ追跡も行いません。データの販売や共有もしません。13 歳未満の子どもを含め、誰の個人情報も収集しません。</p>\n      <h3>データの削除</h3>\n      <p>アプリを削除すると、ダウンロード済みのモデルを含む Mac 上のすべてのデータが削除されます。iCloud の同期記録は「システム設定 › Apple アカウント › iCloud › 管理」から削除できます。</p>\n      <h3>変更とお問い合わせ</h3>\n      <p>本ポリシーを変更する場合は、このページと発効日を更新します。プライバシーに関するご質問は <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> までお送りください。</p>"
+  },
+  "ko": {
+    "label": "한국어",
+    "home_label": "홈",
+    "brand": "로컬 번역",
+    "index_title": "로컬 번역: 적은 리소스 사용",
+    "support_title": "도움말 및 지원 - 로컬 번역",
+    "privacy_title": "개인정보 처리방침 - 로컬 번역",
+    "h1": "로컬 번역",
+    "tagline": "Apple Silicon 오프라인 로컬 번역",
+    "mac_btn": "Mac App Store에서 다운로드",
+    "chrome_btn": "Chrome 확장 프로그램 추가",
+    "lead": "LocalTranslate는 Apple Silicon Mac을 위해 설계된 빠르고 안전한 오프라인 번역 앱입니다. 내장된 &#x27;빠른 번역&#x27;으로 단독 사용할 수 있을 뿐 아니라, OpenAI 호환 로컬 게이트웨이로 동작해 브라우저 번역 플러그인에 연결할 수 있어 클라우드 번역 API 비용을 절감하면서 모든 원문과 번역문을 Mac 안에만 보관합니다.",
+    "features_h2": "주요 기능",
+    "shots_h2": "스크린샷",
+    "features": [
+      [
+        "공식 Chrome / Safari 이중언어 웹 번역 확장 프로그램",
+        "49개 언어, 이중언어/번역문 전용 전환, 4가지 스타일, 원본 레이아웃 보존, 원문을 저장하지 않는 로컬 해시 캐시를 지원합니다. Safari 확장 프로그램은 Mac 앱에 내장되어 있으며, Chrome 확장 프로그램은 Ollama·LM Studio·OpenAI·DeepSeek 등 모든 OpenAI 호환 API와 독립 실행도 가능합니다."
+      ],
+      [
+        "브라우저 번역 플러그인 로컬 배포 (클라우드 API 비용 절감)",
+        "127.0.0.1:18081에서 OpenAI 호환 로컬 엔드포인트를 제공합니다. OpenAI 호환 브라우저 번역 플러그인에 로컬 주소만 입력하면 토큰당 API 요금 없이 Apple Silicon 로컬 모델을 바로 사용할 수 있습니다. 고정 모델 별칭(local-translate) 덕분에 플러그인 설정을 바꾸지 않고 언제든 모델을 전환할 수 있으며, 포트(1024–65535)와 동시 처리 수(무료 1–2, Pro 3–4)도 자유롭게 설정할 수 있습니다."
+      ],
+      [
+        "엄선된 모델 카탈로그 &amp; 사용자 지정 MLX 모델",
+        "약 1 GB 경량 모델 Hy-MT2 1.8B · 4-bit를 포함한 7가지 오픈소스 MLX 번역 모델을 필요할 때 다운로드하며 일시정지·이어받기, 미러 소스 선택을 지원합니다. Pro에서는 호환되는 Hugging Face MLX 모델을 온라인 검색·가져오기하고 재사용 가능한 프롬프트 템플릿과 중지 시퀀스를 관리할 수 있습니다."
+      ],
+      [
+        "내장 &#x27;빠른 번역&#x27; 작업 공간",
+        "브라우저 플러그인 없이도 앱 내에서 바로 번역할 수 있습니다. 원본 언어 자동 감지, 다국어 번역, 실시간 스트리밍 출력, 원클릭 복사 및 토큰 수·속도·TTFT 실시간 표시를 지원합니다."
+      ],
+      [
+        "실제 로컬 벤치마크 &amp; 데이터 초기화",
+        "Mac에서 측정된 모델별 평균·최고·최저 속도와 첫 토큰 지연 시간(TTFT)을 기록하여 &#x27;개요&#x27;, &#x27;모델&#x27; 화면과 메뉴 막대 전환 목록에 바로 표시하고, &#x27;성능 데이터&#x27;에서 최근 7일 속도 추세, 최근 15분 활성 처리량 차트 및 원클릭 데이터 초기화를 제공합니다."
+      ],
+      [
+        "메뉴 막대 유틸리티 &amp; 빠른 모델 전환",
+        "개요 화면과 메뉴 막대(최대 6개 모델 직접 표시, 초과 시 스크롤)에서 즉시 모델을 전환하고 게이트웨이 상태와 남은 무료 토큰 확인, 로그인 시 자동 실행을 설정할 수 있습니다."
+      ],
+      [
+        "iCloud 동기화",
+        "사용 통계와 설정(포트, 활성 모델, 다운로드 소스)만 iCloud로 동기화하며 대용량 모델 가중치 파일은 동기화하지 않습니다. 재설치나 새 Mac에서도 기록과 설정이 자동으로 복원됩니다."
+      ],
+      [
+        "개인정보 보호 우선",
+        "번역 원문과 번역문은 디스크에 저장되거나 외부로 전송되지 않습니다. 익명화된 소요 시간과 토큰 통계만 로컬에 기록됩니다."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ko/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "도움말 및 지원",
+      "개인정보 처리방침",
+      "이용 약관(EULA)"
+    ],
+    "support_body": "<h1>도움말 및 지원</h1>\n      <p>문제가 있으면 <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>(으)로 이메일을 보내 주세요. Mac 모델, macOS 버전, 사용 중인 모델을 함께 알려 주세요.</p>\n      <h3>시스템 요구 사항</h3>\n      <p>Apple 실리콘(M 시리즈) Mac, macOS 14 이상. 메모리 16GB 이상을 권장하며, 모델마다 1~5GB의 디스크 공간이 필요합니다.</p>\n      <h3>어떻게 시작하나요?</h3>\n      <p>'모델 센터'에서 모델을 하나 다운로드하세요(처음에는 작은 모델을 권장합니다). 다운로드가 끝나면 '빠른 번역'에서 번역하거나 브라우저 번역 확장 프로그램이 로컬 인터페이스를 사용하게 할 수 있습니다.</p>\n      <h3>공식 Chrome / Safari 확장 프로그램은 어떻게 사용하나요?</h3>\n      <p>Safari 확장 프로그램은 LocalTranslate Mac 앱에 내장되어 있으며(Safari › 설정 › 확장 프로그램에서 활성화), Chrome 확장 프로그램은 Chrome 웹 스토어에서 단독 설치할 수 있습니다. LocalTranslate(127.0.0.1:18081)에 자동 연결되거나, 사용자 지정 API 모드로 Ollama·LM Studio·OpenAI·DeepSeek 등 모든 OpenAI 호환 API에 연결할 수 있습니다. <code>Option+A</code>(<code>Alt+A</code>)로 즉시 번역/복원할 수 있습니다.</p>\n      <h3>브라우저 번역 확장 프로그램은 어떻게 연결하나요?</h3>\n      <p>확장 프로그램에서 '사용자 지정 OpenAI 호환' 서비스를 선택하고, 엔드포인트에 <code>http://127.0.0.1:18081/v1/chat/completions</code>(포트는 앱 설정에 표시된 값), 모델에 <code>local-translate</code>을 입력하세요. API 키는 아무 값이나 입력해도 됩니다(로컬 인터페이스는 확인하지 않습니다).</p>\n      <h3>포트가 이미 사용 중이에요</h3>\n      <p>앱 설정에서 포트를 1024~65535 사이의 다른 값으로 바꾸면 바로 적용됩니다. 확장 프로그램의 주소도 함께 바꿔 주세요.</p>\n      <h3>모델 다운로드가 느리거나 실패해요</h3>\n      <p>'모델 센터'에서 다운로드 소스(Hugging Face 또는 hf-mirror.com)를 바꾼 뒤 다시 시도하세요. 이미 받은 파일은 유지됩니다.</p>\n      <h3>무료 사용량은 어떻게 계산되나요?</h3>\n      <p>무료 버전은 하루 18,888 출력 토큰을 제공하며 매일 현지 시간 자정에 초기화됩니다(동시 실행 1–2). Pro는 무제한 번역, 사용자 지정 Hugging Face MLX 모델, 프롬프트 템플릿 관리, 3–4 동시 실행 및 iCloud 동기화를 지원합니다.</p>\n      <h3>구매 복원, 구독 취소, 환불</h3>\n      <p>앱 설정의 구독 화면에서 '구매 복원'을 클릭하세요. 구독 취소는 App Store의 '계정 › 구독'에서 할 수 있습니다. 결제는 Apple이 처리하며, 환불은 <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>에서 요청하세요.</p>\n      <h3>번역 내용이 업로드되나요?</h3>\n      <p>아니요. 원문과 번역문은 Mac에서만 처리되며 디스크에 저장하거나 업로드하지 않습니다. 자세한 내용은 <a href=\"/LocalTranslate/privacy/\">개인정보 처리방침</a>을 참고하세요.</p>",
+    "privacy_body": "<h1>개인정보 처리방침</h1>\n      <p class=\"meta\">시행일: 2026년 12월 6일</p>\n      <p>LocalTranslate는 Mac에서 오프라인으로 작동하는 번역 앱입니다. 원칙은 간단합니다. <strong>번역하는 내용은 사용자의 Mac에서만 처리되며 저희나 제3자에게 전송되지 않습니다.</strong></p>\n      <h3>번역 내용</h3>\n      <p>원문과 번역문은 Mac에서 실행되는 모델이 메모리에서만 처리하며, 번역이 끝나면 폐기됩니다. 디스크에 저장하거나 iCloud를 포함한 어떤 서버에도 업로드하지 않습니다.</p>\n      <h3>Mac에 저장되는 사용 기록</h3>\n      <p>모델별 속도 표시와 하루 무료 토큰 한도 계산을 위해 요청마다 시간, 사용 모델, 토큰 수, 소요 시간, 첫 토큰까지의 시간, 결과 상태, 요청 출처를 Mac에 저장합니다. 번역 내용은 포함되지 않습니다. 또한 사용자의 여러 Mac을 구분하기 위한 용도로만 무작위 기기 식별자를 만들며, 이는 신원, 하드웨어 일련번호, 광고 식별자와 무관합니다.</p>\n      <h3>iCloud 동기화</h3>\n      <p>Mac이 iCloud에 로그인되어 있으면 위 사용 기록과 앱 설정(포트, 선택한 모델 등)을 사용자 본인의 iCloud 계정에 저장하여 재설치하거나 Mac을 바꿔도 이어서 사용할 수 있게 합니다. 저희는 이 데이터를 읽을 수 없습니다. 시스템 설정에서 이 앱의 iCloud 접근을 끌 수 있습니다.</p>\n      <h3>모델 다운로드</h3>\n      <p>모델은 앱에 포함되어 있지 않습니다. '모델 센터'에서 모델을 다운로드하면 선택한 소스(Hugging Face 또는 hf-mirror.com)에 직접 연결합니다. 해당 소스는 일반 웹사이트처럼 IP 주소 등의 정보를 받으며, 각자의 개인정보 처리방침이 적용됩니다. 모델 다운로드 외에는 앱이 스스로 다른 서버에 연결하지 않습니다.</p>\n      <h3>로컬 인터페이스</h3>\n      <p>앱은 로컬 주소 127.0.0.1에서 번역 인터페이스를 제공합니다. 같은 Mac의 프로그램(설치한 브라우저 번역 확장 프로그램 등)만 접근할 수 있으며, 네트워크나 인터넷의 다른 기기는 연결할 수 없습니다.</p>\n      <h3>구매</h3>\n      <p>구독과 평생 구매는 Apple의 App Store를 통해 처리됩니다. 저희는 결제 정보를 받지 않으며, Apple로부터 Pro 잠금 해제 여부만 알 수 있습니다.</p>\n      <h3>브라우저 확장 프로그램 (Chrome &amp; Safari)</h3>\n      <p>공식 Chrome 및 Safari 확장 프로그램도 개발자 서버 없이 무추적 원칙을 따르며 방문 기록이나 개인정보를 수집하지 않습니다. 모든 설정과 선택적 로컬 번역 캐시는 브라우저의 storage.local에만 저장됩니다(캐시는 64-bit FNV-1a 해시 키만 사용하며 원문을 저장하지 않고 언제든 끄거나 삭제 가능). 기본값은 127.0.0.1 / localhost만 접근하며, 외부 OpenAI 호환 API를 직접 설정한 경우에만 해당 단일 도메인에 선택적 호스트 권한을 요청하여 브라우저에서 직접 전송합니다.</p>\n      <h3>저희가 하지 않는 일</h3>\n      <p>개인정보를 수집하지 않으며 계정도 필요 없습니다. 분석, 광고, 추적 도구를 사용하지 않고 앱이나 웹사이트를 넘나들며 추적하지 않습니다. 데이터를 판매하거나 공유하지 않습니다. 13세 미만 아동을 포함해 누구의 개인정보도 수집하지 않습니다.</p>\n      <h3>데이터 삭제</h3>\n      <p>앱을 삭제하면 다운로드한 모델을 포함해 Mac의 모든 데이터가 삭제됩니다. iCloud의 동기화 기록은 '시스템 설정 › Apple 계정 › iCloud › 관리'에서 삭제할 수 있습니다.</p>\n      <h3>변경 및 문의</h3>\n      <p>이 방침이 변경되면 이 페이지와 시행일을 업데이트합니다. 개인정보 관련 문의는 <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>(으)로 보내 주세요.</p>"
+  },
+  "de": {
+    "label": "Deutsch",
+    "home_label": "Startseite",
+    "brand": "Lokale Übersetzung",
+    "index_title": "Lokale Übersetzung: Sparsam",
+    "support_title": "Hilfe & Support - Lokale Übersetzung",
+    "privacy_title": "Datenschutzerklärung - Lokale Übersetzung",
+    "h1": "Lokale Übersetzung",
+    "tagline": "Offline-Übersetzung für Mac",
+    "mac_btn": "Im Mac App Store laden",
+    "chrome_btn": "Zu Chrome hinzufügen",
+    "lead": "LocalTranslate bringt schnelle, private Offline-Übersetzung auf Apple Silicon Macs. Nutzen Sie die integrierte „Schnellübersetzung“ direkt in der App oder betreiben Sie LocalTranslate als lokales OpenAI-kompatibles Backend für Browser-Übersetzungs-Plugins – so sparen Sie laufende Cloud-API-Gebühren, und kein einziges Wort verlässt Ihren Mac.",
+    "features_h2": "Hauptfunktionen",
+    "shots_h2": "Bildschirmfotos",
+    "features": [
+      [
+        "Offizielle Chrome- &amp; Safari-Erweiterungen",
+        "Übersetze Webseiten in 49 Sprachen zweisprachig oder rein übersetzt – mit 4 Stilen, originalgetreuem Layout und lokalem Hash-Cache. Die Safari-Erweiterung ist in der Mac-App enthalten; die Chrome-Erweiterung läuft auch eigenständig mit Ollama, LM Studio, OpenAI oder DeepSeek."
+      ],
+      [
+        "Lokales Backend für Browser-Plugins (keine Cloud-API-Kosten)",
+        "Stellt unter 127.0.0.1:18081 einen OpenAI-kompatiblen Endpunkt bereit, damit kompatible Übersetzungs-Plugins direkt auf lokale Modelle zugreifen können – ohne Token-Abrechnung. Dank festem Modell-Alias (local-translate) wechseln Sie Modelle jederzeit, ohne Plugin-Einstellungen zu ändern. Port (1024–65535) und Parallelität (1–2 Gratis, 3–4 Pro) sind frei konfigurierbar."
+      ],
+      [
+        "Kuratierter Modellkatalog &amp; eigene MLX-Modelle",
+        "Laden Sie 7 ausgewählte Open-Source-MLX-Übersetzungsmodelle bei Bedarf herunter (angeführt vom ~1 GB schnellen Einstiegsmodell Hy-MT2 1.8B · 4-bit), mit Pause/Fortsetzen und Mirror-Wahl. Mit Pro suchen und importieren Sie beliebige kompatible Hugging-Face-MLX-Modelle und verwalten wiederverwendbare Prompt-Vorlagen."
+      ],
+      [
+        "Integrierte Schnellübersetzung",
+        "Direkt in der App übersetzen, ganz ohne Browser-Plugin. Mit automatischer Spracherkennung, Streaming-Ausgabe, Ein-Klick-Kopie sowie Live-Anzeige von Token, Geschwindigkeit und TTFT."
+      ],
+      [
+        "Echte lokale Messwerte &amp; Daten-Reset",
+        "Erfasst Durchschnitts-, Maximal- und Minimalgeschwindigkeit sowie Time-to-First-Token (TTFT) pro Modell auf Ihrem Mac – direkt sichtbar in „Übersicht“, „Modelle“ und der Menüleiste, ergänzt durch 7-Tage-Verlauf, 15-Minuten-Durchsatz und Ein-Klick-Reset unter „Leistung“."
+      ],
+      [
+        "Menüleiste &amp; schneller Modellwechsel",
+        "Wechseln Sie Modelle per Klick in der Übersicht oder Menüleiste (bis zu 6 Modelle direkt sichtbar, darüber scrollbar), prüfen Sie Status und verbleibende Gratis-Token und aktivieren Sie den Start bei Anmeldung."
+      ],
+      [
+        "iCloud-Sync über Neuinstallationen",
+        "Synchronisiert Statistiken und Einstellungen (Port, Modell, Download-Quelle) über iCloud – niemals große Modellgewichte – für nahtlose Wiederherstellung."
+      ],
+      [
+        "Datenschutz zuerst",
+        "Ausgangstexte und Übersetzungen werden weder gespeichert noch hochgeladen. Lokal werden nur anonymisierte Zeit- und Token-Kennzahlen erfasst."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/de/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Hilfe &amp; Support",
+      "Datenschutzerklärung",
+      "Nutzungsbedingungen (EULA)"
+    ],
+    "support_body": "<h1>Hilfe &amp; Support</h1>\n      <p>Brauchst du Hilfe? Schreib an <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> und nenne dein Mac-Modell, die macOS-Version und das verwendete Modell.</p>\n      <h3>Systemvoraussetzungen</h3>\n      <p>Ein Mac mit Apple Chip (M-Serie) und macOS 14 oder neuer. Empfohlen sind 16 GB Arbeitsspeicher oder mehr; jedes Modell braucht 1–5 GB Speicherplatz.</p>\n      <h3>Wie fange ich an?</h3>\n      <p>Öffne das Modellcenter und lade ein Modell (für den Anfang ein kleineres). Danach kannst du in „Schnellübersetzung“ übersetzen oder eine Browser-Übersetzungserweiterung die lokale Schnittstelle nutzen lassen.</p>\n      <h3>Wie nutze ich die offiziellen Chrome- und Safari-Erweiterungen?</h3>\n      <p>Die Safari-Erweiterung ist in LocalTranslate für Mac enthalten (in Safari › Einstellungen › Erweiterungen aktivieren). Die Chrome-Erweiterung funktioniert auch eigenständig mit Ollama, LM Studio, OpenAI, DeepSeek oder jeder OpenAI-kompatiblen API sowie automatisch mit 127.0.0.1:18081. Mit <code>Alt+A</code> schaltest du die Übersetzung direkt um.</p>\n      <h3>Wie verbinde ich eine Browser-Übersetzungserweiterung?</h3>\n      <p>Wähle in der Erweiterung einen benutzerdefinierten OpenAI-kompatiblen Dienst. Trage als Adresse <code>http://127.0.0.1:18081/v1/chat/completions</code> ein (Port wie in den App-Einstellungen angezeigt), als Modell <code>local-translate</code> und einen beliebigen API-Schlüssel – die lokale Schnittstelle prüft ihn nicht.</p>\n      <h3>Der Port ist belegt</h3>\n      <p>Ändere den Port in den Einstellungen auf einen Wert zwischen 1024 und 65535. Das gilt sofort; passe auch die Adresse in der Erweiterung an.</p>\n      <h3>Modelldownload ist langsam oder schlägt fehl</h3>\n      <p>Wechsle im Modellcenter die Downloadquelle (Hugging Face oder hf-mirror.com) und versuche es erneut. Bereits geladene Dateien bleiben erhalten.</p>\n      <h3>Wie wird das Gratiskontingent berechnet?</h3>\n      <p>Die Gratisversion bietet 18.888 Ausgabe-Tokens pro Tag, zurückgesetzt um Mitternacht Ortszeit, mit 1–2 parallelen Slots. Pro schaltet unbegrenzte Übersetzungen, eigene Hugging Face MLX-Modelle, Prompt-Vorlagen, 3–4 Parallelität und iCloud-Sync frei.</p>\n      <h3>Käufe wiederherstellen, kündigen oder erstatten</h3>\n      <p>Klicke auf der Abo-Seite in den Einstellungen auf „Käufe wiederherstellen“. Kündigen kannst du im App Store unter Account › Abonnements. Zahlungen wickelt Apple ab; Erstattungen beantragst du unter <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Wird mein Text hochgeladen?</h3>\n      <p>Nein. Ausgangstext und Übersetzungen werden nur auf deinem Mac verarbeitet und weder gespeichert noch hochgeladen. Siehe <a href=\"/LocalTranslate/privacy/\">Datenschutzerklärung</a>.</p>",
+    "privacy_body": "<h1>Datenschutzerklärung</h1>\n      <p class=\"meta\">Gültig ab: 5. Dezember 2026</p>\n      <p>LocalTranslate ist eine Übersetzungs-App, die offline auf deinem Mac läuft. Unser Grundsatz ist einfach: <strong>Was du übersetzt, wird nur auf deinem Mac verarbeitet und nie an uns oder Dritte gesendet.</strong></p>\n      <h3>Übersetzte Inhalte</h3>\n      <p>Ausgangstext und Übersetzungen werden von einem Modell auf deinem Mac im Arbeitsspeicher verarbeitet und nach der Übersetzung verworfen. Die App speichert sie nie auf der Festplatte und lädt sie auf keinen Server hoch, auch nicht in iCloud.</p>\n      <h3>Nutzungsdaten auf deinem Mac</h3>\n      <p>Um die Geschwindigkeit jedes Modells auf deinem Mac anzuzeigen und das tägliche Gratiskontingent zu verfolgen, speichert die App zu jeder Anfrage Zeitpunkt, Modell, Tokenanzahl, Dauer, Zeit bis zum ersten Token, Status und Herkunft. Übersetzte Inhalte sind nie enthalten. Außerdem erzeugt die App eine zufällige Gerätekennung, die nur dazu dient, deine eigenen Macs zu unterscheiden; sie ist weder mit deiner Identität noch mit der Seriennummer oder einer Werbe-ID verknüpft.</p>\n      <h3>iCloud-Synchronisierung</h3>\n      <p>Ist dein Mac bei iCloud angemeldet, sichert die App diese Nutzungsdaten und ihre Einstellungen (Port, gewähltes Modell usw.) in deinem eigenen iCloud-Account, damit sie nach einer Neuinstallation oder auf einem neuen Mac erhalten bleiben. Wir können diese Daten nicht lesen. Du kannst den iCloud-Zugriff der App in den Systemeinstellungen deaktivieren.</p>\n      <h3>Modelldownloads</h3>\n      <p>Modelle sind nicht in der App enthalten. Lädst du im Modellcenter ein Modell, verbindet sich die App direkt mit der gewählten Quelle (Hugging Face oder hf-mirror.com). Wie jede Website erhält diese Quelle Netzwerkdaten wie deine IP-Adresse; es gilt ihre eigene Datenschutzerklärung. Abgesehen von Modelldownloads verbindet sich die App von sich aus mit keinem anderen Server.</p>\n      <h3>Lokale Schnittstelle</h3>\n      <p>Die App bietet eine Übersetzungsschnittstelle unter der lokalen Adresse 127.0.0.1. Nur Programme auf deinem eigenen Mac (etwa eine installierte Übersetzungserweiterung) können darauf zugreifen; andere Geräte im Netzwerk oder Internet nicht.</p>\n      <h3>Käufe</h3>\n      <p>Abos und der Einmalkauf werden von Apple über den App Store abgewickelt. Wir erhalten nie deine Zahlungsdaten, sondern erfahren von Apple nur, ob Pro freigeschaltet ist.</p>\n      <h3>Browser-Erweiterungen (Chrome &amp; Safari)</h3>\n      <p>Die offiziellen Chrome- und Safari-Erweiterungen arbeiten ebenfalls ohne Entwickler-Server und ohne Tracking. Alle Einstellungen sowie der optionale lokale Cache liegen ausschließlich in storage.local des Browsers (nur 64-Bit-FNV-1a-Hashes, kein Originaltext, jederzeit löschbar). Standardmäßig wird nur 127.0.0.1 / localhost kontaktiert; bei einer externen OpenAI-kompatiblen API wird die optionale Host-Berechtigung nur für diese eine Domain angefordert.</p>\n      <h3>Was wir nicht tun</h3>\n      <p>Wir erfassen keine personenbezogenen Daten, ein Account ist nicht nötig. Wir nutzen keine Analyse-, Werbe- oder Tracking-Tools und verfolgen dich nicht über Apps oder Websites hinweg. Wir verkaufen oder teilen keine Daten. Die App erfasst von niemandem personenbezogene Daten, auch nicht von Kindern unter 13 Jahren.</p>\n      <h3>Daten löschen</h3>\n      <p>Wenn du die App löschst, werden alle ihre Daten auf deinem Mac entfernt, einschließlich geladener Modelle. Synchronisierte Daten in iCloud kannst du unter Systemeinstellungen › Apple Account › iCloud › Verwalten löschen.</p>\n      <h3>Änderungen und Kontakt</h3>\n      <p>Ändert sich diese Erklärung, aktualisieren wir diese Seite und das Datum. Bei Fragen zum Datenschutz schreib an <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "fr": {
+    "label": "Français",
+    "home_label": "Accueil",
+    "brand": "Traduction Locale",
+    "index_title": "Traduction Locale : Légère",
+    "support_title": "Aide et assistance - Traduction Locale",
+    "privacy_title": "Politique de confidentialité - Traduction Locale",
+    "h1": "Traduction Locale",
+    "tagline": "Traduction hors ligne sur Mac",
+    "mac_btn": "Télécharger dans le Mac App Store",
+    "chrome_btn": "Ajouter à Chrome",
+    "lead": "LocalTranslate apporte une traduction rapide, privée et hors ligne aux Mac Apple Silicon. Utilisez l&#x27;outil intégré « Traduction rapide » ou exécutez l&#x27;app comme passerelle locale compatible OpenAI pour vos extensions de traduction dans le navigateur : vous évitez les frais récurrents d&#x27;API cloud tout en gardant chaque mot sur votre Mac.",
+    "features_h2": "Fonctionnalités clés",
+    "shots_h2": "Captures d’écran",
+    "features": [
+      [
+        "Extensions officielles Chrome et Safari",
+        "Traduisez vos pages web en 49 langues en mode bilingue ou traduction seule, avec 4 styles soignés, respect de la mise en page et cache local par hachage. L’extension Safari est intégrée à l’app Mac ; l’extension Chrome fonctionne aussi en autonomie avec Ollama, LM Studio, OpenAI ou DeepSeek."
+      ],
+      [
+        "Passerelle locale pour extensions navigateur (zéro frais d&#x27;API cloud)",
+        "expose un point de terminaison local compatible OpenAI sur 127.0.0.1:18081 pour connecter vos extensions de traduction compatibles OpenAI directement aux modèles sur votre Mac, sans facturation au jeton. L&#x27;alias de modèle fixe (local-translate) permet de changer de modèle à tout moment sans modifier les réglages de l&#x27;extension, avec port personnalisable (1024–65535) et concurrence réglable (1–2 gratuit, 3–4 Pro)."
+      ],
+      [
+        "Catalogue sélectionné et modèles MLX personnalisés",
+        "téléchargez à la demande 7 modèles de traduction MLX open source (dont le modèle léger d&#x27;environ 1 Go Hy-MT2 1.8B · 4-bit), avec pause/reprise et choix du miroir. Pro permet de rechercher et d&#x27;importer tout modèle Hugging Face MLX compatible et de gérer des modèles d&#x27;invite réutilisables."
+      ],
+      [
+        "Traduction rapide intégrée",
+        "traduisez directement dans l&#x27;app sans aucune extension. Détection automatique de la langue source, traduction multilingue, affichage en continu, copie en un clic et indicateurs en direct (jetons, vitesse et TTFT)."
+      ],
+      [
+        "Mesures réelles et réinitialisation en un clic",
+        "enregistre la vitesse moyenne, maximale et minimale ainsi que le temps jusqu&#x27;au premier jeton (TTFT) par modèle — affichés dans « Vue d&#x27;ensemble », « Modèles » et la barre de menus, avec graphiques sur 7 jours, débit actif sur 15 minutes et réinitialisation des données dans « Statistiques »."
+      ],
+      [
+        "Barre de menus et changement rapide",
+        "changez de modèle en un clic depuis Vue d&#x27;ensemble ou la barre de menus (jusqu&#x27;à 6 modèles visibles directement, défilement au-delà), consultez l&#x27;état et les jetons gratuits restants et activez l&#x27;ouverture au démarrage."
+      ],
+      [
+        "Synchronisation iCloud",
+        "synchronise vos statistiques et préférences (port, modèle actif, source) via iCloud — jamais les fichiers de poids de plusieurs Go — pour tout retrouver après une réinstallation."
+      ],
+      [
+        "Confidentialité avant tout",
+        "les textes sources et traductions ne sont jamais enregistrés sur disque ni envoyés vers un serveur distant. Seules des métriques anonymisées sont conservées localement."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/fr/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Aide et assistance",
+      "Politique de confidentialité",
+      "Conditions d’utilisation (CLUF)"
+    ],
+    "support_body": "<h1>Aide et assistance</h1>\n      <p>Besoin d’aide ? Écrivez à <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> en indiquant le modèle de votre Mac, la version de macOS et le modèle utilisé.</p>\n      <h3>Configuration requise</h3>\n      <p>Un Mac avec puce Apple (série M) sous macOS 14 ou ultérieur. 16 Go de mémoire ou plus recommandés ; chaque modèle occupe 1 à 5 Go d’espace disque.</p>\n      <h3>Comment commencer ?</h3>\n      <p>Ouvrez le Centre des modèles et téléchargez un modèle (un petit modèle est un bon début). Ensuite, traduisez dans Traduction rapide ou laissez une extension de traduction du navigateur utiliser l’interface locale.</p>\n      <h3>Comment utiliser les extensions officielles Chrome et Safari ?</h3>\n      <p>L’extension Safari est incluse avec LocalTranslate pour Mac (activez-la dans Safari › Réglages › Extensions). L’extension Chrome fonctionne aussi de manière autonome via le Chrome Web Store : connexion automatique à 127.0.0.1:18081 ou mode API personnalisée (Ollama, LM Studio, OpenAI, DeepSeek). Utilisez <code>Alt+A</code> pour traduire ou restaurer une page.</p>\n      <h3>Comment connecter une extension de traduction ?</h3>\n      <p>Dans l’extension, choisissez un service personnalisé compatible OpenAI. Indiquez l’adresse <code>http://127.0.0.1:18081/v1/chat/completions</code> (avec le port affiché dans les réglages de l’app), le modèle <code>local-translate</code> et n’importe quelle clé API : l’interface locale ne la vérifie pas.</p>\n      <h3>Le port est déjà utilisé</h3>\n      <p>Dans les réglages, choisissez un autre port entre 1024 et 65535. Le changement s’applique immédiatement ; mettez aussi à jour l’adresse dans votre extension.</p>\n      <h3>Le téléchargement est lent ou échoue</h3>\n      <p>Changez de source (Hugging Face ou hf-mirror.com) dans le Centre des modèles et réessayez. Les fichiers déjà téléchargés sont conservés.</p>\n      <h3>Comment le quota gratuit est-il calculé ?</h3>\n      <p>La version gratuite offre 18 888 tokens de sortie par jour, réinitialisés à minuit (heure locale), avec 1 à 2 requêtes simultanées. Pro débloque la traduction illimitée, les modèles Hugging Face MLX personnalisés, les modèles de prompt, 3 à 4 requêtes simultanées et la synchronisation iCloud.</p>\n      <h3>Restaurer, résilier ou se faire rembourser</h3>\n      <p>Cliquez sur Restaurer les achats dans la page d’abonnement des réglages. Pour résilier, allez dans Compte › Abonnements dans l’App Store. Les paiements sont gérés par Apple ; demandez un remboursement sur <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Mon texte est-il envoyé en ligne ?</h3>\n      <p>Non. Le texte source et les traductions sont traités uniquement sur votre Mac, sans jamais être enregistrés sur disque ni envoyés. Voir la <a href=\"/LocalTranslate/privacy/\">politique de confidentialité</a>.</p>",
+    "privacy_body": "<h1>Politique de confidentialité</h1>\n      <p class=\"meta\">Date d’entrée en vigueur : 6 décembre 2026</p>\n      <p>LocalTranslate est une app de traduction qui fonctionne hors ligne sur votre Mac. Notre principe est simple : <strong>le texte que vous traduisez est traité uniquement sur votre Mac et n’est jamais envoyé à nous ni à des tiers.</strong></p>\n      <h3>Contenu traduit</h3>\n      <p>Le texte source et les traductions sont traités en mémoire par un modèle exécuté sur votre Mac, puis supprimés à la fin de la traduction. L’app ne les enregistre jamais sur disque et ne les envoie à aucun serveur, iCloud compris.</p>\n      <h3>Données d’utilisation sur votre Mac</h3>\n      <p>Pour afficher la vitesse de chaque modèle sur votre Mac et suivre le quota gratuit quotidien, l’app enregistre pour chaque requête l’heure, le modèle utilisé, le nombre de jetons, la durée, le délai du premier jeton, le statut et l’origine de la requête. Aucun contenu traduit n’y figure. L’app crée aussi un identifiant d’appareil aléatoire, utilisé seulement pour distinguer vos propres Mac ; il n’est lié ni à votre identité, ni au numéro de série, ni à un identifiant publicitaire.</p>\n      <h3>Synchronisation iCloud</h3>\n      <p>Si votre Mac est connecté à iCloud, l’app enregistre ces données d’utilisation et ses réglages (port, modèle choisi, etc.) dans votre propre compte iCloud, pour les retrouver après une réinstallation ou sur un nouveau Mac. Nous ne pouvons pas lire ces données. Vous pouvez désactiver l’accès iCloud de l’app dans les Réglages Système.</p>\n      <h3>Téléchargement des modèles</h3>\n      <p>Les modèles ne sont pas inclus dans l’app. Lorsque vous en téléchargez un dans le Centre des modèles, l’app se connecte directement à la source choisie (Hugging Face ou hf-mirror.com). Comme tout site web, cette source reçoit des informations réseau telles que votre adresse IP, et sa propre politique de confidentialité s’applique. En dehors des téléchargements de modèles, l’app ne se connecte à aucun autre serveur de sa propre initiative.</p>\n      <h3>Interface locale</h3>\n      <p>L’app propose une interface de traduction à l’adresse locale 127.0.0.1. Seuls les programmes de votre Mac (par exemple une extension de traduction installée) peuvent y accéder ; les autres appareils du réseau ou d’Internet ne le peuvent pas.</p>\n      <h3>Achats</h3>\n      <p>Les abonnements et l’achat à vie sont gérés par Apple via l’App Store. Nous ne recevons jamais vos informations de paiement ; Apple nous indique seulement si Pro est activé.</p>\n      <h3>Extensions navigateur (Chrome et Safari)</h3>\n      <p>Les extensions officielles Chrome et Safari suivent le même principe zéro suivi : aucun serveur développeur, aucune collecte d’historique ou de données personnelles. Les réglages et le cache local facultatif sont enregistrés uniquement dans storage.local du navigateur (clés de hachage FNV-1a 64 bits sans texte source, effaçable en un clic). Par défaut l’extension ne contacte que 127.0.0.1 / localhost ; si vous configurez une API externe compatible OpenAI, l’autorisation n’est demandée que pour ce domaine précis.</p>\n      <h3>Ce que nous ne faisons pas</h3>\n      <p>Nous ne collectons aucune information personnelle et aucun compte n’est requis. Nous n’utilisons aucun outil d’analyse, de publicité ou de suivi, et ne vous suivons pas d’une app ou d’un site à l’autre. Nous ne vendons ni ne partageons aucune donnée. L’app ne collecte aucune information personnelle, y compris auprès d’enfants de moins de 13 ans.</p>\n      <h3>Supprimer vos données</h3>\n      <p>Supprimer l’app efface toutes ses données de votre Mac, y compris les modèles téléchargés. Les données synchronisées dans iCloud peuvent être supprimées dans Réglages Système › Compte Apple › iCloud › Gérer.</p>\n      <h3>Modifications et contact</h3>\n      <p>Si cette politique change, nous mettrons à jour cette page et sa date d’entrée en vigueur. Pour toute question, écrivez à <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "es": {
+    "label": "Español (España)",
+    "home_label": "Inicio",
+    "brand": "Traducción Local",
+    "index_title": "Traducción Local: Ligera",
+    "support_title": "Ayuda y soporte - Traducción Local",
+    "privacy_title": "Política de privacidad - Traducción Local",
+    "h1": "Traducción Local",
+    "tagline": "Traducción sin conexión en Mac",
+    "mac_btn": "Descargar en el Mac App Store",
+    "chrome_btn": "Añadir a Chrome",
+    "lead": "LocalTranslate ofrece traducción rápida, privada y sin conexión para Mac con Apple Silicon. Úsala de forma independiente con «Traducción rápida» o ejecútala como servidor local compatible con OpenAI para plugins de traducción del navegador: ahorra en costes recurrentes de API en la nube mientras tus textos nunca salen de tu Mac.",
+    "features_h2": "Funciones principales",
+    "shots_h2": "Capturas de pantalla",
+    "features": [
+      [
+        "Extensiones oficiales para Chrome y Safari",
+        "Traduce páginas web a 49 idiomas en modo bilingüe o solo traducción, con 4 estilos cuidados, diseño fiel al original y caché local por hash. La extensión de Safari viene integrada en la app para Mac; la de Chrome también funciona de forma independiente con Ollama, LM Studio, OpenAI o DeepSeek."
+      ],
+      [
+        "Servidor local para plugins de navegador (sin costes de API en la nube)",
+        "ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1:18081 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable (1–2 Gratis, 3–4 Pro)."
+      ],
+      [
+        "Catálogo seleccionado y modelos MLX personalizados",
+        "descarga bajo demanda 7 modelos MLX de código abierto (encabezados por el modelo ligero de ~1 GB Hy-MT2 1.8B · 4-bit), con pausa/reanudación y cambio de espejo. Pro permite buscar e importar cualquier modelo MLX compatible de Hugging Face y gestionar plantillas de prompts reutilizables."
+      ],
+      [
+        "Traducción rápida integrada",
+        "traduce directamente en la app sin instalar ningún plugin. Incluye detección automática del idioma de origen, traducción multilingüe, salida en streaming, copia en un clic y métricas en vivo de tokens, velocidad y TTFT."
+      ],
+      [
+        "Métricas reales y restablecimiento en un clic",
+        "registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en «Resumen», «Modelos» y la barra de menús, junto con gráficos de 7 días, rendimiento activo de 15 minutos y restablecimiento de datos en «Estadísticas»."
+      ],
+      [
+        "Barra de menús y cambio rápido",
+        "cambia de modelo al instante desde Resumen o la barra de menús (hasta 6 modelos visibles directamente y desplazamiento para más), consulta el estado y los tokens gratuitos restantes y activa la apertura al iniciar sesión."
+      ],
+      [
+        "Sincronización con iCloud",
+        "sincroniza estadísticas y preferencias (puerto, modelo activo, fuente) mediante iCloud — nunca los archivos pesados de modelos — para restaurarlo todo tras reinstalar."
+      ],
+      [
+        "Privacidad ante todo",
+        "ni el texto original ni las traducciones se guardan en disco ni se envían fuera de tu Mac. Solo se almacenan métricas anónimas de tiempo y tokens."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Ayuda y soporte",
+      "Política de privacidad",
+      "Términos de uso (EULA)"
+    ],
+    "support_body": "<h1>Ayuda y soporte</h1>\n      <p>¿Necesitas ayuda? Escribe a <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> indicando el modelo de tu Mac, la versión de macOS y el modelo que usas.</p>\n      <h3>Requisitos</h3>\n      <p>Un Mac con chip de Apple (serie M) y macOS 14 o posterior. Se recomiendan 16 GB de memoria o más; cada modelo ocupa entre 1 y 5 GB de disco.</p>\n      <h3>¿Cómo empiezo?</h3>\n      <p>Abre el Centro de modelos y descarga un modelo (uno pequeño es buena primera opción). Cuando termine, traduce en Traducción rápida o deja que una extensión de traducción del navegador use la interfaz local.</p>\n      <h3>¿Cómo uso las extensiones oficiales de Chrome y Safari?</h3>\n      <p>La extensión de Safari viene incluida en LocalTranslate para Mac (actívala en Safari › Ajustes › Extensiones). La extensión de Chrome también funciona de forma independiente con Ollama, LM Studio, OpenAI, DeepSeek o cualquier API compatible con OpenAI, además de conectarse automáticamente a 127.0.0.1:18081. Pulsa <code>Alt+A</code> para traducir o restaurar.</p>\n      <h3>¿Cómo conecto una extensión de traducción?</h3>\n      <p>En la extensión, elige un servicio personalizado compatible con OpenAI. Usa la dirección <code>http://127.0.0.1:18081/v1/chat/completions</code> (con el puerto que aparece en los ajustes de la app), el modelo <code>local-translate</code> y cualquier clave API: la interfaz local no la comprueba.</p>\n      <h3>El puerto ya está en uso</h3>\n      <p>Cambia el puerto en los ajustes a cualquier valor entre 1024 y 65535. Se aplica al instante; actualiza también la dirección en la extensión.</p>\n      <h3>La descarga de modelos es lenta o falla</h3>\n      <p>Cambia la fuente de descarga (Hugging Face o hf-mirror.com) en el Centro de modelos y vuelve a intentarlo. Los archivos ya descargados se conservan.</p>\n      <h3>¿Cómo se calcula el uso gratuito?</h3>\n      <p>La versión gratuita incluye 18,888 tokens de salida al día, que se restablecen a medianoche (hora local), con 1–2 solicitudes simultáneas. Pro desbloquea traducción ilimitada, modelos Hugging Face MLX personalizados, plantillas de prompts, 3–4 de concurrencia y sincronización con iCloud.</p>\n      <h3>Restaurar compras, cancelar o pedir un reembolso</h3>\n      <p>Haz clic en Restaurar compras en la página de suscripción de los ajustes. Para cancelar, ve a Cuenta › Suscripciones en el App Store. Los pagos los gestiona Apple; solicita reembolsos en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>¿Se sube mi texto?</h3>\n      <p>No. El texto original y las traducciones se procesan solo en tu Mac y nunca se guardan en disco ni se suben. Consulta la <a href=\"/LocalTranslate/privacy/\">política de privacidad</a>.</p>",
+    "privacy_body": "<h1>Política de privacidad</h1>\n      <p class=\"meta\">Fecha de entrada en vigor: 6 de diciembre de 2026</p>\n      <p>LocalTranslate es una app de traducción que funciona sin conexión en tu Mac. Nuestro principio es sencillo: <strong>el texto que traduces se procesa solo en tu Mac y nunca se envía a nosotros ni a terceros.</strong></p>\n      <h3>Contenido traducido</h3>\n      <p>El texto original y las traducciones se procesan en memoria con un modelo que se ejecuta en tu Mac y se descartan al terminar. La app nunca los guarda en disco ni los sube a ningún servidor, iCloud incluido.</p>\n      <h3>Registros de uso en tu Mac</h3>\n      <p>Para mostrar la velocidad de cada modelo en tu Mac y controlar el uso gratuito diario, la app guarda de cada solicitud la hora, el modelo, el número de tokens, la duración, el tiempo hasta el primer token, el estado y el origen. Estos registros nunca incluyen contenido traducido. La app también crea un identificador de dispositivo aleatorio que solo sirve para distinguir tus propios Mac; no está vinculado a tu identidad, al número de serie ni a ningún identificador publicitario.</p>\n      <h3>Sincronización con iCloud</h3>\n      <p>Si tu Mac tiene sesión iniciada en iCloud, la app guarda esos registros y sus ajustes (puerto, modelo elegido, etc.) en tu propia cuenta de iCloud para conservarlos al reinstalar o cambiar de Mac. Nosotros no podemos leer estos datos. Puedes desactivar el acceso de la app a iCloud en Ajustes del Sistema.</p>\n      <h3>Descarga de modelos</h3>\n      <p>Los modelos no vienen incluidos en la app. Al descargar uno en el Centro de modelos, la app se conecta directamente a la fuente elegida (Hugging Face o hf-mirror.com). Como cualquier sitio web, esa fuente recibe información de red como tu dirección IP y se rige por su propia política de privacidad. Aparte de las descargas de modelos, la app no se conecta por sí sola a ningún otro servidor.</p>\n      <h3>Interfaz local</h3>\n      <p>La app ofrece una interfaz de traducción en la dirección local 127.0.0.1. Solo pueden usarla los programas de tu propio Mac (por ejemplo, una extensión de traducción que hayas instalado); otros dispositivos de tu red o de internet no pueden conectarse.</p>\n      <h3>Compras</h3>\n      <p>Las suscripciones y la compra única las gestiona Apple a través del App Store. Nunca recibimos tus datos de pago; Apple solo nos indica si Pro está activado.</p>\n      <h3>Extensiones de navegador (Chrome y Safari)</h3>\n      <p>Las extensiones oficiales para Chrome y Safari siguen el mismo principio de cero rastreo: sin servidores del desarrollador y sin recopilar historial ni datos personales. Los ajustes y la caché local opcional se guardan solo en storage.local del navegador (solo claves hash FNV-1a de 64 bits, sin texto original, desactivable o borrable en cualquier momento). Por defecto solo accede a 127.0.0.1 / localhost; si configuras una API externa compatible con OpenAI, el permiso opcional se solicita únicamente para ese dominio.</p>\n      <h3>Lo que no hacemos</h3>\n      <p>No recopilamos información personal ni hace falta crear una cuenta. No usamos herramientas de análisis, publicidad ni seguimiento, ni te rastreamos entre apps o sitios web. No vendemos ni compartimos datos. La app no recopila información personal de nadie, incluidos menores de 13 años.</p>\n      <h3>Eliminar tus datos</h3>\n      <p>Al eliminar la app se borran todos sus datos de tu Mac, incluidos los modelos descargados. Los registros sincronizados en iCloud pueden eliminarse en Ajustes del Sistema › Cuenta de Apple › iCloud › Gestionar.</p>\n      <h3>Cambios y contacto</h3>\n      <p>Si esta política cambia, actualizaremos esta página y su fecha de entrada en vigor. Para dudas sobre privacidad, escribe a <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "es-MX": {
+    "label": "Español (México)",
+    "home_label": "Inicio",
+    "brand": "Traducción Local",
+    "index_title": "Traducción Local: Ligera",
+    "support_title": "Ayuda y soporte - Traducción Local",
+    "privacy_title": "Política de privacidad - Traducción Local",
+    "h1": "Traducción Local",
+    "tagline": "Traducción sin conexión en Mac",
+    "mac_btn": "Descargar en el Mac App Store",
+    "chrome_btn": "Agregar a Chrome",
+    "lead": "LocalTranslate ofrece traducción rápida, privada y sin conexión para Mac con Apple Silicon. Úsala de forma independiente con “Traducción rápida” o ejecútala como servidor local compatible con OpenAI para plugins de traducción del navegador: ahorra en costes recurrentes de API en la nube mientras tus textos nunca salen de tu Mac.",
+    "features_h2": "Funciones principales",
+    "shots_h2": "Capturas de pantalla",
+    "features": [
+      [
+        "Extensiones oficiales para Chrome y Safari",
+        "Traduce páginas web a 49 idiomas en modo bilingüe o solo traducción, con 4 estilos cuidados, diseño fiel al original y caché local por hash. La extensión de Safari viene integrada en la app para Mac; la de Chrome también funciona de forma independiente con Ollama, LM Studio, OpenAI o DeepSeek."
+      ],
+      [
+        "Servidor local para plugins de navegador (sin costes de API en la nube)",
+        "ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1:18081 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable (1–2 Gratis, 3–4 Pro)."
+      ],
+      [
+        "Catálogo seleccionado y modelos MLX personalizados",
+        "descarga bajo demanda 7 modelos MLX de código abierto (encabezados por el modelo ligero de ~1 GB Hy-MT2 1.8B · 4-bit), con pausa/reanudación y cambio de espejo. Pro permite buscar e importar cualquier modelo MLX compatible de Hugging Face y gestionar plantillas de prompts reutilizables."
+      ],
+      [
+        "Traducción rápida integrada",
+        "traduce directamente en la app sin instalar ningún plugin. Incluye detección automática del idioma de origen, traducción multilingüe, salida en streaming, copia en un clic y métricas en vivo de tokens, velocidad y TTFT."
+      ],
+      [
+        "Métricas reales y restablecimiento en un clic",
+        "registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en “Resumen”, “Modelos” y la barra de menús, junto con gráficos de 7 días, rendimiento activo de 15 minutos y restablecimiento de datos en “Estadísticas”."
+      ],
+      [
+        "Barra de menús y cambio rápido",
+        "cambia de modelo al instante desde Resumen o la barra de menús (hasta 6 modelos visibles directamente y desplazamiento para más), consulta el estado y los tokens gratuitos restantes y activa la apertura al iniciar sesión."
+      ],
+      [
+        "Sincronización con iCloud",
+        "sincroniza estadísticas y preferencias (puerto, modelo activo, fuente) mediante iCloud — nunca los archivos pesados de modelos — para restaurarlo todo tras reinstalar."
+      ],
+      [
+        "Privacidad ante todo",
+        "ni el texto original ni las traducciones se guardan en disco ni se envían fuera de tu Mac. Solo se almacenan métricas anónimas de tiempo y tokens."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/es-MX/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Ayuda y soporte",
+      "Política de privacidad",
+      "Términos de uso (EULA)"
+    ],
+    "support_body": "<h1>Ayuda y soporte</h1>\n      <p>¿Necesitas ayuda? Escribe a <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> indicando el modelo de tu Mac, la versión de macOS y el modelo que usas.</p>\n      <h3>Requisitos</h3>\n      <p>Un Mac con chip de Apple (serie M) y macOS 14 o posterior. Se recomiendan 16 GB de memoria o más; cada modelo ocupa entre 1 y 5 GB de disco.</p>\n      <h3>¿Cómo empiezo?</h3>\n      <p>Abre el Centro de modelos y descarga un modelo (uno pequeño es buena primera opción). Cuando termine, traduce en Traducción rápida o deja que una extensión de traducción del navegador use la interfaz local.</p>\n      <h3>¿Cómo uso las extensiones oficiales de Chrome y Safari?</h3>\n      <p>La extensión de Safari viene incluida en LocalTranslate para Mac (actívala en Safari › Ajustes › Extensiones). La extensión de Chrome también funciona de forma independiente con Ollama, LM Studio, OpenAI, DeepSeek o cualquier API compatible con OpenAI, además de conectarse automáticamente a 127.0.0.1:18081. Pulsa <code>Alt+A</code> para traducir o restaurar.</p>\n      <h3>¿Cómo conecto una extensión de traducción?</h3>\n      <p>En la extensión, elige un servicio personalizado compatible con OpenAI. Usa la dirección <code>http://127.0.0.1:18081/v1/chat/completions</code> (con el puerto que aparece en los ajustes de la app), el modelo <code>local-translate</code> y cualquier clave API: la interfaz local no la comprueba.</p>\n      <h3>El puerto ya está en uso</h3>\n      <p>Cambia el puerto en los ajustes a cualquier valor entre 1024 y 65535. Se aplica al instante; actualiza también la dirección en la extensión.</p>\n      <h3>La descarga de modelos es lenta o falla</h3>\n      <p>Cambia la fuente de descarga (Hugging Face o hf-mirror.com) en el Centro de modelos y vuelve a intentarlo. Los archivos ya descargados se conservan.</p>\n      <h3>¿Cómo se calcula el uso gratuito?</h3>\n      <p>La versión gratuita incluye 18,888 tokens de salida al día, que se restablecen a medianoche (hora local), con 1–2 solicitudes simultáneas. Pro desbloquea traducción ilimitada, modelos Hugging Face MLX personalizados, plantillas de prompts, 3–4 de concurrencia y sincronización con iCloud.</p>\n      <h3>Restaurar compras, cancelar o pedir un reembolso</h3>\n      <p>Haz clic en Restaurar compras en la página de suscripción de los ajustes. Para cancelar, ve a Cuenta › Suscripciones en el App Store. Los pagos los gestiona Apple; solicita reembolsos en <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>¿Se sube mi texto?</h3>\n      <p>No. El texto original y las traducciones se procesan solo en tu Mac y nunca se guardan en disco ni se suben. Consulta la <a href=\"/LocalTranslate/privacy/\">política de privacidad</a>.</p>",
+    "privacy_body": "<h1>Política de privacidad</h1>\n      <p class=\"meta\">Fecha de entrada en vigor: 6 de diciembre de 2026</p>\n      <p>LocalTranslate es una app de traducción que funciona sin conexión en tu Mac. Nuestro principio es sencillo: <strong>el texto que traduces se procesa solo en tu Mac y nunca se envía a nosotros ni a terceros.</strong></p>\n      <h3>Contenido traducido</h3>\n      <p>El texto original y las traducciones se procesan en memoria con un modelo que se ejecuta en tu Mac y se descartan al terminar. La app nunca los guarda en disco ni los sube a ningún servidor, iCloud incluido.</p>\n      <h3>Registros de uso en tu Mac</h3>\n      <p>Para mostrar la velocidad de cada modelo en tu Mac y controlar el uso gratuito diario, la app guarda de cada solicitud la hora, el modelo, el número de tokens, la duración, el tiempo hasta el primer token, el estado y el origen. Estos registros nunca incluyen contenido traducido. La app también crea un identificador de dispositivo aleatorio que solo sirve para distinguir tus propios Mac; no está vinculado a tu identidad, al número de serie ni a ningún identificador publicitario.</p>\n      <h3>Sincronización con iCloud</h3>\n      <p>Si tu Mac tiene sesión iniciada en iCloud, la app guarda esos registros y sus ajustes (puerto, modelo elegido, etc.) en tu propia cuenta de iCloud para conservarlos al reinstalar o cambiar de Mac. Nosotros no podemos leer estos datos. Puedes desactivar el acceso de la app a iCloud en Ajustes del Sistema.</p>\n      <h3>Descarga de modelos</h3>\n      <p>Los modelos no vienen incluidos en la app. Al descargar uno en el Centro de modelos, la app se conecta directamente a la fuente elegida (Hugging Face o hf-mirror.com). Como cualquier sitio web, esa fuente recibe información de red como tu dirección IP y se rige por su propia política de privacidad. Aparte de las descargas de modelos, la app no se conecta por sí sola a ningún otro servidor.</p>\n      <h3>Interfaz local</h3>\n      <p>La app ofrece una interfaz de traducción en la dirección local 127.0.0.1. Solo pueden usarla los programas de tu propio Mac (por ejemplo, una extensión de traducción que hayas instalado); otros dispositivos de tu red o de internet no pueden conectarse.</p>\n      <h3>Compras</h3>\n      <p>Las suscripciones y la compra única las gestiona Apple a través del App Store. Nunca recibimos tus datos de pago; Apple solo nos indica si Pro está activado.</p>\n      <h3>Extensiones de navegador (Chrome y Safari)</h3>\n      <p>Las extensiones oficiales para Chrome y Safari siguen el mismo principio de cero rastreo: sin servidores del desarrollador y sin recopilar historial ni datos personales. Los ajustes y la caché local opcional se guardan solo en storage.local del navegador (solo claves hash FNV-1a de 64 bits, sin texto original, desactivable o borrable en cualquier momento). Por defecto solo accede a 127.0.0.1 / localhost; si configuras una API externa compatible con OpenAI, el permiso opcional se solicita únicamente para ese dominio.</p>\n      <h3>Lo que no hacemos</h3>\n      <p>No recopilamos información personal ni hace falta crear una cuenta. No usamos herramientas de análisis, publicidad ni seguimiento, ni te rastreamos entre apps o sitios web. No vendemos ni compartimos datos. La app no recopila información personal de nadie, incluidos menores de 13 años.</p>\n      <h3>Eliminar tus datos</h3>\n      <p>Al eliminar la app se borran todos sus datos de tu Mac, incluidos los modelos descargados. Los registros sincronizados en iCloud pueden eliminarse en Ajustes del Sistema › Cuenta de Apple › iCloud › Gestionar.</p>\n      <h3>Cambios y contacto</h3>\n      <p>Si esta política cambia, actualizaremos esta página y su fecha de entrada en vigor. Para dudas sobre privacidad, escribe a <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "pt-BR": {
+    "label": "Português (Brasil)",
+    "home_label": "Início",
+    "brand": "Tradução Local",
+    "index_title": "Tradução Local: Leve",
+    "support_title": "Ajuda e suporte - Tradução Local",
+    "privacy_title": "Política de privacidade - Tradução Local",
+    "h1": "Tradução Local",
+    "tagline": "Tradução offline para Mac",
+    "mac_btn": "Baixar na Mac App Store",
+    "chrome_btn": "Usar no Chrome",
+    "lead": "O LocalTranslate traz tradução rápida, privada e offline para Macs com Apple Silicon. Use de forma independente com a «Tradução Rápida» ou execute como backend local compatível com OpenAI para plugins de tradução no navegador — economizando em taxas recorrentes de API na nuvem enquanto seus textos nunca saem do seu Mac.",
+    "features_h2": "Principais recursos",
+    "shots_h2": "Capturas de tela",
+    "features": [
+      [
+        "Extensões oficiais para Chrome e Safari",
+        "Traduza páginas em 49 idiomas nos modos bilíngue ou só tradução, com 4 estilos, preservação de layout e cache local por hash. A extensão do Safari já vem no app para Mac; a do Chrome também funciona de forma independente com Ollama, LM Studio, OpenAI ou DeepSeek."
+      ],
+      [
+        "Backend local para plugins de navegador (zero custos de API na nuvem)",
+        "oferece um endpoint local compatível com OpenAI em 127.0.0.1:18081 para que plugins de tradução compatíveis com OpenAI traduzam diretamente no seu Mac sem cobrança por token. Com alias de modelo fixo (local-translate), troque de modelo a qualquer momento sem alterar as configurações do plugin, com porta (1024–65535) e concorrência ajustáveis (1–2 Grátis, 3–4 Pro)."
+      ],
+      [
+        "Catálogo selecionado e modelos MLX personalizados",
+        "baixe sob demanda 7 modelos MLX de código aberto (liderados pelo modelo rápido de ~1 GB Hy-MT2 1.8B · 4-bit), com pausa/retomada e seleção de espelho. O Pro permite buscar e importar qualquer modelo MLX compatível do Hugging Face e gerenciar modelos de prompt reutilizáveis."
+      ],
+      [
+        "Tradução Rápida integrada",
+        "traduza direto no app sem precisar de plugin. Inclui detecção automática de idioma, tradução multilíngue, saída em streaming, cópia com um clique e leitura em tempo real de tokens, velocidade e TTFT."
+      ],
+      [
+        "Métricas reais e redefinição em um clique",
+        "registra velocidade média, máxima e mínima e tempo até o primeiro token (TTFT) por modelo no seu Mac — exibidos em «Visão Geral», «Modelos» e na barra de menus, além de gráficos de 7 dias, taxa ativa de 15 minutos e limpeza de métricas em um clique."
+      ],
+      [
+        "Barra de menus e troca rápida",
+        "alterne entre modelos instalados na Visão Geral ou na barra de menus (até 6 modelos visíveis diretamente, rolagem para mais), acompanhe o status e os tokens grátis restantes e ative a abertura no login."
+      ],
+      [
+        "Sincronização via iCloud",
+        "sincroniza estatísticas e preferências (porta, modelo ativo, fonte) pelo iCloud — nunca os arquivos pesados de pesos — restaurando tudo após reinstalar."
+      ],
+      [
+        "Privacidade em primeiro lugar",
+        "textos originais e traduções nunca são gravados em disco nem enviados para fora do Mac. Apenas contagens anônimas de tempo e tokens são salvas localmente."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/pt-BR/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Ajuda e suporte",
+      "Política de privacidade",
+      "Termos de uso (EULA)"
+    ],
+    "support_body": "<h1>Ajuda e suporte</h1>\n      <p>Precisa de ajuda? Escreva para <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> informando o modelo do seu Mac, a versão do macOS e o modelo que você usa.</p>\n      <h3>Requisitos</h3>\n      <p>Um Mac com chip Apple (série M) e macOS 14 ou posterior. Recomendam-se 16 GB de memória ou mais; cada modelo ocupa de 1 a 5 GB de disco.</p>\n      <h3>Como começar?</h3>\n      <p>Abra a Central de modelos e baixe um modelo (um menor é uma boa primeira escolha). Depois, traduza em Tradução rápida ou deixe uma extensão de tradução do navegador usar a interface local.</p>\n      <h3>Como usar as extensões oficiais para Chrome e Safari?</h3>\n      <p>A extensão do Safari já acompanha o LocalTranslate para Mac (ative em Safari › Ajustes › Extensões). A extensão do Chrome também funciona de forma independente com Ollama, LM Studio, OpenAI, DeepSeek ou qualquer API compatível com OpenAI, além de conectar-se automaticamente a 127.0.0.1:18081. Pressione <code>Alt+A</code> para traduzir ou restaurar.</p>\n      <h3>Como conectar uma extensão de tradução?</h3>\n      <p>Na extensão, escolha um serviço personalizado compatível com OpenAI. Use o endereço <code>http://127.0.0.1:18081/v1/chat/completions</code> (com a porta mostrada nos ajustes do app), o modelo <code>local-translate</code> e qualquer chave de API — a interface local não a verifica.</p>\n      <h3>A porta já está em uso</h3>\n      <p>Altere a porta nos ajustes para qualquer valor entre 1024 e 65535. A mudança vale na hora; atualize também o endereço na extensão.</p>\n      <h3>O download do modelo está lento ou falha</h3>\n      <p>Troque a fonte de download (Hugging Face ou hf-mirror.com) na Central de modelos e tente de novo. Os arquivos já baixados são mantidos.</p>\n      <h3>Como a cota gratuita é contada?</h3>\n      <p>A versão gratuita inclui 18.888 tokens de saída por dia, reiniciados à meia-noite (horário local), com 1–2 de concorrência. O Pro desbloqueia tradução ilimitada, modelos Hugging Face MLX personalizados, gerenciamento de prompts, 3–4 de concorrência e sincronização com o iCloud.</p>\n      <h3>Restaurar compras, cancelar ou pedir reembolso</h3>\n      <p>Clique em Restaurar compras na página de assinatura dos ajustes. Para cancelar, vá em Conta › Assinaturas na App Store. Os pagamentos são processados pela Apple; peça reembolso em <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Meu texto é enviado para a internet?</h3>\n      <p>Não. O texto original e as traduções são processados apenas no seu Mac e nunca são gravados em disco nem enviados. Veja a <a href=\"/LocalTranslate/privacy/\">Política de privacidade</a>.</p>",
+    "privacy_body": "<h1>Política de privacidade</h1>\n      <p class=\"meta\">Data de vigência: 6 de dezembro de 2026</p>\n      <p>O LocalTranslate é um app de tradução que funciona offline no seu Mac. Nosso princípio é simples: <strong>o texto que você traduz é processado apenas no seu Mac e nunca é enviado para nós nem para terceiros.</strong></p>\n      <h3>Conteúdo traduzido</h3>\n      <p>O texto original e as traduções são processados na memória por um modelo executado no seu Mac e descartados ao final. O app nunca os grava em disco nem os envia a qualquer servidor, inclusive o iCloud.</p>\n      <h3>Registros de uso no seu Mac</h3>\n      <p>Para mostrar a velocidade de cada modelo no seu Mac e controlar a cota gratuita diária, o app guarda de cada solicitação o horário, o modelo, a contagem de tokens, a duração, o tempo até o primeiro token, o status e a origem. Esses registros nunca contêm conteúdo traduzido. O app também cria um identificador de dispositivo aleatório usado apenas para distinguir seus próprios Macs; ele não está ligado à sua identidade, ao número de série nem a identificadores de publicidade.</p>\n      <h3>Sincronização com o iCloud</h3>\n      <p>Se o seu Mac estiver conectado ao iCloud, o app salva esses registros e os ajustes (porta, modelo escolhido etc.) na sua própria conta do iCloud, para mantê-los ao reinstalar ou trocar de Mac. Nós não conseguimos ler esses dados. Você pode desativar o acesso do app ao iCloud nos Ajustes do Sistema.</p>\n      <h3>Download de modelos</h3>\n      <p>Os modelos não vêm incluídos no app. Ao baixar um modelo na Central de modelos, o app se conecta diretamente à fonte escolhida (Hugging Face ou hf-mirror.com). Como qualquer site, essa fonte recebe informações de rede como seu endereço IP, e a política de privacidade dela se aplica. Fora os downloads de modelos, o app não se conecta por conta própria a nenhum outro servidor.</p>\n      <h3>Interface local</h3>\n      <p>O app oferece uma interface de tradução no endereço local 127.0.0.1. Somente programas do seu próprio Mac (por exemplo, uma extensão de tradução instalada) podem acessá-la; outros dispositivos da rede ou da internet não.</p>\n      <h3>Compras</h3>\n      <p>Assinaturas e a compra vitalícia são processadas pela Apple na App Store. Nunca recebemos seus dados de pagamento; a Apple só nos informa se o Pro está ativo.</p>\n      <h3>Extensões de navegador (Chrome e Safari)</h3>\n      <p>As extensões oficiais para Chrome e Safari seguem o mesmo princípio de rastreamento zero: sem servidores do desenvolvedor e sem coleta de histórico ou dados pessoais. Preferências e o cache local opcional ficam apenas no storage.local do navegador (apenas hashes FNV-1a de 64 bits, sem texto original). Por padrão acessa somente 127.0.0.1 / localhost; ao configurar uma API externa compatível com OpenAI, a permissão opcional é solicitada apenas para aquele domínio.</p>\n      <h3>O que não fazemos</h3>\n      <p>Não coletamos informações pessoais e não é preciso criar conta. Não usamos ferramentas de análise, publicidade ou rastreamento, nem rastreamos você entre apps ou sites. Não vendemos nem compartilhamos dados. O app não coleta informações pessoais de ninguém, inclusive de crianças menores de 13 anos.</p>\n      <h3>Como apagar seus dados</h3>\n      <p>Apagar o app remove todos os dados dele do seu Mac, inclusive os modelos baixados. Os registros sincronizados no iCloud podem ser removidos em Ajustes do Sistema › Conta Apple › iCloud › Gerenciar.</p>\n      <h3>Alterações e contato</h3>\n      <p>Se esta política mudar, atualizaremos esta página e a data de vigência. Para dúvidas sobre privacidade, escreva para <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "it": {
+    "label": "Italiano",
+    "home_label": "Home",
+    "brand": "Traduzione Locale",
+    "index_title": "Traduzione Locale: Leggera",
+    "support_title": "Aiuto e supporto - Traduzione Locale",
+    "privacy_title": "Informativa sulla privacy - Traduzione Locale",
+    "h1": "Traduzione Locale",
+    "tagline": "Traduzione offline per Mac",
+    "mac_btn": "Scarica dal Mac App Store",
+    "chrome_btn": "Aggiungi a Chrome",
+    "lead": "LocalTranslate porta traduzioni veloci, private e offline sui Mac con Apple Silicon. Usala in autonomia con «Traduzione rapida» oppure come backend locale compatibile OpenAI per i plugin di traduzione del browser: risparmi sui costi ricorrenti delle API cloud mantenendo ogni parola sul tuo Mac.",
+    "features_h2": "Funzionalità principali",
+    "shots_h2": "Schermate",
+    "features": [
+      [
+        "Estensioni ufficiali per Chrome e Safari",
+        "Traduci pagine web in 49 lingue in modalità bilingue o sola traduzione, con 4 stili, layout fedele e cache locale basata su hash. L’estensione Safari è integrata nell’app Mac; l’estensione Chrome funziona anche in autonomia con Ollama, LM Studio, OpenAI o DeepSeek."
+      ],
+      [
+        "Backend locale per plugin browser (zero costi API cloud)",
+        "fornisce un endpoint locale compatibile OpenAI su 127.0.0.1:18081 per collegare plugin di traduzione compatibili OpenAI ai modelli sul tuo Mac senza addebiti per token. L&#x27;alias fisso (local-translate) consente di cambiare modello senza modificare le impostazioni del plugin, con porta (1024–65535) e concorrenza personalizzabili (1–2 Gratis, 3–4 Pro)."
+      ],
+      [
+        "Catalogo selezionato e modelli MLX personalizzati",
+        "scarica su richiesta 7 modelli MLX open source (guidati dal modello leggero da ~1 GB Hy-MT2 1.8B · 4-bit), con pausa/ripresa e scelta del mirror. Pro consente di cercare e importare qualsiasi modello Hugging Face MLX compatibile e di gestire template di prompt riutilizzabili."
+      ],
+      [
+        "Traduzione rapida integrata",
+        "traduci direttamente nell&#x27;app senza plugin. Rilevamento automatico della lingua, traduzione multilingua, output in streaming, copia rapida e metriche live di token, velocità e TTFT."
+      ],
+      [
+        "Misurazioni reali e ripristino rapido",
+        "registra velocità media, massima e minima e tempo al primo token (TTFT) per modello sul tuo Mac — visibili in «Panoramica», «Modelli» e nella barra dei menu, più grafici a 7 giorni, throughput attivo degli ultimi 15 minuti e ripristino dati in «Statistiche»."
+      ],
+      [
+        "Barra dei menu e cambio rapido",
+        "cambia modello in un clic da Panoramica o barra dei menu (fino a 6 modelli visibili subito, scorrimento oltre), controlla stato e token gratuiti residui e abilita l&#x27;avvio al login."
+      ],
+      [
+        "Sincronizzazione iCloud",
+        "sincronizza statistiche e preferenze (porta, modello attivo, origine) tramite iCloud — mai i file di peso multi-GB — per ripristinare tutto dopo una reinstallazione."
+      ],
+      [
+        "Privacy prima di tutto",
+        "testi originali e traduzioni non vengono mai salvati su disco né inviati in rete. Localmente restano solo metriche anonime di tempi e token."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/it/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Aiuto e supporto",
+      "Informativa sulla privacy",
+      "Termini d’uso (EULA)"
+    ],
+    "support_body": "<h1>Aiuto e supporto</h1>\n      <p>Serve aiuto? Scrivi a <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> indicando il modello del Mac, la versione di macOS e il modello che usi.</p>\n      <h3>Requisiti</h3>\n      <p>Un Mac con chip Apple (serie M) e macOS 14 o successivo. Consigliati 16 GB di memoria o più; ogni modello richiede 1–5 GB di spazio su disco.</p>\n      <h3>Come inizio?</h3>\n      <p>Apri il Centro modelli e scarica un modello (per iniziare va bene uno piccolo). Al termine traduci in Traduzione rapida oppure lascia che un’estensione di traduzione del browser usi l’interfaccia locale.</p>\n      <h3>Come uso le estensioni ufficiali per Chrome e Safari?</h3>\n      <p>L’estensione Safari è inclusa in LocalTranslate per Mac (attivala in Safari › Impostazioni › Estensioni). L’estensione Chrome funziona anche in autonomia con Ollama, LM Studio, OpenAI, DeepSeek o qualsiasi API compatibile con OpenAI, oltre a collegarsi automaticamente a 127.0.0.1:18081. Premi <code>Alt+A</code> per tradurre o ripristinare.</p>\n      <h3>Come collego un’estensione di traduzione?</h3>\n      <p>Nell’estensione scegli un servizio personalizzato compatibile con OpenAI. Inserisci l’indirizzo <code>http://127.0.0.1:18081/v1/chat/completions</code> (con la porta mostrata nelle impostazioni dell’app), il modello <code>local-translate</code> e una chiave API qualsiasi: l’interfaccia locale non la controlla.</p>\n      <h3>La porta è già in uso</h3>\n      <p>Cambia la porta nelle impostazioni con un valore tra 1024 e 65535. La modifica vale subito; aggiorna anche l’indirizzo nell’estensione.</p>\n      <h3>Il download del modello è lento o non riesce</h3>\n      <p>Cambia la sorgente di download (Hugging Face o hf-mirror.com) nel Centro modelli e riprova. I file già scaricati vengono conservati.</p>\n      <h3>Come si calcola la quota gratuita?</h3>\n      <p>La versione gratuita include 18.888 token di output al giorno, azzerati a mezzanotte (ora locale), con 1–2 richieste simultanee. Pro sblocca traduzioni illimitate, modelli Hugging Face MLX personalizzati, gestione dei prompt, 3–4 richieste simultanee e sincronizzazione iCloud.</p>\n      <h3>Ripristinare, annullare o chiedere un rimborso</h3>\n      <p>Fai clic su Ripristina acquisti nella pagina dell’abbonamento nelle impostazioni. Per annullare vai in Account › Abbonamenti nell’App Store. I pagamenti sono gestiti da Apple; chiedi un rimborso su <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Il mio testo viene caricato online?</h3>\n      <p>No. Testo originale e traduzioni vengono elaborati solo sul tuo Mac e non vengono mai salvati su disco né caricati. Vedi l’<a href=\"/LocalTranslate/privacy/\">Informativa sulla privacy</a>.</p>",
+    "privacy_body": "<h1>Informativa sulla privacy</h1>\n      <p class=\"meta\">Data di entrata in vigore: 6 dicembre 2026</p>\n      <p>LocalTranslate è un’app di traduzione che funziona offline sul tuo Mac. Il nostro principio è semplice: <strong>il testo che traduci viene elaborato solo sul tuo Mac e non viene mai inviato a noi né a terzi.</strong></p>\n      <h3>Contenuti tradotti</h3>\n      <p>Testo originale e traduzioni vengono elaborati in memoria da un modello in esecuzione sul tuo Mac e scartati al termine. L’app non li salva mai su disco e non li carica su alcun server, iCloud compreso.</p>\n      <h3>Dati di utilizzo sul tuo Mac</h3>\n      <p>Per mostrare la velocità di ogni modello sul tuo Mac e tenere traccia della quota gratuita giornaliera, l’app salva per ogni richiesta orario, modello, numero di token, durata, tempo al primo token, esito e provenienza. Questi dati non contengono mai testo tradotto. L’app crea anche un identificativo casuale del dispositivo, usato solo per distinguere i tuoi Mac; non è collegato alla tua identità, al numero di serie né ad alcun identificativo pubblicitario.</p>\n      <h3>Sincronizzazione iCloud</h3>\n      <p>Se il Mac ha effettuato l’accesso a iCloud, l’app salva questi dati e le sue impostazioni (porta, modello scelto, ecc.) nel tuo account iCloud, così da ritrovarli dopo una reinstallazione o su un nuovo Mac. Noi non possiamo leggerli. Puoi disattivare l’accesso a iCloud dell’app nelle Impostazioni di Sistema.</p>\n      <h3>Download dei modelli</h3>\n      <p>I modelli non sono inclusi nell’app. Quando ne scarichi uno dal Centro modelli, l’app si collega direttamente alla sorgente scelta (Hugging Face o hf-mirror.com). Come qualsiasi sito web, la sorgente riceve informazioni di rete come il tuo indirizzo IP e si applica la sua informativa. A parte i download dei modelli, l’app non si collega di propria iniziativa ad altri server.</p>\n      <h3>Interfaccia locale</h3>\n      <p>L’app offre un’interfaccia di traduzione all’indirizzo locale 127.0.0.1. Solo i programmi sul tuo Mac (ad esempio un’estensione di traduzione installata) possono accedervi; gli altri dispositivi della rete o di Internet no.</p>\n      <h3>Acquisti</h3>\n      <p>Abbonamenti e acquisto a vita sono gestiti da Apple tramite l’App Store. Non riceviamo mai i tuoi dati di pagamento; Apple ci comunica solo se Pro è attivo.</p>\n      <h3>Estensioni browser (Chrome e Safari)</h3>\n      <p>Le estensioni ufficiali per Chrome e Safari seguono lo stesso principio di zero tracciamento: nessun server dello sviluppatore e nessuna raccolta di cronologia o dati personali. Preferenze e cache locale facoltativa risiedono solo in storage.local del browser (solo hash FNV-1a a 64 bit, senza testo originale). Per impostazione predefinita comunica solo con 127.0.0.1 / localhost; per un’API esterna compatibile con OpenAI il permesso opzionale viene richiesto solo per quel singolo dominio.</p>\n      <h3>Cosa non facciamo</h3>\n      <p>Non raccogliamo informazioni personali e non serve un account. Non usiamo strumenti di analisi, pubblicità o tracciamento e non ti tracciamo tra app o siti web. Non vendiamo né condividiamo dati. L’app non raccoglie informazioni personali di nessuno, compresi i minori di 13 anni.</p>\n      <h3>Eliminare i dati</h3>\n      <p>Eliminando l’app si cancellano tutti i suoi dati dal Mac, inclusi i modelli scaricati. I dati sincronizzati in iCloud si eliminano in Impostazioni di Sistema › Account Apple › iCloud › Gestisci.</p>\n      <h3>Modifiche e contatti</h3>\n      <p>Se questa informativa cambia, aggiorneremo questa pagina e la data di entrata in vigore. Per domande sulla privacy scrivi a <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "ru": {
+    "label": "Русский",
+    "home_label": "Главная",
+    "brand": "Локальный перевод",
+    "index_title": "Локальный перевод: Лёгкий",
+    "support_title": "Помощь и поддержка - Локальный перевод",
+    "privacy_title": "Политика конфиденциальности - Локальный перевод",
+    "h1": "Локальный перевод",
+    "tagline": "Офлайн-перевод для Mac",
+    "mac_btn": "Загрузить в Mac App Store",
+    "chrome_btn": "Установить для Chrome",
+    "lead": "LocalTranslate — быстрый и приватный офлайн-переводчик для Mac на Apple Silicon. Пользуйтесь встроенным окном «Быстрый перевод» или разверните локальный OpenAI-совместимый шлюз для браузерных плагинов перевода — экономьте на облачных API, не отправляя ни слова за пределы вашего Mac.",
+    "features_h2": "Ключевые возможности",
+    "shots_h2": "Снимки экрана",
+    "features": [
+      [
+        "Официальные расширения для Chrome и Safari",
+        "Переводите веб-страницы на 49 языков в двуязычном режиме или режиме только перевода с 4 стилями, сохранением верстки и локальным хеш-кэшем. Расширение Safari встроено в приложение для Mac, а расширение Chrome также работает автономно с Ollama, LM Studio, OpenAI и DeepSeek."
+      ],
+      [
+        "Локальный шлюз для браузерных плагинов (без расходов на API)",
+        "запускает локальный OpenAI-совместимый сервер на 127.0.0.1:18081, чтобы совместимые плагины перевода работали на моделях вашего Mac без оплаты за токены. Фиксированный псевдоним модели (local-translate) позволяет менять модели без перенастройки плагина; порт (1024–65535) и параллельность (1–2 Бесплатно, 3–4 Pro) настраиваются."
+      ],
+      [
+        "Каталог моделей и свои MLX-модели",
+        "загружайте по требованию 7 проверенных открытых моделей MLX (во главе с лёгкой моделью ~1 ГБ Hy-MT2 1.8B · 4-bit) с паузой, докачкой и выбором зеркала. В Pro доступны онлайн-поиск и импорт любых совместимых моделей Hugging Face MLX, а также менеджер переиспользуемых шаблонов промптов."
+      ],
+      [
+        "Встроенный «Быстрый перевод»",
+        "переводите прямо в приложении без плагинов. Автоопределение языка, потоковый вывод, копирование в один клик и живые показатели токенов, скорости и TTFT."
+      ],
+      [
+        "Реальные замеры и сброс статистики",
+        "отслеживает среднюю, максимальную и минимальную скорость и время до первого токена (TTFT) для каждой модели — данные видны в «Обзоре», «Моделях» и строке меню, а в «Статистике» доступны графики за 7 дней, активный поток за 15 минут и сброс данных в один клик."
+      ],
+      [
+        "Строка меню и быстрое переключение",
+        "переключайте модели из «Обзора» или строки меню (до 6 моделей сразу, дальше прокрутка), проверяйте статус и остаток бесплатных токенов и включайте автозапуск."
+      ],
+      [
+        "Синхронизация iCloud",
+        "сохраняет статистику и настройки (порт, модель, источник) в iCloud без многогигабайтных весов моделей для быстрого восстановления после переустановки."
+      ],
+      [
+        "Приватность прежде всего",
+        "исходный текст и переводы никогда не записываются на диск и не передаются в сеть — сохраняются только обезличенные метрики времени и токенов."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ru/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Помощь и поддержка",
+      "Политика конфиденциальности",
+      "Условия использования (EULA)"
+    ],
+    "support_body": "<h1>Помощь и поддержка</h1>\n      <p>Нужна помощь? Напишите на <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>, указав модель Mac, версию macOS и используемую модель перевода.</p>\n      <h3>Системные требования</h3>\n      <p>Mac с чипом Apple (серия M) и macOS 14 или новее. Рекомендуется 16 ГБ памяти и больше; каждой модели нужно 1–5 ГБ на диске.</p>\n      <h3>С чего начать?</h3>\n      <p>Откройте «Центр моделей» и загрузите модель (для начала подойдёт небольшая). После загрузки переводите в «Быстром переводе» или подключите браузерное расширение-переводчик к локальному интерфейсу.</p>\n      <h3>Как пользоваться официальными расширениями для Chrome и Safari?</h3>\n      <p>Расширение для Safari встроено в LocalTranslate для Mac (включите в Safari › Настройки › Расширения). Расширение для Chrome работает как с локальным 127.0.0.1:18081, так и автономно с Ollama, LM Studio, OpenAI, DeepSeek и любым OpenAI-совместимым API. Нажмите <code>Alt+A</code> для быстрого перевода.</p>\n      <h3>Как подключить браузерное расширение-переводчик?</h3>\n      <p>В расширении выберите пользовательский сервис, совместимый с OpenAI. Укажите адрес <code>http://127.0.0.1:18081/v1/chat/completions</code> (порт — как в настройках приложения), модель <code>local-translate</code> и любой ключ API — локальный интерфейс его не проверяет.</p>\n      <h3>Порт уже занят</h3>\n      <p>Смените порт в настройках на любой в диапазоне 1024–65535. Изменение применяется сразу; не забудьте обновить адрес в расширении.</p>\n      <h3>Модель загружается медленно или с ошибкой</h3>\n      <p>Смените источник загрузки (Hugging Face или hf-mirror.com) в «Центре моделей» и повторите попытку. Уже загруженные файлы сохраняются.</p>\n      <h3>Как считается бесплатный лимит?</h3>\n      <p>Бесплатная версия даёт 18 888 выходных токенов в день с обновлением в полночь по местному времени и 1–2 потоками. Pro открывает безлимитный перевод, свои модели Hugging Face MLX, управление шаблонами промптов, 3–4 потока и синхронизацию iCloud.</p>\n      <h3>Восстановление покупок, отмена и возврат</h3>\n      <p>Нажмите «Восстановить покупки» на странице подписки в настройках. Отменить подписку можно в App Store: «Учётная запись › Подписки». Платежи обрабатывает Apple; запросить возврат можно на <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Загружается ли мой текст в сеть?</h3>\n      <p>Нет. Исходный текст и перевод обрабатываются только на вашем Mac, не сохраняются на диск и никуда не отправляются. Подробнее — в <a href=\"/LocalTranslate/privacy/\">Политике конфиденциальности</a>.</p>",
+    "privacy_body": "<h1>Политика конфиденциальности</h1>\n      <p class=\"meta\">Дата вступления в силу: 6 декабря 2026 г.</p>\n      <p>LocalTranslate — приложение для перевода, которое работает офлайн на вашем Mac. Наш принцип прост: <strong>текст, который вы переводите, обрабатывается только на вашем Mac и никогда не передаётся нам или третьим лицам.</strong></p>\n      <h3>Переводимый текст</h3>\n      <p>Исходный текст и перевод обрабатываются в памяти моделью на вашем Mac и удаляются после завершения перевода. Приложение никогда не сохраняет их на диск и не отправляет ни на какие серверы, включая iCloud.</p>\n      <h3>Данные об использовании на вашем Mac</h3>\n      <p>Чтобы показывать скорость каждой модели на вашем Mac и учитывать дневной бесплатный лимит, приложение сохраняет для каждого запроса время, модель, число токенов, длительность, время до первого токена, статус и источник запроса. Текст переводов в эти записи не входит. Также приложение создаёт случайный идентификатор устройства, который нужен только для различения ваших собственных Mac; он не связан с вашей личностью, серийным номером или рекламным идентификатором.</p>\n      <h3>Синхронизация iCloud</h3>\n      <p>Если на Mac выполнен вход в iCloud, приложение сохраняет эти записи и свои настройки (порт, выбранную модель и т. д.) в вашей учётной записи iCloud, чтобы они сохранились после переустановки или на новом Mac. Мы не можем читать эти данные. Доступ приложения к iCloud можно отключить в Системных настройках.</p>\n      <h3>Загрузка моделей</h3>\n      <p>Модели не входят в состав приложения. При загрузке модели в «Центре моделей» приложение подключается напрямую к выбранному источнику (Hugging Face или hf-mirror.com). Как и любой сайт, источник получает сетевые данные, например ваш IP-адрес, и на него распространяется его собственная политика конфиденциальности. Помимо загрузки моделей, приложение само не подключается ни к каким серверам.</p>\n      <h3>Локальный интерфейс</h3>\n      <p>Приложение предоставляет интерфейс перевода по локальному адресу 127.0.0.1. Доступ к нему есть только у программ на вашем Mac (например, установленного браузерного расширения); другие устройства в сети и интернете подключиться не могут.</p>\n      <h3>Покупки</h3>\n      <p>Подписки и разовая покупка обрабатываются Apple через App Store. Мы не получаем ваши платёжные данные — Apple лишь сообщает, разблокирован ли Pro.</p>\n      <h3>Расширения для браузеров (Chrome и Safari)</h3>\n      <p>Официальные расширения для Chrome и Safari также работают без серверов разработчика и без отслеживания. Все настройки и необязательный локальный кэш хранятся только в storage.local браузера (используются только 64-битные хеши FNV-1a, без исходного текста). По умолчанию расширение обращается только к 127.0.0.1 / localhost; при указании внешнего OpenAI-совместимого API разрешение запрашивается только для этого домена.</p>\n      <h3>Чего мы не делаем</h3>\n      <p>Мы не собираем персональные данные, регистрация не нужна. Мы не используем инструменты аналитики, рекламы или отслеживания и не отслеживаем вас в других приложениях и на сайтах. Мы не продаём и не передаём данные. Приложение не собирает персональные данные ни у кого, включая детей до 13 лет.</p>\n      <h3>Удаление данных</h3>\n      <p>При удалении приложения с Mac удаляются все его данные, включая загруженные модели. Синхронизированные записи в iCloud можно удалить в разделе «Системные настройки › Аккаунт Apple › iCloud › Управлять».</p>\n      <h3>Изменения и контакты</h3>\n      <p>Если политика изменится, мы обновим эту страницу и дату вступления в силу. Вопросы о конфиденциальности присылайте на <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "ar": {
+    "label": "العربية",
+    "home_label": "الرئيسية",
+    "brand": "الترجمة المحلية",
+    "index_title": "الترجمة المحلية: استهلاك أقل",
+    "support_title": "المساعدة والدعم - الترجمة المحلية",
+    "privacy_title": "سياسة الخصوصية - الترجمة المحلية",
+    "h1": "الترجمة المحلية",
+    "tagline": "ترجمة محلية دون إنترنت لـ Mac",
+    "mac_btn": "التنزيل من Mac App Store",
+    "chrome_btn": "إضافة إلى Chrome",
+    "lead": "يوفر LocalTranslate ترجمة سريعة وخاصة دون إنترنت لأجهزة Mac المزوّدة بشرائح Apple Silicon. استخدم «ترجمة سريعة» المدمجة مباشرة، أو شغّل التطبيق كبوابة محلية متوافقة مع OpenAI لإضافات الترجمة في المتصفح — لتوفير رسوم واجهات الترجمة السحابية مع إبقاء كل كلمة على جهازك.",
+    "features_h2": "المزايا الرئيسية",
+    "shots_h2": "لقطات الشاشة",
+    "features": [
+      [
+        "إضافات Chrome وSafari الرسمية للترجمة الثنائية",
+        "ترجم صفحات الويب إلى 49 لغة بوضع ثنائي اللغة أو الترجمة فقط مع 4 أنماط، وحفاظ على التنسيق الأصلي، وذاكرة تخزين مؤقت محلية آمنة. إضافة Safari مدمجة مع تطبيق Mac، وتعمل إضافة Chrome أيضاً بشكل مستقل مع Ollama وLM Studio وOpenAI وDeepSeek."
+      ],
+      [
+        "بوابة محلية لإضافات المتصفح دون رسوم API سحابية",
+        "يوفّر نقطة اتصال محلية متوافقة مع OpenAI على العنوان 127.0.0.1:18081 لتمكين إضافات الترجمة المتوافقة من استخدام النماذج المحلية على Mac دون فواتير لكل رمز. بفضل الاسم المستعار الثابت (local-translate) يمكنك تبديل النموذج في أي وقت دون تعديل إعدادات الإضافة، مع تخصيص المنفذ (1024–65535) ومستوى التزامن (1–2 مجاني، 3–4 لـ Pro)."
+      ],
+      [
+        "مكتبة نماذج مختارة ونماذج MLX مخصصة",
+        "نزّل أياً من 7 نماذج MLX مفتوحة المصدر عند الحاجة (يتقدمها نموذج البداية الخفيف بحجم ~1 غيغابايت Hy-MT2 1.8B · 4-bit)، مع الإيقاف المؤقت والاستئناف وتبديل المرآة. يتيح Pro البحث والاستيراد لأي نموذج Hugging Face MLX متوافق وإدارة قوالب المطالبات القابلة لإعادة الاستخدام."
+      ],
+      [
+        "«ترجمة سريعة» مدمجة",
+        "ترجم داخل التطبيق دون الحاجة لأي إضافة متصفح، مع اكتشاف تلقائي للغة المصدر، وترجمة متعددة اللغات، وعرض فوري، ونسخ بنقرة واحدة، وقراءات حية للرموز والسرعة وزمن أول رمز (TTFT)."
+      ],
+      [
+        "قياسات أداء حقيقية وإعادة تعيين بنقرة واحدة",
+        "يسجل متوسط وأعلى وأدنى سرعة وزمن أول رمز لكل نموذج — وتظهر مباشرة في «نظرة عامة» و«النماذج» وشريط القوائم، إلى جانب رسوم بيانية لآخر 7 أيام ومعدل الإنتاج النشط لآخر 15 دقيقة وخيار إعادة تعيين البيانات في «الإحصاءات»."
+      ],
+      [
+        "شريط القوائم والتبديل السريع",
+        "بدّل النماذج المثبتة مباشرة من «نظرة عامة» أو شريط القوائم (حتى 6 نماذج ظاهرة مباشرة والتمرير لما يزيد)، وراقب الحالة والرموز المجانية المتبقية والتشغيل عند تسجيل الدخول."
+      ],
+      [
+        "مزامنة iCloud بعد إعادة التثبيت",
+        "يزامن الإحصاءات والتفضيلات (المنفذ والنموذج ومصدر التنزيل) عبر iCloud دون رفع ملفات الأوزان الضخمة، لاستعادة إعداداتك تلقائياً."
+      ],
+      [
+        "الخصوصية أولاً",
+        "لا يتم حفظ النص الأصلي أو الترجمة على القرص أو رفعهما لأي خادم، وتُحفظ محلياً إحصاءات مجهولة للوقت والرموز فقط."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/ar/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "المساعدة والدعم",
+      "سياسة الخصوصية",
+      "شروط الاستخدام (EULA)"
+    ],
+    "support_body": "<h1>المساعدة والدعم</h1>\n      <p>هل تحتاج إلى مساعدة؟ راسلنا على <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> مع ذكر طراز جهاز Mac وإصدار macOS والنموذج الذي تستخدمه.</p>\n      <h3>متطلبات النظام</h3>\n      <p>جهاز Mac بشريحة Apple (سلسلة M) يعمل بنظام macOS 14 أو أحدث. يُنصح بذاكرة 16 غيغابايت أو أكثر، ويحتاج كل نموذج إلى 1–5 غيغابايت من مساحة القرص.</p>\n      <h3>كيف أبدأ؟</h3>\n      <p>افتح «مركز النماذج» ونزّل نموذجاً (يُفضَّل نموذج صغير في البداية). بعد اكتمال التنزيل يمكنك الترجمة في «الترجمة السريعة» أو جعل إضافة ترجمة في المتصفح تستخدم الواجهة المحلية.</p>\n      <h3>كيف أستخدم إضافات Chrome وSafari الرسمية؟</h3>\n      <p>إضافة Safari مدمجة مع LocalTranslate لنظام Mac، وتعمل إضافة Chrome أيضاً بشكل مستقل مع Ollama وLM Studio وOpenAI وDeepSeek أو أي واجهة متوافقة مع OpenAI، إلى جانب الاتصال التلقائي بـ 127.0.0.1:18081. اضغط <code>Alt+A</code> للترجمة أو الاستعادة فوراً.</p>\n      <h3>كيف أوصل إضافة ترجمة في المتصفح؟</h3>\n      <p>اختر في الإضافة خدمة مخصصة متوافقة مع OpenAI، واكتب العنوان <code>http://127.0.0.1:18081/v1/chat/completions</code> (استخدم المنفذ الظاهر في إعدادات التطبيق)، والنموذج <code>local-translate</code>، وأي مفتاح API؛ فالواجهة المحلية لا تتحقق منه.</p>\n      <h3>المنفذ مستخدم بالفعل</h3>\n      <p>غيّر المنفذ في الإعدادات إلى أي قيمة بين 1024 و65535. يسري التغيير فوراً؛ وحدّث العنوان في الإضافة أيضاً.</p>\n      <h3>تنزيل النموذج بطيء أو يفشل</h3>\n      <p>بدّل مصدر التنزيل (Hugging Face أو hf-mirror.com) في «مركز النماذج» ثم أعد المحاولة. يُحتفظ بالملفات التي اكتمل تنزيلها.</p>\n      <h3>كيف تُحسب الحصة المجانية؟</h3>\n      <p>تتضمن النسخة المجانية 18,888 رمز مخرجات يومياً تُعاد عند منتصف الليل بالتوقيت المحلي مع 1–2 تزامن. يفتح Pro الترجمة غير المحدودة، ونماذج Hugging Face MLX المخصصة، وإدارة قوالب الأوامر، وتزامن 3–4، ومزامنة iCloud.</p>\n      <h3>استعادة المشتريات أو الإلغاء أو الاسترداد</h3>\n      <p>انقر على «استعادة المشتريات» في صفحة الاشتراك ضمن الإعدادات. للإلغاء انتقل إلى الحساب › الاشتراكات في App Store. تتولى Apple معالجة المدفوعات؛ اطلب الاسترداد عبر <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>هل يُرفع النص الذي أترجمه؟</h3>\n      <p>لا. يُعالَج النص الأصلي والترجمة على جهاز Mac فقط، ولا يُحفظان على القرص ولا يُرفعان إلى أي مكان. راجع <a href=\"/LocalTranslate/privacy/\">سياسة الخصوصية</a>.</p>",
+    "privacy_body": "<h1>سياسة الخصوصية</h1>\n      <p class=\"meta\">تاريخ السريان: 6 ديسمبر 2026</p>\n      <p>LocalTranslate تطبيق ترجمة يعمل دون اتصال على جهاز Mac. مبدؤنا بسيط: <strong>النص الذي تترجمه يُعالَج على جهاز Mac فقط ولا يُرسل إلينا أو إلى أي طرف ثالث.</strong></p>\n      <h3>المحتوى المترجم</h3>\n      <p>يُعالَج النص الأصلي والترجمة في الذاكرة بواسطة نموذج يعمل على جهاز Mac ثم يُحذفان عند انتهاء الترجمة. لا يحفظهما التطبيق على القرص ولا يرفعهما إلى أي خادم، بما في ذلك iCloud.</p>\n      <h3>سجلات الاستخدام على جهاز Mac</h3>\n      <p>لعرض سرعة كل نموذج على جهازك وتتبع الحصة المجانية اليومية، يحفظ التطبيق لكل طلب: الوقت والنموذج المستخدم وعدد الرموز والمدة وزمن أول رمز وحالة النتيجة ومصدر الطلب. لا تتضمن هذه السجلات أي محتوى مترجم. كما يُنشئ التطبيق معرّف جهاز عشوائياً يُستخدم فقط للتمييز بين أجهزة Mac الخاصة بك، ولا يرتبط بهويتك أو بالرقم التسلسلي أو بأي معرّف إعلاني.</p>\n      <h3>المزامنة عبر iCloud</h3>\n      <p>إذا كان جهاز Mac مسجلاً في iCloud، يحفظ التطبيق هذه السجلات وإعداداته (المنفذ والنموذج المختار وغيرها) في حساب iCloud الخاص بك لتبقى بعد إعادة التثبيت أو عند الانتقال إلى جهاز جديد. لا يمكننا قراءة هذه البيانات. يمكنك إيقاف وصول التطبيق إلى iCloud من إعدادات النظام.</p>\n      <h3>تنزيل النماذج</h3>\n      <p>لا تأتي النماذج مضمّنة في التطبيق. عند تنزيل نموذج من «مركز النماذج» يتصل التطبيق مباشرة بالمصدر الذي اخترته (Hugging Face أو hf-mirror.com). وكأي موقع ويب، يتلقى المصدر معلومات الشبكة مثل عنوان IP الخاص بك وتنطبق عليه سياسة الخصوصية الخاصة به. عدا تنزيل النماذج، لا يتصل التطبيق من تلقاء نفسه بأي خادم آخر.</p>\n      <h3>الواجهة المحلية</h3>\n      <p>يوفر التطبيق واجهة ترجمة على العنوان المحلي 127.0.0.1. لا يصل إليها إلا البرامج الموجودة على جهاز Mac نفسه (مثل إضافة ترجمة ثبّتها في المتصفح)، ولا يمكن للأجهزة الأخرى على الشبكة أو الإنترنت الاتصال بها.</p>\n      <h3>المشتريات</h3>\n      <p>تتولى Apple معالجة الاشتراكات والشراء مدى الحياة عبر App Store. لا نتلقى أي بيانات دفع؛ نعرف من Apple فقط ما إذا كان Pro مفعّلاً.</p>\n      <h3>إضافات المتصفح (Chrome وSafari)</h3>\n      <p>تتبع إضافات المتصفح الرسمية لـ Chrome وSafari نفس مبدأ عدم التتبع: لا توجد خوادم للمطور ولا يُجمع سجل التصفح أو أي بيانات شخصية. تُحفظ التفضيلات وذاكرة التخزين المؤقت الاختيارية محلياً فقط في storage.local بالمتصفح (باستخدام تجزئة FNV-1a دون تخزين النص الأصلي). افتراضياً تتصل الإضافة فقط بـ 127.0.0.1 / localhost، وعند إعداد واجهة API خارجية متوافقة مع OpenAI يُطلب الإذن الاختياري لذلك النطاق وحده.</p>\n      <h3>ما لا نفعله</h3>\n      <p>لا نجمع أي معلومات شخصية ولا يلزم إنشاء حساب. لا نستخدم أدوات تحليل أو إعلانات أو تتبع، ولا نتتبعك عبر التطبيقات أو المواقع. لا نبيع أي بيانات ولا نشاركها. لا يجمع التطبيق معلومات شخصية من أي شخص، بمن في ذلك الأطفال دون 13 عاماً.</p>\n      <h3>حذف بياناتك</h3>\n      <p>يؤدي حذف التطبيق إلى إزالة جميع بياناته من جهاز Mac، بما فيها النماذج المنزّلة. يمكن حذف السجلات المتزامنة في iCloud من إعدادات النظام › حساب Apple › iCloud › إدارة.</p>\n      <h3>التغييرات والتواصل</h3>\n      <p>إذا تغيّرت هذه السياسة فسنحدّث هذه الصفحة وتاريخ سريانها. لأي استفسار عن الخصوصية راسلنا على <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "th": {
+    "label": "ไทย",
+    "home_label": "หน้าแรก",
+    "brand": "แปลภาษาในเครื่อง",
+    "index_title": "แปลภาษาในเครื่อง: เบาเครื่อง",
+    "support_title": "ความช่วยเหลือและการสนับสนุน - แปลภาษาในเครื่อง",
+    "privacy_title": "นโยบายความเป็นส่วนตัว - แปลภาษาในเครื่อง",
+    "h1": "แปลภาษาในเครื่อง",
+    "tagline": "แปลภาษาออฟไลน์บน Mac",
+    "mac_btn": "ดาวน์โหลดจาก Mac App Store",
+    "chrome_btn": "เพิ่มใน Chrome",
+    "lead": "LocalTranslate นำการแปลภาษาที่รวดเร็ว เป็นส่วนตัว และทำงานออฟไลน์มาสู่ Mac ที่ใช้ Apple Silicon ใช้งานได้ทันทีด้วยฟีเจอร์ «แปลด่วน» ในตัว หรือเปิดเป็นเกตเวย์โลคัลที่รองรับ OpenAI สำหรับปลั๊กอินแปลภาษาบนเบราว์เซอร์ ช่วยประหยัดค่า API บนคลาวด์โดยที่ข้อความของคุณไม่ออกจากเครื่อง",
+    "features_h2": "จุดเด่นหลัก",
+    "shots_h2": "ภาพหน้าจอ",
+    "features": [
+      [
+        "ส่วนขยาย Chrome และ Safari อย่างเป็นทางการ",
+        "แปลหน้าเว็บ 49 ภาษาแบบสองภาษาหรือเฉพาะคำแปล พร้อม 4 สไตล์ รักษาโครงสร้างหน้าเว็บเดิม และแคชแฮชในเครื่อง ส่วนขยาย Safari มาพร้อมแอป Mac ส่วน Chrome ใช้งานได้ทั้งแบบเชื่อมต่ออัตโนมัติและใช้งานอิสระกับ Ollama, LM Studio, OpenAI หรือ DeepSeek"
+      ],
+      [
+        "รันปลั๊กอินแปลภาษาบนเครื่อง ไม่เสียค่า API คลาวด์",
+        "เปิดจุดเชื่อมต่อโลคัลที่รองรับ OpenAI บน 127.0.0.1:18081 ให้ปลั๊กอินแปลภาษาที่รองรับเรียกใช้โมเดลบน Mac ได้โดยไม่ต้องจ่ายค่าโทเค็น ใช้ชื่อแทนโมเดลคงที่ (local-translate) เปลี่ยนโมเดลได้ทันทีโดยไม่ต้องแก้ค่าปลั๊กอิน พร้อมปรับพอร์ต (1024–65535) และการทำงานพร้อมกัน (ฟรี 1–2 ช่อง, Pro 3–4 ช่อง)"
+      ],
+      [
+        "คลังโมเดลคัดสรรและโมเดล MLX กำหนดเอง",
+        "ดาวน์โหลด 7 โมเดล MLX โอเพนซอร์สตามต้องการ (นำโดยโมเดลเริ่มต้นขนาด ~1 GB Hy-MT2 1.8B · 4-bit) รองรับการพัก/ดาวน์โหลดต่อและสลับมิเรอร์ รุ่น Pro ค้นหาและนำเข้าโมเดล Hugging Face MLX ที่รองรับพร้อมจัดการเทมเพลตพรอมต์ที่ใช้ซ้ำได้"
+      ],
+      [
+        "«แปลด่วน» ในตัว",
+        "แปลได้ทันทีในแอปโดยไม่ต้องลงปลั๊กอิน รองรับการตรวจจับภาษาอัตโนมัติ แปลหลายภาษา แสดงผลแบบสตรีม คัดลอกในคลิกเดียว พร้อมแสดงโทเค็น ความเร็ว และ TTFT แบบเรียลไทม์"
+      ],
+      [
+        "ผลวัดประสิทธิภาพจริงและรีเซ็ตข้อมูลในคลิกเดียว",
+        "บันทึกความเร็วเฉลี่ย สูงสุด ต่ำสุด และเวลาถึงโทเค็นแรก (TTFT) แยกตามโมเดล แสดงในหน้า «ภาพรวม» «โมเดล» และแถบเมนู พร้อมกราฟ 7 วัน ปริมาณงาน 15 นาทีล่าสุด และปุ่มรีเซ็ตข้อมูลในหน้า «สถิติ»"
+      ],
+      [
+        "แถบเมนูและสลับโมเดลรวดเร็ว",
+        "สลับโมเดลที่ติดตั้งได้จากหน้าภาพรวมหรือแถบเมนู (แสดงสูงสุด 6 โมเดลโดยตรง เกินกว่านั้นเลื่อนดูได้) ตรวจสถานะ โควตาโทเค็นฟรีคงเหลือ และเปิดเมื่อเข้าสู่ระบบ"
+      ],
+      [
+        "ซิงก์ iCloud ข้ามการติดตั้งใหม่",
+        "ซิงก์สถิติและการตั้งค่า (พอร์ต โมเดล แหล่งดาวน์โหลด) ผ่าน iCloud โดยไม่ซิงก์ไฟล์น้ำหนักโมเดลขนาดใหญ่"
+      ],
+      [
+        "ความเป็นส่วนตัวมาก่อน",
+        "ไม่จัดเก็บและไม่อัปโหลดข้อความต้นฉบับหรือคำแปล บันทึกเฉพาะสถิติเวลาและโทเค็นที่ไม่ระบุตัวตนในเครื่องเท่านั้น"
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/th/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "ความช่วยเหลือและการสนับสนุน",
+      "นโยบายความเป็นส่วนตัว",
+      "ข้อกำหนดการใช้งาน (EULA)"
+    ],
+    "support_body": "<h1>ความช่วยเหลือและการสนับสนุน</h1>\n      <p>ต้องการความช่วยเหลือ? ส่งอีเมลถึง <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> พร้อมระบุรุ่น Mac เวอร์ชัน macOS และโมเดลที่ใช้</p>\n      <h3>ความต้องการของระบบ</h3>\n      <p>Mac ที่ใช้ชิป Apple (ซีรีส์ M) และ macOS 14 ขึ้นไป แนะนำหน่วยความจำ 16 GB ขึ้นไป แต่ละโมเดลใช้พื้นที่ดิสก์ 1–5 GB</p>\n      <h3>เริ่มใช้งานอย่างไร?</h3>\n      <p>เปิด «ศูนย์โมเดล» แล้วดาวน์โหลดโมเดลหนึ่งตัว (ครั้งแรกแนะนำโมเดลขนาดเล็ก) เมื่อดาวน์โหลดเสร็จ ใช้ «แปลด่วน» ได้ทันที หรือให้ส่วนขยายแปลภาษาในเบราว์เซอร์เรียกใช้อินเทอร์เฟซในเครื่อง</p>\n      <h3>ใช้งานส่วนขยาย Chrome และ Safari อย่างเป็นทางการอย่างไร?</h3>\n      <p>ส่วนขยาย Safari มาพร้อมกับแอป LocalTranslate บน Mac และส่วนขยาย Chrome ใช้งานได้ทั้งแบบเชื่อมต่อ 127.0.0.1:18081 อัตโนมัติหรือเชื่อมต่อ Ollama, LM Studio, OpenAI, DeepSeek และ API ที่รองรับ OpenAI ได้โดยตรง กด <code>Alt+A</code> เพื่อแปลหรือคืนค่าหน้าเว็บทันที</p>\n      <h3>เชื่อมต่อส่วนขยายแปลภาษาในเบราว์เซอร์อย่างไร?</h3>\n      <p>ในส่วนขยาย เลือกบริการแบบกำหนดเองที่เข้ากันได้กับ OpenAI ใส่ที่อยู่ <code>http://127.0.0.1:18081/v1/chat/completions</code> (ใช้พอร์ตตามที่แสดงในการตั้งค่าของแอป) โมเดล <code>local-translate</code> และคีย์ API อะไรก็ได้ เพราะอินเทอร์เฟซในเครื่องไม่ตรวจสอบ</p>\n      <h3>พอร์ตถูกใช้งานอยู่แล้ว</h3>\n      <p>เปลี่ยนพอร์ตในการตั้งค่าเป็นค่าใดก็ได้ระหว่าง 1024–65535 มีผลทันที และอย่าลืมแก้ที่อยู่ในส่วนขยายด้วย</p>\n      <h3>ดาวน์โหลดโมเดลช้าหรือไม่สำเร็จ</h3>\n      <p>สลับแหล่งดาวน์โหลด (Hugging Face หรือ hf-mirror.com) ใน «ศูนย์โมเดล» แล้วลองใหม่ ไฟล์ที่ดาวน์โหลดเสร็จแล้วจะถูกเก็บไว้</p>\n      <h3>โควตาฟรีคิดอย่างไร?</h3>\n      <p>เวอร์ชันฟรีให้โควตาผลลัพธ์ 18,888 โทเค็นต่อวัน รีเซ็ตทุกเที่ยงคืนตามเวลาท้องถิ่น พร้อมการทำงานพร้อมกัน 1–2 สล็อต Pro ปลดล็อกการแปลไม่จำกัด โมเดล Hugging Face MLX กำหนดเอง ตัวจัดการเทมเพลตพรอมต์ 3–4 สล็อต และซิงค์ iCloud</p>\n      <h3>กู้คืนการซื้อ ยกเลิก หรือขอคืนเงิน</h3>\n      <p>คลิก «กู้คืนการซื้อ» ในหน้าการสมัครสมาชิกในการตั้งค่า ยกเลิกได้ที่ บัญชี › การสมัครรับ ใน App Store การชำระเงินดำเนินการโดย Apple ขอคืนเงินได้ที่ <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a></p>\n      <h3>ข้อความของฉันถูกอัปโหลดหรือไม่?</h3>\n      <p>ไม่ ข้อความต้นฉบับและคำแปลประมวลผลบน Mac ของคุณเท่านั้น ไม่บันทึกลงดิสก์และไม่อัปโหลด ดู<a href=\"/LocalTranslate/privacy/\">นโยบายความเป็นส่วนตัว</a></p>",
+    "privacy_body": "<h1>นโยบายความเป็นส่วนตัว</h1>\n      <p class=\"meta\">มีผลบังคับใช้: 6 ธันวาคม 2026</p>\n      <p>LocalTranslate เป็นแอปแปลภาษาที่ทำงานแบบออฟไลน์บน Mac ของคุณ หลักการของเราเรียบง่าย: <strong>ข้อความที่คุณแปลจะถูกประมวลผลบน Mac ของคุณเท่านั้น และไม่ถูกส่งให้เราหรือบุคคลที่สามใดๆ</strong></p>\n      <h3>เนื้อหาที่แปล</h3>\n      <p>ข้อความต้นฉบับและคำแปลถูกประมวลผลในหน่วยความจำโดยโมเดลที่ทำงานบน Mac ของคุณ และถูกทิ้งเมื่อแปลเสร็จ แอปไม่บันทึกลงดิสก์และไม่อัปโหลดไปยังเซิร์ฟเวอร์ใดๆ รวมถึง iCloud</p>\n      <h3>บันทึกการใช้งานบน Mac</h3>\n      <p>เพื่อแสดงความเร็วของแต่ละโมเดลบน Mac ของคุณและติดตามโควตาฟรีรายวัน แอปจะบันทึกเวลา โมเดลที่ใช้ จำนวนโทเค็น ระยะเวลา เวลาถึงโทเค็นแรก สถานะผลลัพธ์ และที่มาของคำขอแต่ละครั้ง บันทึกเหล่านี้ไม่มีเนื้อหาที่แปล แอปยังสร้างรหัสอุปกรณ์แบบสุ่มเพื่อใช้แยก Mac หลายเครื่องของคุณเท่านั้น ซึ่งไม่เชื่อมโยงกับตัวตน หมายเลขซีเรียล หรือรหัสโฆษณาใดๆ</p>\n      <h3>การซิงค์ iCloud</h3>\n      <p>หาก Mac ของคุณลงชื่อเข้า iCloud แอปจะบันทึกบันทึกการใช้งานข้างต้นและการตั้งค่าแอป (พอร์ต โมเดลที่เลือก ฯลฯ) ไว้ในบัญชี iCloud ของคุณเอง เพื่อใช้ต่อได้หลังติดตั้งใหม่หรือเปลี่ยนเครื่อง เราไม่สามารถอ่านข้อมูลนี้ได้ คุณปิดการเข้าถึง iCloud ของแอปได้ในการตั้งค่าระบบ</p>\n      <h3>การดาวน์โหลดโมเดล</h3>\n      <p>แอปไม่ได้รวมโมเดลมาด้วย เมื่อคุณดาวน์โหลดโมเดลใน «ศูนย์โมเดล» แอปจะเชื่อมต่อกับแหล่งที่คุณเลือก (Hugging Face หรือ hf-mirror.com) โดยตรง แหล่งดาวน์โหลดจะได้รับข้อมูลเครือข่าย เช่น ที่อยู่ IP เช่นเดียวกับเว็บไซต์ทั่วไป และอยู่ภายใต้นโยบายความเป็นส่วนตัวของแหล่งนั้น นอกจากการดาวน์โหลดโมเดลแล้ว แอปจะไม่เชื่อมต่อเซิร์ฟเวอร์อื่นเอง</p>\n      <h3>อินเทอร์เฟซในเครื่อง</h3>\n      <p>แอปมีอินเทอร์เฟซการแปลที่ที่อยู่ในเครื่อง 127.0.0.1 เฉพาะโปรแกรมบน Mac ของคุณ (เช่น ส่วนขยายแปลภาษาที่ติดตั้งไว้) เท่านั้นที่เข้าถึงได้ อุปกรณ์อื่นในเครือข่ายหรืออินเทอร์เน็ตเชื่อมต่อไม่ได้</p>\n      <h3>การซื้อ</h3>\n      <p>การสมัครสมาชิกและการซื้อแบบถาวรดำเนินการโดย Apple ผ่าน App Store เราไม่ได้รับข้อมูลการชำระเงินของคุณ เพียงทราบจาก Apple ว่าปลดล็อก Pro แล้วหรือไม่</p>\n      <h3>ส่วนขยายเบราว์เซอร์ (Chrome และ Safari)</h3>\n      <p>ส่วนขยายอย่างเป็นทางการสำหรับ Chrome และ Safari ใช้หลักการไม่ติดตามเช่นเดียวกัน ไม่มีเซิร์ฟเวอร์ของผู้พัฒนาและไม่เก็บประวัติการเข้าชม การตั้งค่าและแคชในเครื่องจะเก็บเฉพาะใน storage.local ของเบราว์เซอร์เท่านั้น (ใช้แฮช FNV-1a 64 บิตโดยไม่เก็บข้อความต้นฉบับ) โดยค่าเริ่มต้นจะเชื่อมต่อเฉพาะ 127.0.0.1 / localhost และจะขอสิทธิ์เฉพาะโดเมนเมื่อคุณตั้งค่า OpenAI-compatible API ภายนอกด้วยตนเอง</p>\n      <h3>สิ่งที่เราไม่ทำ</h3>\n      <p>เราไม่เก็บข้อมูลส่วนบุคคลใดๆ และไม่ต้องสร้างบัญชี ไม่ใช้เครื่องมือวิเคราะห์ โฆษณา หรือการติดตาม และไม่ติดตามคุณข้ามแอปหรือเว็บไซต์ ไม่ขายหรือแบ่งปันข้อมูลใดๆ แอปไม่เก็บข้อมูลส่วนบุคคลของผู้ใด รวมถึงเด็กอายุต่ำกว่า 13 ปี</p>\n      <h3>การลบข้อมูล</h3>\n      <p>การลบแอปจะลบข้อมูลทั้งหมดของแอปบน Mac รวมถึงโมเดลที่ดาวน์โหลดไว้ บันทึกที่ซิงค์ใน iCloud ลบได้ที่ การตั้งค่าระบบ › บัญชี Apple › iCloud › จัดการ</p>\n      <h3>การเปลี่ยนแปลงและการติดต่อ</h3>\n      <p>หากนโยบายนี้เปลี่ยนแปลง เราจะปรับปรุงหน้านี้และวันที่มีผลบังคับใช้ หากมีคำถามเรื่องความเป็นส่วนตัว ส่งอีเมลถึง <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a></p>"
+  },
+  "nl": {
+    "label": "Nederlands",
+    "home_label": "Home",
+    "brand": "Lokaal Vertalen",
+    "index_title": "Lokaal Vertalen: Zuinig",
+    "support_title": "Hulp en ondersteuning - Lokaal Vertalen",
+    "privacy_title": "Privacybeleid - Lokaal Vertalen",
+    "h1": "Lokaal Vertalen",
+    "tagline": "Offline vertalen voor Mac",
+    "mac_btn": "Download in de Mac App Store",
+    "chrome_btn": "Toevoegen aan Chrome",
+    "lead": "LocalTranslate brengt snelle, privé offline vertaling naar Macs met Apple Silicon. Gebruik de ingebouwde functie &#x27;Snel vertalen&#x27; of draai de app als lokale OpenAI-compatibele backend voor vertaalplug-ins in je browser — zo bespaar je op terugkerende cloud-API-kosten terwijl je tekst je Mac nooit verlaat.",
+    "features_h2": "Belangrijkste functies",
+    "shots_h2": "Schermafbeeldingen",
+    "features": [
+      [
+        "Officiële Chrome- en Safari-extensies",
+        "Vertaal webpagina’s in 49 talen tweetalig of alleen vertaald, met 4 stijlen, behoud van lay-out en lokale hash-cache. De Safari-extensie zit in de Mac-app; de Chrome-extensie werkt ook zelfstandig met Ollama, LM Studio, OpenAI of DeepSeek."
+      ],
+      [
+        "Lokale backend voor browserplug-ins (geen cloud-API-kosten)",
+        "biedt een lokaal OpenAI-compatibel eindpunt op 127.0.0.1:18081 zodat compatibele vertaalplug-ins rechtstreeks op je Mac vertalen zonder kosten per token. Met een vaste modelalias (local-translate) wissel je van model zonder plug-ininstellingen aan te passen; poort (1024–65535) en gelijktijdigheid (1–2 Gratis, 3–4 Pro) zijn instelbaar."
+      ],
+      [
+        "Geselecteerde catalogus &amp; eigen MLX-modellen",
+        "download 7 open-source MLX-vertaalmodellen op aanvraag (met het snelle ~1 GB startmodel Hy-MT2 1.8B · 4-bit voorop), met pauzeren/hervatten en spiegelkeuze. Pro laat je compatibele Hugging Face MLX-modellen online zoeken en importeren en herbruikbare promptsjablonen beheren."
+      ],
+      [
+        "Ingebouwd &#x27;Snel vertalen&#x27;",
+        "vertaal direct in de app zonder browserplug-in. Inclusief automatische taaldetectie, meertalig vertalen, streaming uitvoer, snel kopiëren en live weergave van tokens, snelheid en TTFT."
+      ],
+      [
+        "Echte lokale metingen &amp; reset met één klik",
+        "houdt gemiddelde, maximale en minimale snelheid en tijd tot eerste token (TTFT) per model bij — zichtbaar in &#x27;Overzicht&#x27;, &#x27;Modellen&#x27; en de menubalk, plus 7-daagse trends, 15-minuten doorvoer en gegevensreset in &#x27;Statistieken&#x27;."
+      ],
+      [
+        "Menubalk &amp; snel wisselen",
+        "wissel direct van model vanuit Overzicht of de menubalk (tot 6 modellen direct zichtbaar, daarboven scrollbaar), bekijk status en resterende gratis tokens en start automatisch bij inloggen."
+      ],
+      [
+        "iCloud-synchronisatie",
+        "synchroniseert statistieken en voorkeuren (poort, actief model, bron) via iCloud — nooit de grote modelbestanden — zodat alles na herinstallatie wordt hersteld."
+      ],
+      [
+        "Privacy voorop",
+        "brontekst en vertalingen worden nooit opgeslagen of geüpload. Alleen geanonimiseerde tijd- en tokentellingen worden lokaal bewaard."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/nl/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Hulp en ondersteuning",
+      "Privacybeleid",
+      "Gebruiksvoorwaarden (EULA)"
+    ],
+    "support_body": "<h1>Hulp en ondersteuning</h1>\n      <p>Hulp nodig? Mail naar <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> en vermeld je Mac-model, macOS-versie en het model dat je gebruikt.</p>\n      <h3>Systeemvereisten</h3>\n      <p>Een Mac met Apple-chip (M-serie) en macOS 14 of nieuwer. 16 GB geheugen of meer aanbevolen; elk model neemt 1–5 GB schijfruimte in.</p>\n      <h3>Hoe begin ik?</h3>\n      <p>Open het Modelcentrum en download een model (een kleiner model is een goed begin). Daarna vertaal je in Snel vertalen of laat je een vertaalextensie in de browser de lokale interface gebruiken.</p>\n      <h3>Hoe gebruik ik de officiële Chrome- en Safari-extensies?</h3>\n      <p>De Safari-extensie is inbegrepen bij LocalTranslate voor Mac. De Chrome-extensie werkt automatisch met 127.0.0.1:18081 én zelfstandig met Ollama, LM Studio, OpenAI, DeepSeek of elke OpenAI-compatibele API. Druk op <code>Alt+A</code> om direct te vertalen of te herstellen.</p>\n      <h3>Hoe koppel ik een vertaalextensie?</h3>\n      <p>Kies in de extensie een aangepaste OpenAI-compatibele dienst. Vul als adres <code>http://127.0.0.1:18081/v1/chat/completions</code> in (met de poort uit de instellingen van de app), als model <code>local-translate</code> en een willekeurige API-sleutel — de lokale interface controleert die niet.</p>\n      <h3>De poort is al in gebruik</h3>\n      <p>Wijzig de poort in de instellingen naar een waarde tussen 1024 en 65535. Dit werkt direct; pas ook het adres in je extensie aan.</p>\n      <h3>Model downloaden gaat traag of mislukt</h3>\n      <p>Wissel van downloadbron (Hugging Face of hf-mirror.com) in het Modelcentrum en probeer opnieuw. Al gedownloade bestanden blijven bewaard.</p>\n      <h3>Hoe wordt het gratis tegoed berekend?</h3>\n      <p>De gratis versie biedt 18.888 outputtokens per dag, elke middernacht lokale tijd vernieuwd, met 1–2 gelijktijdige slots. Pro ontgrendelt onbeperkt vertalen, eigen Hugging Face MLX-modellen, prompt-sjablonen, 3–4 gelijktijdig en iCloud-synchronisatie.</p>\n      <h3>Aankopen herstellen, opzeggen of terugbetaling</h3>\n      <p>Klik op Herstel aankopen op de abonnementspagina in de instellingen. Opzeggen doe je in de App Store via Account › Abonnementen. Betalingen lopen via Apple; vraag een terugbetaling aan via <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Wordt mijn tekst geüpload?</h3>\n      <p>Nee. Brontekst en vertalingen worden alleen op je Mac verwerkt en nooit op schijf opgeslagen of geüpload. Zie het <a href=\"/LocalTranslate/privacy/\">privacybeleid</a>.</p>",
+    "privacy_body": "<h1>Privacybeleid</h1>\n      <p class=\"meta\">Ingangsdatum: 6 december 2026</p>\n      <p>LocalTranslate is een vertaalapp die offline op je Mac werkt. Ons uitgangspunt is eenvoudig: <strong>wat je vertaalt, wordt alleen op je Mac verwerkt en nooit naar ons of derden gestuurd.</strong></p>\n      <h3>Vertaalde inhoud</h3>\n      <p>Brontekst en vertalingen worden in het geheugen verwerkt door een model op je Mac en na afloop weggegooid. De app slaat ze nooit op schijf op en uploadt ze naar geen enkele server, ook niet naar iCloud.</p>\n      <h3>Gebruiksgegevens op je Mac</h3>\n      <p>Om de snelheid van elk model op je Mac te tonen en het dagelijkse gratis tegoed bij te houden, bewaart de app per verzoek het tijdstip, het model, het aantal tokens, de duur, de tijd tot het eerste token, de status en de herkomst. Vertaalde inhoud staat er nooit in. De app maakt ook een willekeurige apparaat-ID die alleen dient om je eigen Macs te onderscheiden; die is niet gekoppeld aan je identiteit, serienummer of een advertentie-ID.</p>\n      <h3>iCloud-synchronisatie</h3>\n      <p>Als je Mac is ingelogd bij iCloud, bewaart de app deze gegevens en haar instellingen (poort, gekozen model enz.) in je eigen iCloud-account, zodat ze behouden blijven na herinstallatie of op een nieuwe Mac. Wij kunnen deze gegevens niet lezen. Je kunt iCloud-toegang voor de app uitzetten in Systeeminstellingen.</p>\n      <h3>Modellen downloaden</h3>\n      <p>Modellen zitten niet in de app. Als je een model downloadt in het Modelcentrum, maakt de app direct verbinding met de gekozen bron (Hugging Face of hf-mirror.com). Zoals elke website ontvangt die bron netwerkgegevens zoals je IP-adres, en geldt haar eigen privacybeleid. Buiten modeldownloads maakt de app uit zichzelf geen verbinding met andere servers.</p>\n      <h3>Lokale interface</h3>\n      <p>De app biedt een vertaalinterface op het lokale adres 127.0.0.1. Alleen programma’s op je eigen Mac (bijvoorbeeld een geïnstalleerde vertaalextensie) kunnen die bereiken; andere apparaten in je netwerk of op internet niet.</p>\n      <h3>Aankopen</h3>\n      <p>Abonnementen en de eenmalige aankoop worden door Apple via de App Store afgehandeld. Wij ontvangen nooit je betaalgegevens; Apple laat ons alleen weten of Pro is ontgrendeld.</p>\n      <h3>Browserextensies (Chrome &amp; Safari)</h3>\n      <p>De officiële extensies voor Chrome en Safari hanteren hetzelfde principe zonder tracking of ontwikkelaarsservers. Voorkeuren en de optionele lokale cache worden alleen opgeslagen in storage.local van de browser (alleen 64-bit FNV-1a-hashes, zonder brontekst). Standaard communiceert de extensie alleen met 127.0.0.1 / localhost; voor een externe OpenAI-compatibele API wordt alleen voor dat ene domein optionele toestemming gevraagd.</p>\n      <h3>Wat we niet doen</h3>\n      <p>We verzamelen geen persoonsgegevens en een account is niet nodig. We gebruiken geen analyse-, advertentie- of trackingtools en volgen je niet over apps of websites heen. We verkopen of delen geen gegevens. De app verzamelt van niemand persoonsgegevens, ook niet van kinderen onder de 13.</p>\n      <h3>Je gegevens verwijderen</h3>\n      <p>Als je de app verwijdert, worden al haar gegevens van je Mac gewist, inclusief gedownloade modellen. Gesynchroniseerde gegevens in iCloud verwijder je via Systeeminstellingen › Apple-account › iCloud › Beheer.</p>\n      <h3>Wijzigingen en contact</h3>\n      <p>Als dit beleid verandert, werken we deze pagina en de ingangsdatum bij. Vragen over privacy? Mail naar <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "vi": {
+    "label": "Tiếng Việt",
+    "home_label": "Trang chủ",
+    "brand": "Dịch Cục Bộ",
+    "index_title": "Dịch Cục Bộ: Ít Tốn Tài Nguyên",
+    "support_title": "Trợ giúp và hỗ trợ - Dịch Cục Bộ",
+    "privacy_title": "Chính sách quyền riêng tư - Dịch Cục Bộ",
+    "h1": "Dịch Cục Bộ",
+    "tagline": "Dịch ngoại tuyến cho Mac",
+    "mac_btn": "Tải về trên Mac App Store",
+    "chrome_btn": "Thêm vào Chrome",
+    "lead": "LocalTranslate mang đến trải nghiệm dịch nhanh, riêng tư và ngoại tuyến cho máy Mac dùng Apple Silicon. Bạn có thể dùng độc lập tính năng «Dịch nhanh» tích hợp hoặc chạy như máy chủ cục bộ tương thích OpenAI cho các tiện ích dịch trên trình duyệt — tiết kiệm chi phí API đám mây mà văn bản không bao giờ rời khỏi máy Mac.",
+    "features_h2": "Tính năng nổi bật",
+    "shots_h2": "Ảnh chụp màn hình",
+    "features": [
+      [
+        "Tiện ích Chrome &amp; Safari chính thức",
+        "Dịch trang web sang 49 ngôn ngữ ở chế độ song ngữ hoặc chỉ bản dịch với 4 kiểu hiển thị, giữ nguyên bố cục và bộ nhớ đệm mã băm cục bộ. Tiện ích Safari đi kèm ứng dụng Mac; tiện ích Chrome cũng chạy độc lập với Ollama, LM Studio, OpenAI hoặc DeepSeek."
+      ],
+      [
+        "Triển khai cục bộ cho tiện ích trình duyệt (không tốn phí API đám mây)",
+        "cung cấp điểm cuối cục bộ tương thích OpenAI tại 127.0.0.1:18081 để các tiện ích dịch tương thích gọi trực tiếp mô hình trên Mac mà không phát sinh hóa đơn theo token. Bí danh mô hình cố định (local-translate) giúp đổi mô hình bất cứ lúc nào không cần sửa cài đặt tiện ích; hỗ trợ tùy chỉnh cổng (1024–65535) và số luồng đồng thời (Miễn phí 1–2, Pro 3–4)."
+      ],
+      [
+        "Danh mục tuyển chọn &amp; mô hình MLX tùy chỉnh",
+        "tải theo nhu cầu 7 mô hình MLX mã nguồn mở (nổi bật với mô hình khởi đầu ~1 GB Hy-MT2 1.8B · 4-bit), hỗ trợ tạm dừng/tiếp tục và chọn nguồn tải. Bản Pro cho phép tìm kiếm, nhập bất kỳ mô hình Hugging Face MLX tương thích nào và quản lý mẫu prompt tái sử dụng."
+      ],
+      [
+        "«Dịch nhanh» tích hợp sẵn",
+        "dịch trực tiếp trong ứng dụng không cần cài tiện ích trình duyệt. Tự động nhận diện ngôn ngữ, dịch đa ngôn ngữ, hiển thị trực tiếp, sao chép một chạm và hiển thị Token, tốc độ, TTFT theo thời gian thực."
+      ],
+      [
+        "Đo hiệu năng thực tế &amp; đặt lại một chạm",
+        "ghi nhận tốc độ trung bình, cao nhất, thấp nhất và TTFT cho từng mô hình — hiển thị ngay trong «Tổng quan», «Mô hình» và thanh menu, kèm biểu đồ 7 ngày, thông lượng hoạt động 15 phút và nút đặt lại dữ liệu trong «Thống kê»."
+      ],
+      [
+        "Thanh menu &amp; chuyển nhanh mô hình",
+        "chuyển mô hình ngay từ Tổng quan hoặc thanh menu (hiển thị trực tiếp tối đa 6 mô hình, cuộn khi nhiều hơn), xem trạng thái và số token miễn phí còn lại, bật khởi chạy cùng hệ thống."
+      ],
+      [
+        "Đồng bộ iCloud",
+        "đồng bộ thống kê và tùy chọn (cổng, mô hình, nguồn tải) qua iCloud — không đồng bộ tệp trọng số dung lượng lớn — tự khôi phục khi cài lại máy."
+      ],
+      [
+        "Ưu tiên quyền riêng tư",
+        "không bao giờ lưu trữ hay tải lên văn bản gốc và bản dịch; chỉ lưu thống kê thời gian và token ẩn danh trên máy."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/vi/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Trợ giúp và hỗ trợ",
+      "Chính sách quyền riêng tư",
+      "Điều khoản sử dụng (EULA)"
+    ],
+    "support_body": "<h1>Trợ giúp và hỗ trợ</h1>\n      <p>Cần trợ giúp? Gửi email tới <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>, kèm theo dòng máy Mac, phiên bản macOS và mô hình bạn đang dùng.</p>\n      <h3>Yêu cầu hệ thống</h3>\n      <p>Máy Mac dùng chip Apple (dòng M) chạy macOS 14 trở lên. Khuyến nghị bộ nhớ từ 16 GB; mỗi mô hình cần 1–5 GB dung lượng ổ đĩa.</p>\n      <h3>Bắt đầu như thế nào?</h3>\n      <p>Mở «Trung tâm mô hình» và tải một mô hình (lần đầu nên chọn mô hình nhỏ). Sau khi tải xong, hãy dịch trong «Dịch nhanh» hoặc để tiện ích dịch trên trình duyệt dùng giao diện cục bộ.</p>\n      <h3>Cách dùng tiện ích trình duyệt Chrome &amp; Safari chính thức?</h3>\n      <p>Tiện ích Safari được tích hợp sẵn trong LocalTranslate cho Mac. Tiện ích Chrome có thể tự kết nối 127.0.0.1:18081 hoặc chạy độc lập với Ollama, LM Studio, OpenAI, DeepSeek và mọi API tương thích OpenAI. Nhấn <code>Alt+A</code> để bật/tắt dịch song ngữ.</p>\n      <h3>Kết nối tiện ích dịch trên trình duyệt thế nào?</h3>\n      <p>Trong tiện ích, chọn dịch vụ tùy chỉnh tương thích OpenAI. Nhập địa chỉ <code>http://127.0.0.1:18081/v1/chat/completions</code> (dùng cổng hiển thị trong phần cài đặt của ứng dụng), mô hình <code>local-translate</code> và khóa API bất kỳ — giao diện cục bộ không kiểm tra khóa.</p>\n      <h3>Cổng đã bị chiếm dụng</h3>\n      <p>Đổi cổng trong cài đặt sang giá trị bất kỳ từ 1024 đến 65535. Thay đổi có hiệu lực ngay; nhớ cập nhật địa chỉ trong tiện ích.</p>\n      <h3>Tải mô hình chậm hoặc thất bại</h3>\n      <p>Đổi nguồn tải (Hugging Face hoặc hf-mirror.com) trong «Trung tâm mô hình» rồi thử lại. Các tệp đã tải xong sẽ được giữ lại.</p>\n      <h3>Hạn mức miễn phí được tính thế nào?</h3>\n      <p>Bản miễn phí cung cấp 18.888 token đầu ra mỗi ngày, đặt lại lúc nửa đêm theo giờ địa phương, hỗ trợ 1–2 luồng đồng thời. Pro mở khóa dịch không giới hạn, mô hình Hugging Face MLX tùy chỉnh, quản lý mẫu prompt, 3–4 luồng và đồng bộ iCloud.</p>\n      <h3>Khôi phục giao dịch, hủy hoặc hoàn tiền</h3>\n      <p>Nhấp «Khôi phục giao dịch mua» trong trang gói đăng ký ở phần cài đặt. Để hủy, vào Tài khoản › Đăng ký trong App Store. Thanh toán do Apple xử lý; yêu cầu hoàn tiền tại <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Văn bản của tôi có bị tải lên không?</h3>\n      <p>Không. Văn bản gốc và bản dịch chỉ được xử lý trên máy Mac của bạn, không lưu vào ổ đĩa và không tải lên đâu cả. Xem <a href=\"/LocalTranslate/privacy/\">Chính sách quyền riêng tư</a>.</p>",
+    "privacy_body": "<h1>Chính sách quyền riêng tư</h1>\n      <p class=\"meta\">Ngày hiệu lực: 6 tháng 12 năm 2026</p>\n      <p>LocalTranslate là ứng dụng dịch chạy ngoại tuyến trên máy Mac của bạn. Nguyên tắc của chúng tôi rất đơn giản: <strong>văn bản bạn dịch chỉ được xử lý trên máy Mac của bạn và không bao giờ được gửi cho chúng tôi hay bất kỳ bên thứ ba nào.</strong></p>\n      <h3>Nội dung dịch</h3>\n      <p>Văn bản gốc và bản dịch được mô hình chạy trên Mac xử lý trong bộ nhớ và bị loại bỏ khi dịch xong. Ứng dụng không bao giờ lưu chúng vào ổ đĩa hay tải lên máy chủ nào, kể cả iCloud.</p>\n      <h3>Dữ liệu sử dụng trên máy Mac</h3>\n      <p>Để hiển thị tốc độ của từng mô hình trên Mac và theo dõi hạn mức miễn phí hằng ngày, ứng dụng lưu cho mỗi yêu cầu: thời gian, mô hình, số token, thời lượng, thời gian tới token đầu tiên, trạng thái và nguồn yêu cầu. Các bản ghi này không chứa nội dung dịch. Ứng dụng cũng tạo một mã thiết bị ngẫu nhiên chỉ để phân biệt các máy Mac của chính bạn; mã này không liên kết với danh tính, số sê-ri phần cứng hay mã quảng cáo nào.</p>\n      <h3>Đồng bộ iCloud</h3>\n      <p>Nếu máy Mac đã đăng nhập iCloud, ứng dụng lưu các bản ghi trên và cài đặt (cổng, mô hình đã chọn…) vào tài khoản iCloud của chính bạn để giữ lại khi cài lại hoặc đổi máy. Chúng tôi không thể đọc dữ liệu này. Bạn có thể tắt quyền truy cập iCloud của ứng dụng trong Cài đặt hệ thống.</p>\n      <h3>Tải mô hình</h3>\n      <p>Mô hình không đi kèm ứng dụng. Khi bạn tải mô hình trong «Trung tâm mô hình», ứng dụng kết nối trực tiếp tới nguồn bạn chọn (Hugging Face hoặc hf-mirror.com). Giống như mọi trang web, nguồn đó nhận thông tin mạng như địa chỉ IP và áp dụng chính sách quyền riêng tư riêng. Ngoài việc tải mô hình, ứng dụng không tự kết nối tới máy chủ nào khác.</p>\n      <h3>Giao diện cục bộ</h3>\n      <p>Ứng dụng cung cấp giao diện dịch tại địa chỉ cục bộ 127.0.0.1. Chỉ các chương trình trên chính máy Mac của bạn (ví dụ tiện ích dịch đã cài trên trình duyệt) mới truy cập được; thiết bị khác trong mạng hoặc trên internet thì không.</p>\n      <h3>Mua hàng</h3>\n      <p>Gói đăng ký và gói mua vĩnh viễn do Apple xử lý qua App Store. Chúng tôi không bao giờ nhận thông tin thanh toán của bạn; Apple chỉ cho biết Pro đã được mở khóa hay chưa.</p>\n      <h3>Tiện ích trình duyệt (Chrome &amp; Safari)</h3>\n      <p>Tiện ích chính thức cho Chrome và Safari cũng tuân theo nguyên tắc không theo dõi và không có máy chủ nhà phát triển. Tùy chọn và bộ nhớ đệm tùy chọn chỉ lưu cục bộ trong storage.local của trình duyệt (chỉ dùng mã băm FNV-1a 64-bit, không lưu văn bản gốc). Mặc định chỉ kết nối tới 127.0.0.1 / localhost; khi bạn tự cấu hình API tương thích OpenAI bên ngoài, quyền tùy chọn chỉ được yêu cầu cho đúng tên miền đó.</p>\n      <h3>Những điều chúng tôi không làm</h3>\n      <p>Chúng tôi không thu thập thông tin cá nhân và không cần tài khoản. Không dùng công cụ phân tích, quảng cáo hay theo dõi, và không theo dõi bạn giữa các ứng dụng hay trang web. Không bán hay chia sẻ dữ liệu. Ứng dụng không thu thập thông tin cá nhân của bất kỳ ai, kể cả trẻ em dưới 13 tuổi.</p>\n      <h3>Xóa dữ liệu</h3>\n      <p>Xóa ứng dụng sẽ xóa toàn bộ dữ liệu của nó trên Mac, kể cả các mô hình đã tải. Bản ghi đã đồng bộ trên iCloud có thể xóa trong Cài đặt hệ thống › Tài khoản Apple › iCloud › Quản lý.</p>\n      <h3>Thay đổi và liên hệ</h3>\n      <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày hiệu lực. Mọi câu hỏi về quyền riêng tư, vui lòng gửi email tới <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "id": {
+    "label": "Bahasa Indonesia",
+    "home_label": "Beranda",
+    "brand": "Terjemahan Lokal",
+    "index_title": "Terjemahan Lokal: Ringan",
+    "support_title": "Bantuan & dukungan - Terjemahan Lokal",
+    "privacy_title": "Kebijakan Privasi - Terjemahan Lokal",
+    "h1": "Terjemahan Lokal",
+    "tagline": "Terjemahan Offline untuk Mac",
+    "mac_btn": "Unduh di Mac App Store",
+    "chrome_btn": "Tambahkan ke Chrome",
+    "lead": "LocalTranslate menghadirkan terjemahan cepat, privat, dan offline untuk Mac dengan Apple Silicon. Gunakan langsung melalui fitur «Terjemahan Cepat» bawaan atau jalankan sebagai backend lokal yang kompatibel dengan OpenAI untuk plugin terjemahan browser — menghemat biaya API cloud berulang sekaligus menjaga setiap kata tetap di Mac Anda.",
+    "features_h2": "Fitur Utama",
+    "shots_h2": "Tangkapan layar",
+    "features": [
+      [
+        "Ekstensi Resmi Chrome &amp; Safari",
+        "Terjemahkan halaman web ke 49 bahasa dalam mode dwibahasa atau terjemahan saja, dengan 4 gaya, tata letak tetap rapi, dan cache hash lokal. Ekstensi Safari terintegrasi di aplikasi Mac; ekstensi Chrome juga berjalan mandiri dengan Ollama, LM Studio, OpenAI, atau DeepSeek."
+      ],
+      [
+        "Backend Lokal untuk Plugin Browser (Tanpa Biaya API Cloud)",
+        "menyediakan endpoint lokal kompatibel OpenAI di 127.0.0.1:18081 agar plugin terjemahan browser yang kompatibel dapat langsung menerjemahkan di Mac tanpa tagihan per token. Alias model tetap (local-translate) memungkinkan ganti model kapan saja tanpa mengubah pengaturan plugin, dengan port (1024–65535) dan konkurensi yang dapat disesuaikan (1–2 Gratis, 3–4 Pro)."
+      ],
+      [
+        "Katalog Pilihan &amp; Model MLX Kustom",
+        "unduh 7 model MLX sumber terbuka sesuai kebutuhan (dipimpin model awal ~1 GB Hy-MT2 1.8B · 4-bit), lengkap dengan jeda/lanjutkan dan pilihan mirror. Pro memungkinkan pencarian dan impor model Hugging Face MLX yang kompatibel serta pengelolaan templat prompt pakai ulang."
+      ],
+      [
+        "«Terjemahan Cepat» Bawaan",
+        "terjemahkan langsung di aplikasi tanpa plugin browser. Mendukung deteksi bahasa otomatis, terjemahan multibahasa, keluaran streaming, salin satu klik, serta info Token, kecepatan, dan TTFT secara langsung."
+      ],
+      [
+        "Tolok Ukur Nyata &amp; Reset Satu Klik",
+        "mencatat kecepatan rata-rata, maksimum, minimum, dan TTFT per model di Mac Anda — tampil di «Ringkasan», «Model», dan bilah menu, plus grafik tren 7 hari, throughput aktif 15 menit, dan tombol reset data di «Statistik»."
+      ],
+      [
+        "Bilah Menu &amp; Ganti Model Cepat",
+        "ganti model langsung dari Ringkasan atau bilah menu (hingga 6 model tampil langsung, dapat digulir bila lebih banyak), pantau status dan sisa token gratis, serta aktifkan jalankan saat masuk."
+      ],
+      [
+        "Sinkronisasi iCloud",
+        "menyinkronkan statistik dan preferensi (port, model aktif, sumber) lewat iCloud — bukan file bobot model berukuran gigabita — agar otomatis pulih setelah instal ulang."
+      ],
+      [
+        "Privasi Utama",
+        "teks sumber dan terjemahan tidak pernah disimpan ke disk atau diunggah ke mana pun. Hanya metrik waktu dan token anonim yang tersimpan lokal."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/id/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Bantuan &amp; dukungan",
+      "Kebijakan Privasi",
+      "Ketentuan Penggunaan (EULA)"
+    ],
+    "support_body": "<h1>Bantuan &amp; dukungan</h1>\n      <p>Butuh bantuan? Kirim email ke <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> dengan menyertakan model Mac, versi macOS, dan model yang Anda gunakan.</p>\n      <h3>Persyaratan sistem</h3>\n      <p>Mac dengan chip Apple (seri M) dan macOS 14 atau lebih baru. Disarankan memori 16 GB atau lebih; setiap model membutuhkan 1–5 GB ruang disk.</p>\n      <h3>Bagaimana cara memulai?</h3>\n      <p>Buka Pusat Model dan unduh satu model (model kecil cocok untuk permulaan). Setelah selesai, terjemahkan di Terjemahan Cepat atau biarkan ekstensi terjemahan browser memakai antarmuka lokal.</p>\n      <h3>Bagaimana cara memakai ekstensi resmi Chrome &amp; Safari?</h3>\n      <p>Ekstensi Safari sudah disertakan di LocalTranslate untuk Mac. Ekstensi Chrome dapat terhubung otomatis ke 127.0.0.1:18081 maupun berdiri sendiri dengan Ollama, LM Studio, OpenAI, DeepSeek, atau API kompatibel OpenAI lainnya. Tekan <code>Alt+A</code> untuk menerjemahkan atau memulihkan halaman.</p>\n      <h3>Bagaimana menghubungkan ekstensi terjemahan browser?</h3>\n      <p>Di ekstensi, pilih layanan kustom yang kompatibel dengan OpenAI. Isi alamat <code>http://127.0.0.1:18081/v1/chat/completions</code> (gunakan port yang ditampilkan di pengaturan aplikasi), model <code>local-translate</code>, dan kunci API apa saja — antarmuka lokal tidak memeriksanya.</p>\n      <h3>Port sudah dipakai</h3>\n      <p>Ubah port di pengaturan ke nilai mana pun antara 1024 dan 65535. Perubahan langsung berlaku; perbarui juga alamat di ekstensi.</p>\n      <h3>Unduhan model lambat atau gagal</h3>\n      <p>Ganti sumber unduhan (Hugging Face atau hf-mirror.com) di Pusat Model lalu coba lagi. File yang sudah selesai diunduh tetap disimpan.</p>\n      <h3>Bagaimana kuota gratis dihitung?</h3>\n      <p>Versi gratis menyediakan 18.888 token keluaran per hari yang diatur ulang setiap tengah malam waktu setempat, dengan 1–2 konkurensi. Pro membuka terjemahan tanpa batas, model Hugging Face MLX kustom, pengelolaan template prompt, 3–4 konkurensi, dan sinkronisasi iCloud.</p>\n      <h3>Pulihkan pembelian, batalkan, atau minta pengembalian dana</h3>\n      <p>Klik Pulihkan Pembelian di halaman langganan pada pengaturan. Untuk membatalkan, buka Akun › Langganan di App Store. Pembayaran ditangani Apple; ajukan pengembalian dana di <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a>.</p>\n      <h3>Apakah teks saya diunggah?</h3>\n      <p>Tidak. Teks sumber dan terjemahan hanya diproses di Mac Anda, tidak pernah disimpan ke disk atau diunggah. Lihat <a href=\"/LocalTranslate/privacy/\">Kebijakan Privasi</a>.</p>",
+    "privacy_body": "<h1>Kebijakan Privasi</h1>\n      <p class=\"meta\">Tanggal berlaku: 6 Desember 2026</p>\n      <p>LocalTranslate adalah aplikasi terjemahan yang berjalan offline di Mac Anda. Prinsip kami sederhana: <strong>teks yang Anda terjemahkan hanya diproses di Mac Anda dan tidak pernah dikirim ke kami atau pihak ketiga mana pun.</strong></p>\n      <h3>Konten terjemahan</h3>\n      <p>Teks sumber dan terjemahan diproses di memori oleh model yang berjalan di Mac Anda dan dibuang setelah selesai. Aplikasi tidak pernah menyimpannya ke disk atau mengunggahnya ke server mana pun, termasuk iCloud.</p>\n      <h3>Catatan penggunaan di Mac Anda</h3>\n      <p>Untuk menampilkan kecepatan setiap model di Mac Anda dan melacak kuota gratis harian, aplikasi menyimpan waktu, model, jumlah token, durasi, waktu hingga token pertama, status, dan asal setiap permintaan. Catatan ini tidak pernah berisi konten terjemahan. Aplikasi juga membuat ID perangkat acak yang hanya dipakai untuk membedakan Mac milik Anda sendiri; ID ini tidak terkait dengan identitas, nomor seri perangkat keras, atau ID iklan apa pun.</p>\n      <h3>Sinkronisasi iCloud</h3>\n      <p>Jika Mac Anda masuk ke iCloud, aplikasi menyimpan catatan di atas dan pengaturannya (port, model yang dipilih, dll.) di akun iCloud Anda sendiri agar tetap ada setelah instal ulang atau di Mac baru. Kami tidak dapat membaca data ini. Anda dapat mematikan akses iCloud untuk aplikasi di Pengaturan Sistem.</p>\n      <h3>Unduhan model</h3>\n      <p>Model tidak disertakan dalam aplikasi. Saat Anda mengunduh model di Pusat Model, aplikasi terhubung langsung ke sumber yang Anda pilih (Hugging Face atau hf-mirror.com). Seperti situs web lainnya, sumber tersebut menerima informasi jaringan seperti alamat IP Anda, dan kebijakan privasinya sendiri berlaku. Selain mengunduh model, aplikasi tidak terhubung ke server lain atas inisiatifnya sendiri.</p>\n      <h3>Antarmuka lokal</h3>\n      <p>Aplikasi menyediakan antarmuka terjemahan di alamat lokal 127.0.0.1. Hanya program di Mac Anda sendiri (misalnya ekstensi terjemahan yang Anda pasang) yang dapat mengaksesnya; perangkat lain di jaringan atau internet tidak bisa.</p>\n      <h3>Pembelian</h3>\n      <p>Langganan dan pembelian seumur hidup diproses oleh Apple melalui App Store. Kami tidak pernah menerima detail pembayaran Anda; kami hanya mengetahui dari Apple apakah Pro sudah aktif.</p>\n      <h3>Ekstensi browser (Chrome &amp; Safari)</h3>\n      <p>Ekstensi resmi untuk Chrome dan Safari mengikuti prinsip tanpa pelacakan dan tanpa server pengembang. Preferensi serta cache lokal opsional hanya disimpan di storage.local browser (hanya hash FNV-1a 64-bit, tanpa teks sumber). Secara default ekstensi hanya mengakses 127.0.0.1 / localhost; jika Anda menambahkan API eksternal kompatibel OpenAI, izin opsional hanya diminta untuk domain tersebut.</p>\n      <h3>Yang tidak kami lakukan</h3>\n      <p>Kami tidak mengumpulkan informasi pribadi dan tidak perlu membuat akun. Kami tidak memakai alat analitik, iklan, atau pelacakan, dan tidak melacak Anda di berbagai aplikasi atau situs web. Kami tidak menjual atau membagikan data. Aplikasi tidak mengumpulkan informasi pribadi siapa pun, termasuk anak di bawah 13 tahun.</p>\n      <h3>Menghapus data Anda</h3>\n      <p>Menghapus aplikasi akan menghapus semua datanya dari Mac Anda, termasuk model yang diunduh. Catatan yang disinkronkan di iCloud dapat dihapus di Pengaturan Sistem › Akun Apple › iCloud › Kelola.</p>\n      <h3>Perubahan dan kontak</h3>\n      <p>Jika kebijakan ini berubah, kami akan memperbarui halaman ini dan tanggal berlakunya. Untuk pertanyaan privasi, kirim email ke <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a>.</p>"
+  },
+  "tr": {
+    "label": "Türkçe",
+    "home_label": "Ana Sayfa",
+    "brand": "Yerel Çeviri",
+    "index_title": "Yerel Çeviri: Hafif",
+    "support_title": "Yardım ve Destek - Yerel Çeviri",
+    "privacy_title": "Gizlilik Politikası - Yerel Çeviri",
+    "h1": "Yerel Çeviri",
+    "tagline": "Mac için Çevrimdışı Çeviri",
+    "mac_btn": "Mac App Store’dan İndirin",
+    "chrome_btn": "Chrome’a Ekle",
+    "lead": "LocalTranslate, Apple Silicon Mac&#x27;ler için hızlı, gizli ve çevrimdışı çeviri sunar. Dahili «Hızlı Çeviri» ile tek başına kullanın ya da tarayıcı çeviri eklentileri için yerel OpenAI uyumlu bir arka uç olarak çalıştırın — bulut çeviri API ücretlerinden tasarruf ederken her kelimeyi Mac&#x27;inizde tutun.",
+    "features_h2": "Öne Çıkan Özellikler",
+    "shots_h2": "Ekran Görüntüleri",
+    "features": [
+      [
+        "Resmi Chrome ve Safari Uzantıları",
+        "Web sayfalarını 49 dilde çift dilli veya yalnızca çeviri modunda, 4 stil, özgün düzen koruması ve yerel özet önbelleğiyle çevirin. Safari uzantısı Mac uygulamasına dahildir; Chrome uzantısı Ollama, LM Studio, OpenAI veya DeepSeek ile bağımsız olarak da çalışır."
+      ],
+      [
+        "Tarayıcı Eklentileri için Yerel Arka Uç (Sıfır Bulut API Ücreti)",
+        "127.0.0.1:18081 üzerinde OpenAI uyumlu yerel bir uç nokta sunar; böylece uyumlu tarayıcı çeviri eklentileri token başına bulut faturası olmadan doğrudan Mac&#x27;inizdeki modelleri kullanır. Sabit model takma adı (local-translate) sayesinde eklenti ayarlarını değiştirmeden model değiştirebilir, port (1024–65535) ve eşzamanlılığı (Ücretsiz 1–2, Pro 3–4) özelleştirebilirsiniz."
+      ],
+      [
+        "Seçkin Katalog ve Özel MLX Modelleri",
+        "~1 GB hızlı başlangıç modeli Hy-MT2 1.8B · 4-bit dahil 7 açık kaynaklı MLX çeviri modelini isteğe bağlı indirin; duraklatma/devam etme ve ayna seçimi desteklenir. Pro ile uyumlu herhangi bir Hugging Face MLX modelini çevrimiçi arayıp içe aktarabilir ve yeniden kullanılabilir istem şablonlarını yönetebilirsiniz."
+      ],
+      [
+        "Dahili «Hızlı Çeviri»",
+        "Tarayıcı eklentisi olmadan doğrudan uygulama içinde çeviri yapın. Otomatik dil algılama, çok dilli çeviri, anlık akış çıktısı, tek tıkla kopyalama ile canlı token, hız ve TTFT göstergeleri içerir."
+      ],
+      [
+        "Gerçek Cihaz İçi Ölçümler ve Tek Tıkla Sıfırlama",
+        "Mac&#x27;inizde model başına ortalama, maksimum ve minimum hız ile ilk token süresini (TTFT) kaydeder — «Genel Bakış», «Modeller» ve menü çubuğunda görünür; «İstatistikler» bölümünde 7 günlük hız eğilimleri, son 15 dakikalık aktif işlem hacmi ve veri sıfırlama sunar."
+      ],
+      [
+        "Menü Çubuğu ve Hızlı Model Değiştirme",
+        "Genel Bakış veya menü çubuğundan (doğrudan 6 modele kadar, fazlası kaydırılabilir) hızla model değiştirin, durumu ve kalan ücretsiz tokenları görün, oturum açılışında başlatmayı etkinleştirin."
+      ],
+      [
+        "iCloud Eşzamanlama",
+        "Kullanım istatistiklerini ve tercihleri (port, etkin model, kaynak) iCloud üzerinden eşzamanlar — büyük model dosyalarını asla yüklemez — yeniden kurulum sonrası ayarlarınızı geri getirir."
+      ],
+      [
+        "Önce Gizlilik",
+        "Kaynak metinler ve çeviriler asla diske kaydedilmez veya sunuculara gönderilmez. Yerel olarak yalnızca anonim süre ve token sayıları tutulur."
+      ]
+    ],
+    "shots": [
+      [
+        "/LocalTranslate/icon.png",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/1_overview.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/2_quick.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/3_models.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/4_metrics.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/5_menubar.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/6_templates.webp",
+        ""
+      ],
+      [
+        "/LocalTranslate/img/tr/7_settings.webp",
+        ""
+      ]
+    ],
+    "links": [
+      "Yardım ve Destek",
+      "Gizlilik Politikası",
+      "Kullanım Koşulları (EULA)"
+    ],
+    "support_body": "<h1>Yardım ve Destek</h1>\n      <p>Yardım mı gerekiyor? Mac modelinizi, macOS sürümünüzü ve kullandığınız modeli belirterek <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> adresine yazın.</p>\n      <h3>Sistem gereksinimleri</h3>\n      <p>Apple çipli (M serisi) ve macOS 14 veya üstü çalışan bir Mac. 16 GB veya daha fazla bellek önerilir; her model 1–5 GB disk alanı gerektirir.</p>\n      <h3>Nasıl başlarım?</h3>\n      <p>Model Merkezi’ni açıp bir model indirin (başlangıç için küçük bir model uygundur). İndirme bitince Hızlı Çeviri’de çeviri yapın ya da tarayıcı çeviri eklentisinin yerel arayüzü kullanmasını sağlayın.</p>\n      <h3>Resmi Chrome ve Safari uzantılarını nasıl kullanırım?</h3>\n      <p>Safari uzantısı LocalTranslate Mac uygulamasıyla birlikte gelir. Chrome uzantısı 127.0.0.1:18081 adresine otomatik bağlanabildiği gibi Ollama, LM Studio, OpenAI, DeepSeek veya herhangi bir OpenAI uyumlu API ile bağımsız da çalışır. Çeviri için <code>Alt+A</code> kısayolunu kullanabilirsiniz.</p>\n      <h3>Tarayıcı çeviri eklentisini nasıl bağlarım?</h3>\n      <p>Eklentide OpenAI uyumlu özel bir hizmet seçin. Adres olarak <code>http://127.0.0.1:18081/v1/chat/completions</code> (uygulama ayarlarında gösterilen bağlantı noktasıyla), model olarak <code>local-translate</code> girin; API anahtarı herhangi bir şey olabilir, yerel arayüz bunu denetlemez.</p>\n      <h3>Bağlantı noktası kullanımda</h3>\n      <p>Ayarlarda bağlantı noktasını 1024 ile 65535 arasında başka bir değere değiştirin. Değişiklik hemen geçerli olur; eklentideki adresi de güncelleyin.</p>\n      <h3>Model indirme yavaş veya başarısız</h3>\n      <p>Model Merkezi’nde indirme kaynağını (Hugging Face veya hf-mirror.com) değiştirip yeniden deneyin. İndirilmesi biten dosyalar korunur.</p>\n      <h3>Ücretsiz kota nasıl hesaplanır?</h3>\n      <p>Ücretsiz sürüm günde 18.888 çıktı tokenı sunar, yerel saatle gece yarısı sıfırlanır ve 1–2 eşzamanlı yuvayı destekler. Pro sınırsız çeviri, özel Hugging Face MLX modelleri, prompt şablonu yönetimi, 3–4 eşzamanlılık ve iCloud eşitlemesini açar.</p>\n      <h3>Satın alımları geri yükleme, iptal ve iade</h3>\n      <p>Ayarlardaki abonelik sayfasında Satın Alımları Geri Yükle’ye tıklayın. İptal için App Store’da Hesap › Abonelikler bölümüne gidin. Ödemeler Apple tarafından işlenir; iade talebi için <a href=\"https://reportaproblem.apple.com\">reportaproblem.apple.com</a> adresini kullanın.</p>\n      <h3>Metnim yükleniyor mu?</h3>\n      <p>Hayır. Kaynak metin ve çeviriler yalnızca Mac’inizde işlenir; diske kaydedilmez ve hiçbir yere yüklenmez. <a href=\"/LocalTranslate/privacy/\">Gizlilik Politikası</a>’na bakın.</p>",
+    "privacy_body": "<h1>Gizlilik Politikası</h1>\n      <p class=\"meta\">Yürürlük tarihi: 6 Aralık 2026</p>\n      <p>LocalTranslate, Mac’inizde çevrimdışı çalışan bir çeviri uygulamasıdır. İlkemiz basit: <strong>çevirdiğiniz metin yalnızca Mac’inizde işlenir ve asla bize ya da üçüncü taraflara gönderilmez.</strong></p>\n      <h3>Çevrilen içerik</h3>\n      <p>Kaynak metin ve çeviriler, Mac’inizde çalışan bir model tarafından bellekte işlenir ve çeviri bitince silinir. Uygulama bunları asla diske kaydetmez ve iCloud dahil hiçbir sunucuya yüklemez.</p>\n      <h3>Mac’inizde tutulan kullanım kayıtları</h3>\n      <p>Her modelin Mac’inizdeki hızını göstermek ve günlük ücretsiz kotayı takip etmek için uygulama, her istek için zamanı, kullanılan modeli, token sayılarını, süreyi, ilk token süresini, sonuç durumunu ve isteğin kaynağını saklar. Bu kayıtlar hiçbir çeviri içeriği barındırmaz. Uygulama ayrıca yalnızca kendi Mac’lerinizi ayırt etmek için rastgele bir cihaz kimliği oluşturur; bu kimlik kimliğinizle, donanım seri numarasıyla veya herhangi bir reklam kimliğiyle ilişkili değildir.</p>\n      <h3>iCloud eşzamanlama</h3>\n      <p>Mac’iniz iCloud’a giriş yapmışsa uygulama bu kayıtları ve ayarlarını (bağlantı noktası, seçili model vb.) kendi iCloud hesabınıza kaydeder; böylece yeniden kurulumdan sonra veya yeni bir Mac’te korunurlar. Bu verileri okuyamayız. Uygulamanın iCloud erişimini Sistem Ayarları’ndan kapatabilirsiniz.</p>\n      <h3>Model indirme</h3>\n      <p>Modeller uygulamayla birlikte gelmez. Model Merkezi’nde bir model indirdiğinizde uygulama doğrudan seçtiğiniz kaynağa (Hugging Face veya hf-mirror.com) bağlanır. Her web sitesinde olduğu gibi bu kaynak IP adresiniz gibi ağ bilgilerini alır ve kendi gizlilik politikası geçerlidir. Model indirme dışında uygulama kendiliğinden başka bir sunucuya bağlanmaz.</p>\n      <h3>Yerel arayüz</h3>\n      <p>Uygulama, 127.0.0.1 yerel adresinde bir çeviri arayüzü sunar. Yalnızca kendi Mac’inizdeki programlar (örneğin kurduğunuz bir tarayıcı çeviri eklentisi) buna erişebilir; ağınızdaki veya internetteki diğer cihazlar erişemez.</p>\n      <h3>Satın alımlar</h3>\n      <p>Abonelikler ve ömür boyu satın alma Apple tarafından App Store üzerinden yürütülür. Ödeme bilgilerinizi asla almayız; Apple yalnızca Pro’nun açık olup olmadığını bildirir.</p>\n      <h3>Tarayıcı uzantıları (Chrome ve Safari)</h3>\n      <p>Resmi Chrome ve Safari uzantıları da geliştirici sunucusu olmadan sıfır takip ilkesiyle çalışır. Tercihler ve isteğe bağlı yerel önbellek yalnızca tarayıcının storage.local alanında saklanır (yalnızca 64-bit FNV-1a özeti, kaynak metin saklanmaz). Varsayılan olarak yalnızca 127.0.0.1 / localhost ile iletişim kurar; harici bir OpenAI uyumlu API eklediğinizde isteğe bağlı izin yalnızca o alan adı için istenir.</p>\n      <h3>Yapmadıklarımız</h3>\n      <p>Hiçbir kişisel bilgi toplamayız, hesap gerekmez. Analiz, reklam veya izleme araçları kullanmayız ve sizi uygulamalar ya da web siteleri arasında izlemeyiz. Hiçbir veriyi satmaz veya paylaşmayız. Uygulama, 13 yaş altı çocuklar dahil hiç kimseden kişisel bilgi toplamaz.</p>\n      <h3>Verilerinizi silme</h3>\n      <p>Uygulamayı silmek, indirilen modeller dahil tüm verilerini Mac’inizden kaldırır. iCloud’daki eşzamanlanmış kayıtları Sistem Ayarları › Apple Hesabı › iCloud › Yönet bölümünden silebilirsiniz.</p>\n      <h3>Değişiklikler ve iletişim</h3>\n      <p>Bu politika değişirse bu sayfayı ve yürürlük tarihini güncelleriz. Gizlilikle ilgili sorularınız için <a href=\"mailto:support@nicerhythm.net\">support@nicerhythm.net</a> adresine yazın.</p>"
+  }
+}

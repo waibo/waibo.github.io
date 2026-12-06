@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Immersive Translate Mac 로컬 MLX 연동 (Ollama CORS 오류 해결) | 로컬 번역</title>
+  <meta name="description" content="터미널 환경변수 설정이나 Failed to fetch 오류 없이 127.0.0.1:18081과 고정 별칭 local-translate로 30초 만에 연동하세요.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Immersive Translate Mac 로컬 MLX 연동 (Ollama CORS 오류 해결) | 로컬 번역">
+  <meta property="og:description" content="터미널 환경변수 설정이나 Failed to fetch 오류 없이 127.0.0.1:18081과 고정 별칭 local-translate로 30초 만에 연동하세요.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/ko/7_settings.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Immersive Translate Mac 로컬 MLX 연동 (Ollama CORS 오류 해결) | 로컬 번역">
+  <meta name="twitter:description" content="터미널 환경변수 설정이나 Failed to fetch 오류 없이 127.0.0.1:18081과 고정 별칭 local-translate로 30초 만에 연동하세요.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/ko/7_settings.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기","description":"터미널 환경변수 설정이나 Failed to fetch 오류 없이 127.0.0.1:18081과 고정 별칭 local-translate로 30초 만에 연동하세요.","inLanguage":"ko","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/ko/7_settings.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"로컬 번역","item":"https://nicerhythm.net/LocalTranslate/ko/"},{"@type":"ListItem","position":2,"name":"실전 가이드","item":"https://nicerhythm.net/LocalTranslate/ko/guides/"},{"@type":"ListItem","position":3,"name":"Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기","item":"https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"모델을 바꿀 때마다 플러그인 설정을 고쳐야 하나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 고정 별칭 local-translate 덕분에 메뉴 막대에서 모델만 바꾸면 즉시 반영됩니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap narrow">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/ko/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>로컬 번역</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/ko/tools/mac-mlx-calculator/">계산기</a>
+          <a href="/LocalTranslate/ko/guides/" class="active">실전 가이드</a>
+          <a href="/LocalTranslate/ko/support/">도움말 및 지원</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/immersive-translate-local-mlx-mac/">English</option><option value="/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/immersive-translate-local-mlx-mac/">繁體中文</option><option value="/LocalTranslate/ja/guides/immersive-translate-local-mlx-mac/">日本語</option><option value="/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/" selected>한국어</option><option value="/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/ko/">로컬 번역</a> › <a href="/LocalTranslate/ko/guides/">실전 가이드</a> › <span>Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기</h1>
+        <p class="meta">2026-12-06 · 로컬 번역</p>
+        <figure class="lt-guide-hero">
+          <img src="/LocalTranslate/img/ko/7_settings.webp" alt="Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기">
+        </figure>
+      <p><strong>로컬 번역(LocalTranslate)</strong>의 로컬 게이트웨이를 켜면 별도 터미널 설정 없이 Immersive Translate 등 OpenAI 호환 확장과 즉시 연동됩니다.</p>
+      <pre><code>API Endpoint: http://127.0.0.1:18081/v1/chat/completions
+Model Name:   local-translate
+API Key:      local-translate</code></pre>
+      <p>연간 클라우드 API 절감액은 <a href="/LocalTranslate/ko/tools/api-cost-calculator/">API 절감 계산기</a>에서 바로 확인해 보세요.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_ko_g_imm&mt=8" target="_blank" rel="noopener">Mac App Store에서 다운로드</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_ko_g_imm" target="_blank" rel="noopener">Chrome 확장 프로그램 추가</a>
+          <a class="button secondary" href="/LocalTranslate/ko/tools/api-cost-calculator/">온라인 계산기 열기 →</a>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <h3>모델을 바꿀 때마다 플러그인 설정을 고쳐야 하나요?</h3>
+        <p>아니요. 고정 별칭 local-translate 덕분에 메뉴 막대에서 모델만 바꾸면 즉시 반영됩니다.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">관련 가이드</h2>
+        <ul>
+        <li><a href="/LocalTranslate/ko/guides/safari-offline-bilingual-translate/">Mac Safari에서 100% 오프라인 이중언어 웹 번역하는 방법</a></li>
+        <li><a href="/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/">8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기</a></li>
+        <li><a href="/LocalTranslate/ko/guides/free-bilingual-chrome-extension-ollama-deepseek/">Ollama · LM Studio · DeepSeek 지원하는 무료 이중언어 Chrome 확장 프로그램</a></li>
+        <li><a href="/LocalTranslate/ko/guides/private-offline-translation-mac/">기밀 계약서·코드·논문을 Mac에서 100% 오프라인 보안 번역하는 방법</a></li>
+        <li><a href="/LocalTranslate/ko/guides/local-openai-compatible-translation-server-mac/">Mac에서 로컬 OpenAI 호환 번역 서버 실행하기 (클라우드 API 요금 0원)</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/ko/support/">도움말 및 지원</a> · <a href="/LocalTranslate/ko/privacy/">개인정보 처리방침</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">이용 약관(EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>

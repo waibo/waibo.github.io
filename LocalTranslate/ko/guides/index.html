@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mac 오프라인 번역 · Apple Silicon MLX · 이중언어 확장 가이드 | 로컬 번역</title>
+  <meta name="description" content="Safari 오프라인 이중언어 웹 번역, Ollama CORS 오류 없이 Immersive Translate 연동, Apple Silicon 8GB/16GB MLX 번역 모델 추천과 클라우드 API 비용 절감 방법을 정리했습니다.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/ko/guides/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Mac 오프라인 번역 · Apple Silicon MLX · 이중언어 확장 가이드 | 로컬 번역">
+  <meta property="og:description" content="Safari 오프라인 이중언어 웹 번역, Ollama CORS 오류 없이 Immersive Translate 연동, Apple Silicon 8GB/16GB MLX 번역 모델 추천과 클라우드 API 비용 절감 방법을 정리했습니다.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/ko/guides/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/ko/1_overview.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mac 오프라인 번역 · Apple Silicon MLX · 이중언어 확장 가이드 | 로컬 번역">
+  <meta name="twitter:description" content="Safari 오프라인 이중언어 웹 번역, Ollama CORS 오류 없이 Immersive Translate 연동, Apple Silicon 8GB/16GB MLX 번역 모델 추천과 클라우드 API 비용 절감 방법을 정리했습니다.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/ko/1_overview.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Mac 오프라인 번역 및 MLX 실전 가이드","description":"Safari 오프라인 이중언어 웹 번역, Ollama CORS 오류 없이 Immersive Translate 연동, Apple Silicon 8GB/16GB MLX 번역 모델 추천과 클라우드 API 비용 절감 방법을 정리했습니다.","inLanguage":"ko","url":"https://nicerhythm.net/LocalTranslate/ko/guides/","hasPart":[{"@type":"Article","headline":"Mac Safari에서 100% 오프라인 이중언어 웹 번역하는 방법","url":"https://nicerhythm.net/LocalTranslate/ko/guides/safari-offline-bilingual-translate/"},{"@type":"Article","headline":"Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기","url":"https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/"},{"@type":"Article","headline":"8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기","url":"https://nicerhythm.net/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/"},{"@type":"Article","headline":"Ollama · LM Studio · DeepSeek 지원하는 무료 이중언어 Chrome 확장 프로그램","url":"https://nicerhythm.net/LocalTranslate/ko/guides/free-bilingual-chrome-extension-ollama-deepseek/"},{"@type":"Article","headline":"기밀 계약서·코드·논문을 Mac에서 100% 오프라인 보안 번역하는 방법","url":"https://nicerhythm.net/LocalTranslate/ko/guides/private-offline-translation-mac/"},{"@type":"Article","headline":"Mac에서 로컬 OpenAI 호환 번역 서버 실행하기 (클라우드 API 요금 0원)","url":"https://nicerhythm.net/LocalTranslate/ko/guides/local-openai-compatible-translation-server-mac/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"로컬 번역","item":"https://nicerhythm.net/LocalTranslate/ko/"},{"@type":"ListItem","position":2,"name":"실전 가이드","item":"https://nicerhythm.net/LocalTranslate/ko/guides/"}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/ko/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>로컬 번역</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/ko/tools/mac-mlx-calculator/">계산기</a>
+          <a href="/LocalTranslate/ko/guides/" class="active">실전 가이드</a>
+          <a href="/LocalTranslate/ko/support/">도움말 및 지원</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/">English</option><option value="/LocalTranslate/zh-hans/guides/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/">繁體中文</option><option value="/LocalTranslate/ja/guides/">日本語</option><option value="/LocalTranslate/ko/guides/" selected>한국어</option><option value="/LocalTranslate/de/guides/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/ko/">로컬 번역</a> › <span>실전 가이드</span>
+      </nav>
+
+      <section class="tool-hero">
+        <h1>Mac 오프라인 번역 및 MLX 실전 가이드</h1>
+        <p>Safari 오프라인 이중언어 웹 번역, Ollama CORS 오류 없이 Immersive Translate 연동, Apple Silicon 8GB/16GB MLX 번역 모델 추천과 클라우드 API 비용 절감 방법을 정리했습니다.</p>
+      </section>
+
+      <section class="guide-grid">
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/ko/guides/safari-offline-bilingual-translate/"><img src="/LocalTranslate/img/ko/1_overview.webp" alt="Mac Safari에서 100% 오프라인 이중언어 웹 번역하는 방법" loading="lazy"><div class="guide-card-body"><h2>Mac Safari에서 100% 오프라인 이중언어 웹 번역하는 방법</h2><p>API 키 없이 macOS Safari에서 49개 언어 이중언어 번역을 오프라인으로 실행하는 방법.</p><span class="guide-more">가이드 보기 →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/"><img src="/LocalTranslate/img/ko/7_settings.webp" alt="Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기" loading="lazy"><div class="guide-card-body"><h2>Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기</h2><p>브라우저 번역 확장용 고정 모델 별칭 local-translate와 로컬 OpenAI 호환 서버 설정 가이드.</p><span class="guide-more">가이드 보기 →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/"><img src="/LocalTranslate/img/ko/4_metrics.webp" alt="8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기" loading="lazy"><div class="guide-card-body"><h2>8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기</h2><p>메모리 스왑 없이 쾌적하게 웹과 문서를 번역하는 Apple Silicon MLX 모델 선택 기준.</p><span class="guide-more">가이드 보기 →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/ko/guides/free-bilingual-chrome-extension-ollama-deepseek/"><img src="/LocalTranslate/img/ko/2_quick.webp" alt="Ollama · LM Studio · DeepSeek 지원하는 무료 이중언어 Chrome 확장 프로그램" loading="lazy"><div class="guide-card-body"><h2>Ollama · LM Studio · DeepSeek 지원하는 무료 이중언어 Chrome 확장 프로그램</h2><p>Mac 앱과는 무설정 자동 연동, Windows/Linux에서는 커스텀 API로 단독 실행 가능한 Chrome 확장.</p><span class="guide-more">가이드 보기 →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/ko/guides/private-offline-translation-mac/"><img src="/LocalTranslate/img/ko/5_menubar.webp" alt="기밀 계약서·코드·논문을 Mac에서 100% 오프라인 보안 번역하는 방법" loading="lazy"><div class="guide-card-body"><h2>기밀 계약서·코드·논문을 Mac에서 100% 오프라인 보안 번역하는 방법</h2><p>원문과 번역문이 디스크에 기록되거나 클라우드로 전송되지 않는 오프라인 설계.</p><span class="guide-more">가이드 보기 →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/ko/guides/local-openai-compatible-translation-server-mac/"><img src="/LocalTranslate/img/ko/6_templates.webp" alt="Mac에서 로컬 OpenAI 호환 번역 서버 실행하기 (클라우드 API 요금 0원)" loading="lazy"><div class="guide-card-body"><h2>Mac에서 로컬 OpenAI 호환 번역 서버 실행하기 (클라우드 API 요금 0원)</h2><p>브라우저 확장, Raycast, 스크립트와 바로 연동되는 Apple Silicon 로컬 번역 게이트웨이.</p><span class="guide-more">가이드 보기 →</span></div></a>
+      </section>
+
+      <section class="pb-upsell">
+        <div>
+          <h3>Run it locally on your Mac in 1 click — zero Terminal, zero CORS errors</h3>
+          <p>LocalTranslate bundles 7 curated MLX models (starting at ~1 GB), built-in Safari bilingual extension, Chrome extension, real TTFT benchmarks, and a localhost OpenAI-compatible server.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_ko_g_hub&mt=8" target="_blank" rel="noopener">Mac App Store에서 다운로드</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_ko_g_hub" target="_blank" rel="noopener">Chrome 확장 프로그램 추가</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/ko/support/">도움말 및 지원</a> · <a href="/LocalTranslate/ko/privacy/">개인정보 처리방침</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">이용 약관(EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>

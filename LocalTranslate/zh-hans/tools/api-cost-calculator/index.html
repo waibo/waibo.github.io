@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>翻译 API 成本省钱计算器（DeepL / OpenAI 对比本地 MLX 离线）| 本地翻译</title>
+  <meta name="description" content="测算使用沉浸式翻译等插件调用 DeepL Pro、OpenAI 或 Claude API 的年度账单，对比本地翻译每日 18,888 免费 Token 与本机 MLX 离线方案。">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/zh-hans/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LocalTranslate/fr/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LocalTranslate/es/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LocalTranslate/es-mx/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LocalTranslate/pt-br/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LocalTranslate/it/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LocalTranslate/ru/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LocalTranslate/ar/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LocalTranslate/th/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LocalTranslate/nl/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LocalTranslate/vi/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LocalTranslate/id/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LocalTranslate/tr/tools/api-cost-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/tools/api-cost-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="翻译 API 成本省钱计算器（DeepL / OpenAI 对比本地 MLX 离线）| 本地翻译">
+  <meta property="og:description" content="测算使用沉浸式翻译等插件调用 DeepL Pro、OpenAI 或 Claude API 的年度账单，对比本地翻译每日 18,888 免费 Token 与本机 MLX 离线方案。">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/zh-hans/tools/api-cost-calculator/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/zh-Hans/1_overview.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="翻译 API 成本省钱计算器（DeepL / OpenAI 对比本地 MLX 离线）| 本地翻译">
+  <meta name="twitter:description" content="测算使用沉浸式翻译等插件调用 DeepL Pro、OpenAI 或 Claude API 的年度账单，对比本地翻译每日 18,888 免费 Token 与本机 MLX 离线方案。">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/zh-Hans/1_overview.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script defer src="/LocalTranslate/tools.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"云端翻译 API 省钱计算器（DeepL / OpenAI vs 本地离线）","url":"https://nicerhythm.net/LocalTranslate/zh-hans/tools/api-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (Web Browser)","inLanguage":"zh-Hans","description":"测算使用沉浸式翻译等插件调用 DeepL Pro、OpenAI 或 Claude API 的年度账单，对比本地翻译每日 18,888 免费 Token 与本机 MLX 离线方案。","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"本地翻译","item":"https://nicerhythm.net/LocalTranslate/zh-hans/"},{"@type":"ListItem","position":2,"name":"API 省钱计算器","item":"https://nicerhythm.net/LocalTranslate/zh-hans/tools/api-cost-calculator/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"免费版每日 18,888 输出 Token 够看多少篇网页？","acceptedAnswer":{"@type":"Answer","text":"按每篇完整双语文章约消耗 800–1,000 输出 Token 估算，每日 18,888 免费额度可覆盖约 18–24 篇完整外文网页，且每日本地零点自动重置。"}},{"@type":"Question","name":"如何用本地翻译接管沉浸式翻译，彻底告别 Ollama CORS 报错？","acceptedAnswer":{"@type":"Answer","text":"在沉浸式翻译中选择自定义 OpenAI 接口，地址填 http://127.0.0.1:18081/v1/chat/completions，模型填固定别名 local-translate，无需终端命令也不必担心 CORS。"}},{"@type":"Question","name":"我在 Windows 或 Linux 电脑上能用官方 Chrome 扩展吗？","acceptedAnswer":{"@type":"Answer","text":"可以。官方 Chrome 扩展不仅可与 Mac 版零配置联动，还支持在 macOS、Windows、Linux 独立切换自定义 API，连接 Ollama、LM Studio、DeepSeek 或任何 OpenAI 兼容服务。"}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/zh-hans/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>本地翻译</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/zh-hans/tools/mac-mlx-calculator/" class="active">在线计算器</a>
+          <a href="/LocalTranslate/zh-hans/guides/">实战指南</a>
+          <a href="/LocalTranslate/zh-hans/support/">帮助与支持</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/tools/api-cost-calculator/">English</option><option value="/LocalTranslate/zh-hans/tools/api-cost-calculator/" selected>简体中文</option><option value="/LocalTranslate/zh-hant/tools/api-cost-calculator/">繁體中文</option><option value="/LocalTranslate/ja/tools/api-cost-calculator/">日本語</option><option value="/LocalTranslate/ko/tools/api-cost-calculator/">한국어</option><option value="/LocalTranslate/de/tools/api-cost-calculator/">Deutsch</option><option value="/LocalTranslate/fr/tools/api-cost-calculator/">Français</option><option value="/LocalTranslate/es/tools/api-cost-calculator/">Español (España)</option><option value="/LocalTranslate/es-mx/tools/api-cost-calculator/">Español (México)</option><option value="/LocalTranslate/pt-br/tools/api-cost-calculator/">Português (Brasil)</option><option value="/LocalTranslate/it/tools/api-cost-calculator/">Italiano</option><option value="/LocalTranslate/ru/tools/api-cost-calculator/">Русский</option><option value="/LocalTranslate/ar/tools/api-cost-calculator/">العربية</option><option value="/LocalTranslate/th/tools/api-cost-calculator/">ไทย</option><option value="/LocalTranslate/nl/tools/api-cost-calculator/">Nederlands</option><option value="/LocalTranslate/vi/tools/api-cost-calculator/">Tiếng Việt</option><option value="/LocalTranslate/id/tools/api-cost-calculator/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/tools/api-cost-calculator/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/zh-hans/">本地翻译</a> › <span>API 省钱计算器</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100% Local · No Sign-Up</span>
+        <h1>云端翻译 API 省钱计算器（DeepL / OpenAI vs 本地离线）</h1>
+        <p>每天看外文文档、双语刷网页，按 Token 计费的云端 API 一年能花多少钱？拉动下方滑块 3 秒算清。</p>
+      </section>
+
+      <section id="lt-cost-calc" class="lt-calc-grid">
+        <div class="lt-panel">
+          <div class="pb-field">
+            <label for="lt-pages"><span>Webpages / Documents Translated per Day</span><strong id="lt-pages-val">20</strong></label>
+            <input id="lt-pages" type="range" min="5" max="200" step="5" value="20">
+          </div>
+          <div class="pb-field">
+            <label for="lt-words"><span>Average Words per Page</span><strong id="lt-words-val">900</strong></label>
+            <input id="lt-words" type="range" min="300" max="3000" step="100" value="900">
+          </div>
+          <div class="pb-field">
+            <label for="lt-provider">Current Cloud Service</label>
+            <select id="lt-provider">
+              <option value="deepl" selected>DeepL API Pro (~$25 / 1M chars)</option>
+              <option value="gpt4o">OpenAI GPT-4o / Claude Sonnet</option>
+              <option value="gpt4omini">GPT-4o-mini / Budget Cloud LLM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="lt-panel">
+          <div>
+            <span class="lt-stat-label">Potential Cloud API Savings / Year</span>
+            <div id="lt-out-save" class="lt-result-model">—</div>
+          </div>
+          <div class="lt-stats">
+            <div class="lt-stat"><span class="lt-stat-label">Est. Daily Output Tokens</span><span id="lt-out-tokens" class="lt-stat-val">—</span></div>
+            <div class="lt-stat"><span class="lt-stat-label">Est. Annual Cloud Cost</span><span id="lt-out-cloud" class="lt-stat-val">—</span></div>
+          </div>
+          <div class="lt-stat">
+            <span class="lt-stat-label">Covered by Free Tier (18,888 tok/day)</span>
+            <span id="lt-out-free" class="lt-stat-val">—</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="pb-upsell">
+        <div>
+          <h3>Run it locally on your Mac in 1 click — zero Terminal, zero CORS errors</h3>
+          <p>LocalTranslate bundles 7 curated MLX models (starting at ~1 GB), built-in Safari bilingual extension, Chrome extension, real TTFT benchmarks, and a localhost OpenAI-compatible server.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_zhcn_t_cost&mt=8" target="_blank" rel="noopener">在 Mac App Store 下载</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_zhcn_t_cost" target="_blank" rel="noopener">安装 Chrome 扩展</a>
+        </div>
+      </section>
+
+      <article class="card">
+        <h2>Frequently Asked Questions</h2>
+        <h3>免费版每日 18,888 输出 Token 够看多少篇网页？</h3>
+        <p>按每篇完整双语文章约消耗 800–1,000 输出 Token 估算，每日 18,888 免费额度可覆盖约 18–24 篇完整外文网页，且每日本地零点自动重置。</p>
+        <h3>如何用本地翻译接管沉浸式翻译，彻底告别 Ollama CORS 报错？</h3>
+        <p>在沉浸式翻译中选择自定义 OpenAI 接口，地址填 http://127.0.0.1:18081/v1/chat/completions，模型填固定别名 local-translate，无需终端命令也不必担心 CORS。</p>
+        <h3>我在 Windows 或 Linux 电脑上能用官方 Chrome 扩展吗？</h3>
+        <p>可以。官方 Chrome 扩展不仅可与 Mac 版零配置联动，还支持在 macOS、Windows、Linux 独立切换自定义 API，连接 Ollama、LM Studio、DeepSeek 或任何 OpenAI 兼容服务。</p>
+      </article>
+
+      <div class="links">
+        <a href="/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">MLX 模型计算器</a> ·
+        <a href="/LocalTranslate/zh-hans/guides/">实战指南</a> ·
+        <a href="/LocalTranslate/zh-hans/">本地翻译</a>
+      </div>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/zh-hans/support/">帮助与支持</a> · <a href="/LocalTranslate/zh-hans/privacy/">隐私政策</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款（EULA）</a></span>
+    </footer>
+  </div>
+</body>
+</html>

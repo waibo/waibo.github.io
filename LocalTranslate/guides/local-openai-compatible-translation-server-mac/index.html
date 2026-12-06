@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stop Paying DeepL &amp; OpenAI API Bills: Local OpenAI Translation Server on Mac | LocalTranslate</title>
+  <meta name="description" content="Replace recurring DeepL Pro and OpenAI token bills with a lightweight localhost OpenAI-compatible server (127.0.0.1:18081) powered by Apple MLX, custom prompt templates, and live throughput telemetry.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/local-openai-compatible-translation-server-mac/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Stop Paying DeepL &amp; OpenAI API Bills: Local OpenAI Translation Server on Mac | LocalTranslate">
+  <meta property="og:description" content="Replace recurring DeepL Pro and OpenAI token bills with a lightweight localhost OpenAI-compatible server (127.0.0.1:18081) powered by Apple MLX, custom prompt templates, and live throughput telemetry.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/en/6_templates.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Stop Paying DeepL &amp; OpenAI API Bills: Local OpenAI Translation Server on Mac | LocalTranslate">
+  <meta name="twitter:description" content="Replace recurring DeepL Pro and OpenAI token bills with a lightweight localhost OpenAI-compatible server (127.0.0.1:18081) powered by Apple MLX, custom prompt templates, and live throughput telemetry.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/en/6_templates.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)","description":"Replace recurring DeepL Pro and OpenAI token bills with a lightweight localhost OpenAI-compatible server (127.0.0.1:18081) powered by Apple MLX, custom prompt templates, and live throughput telemetry.","inLanguage":"en","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/en/6_templates.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LocalTranslate","item":"https://nicerhythm.net/LocalTranslate/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nicerhythm.net/LocalTranslate/guides/"},{"@type":"ListItem","position":3,"name":"Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)","item":"https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I call LocalTranslate's localhost endpoint from scripts or Raycast?","acceptedAnswer":{"@type":"Answer","text":"Yes. Any tool supporting the standard OpenAI /v1/chat/completions JSON schema can point to http://127.0.0.1:18081/v1/chat/completions with model local-translate."}},{"@type":"Question","name":"Does LocalTranslate start automatically when I log into my Mac?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can enable Launch at Login directly from the menu bar utility so your local translation server is always ready."}}]}</script>
+</head>
+<body>
+  <div class="wrap narrow">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>LocalTranslate</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/tools/mac-mlx-calculator/">Calculators</a>
+          <a href="/LocalTranslate/guides/" class="active">Guides</a>
+          <a href="/LocalTranslate/support/">Help &amp; Support</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/local-openai-compatible-translation-server-mac/" selected>English</option><option value="/LocalTranslate/zh-hans/guides/local-openai-compatible-translation-server-mac/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/local-openai-compatible-translation-server-mac/">繁體中文</option><option value="/LocalTranslate/ja/guides/local-openai-compatible-translation-server-mac/">日本語</option><option value="/LocalTranslate/ko/guides/local-openai-compatible-translation-server-mac/">한국어</option><option value="/LocalTranslate/de/guides/local-openai-compatible-translation-server-mac/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/">LocalTranslate</a> › <a href="/LocalTranslate/guides/">Guides</a> › <span>Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)</h1>
+        <p class="meta">2026-12-06 · LocalTranslate</p>
+        <figure class="lt-guide-hero">
+          <img src="/LocalTranslate/img/en/6_templates.webp" alt="Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)">
+        </figure>
+      <p>If you read international docs, academic papers, or developer feeds every day, paying per-character DeepL API or per-token OpenAI bills quickly turns into a recurring tax. On an Apple Silicon Mac, you already own the GPU compute needed to translate locally at zero marginal cost.</p>
+      <h2>What LocalTranslate's Local Gateway Includes</h2>
+      <ul>
+        <li><strong>Standard OpenAI endpoint:</strong> <code>POST http://127.0.0.1:18081/v1/chat/completions</code> (customizable port <code>1024–65535</code>) compatible with browser extensions, CLI scripts, Raycast, Bob, and IDE plugins.</li>
+        <li><strong>Prompt templates &amp; stop sequences:</strong> Customize system prompts for domain-specific terminology (Pro) and avoid chatty LLM preambles.</li>
+        <li><strong>Menu bar control &amp; live metrics:</strong> Toggle the server, watch remaining daily free tokens (18,888/day Free, Unlimited Pro), and inspect real 15-minute active throughput charts.</li>
+      </ul>
+      <p>Estimate your exact annual cloud savings in 3 seconds using our <a href="/LocalTranslate/tools/api-cost-calculator/">Translation API Cost Savings Calculator</a>.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_en_g_api&mt=8" target="_blank" rel="noopener">Download on the Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_en_g_api" target="_blank" rel="noopener">Add to Chrome</a>
+          <a class="button secondary" href="/LocalTranslate/tools/api-cost-calculator/">Open Interactive Calculator →</a>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <h3>Can I call LocalTranslate&#x27;s localhost endpoint from scripts or Raycast?</h3>
+        <p>Yes. Any tool supporting the standard OpenAI /v1/chat/completions JSON schema can point to http://127.0.0.1:18081/v1/chat/completions with model local-translate.</p>
+        <h3>Does LocalTranslate start automatically when I log into my Mac?</h3>
+        <p>Yes. You can enable Launch at Login directly from the menu bar utility so your local translation server is always ready.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related Guides</h2>
+        <ul>
+        <li><a href="/LocalTranslate/guides/safari-offline-bilingual-translate/">How to Translate Webpages Bilingually Offline in Safari on Mac</a></li>
+        <li><a href="/LocalTranslate/guides/immersive-translate-local-mlx-mac/">Use Immersive Translate Locally on Mac Without Ollama CORS Headaches</a></li>
+        <li><a href="/LocalTranslate/guides/apple-silicon-mlx-translation-models/">Best Local MLX Translation Models for 8GB, 16GB &amp; 32GB Macs</a></li>
+        <li><a href="/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/">Free Bilingual Chrome Extension for Ollama, LM Studio, DeepSeek &amp; OpenAI</a></li>
+        <li><a href="/LocalTranslate/guides/private-offline-translation-mac/">Private Offline Translation on Mac for Legal, Medical &amp; Engineering Work</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/support/">Help &amp; Support</a> · <a href="/LocalTranslate/privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>

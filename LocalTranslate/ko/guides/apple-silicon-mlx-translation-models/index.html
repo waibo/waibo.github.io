@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>8GB / 16GB / 32GB Apple Silicon Mac 추천 MLX 번역 모델 비교 | 로컬 번역</title>
+  <meta name="description" content="Hy-MT2 1.8B(~1GB), TranslateGemma 4B, 7B–8B MLX 모델의 메모리 점유율과 속도를 Mac 사양별로 비교합니다.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/apple-silicon-mlx-translation-models/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/apple-silicon-mlx-translation-models/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="8GB / 16GB / 32GB Apple Silicon Mac 추천 MLX 번역 모델 비교 | 로컬 번역">
+  <meta property="og:description" content="Hy-MT2 1.8B(~1GB), TranslateGemma 4B, 7B–8B MLX 모델의 메모리 점유율과 속도를 Mac 사양별로 비교합니다.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/ko/4_metrics.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="8GB / 16GB / 32GB Apple Silicon Mac 추천 MLX 번역 모델 비교 | 로컬 번역">
+  <meta name="twitter:description" content="Hy-MT2 1.8B(~1GB), TranslateGemma 4B, 7B–8B MLX 모델의 메모리 점유율과 속도를 Mac 사양별로 비교합니다.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/ko/4_metrics.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기","description":"Hy-MT2 1.8B(~1GB), TranslateGemma 4B, 7B–8B MLX 모델의 메모리 점유율과 속도를 Mac 사양별로 비교합니다.","inLanguage":"ko","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/ko/4_metrics.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"로컬 번역","item":"https://nicerhythm.net/LocalTranslate/ko/"},{"@type":"ListItem","position":2,"name":"실전 가이드","item":"https://nicerhythm.net/LocalTranslate/ko/guides/"},{"@type":"ListItem","position":3,"name":"8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기","item":"https://nicerhythm.net/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hugging Face 커스텀 MLX 모델도 불러올 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네, 기본 7종 큐레이션 모델 외에 Pro에서 원하는 호환 Hugging Face MLX 모델을 검색·가져오기할 수 있습니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap narrow">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/ko/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>로컬 번역</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/ko/tools/mac-mlx-calculator/">계산기</a>
+          <a href="/LocalTranslate/ko/guides/" class="active">실전 가이드</a>
+          <a href="/LocalTranslate/ko/support/">도움말 및 지원</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/apple-silicon-mlx-translation-models/">English</option><option value="/LocalTranslate/zh-hans/guides/apple-silicon-mlx-translation-models/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/apple-silicon-mlx-translation-models/">繁體中文</option><option value="/LocalTranslate/ja/guides/apple-silicon-mlx-translation-models/">日本語</option><option value="/LocalTranslate/ko/guides/apple-silicon-mlx-translation-models/" selected>한국어</option><option value="/LocalTranslate/de/guides/apple-silicon-mlx-translation-models/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/ko/">로컬 번역</a> › <a href="/LocalTranslate/ko/guides/">실전 가이드</a> › <span>8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기</h1>
+        <p class="meta">2026-12-06 · 로컬 번역</p>
+        <figure class="lt-guide-hero">
+          <img src="/LocalTranslate/img/ko/4_metrics.webp" alt="8GB / 16GB / 32GB Mac에 가장 빠른 로컬 MLX 번역 모델 고르기">
+        </figure>
+      <p>8GB Mac에는 약 1.1GB의 <strong>Hy-MT2 1.8B · 4-bit</strong>가 가장 쾌적하며, 16GB 이상에서는 4B–8B MLX 모델까지 여유롭게 실행됩니다. <a href="/LocalTranslate/ko/tools/mac-mlx-calculator/">MLX 모델 계산기</a>에서 예상 속도를 먼저 확인해 보세요.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_ko_g_mlx&mt=8" target="_blank" rel="noopener">Mac App Store에서 다운로드</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_ko_g_mlx" target="_blank" rel="noopener">Chrome 확장 프로그램 추가</a>
+          <a class="button secondary" href="/LocalTranslate/ko/tools/mac-mlx-calculator/">온라인 계산기 열기 →</a>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <h3>Hugging Face 커스텀 MLX 모델도 불러올 수 있나요?</h3>
+        <p>네, 기본 7종 큐레이션 모델 외에 Pro에서 원하는 호환 Hugging Face MLX 모델을 검색·가져오기할 수 있습니다.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">관련 가이드</h2>
+        <ul>
+        <li><a href="/LocalTranslate/ko/guides/safari-offline-bilingual-translate/">Mac Safari에서 100% 오프라인 이중언어 웹 번역하는 방법</a></li>
+        <li><a href="/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">Ollama CORS 오류 없이 Mac에서 Immersive Translate 로컬 연동하기</a></li>
+        <li><a href="/LocalTranslate/ko/guides/free-bilingual-chrome-extension-ollama-deepseek/">Ollama · LM Studio · DeepSeek 지원하는 무료 이중언어 Chrome 확장 프로그램</a></li>
+        <li><a href="/LocalTranslate/ko/guides/private-offline-translation-mac/">기밀 계약서·코드·논문을 Mac에서 100% 오프라인 보안 번역하는 방법</a></li>
+        <li><a href="/LocalTranslate/ko/guides/local-openai-compatible-translation-server-mac/">Mac에서 로컬 OpenAI 호환 번역 서버 실행하기 (클라우드 API 요금 0원)</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/ko/support/">도움말 및 지원</a> · <a href="/LocalTranslate/ko/privacy/">개인정보 처리방침</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">이용 약관(EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>

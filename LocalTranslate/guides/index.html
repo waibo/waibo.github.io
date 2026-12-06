@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offline Mac Translation, MLX &amp; Bilingual Extension Guides | LocalTranslate</title>
+  <meta name="description" content="Practical setup guides for Safari offline bilingual translation, connecting Immersive Translate without Ollama CORS errors, choosing Apple Silicon MLX models, and eliminating cloud translation API fees.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/guides/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Offline Mac Translation, MLX &amp; Bilingual Extension Guides | LocalTranslate">
+  <meta property="og:description" content="Practical setup guides for Safari offline bilingual translation, connecting Immersive Translate without Ollama CORS errors, choosing Apple Silicon MLX models, and eliminating cloud translation API fees.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/guides/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/en/1_overview.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Offline Mac Translation, MLX &amp; Bilingual Extension Guides | LocalTranslate">
+  <meta name="twitter:description" content="Practical setup guides for Safari offline bilingual translation, connecting Immersive Translate without Ollama CORS errors, choosing Apple Silicon MLX models, and eliminating cloud translation API fees.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/en/1_overview.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Offline Mac Translation & Local MLX Guides","description":"Practical setup guides for Safari offline bilingual translation, connecting Immersive Translate without Ollama CORS errors, choosing Apple Silicon MLX models, and eliminating cloud translation API fees.","inLanguage":"en","url":"https://nicerhythm.net/LocalTranslate/guides/","hasPart":[{"@type":"Article","headline":"How to Translate Webpages Bilingually Offline in Safari on Mac","url":"https://nicerhythm.net/LocalTranslate/guides/safari-offline-bilingual-translate/"},{"@type":"Article","headline":"Use Immersive Translate Locally on Mac Without Ollama CORS Headaches","url":"https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/"},{"@type":"Article","headline":"Best Local MLX Translation Models for 8GB, 16GB & 32GB Macs","url":"https://nicerhythm.net/LocalTranslate/guides/apple-silicon-mlx-translation-models/"},{"@type":"Article","headline":"Free Bilingual Chrome Extension for Ollama, LM Studio, DeepSeek & OpenAI","url":"https://nicerhythm.net/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/"},{"@type":"Article","headline":"Private Offline Translation on Mac for Legal, Medical & Engineering Work","url":"https://nicerhythm.net/LocalTranslate/guides/private-offline-translation-mac/"},{"@type":"Article","headline":"Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)","url":"https://nicerhythm.net/LocalTranslate/guides/local-openai-compatible-translation-server-mac/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LocalTranslate","item":"https://nicerhythm.net/LocalTranslate/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nicerhythm.net/LocalTranslate/guides/"}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>LocalTranslate</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/tools/mac-mlx-calculator/">Calculators</a>
+          <a href="/LocalTranslate/guides/" class="active">Guides</a>
+          <a href="/LocalTranslate/support/">Help &amp; Support</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/" selected>English</option><option value="/LocalTranslate/zh-hans/guides/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/">繁體中文</option><option value="/LocalTranslate/ja/guides/">日本語</option><option value="/LocalTranslate/ko/guides/">한국어</option><option value="/LocalTranslate/de/guides/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/">LocalTranslate</a> › <span>Guides</span>
+      </nav>
+
+      <section class="tool-hero">
+        <h1>Offline Mac Translation &amp; Local MLX Guides</h1>
+        <p>Practical setup guides for Safari offline bilingual translation, connecting Immersive Translate without Ollama CORS errors, choosing Apple Silicon MLX models, and eliminating cloud translation API fees.</p>
+      </section>
+
+      <section class="guide-grid">
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/guides/safari-offline-bilingual-translate/"><img src="/LocalTranslate/img/en/1_overview.webp" alt="How to Translate Webpages Bilingually Offline in Safari on Mac" loading="lazy"><div class="guide-card-body"><h2>How to Translate Webpages Bilingually Offline in Safari on Mac</h2><p>Compare Apple native Safari Translate, cloud extensions, and LocalTranslate&#x27;s built-in offline MLX Safari bilingual extension.</p><span class="guide-more">Read guide →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/guides/immersive-translate-local-mlx-mac/"><img src="/LocalTranslate/img/en/7_settings.webp" alt="Use Immersive Translate Locally on Mac Without Ollama CORS Headaches" loading="lazy"><div class="guide-card-body"><h2>Use Immersive Translate Locally on Mac Without Ollama CORS Headaches</h2><p>Drop-in localhost OpenAI endpoint (127.0.0.1:18081) with fixed model alias local-translate for browser translation plugins.</p><span class="guide-more">Read guide →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/guides/apple-silicon-mlx-translation-models/"><img src="/LocalTranslate/img/en/4_metrics.webp" alt="Best Local MLX Translation Models for 8GB, 16GB &amp; 32GB Macs" loading="lazy"><div class="guide-card-body"><h2>Best Local MLX Translation Models for 8GB, 16GB &amp; 32GB Macs</h2><p>Match your exact Apple Silicon RAM tier to the fastest 4-bit MLX translation model without SSD memory swap.</p><span class="guide-more">Read guide →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/"><img src="/LocalTranslate/img/en/2_quick.webp" alt="Free Bilingual Chrome Extension for Ollama, LM Studio, DeepSeek &amp; OpenAI" loading="lazy"><div class="guide-card-body"><h2>Free Bilingual Chrome Extension for Ollama, LM Studio, DeepSeek &amp; OpenAI</h2><p>Cross-platform Chrome bilingual extension with 4 curated styles, Option/Alt+A toggle, and custom OpenAI/Ollama engine support.</p><span class="guide-more">Read guide →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/guides/private-offline-translation-mac/"><img src="/LocalTranslate/img/en/5_menubar.webp" alt="Private Offline Translation on Mac for Legal, Medical &amp; Engineering Work" loading="lazy"><div class="guide-card-body"><h2>Private Offline Translation on Mac for Legal, Medical &amp; Engineering Work</h2><p>Keep sensitive text strictly in RAM—never written to disk, never sent to third-party servers.</p><span class="guide-more">Read guide →</span></div></a>
+        <a class="guide-card lt-guide-card" href="/LocalTranslate/guides/local-openai-compatible-translation-server-mac/"><img src="/LocalTranslate/img/en/6_templates.webp" alt="Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)" loading="lazy"><div class="guide-card-body"><h2>Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)</h2><p>Drop-in localhost /v1/chat/completions server with custom port, prompt templates, and 18,888 free daily tokens.</p><span class="guide-more">Read guide →</span></div></a>
+      </section>
+
+      <section class="pb-upsell">
+        <div>
+          <h3>Run it locally on your Mac in 1 click — zero Terminal, zero CORS errors</h3>
+          <p>LocalTranslate bundles 7 curated MLX models (starting at ~1 GB), built-in Safari bilingual extension, Chrome extension, real TTFT benchmarks, and a localhost OpenAI-compatible server.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_en_g_hub&mt=8" target="_blank" rel="noopener">Download on the Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_en_g_hub" target="_blank" rel="noopener">Add to Chrome</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/support/">Help &amp; Support</a> · <a href="/LocalTranslate/privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>

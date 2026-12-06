@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>免费双语 Chrome 翻译扩展：支持 Ollama / LM Studio / DeepSeek / OpenAI | 本地翻译</title>
+  <meta name="description" content="支持 macOS、Windows 与 Linux 的免费双语网页翻译扩展，覆盖 49 种语言与 4 套排版样式；Mac 上可零配置联动本地翻译，全平台也可独立接入 Ollama / DeepSeek / OpenAI 兼容接口。">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="免费双语 Chrome 翻译扩展：支持 Ollama / LM Studio / DeepSeek / OpenAI | 本地翻译">
+  <meta property="og:description" content="支持 macOS、Windows 与 Linux 的免费双语网页翻译扩展，覆盖 49 种语言与 4 套排版样式；Mac 上可零配置联动本地翻译，全平台也可独立接入 Ollama / DeepSeek / OpenAI 兼容接口。">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/zh-hans/guides/free-bilingual-chrome-extension-ollama-deepseek/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/zh-Hans/2_quick.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="免费双语 Chrome 翻译扩展：支持 Ollama / LM Studio / DeepSeek / OpenAI | 本地翻译">
+  <meta name="twitter:description" content="支持 macOS、Windows 与 Linux 的免费双语网页翻译扩展，覆盖 49 种语言与 4 套排版样式；Mac 上可零配置联动本地翻译，全平台也可独立接入 Ollama / DeepSeek / OpenAI 兼容接口。">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/zh-Hans/2_quick.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"全平台免费双语 Chrome 扩展：直连 Ollama、LM Studio、DeepSeek 与 OpenAI","description":"支持 macOS、Windows 与 Linux 的免费双语网页翻译扩展，覆盖 49 种语言与 4 套排版样式；Mac 上可零配置联动本地翻译，全平台也可独立接入 Ollama / DeepSeek / OpenAI 兼容接口。","inLanguage":"zh-Hans","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/zh-Hans/2_quick.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/zh-hans/guides/free-bilingual-chrome-extension-ollama-deepseek/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"本地翻译","item":"https://nicerhythm.net/LocalTranslate/zh-hans/"},{"@type":"ListItem","position":2,"name":"实战指南","item":"https://nicerhythm.net/LocalTranslate/zh-hans/guides/"},{"@type":"ListItem","position":3,"name":"全平台免费双语 Chrome 扩展：直连 Ollama、LM Studio、DeepSeek 与 OpenAI","item":"https://nicerhythm.net/LocalTranslate/zh-hans/guides/free-bilingual-chrome-extension-ollama-deepseek/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"没有 Mac 也能在 Windows 上安装这个 Chrome 扩展吗？","acceptedAnswer":{"@type":"Answer","text":"完全可以。Chrome 商店安装后在底部切到自定义 API，就能直连你电脑上的 Ollama、LM Studio 或 DeepSeek / OpenAI 接口。"}}]}</script>
+</head>
+<body>
+  <div class="wrap narrow">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/zh-hans/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>本地翻译</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">在线计算器</a>
+          <a href="/LocalTranslate/zh-hans/guides/" class="active">实战指南</a>
+          <a href="/LocalTranslate/zh-hans/support/">帮助与支持</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/">English</option><option value="/LocalTranslate/zh-hans/guides/free-bilingual-chrome-extension-ollama-deepseek/" selected>简体中文</option><option value="/LocalTranslate/zh-hant/guides/free-bilingual-chrome-extension-ollama-deepseek/">繁體中文</option><option value="/LocalTranslate/ja/guides/free-bilingual-chrome-extension-ollama-deepseek/">日本語</option><option value="/LocalTranslate/ko/guides/free-bilingual-chrome-extension-ollama-deepseek/">한국어</option><option value="/LocalTranslate/de/guides/free-bilingual-chrome-extension-ollama-deepseek/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/zh-hans/">本地翻译</a> › <a href="/LocalTranslate/zh-hans/guides/">实战指南</a> › <span>全平台免费双语 Chrome 扩展：直连 Ollama、LM Studio、DeepSeek 与 OpenAI</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>全平台免费双语 Chrome 扩展：直连 Ollama、LM Studio、DeepSeek 与 OpenAI</h1>
+        <p class="meta">2026-12-06 · 本地翻译</p>
+        <figure class="lt-guide-hero">
+          <img src="/LocalTranslate/img/zh-Hans/2_quick.webp" alt="全平台免费双语 Chrome 扩展：直连 Ollama、LM Studio、DeepSeek 与 OpenAI">
+        </figure>
+      <p>不少浏览器双语扩展会把自定义 OpenAI / DeepSeek / Ollama 接口锁进月度会员。<strong>本地翻译官方 Chrome 扩展</strong>面向 <strong>macOS / Windows / Linux 全平台免费开放</strong>，零门槛连接你自己的本地模型或任意 OpenAI 兼容 API。</p>
+      <h2>两种使用模式，按需切换</h2>
+      <ul>
+        <li><strong>Apple Silicon Mac 零配置联动：</strong>默认自动连接本机 <code>127.0.0.1:18081</code> 的本地翻译客户端，直接享受 100% 离线 MLX 双语体验。</li>
+        <li><strong>Windows / Linux / Mac 独立模式：</strong>点击扩展底部引擎开关切换至「自定义 API」，即可自由接入 <strong>Ollama、LM Studio、DeepSeek、OpenAI</strong> 或任意中转兼容接口。</li>
+      </ul>
+      <h2>阅读体验细节</h2>
+      <ul>
+        <li>支持 <strong>49 种语言</strong>、双语对照 / 仅译文双模式与 <strong>4 套精选译文样式</strong>，完整保护网页布局。</li>
+        <li>快捷键 <code>Alt+A</code>（Mac 为 <code>Option+A</code>）一键开关，内置哈希本地缓存不重复消耗 Token。</li>
+      </ul>
+      <p>想算一下换用低成本/本地接口一年能省多少钱？试试 <a href="/LocalTranslate/zh-hans/tools/api-cost-calculator/">翻译 API 省钱计算器</a>。</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_zhcn_g_chrome&mt=8" target="_blank" rel="noopener">在 Mac App Store 下载</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_zhcn_g_chrome" target="_blank" rel="noopener">安装 Chrome 扩展</a>
+          <a class="button secondary" href="/LocalTranslate/zh-hans/tools/api-cost-calculator/">打开在线计算器 →</a>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <h3>没有 Mac 也能在 Windows 上安装这个 Chrome 扩展吗？</h3>
+        <p>完全可以。Chrome 商店安装后在底部切到自定义 API，就能直连你电脑上的 Ollama、LM Studio 或 DeepSeek / OpenAI 接口。</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">相关指南</h2>
+        <ul>
+        <li><a href="/LocalTranslate/zh-hans/guides/safari-offline-bilingual-translate/">如何在 Mac 的 Safari 中实现 100% 离线双语对照翻译</a></li>
+        <li><a href="/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">沉浸式翻译接入 Mac 本地 MLX 模型教程（告别 Ollama CORS 与终端折腾）</a></li>
+        <li><a href="/LocalTranslate/zh-hans/guides/apple-silicon-mlx-translation-models/">8GB / 16GB / 32GB Mac 该选哪款本地 MLX 翻译模型？</a></li>
+        <li><a href="/LocalTranslate/zh-hans/guides/private-offline-translation-mac/">涉密合同、代码与科研文档：如何在 Mac 上 100% 断网隐私翻译</a></li>
+        <li><a href="/LocalTranslate/zh-hans/guides/local-openai-compatible-translation-server-mac/">告别云端按量账单：在 Mac 搭建本机 OpenAI 兼容翻译服务</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/zh-hans/support/">帮助与支持</a> · <a href="/LocalTranslate/zh-hans/privacy/">隐私政策</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款（EULA）</a></span>
+    </footer>
+  </div>
+</body>
+</html>

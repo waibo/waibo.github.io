@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Immersive Translate lokal auf dem Mac ohne Ollama CORS-Fehler nutzen | Lokale Übersetzung</title>
+  <meta name="description" content="Kein Terminal, kein OLLAMA_ORIGINS-Hack: Verbinden Sie Immersive Translate über 127.0.0.1:18081 und den festen Alias local-translate in 30 Sekunden.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Immersive Translate lokal auf dem Mac ohne Ollama CORS-Fehler nutzen | Lokale Übersetzung">
+  <meta property="og:description" content="Kein Terminal, kein OLLAMA_ORIGINS-Hack: Verbinden Sie Immersive Translate über 127.0.0.1:18081 und den festen Alias local-translate in 30 Sekunden.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/de/7_settings.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Immersive Translate lokal auf dem Mac ohne Ollama CORS-Fehler nutzen | Lokale Übersetzung">
+  <meta name="twitter:description" content="Kein Terminal, kein OLLAMA_ORIGINS-Hack: Verbinden Sie Immersive Translate über 127.0.0.1:18081 und den festen Alias local-translate in 30 Sekunden.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/de/7_settings.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Immersive Translate mit lokalem Apple Silicon MLX verbinden (Ohne Ollama-CORS)","description":"Kein Terminal, kein OLLAMA_ORIGINS-Hack: Verbinden Sie Immersive Translate über 127.0.0.1:18081 und den festen Alias local-translate in 30 Sekunden.","inLanguage":"de","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/de/7_settings.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lokale Übersetzung","item":"https://nicerhythm.net/LocalTranslate/de/"},{"@type":"ListItem","position":2,"name":"Ratgeber","item":"https://nicerhythm.net/LocalTranslate/de/guides/"},{"@type":"ListItem","position":3,"name":"Immersive Translate mit lokalem Apple Silicon MLX verbinden (Ohne Ollama-CORS)","item":"https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Muss ich das Plugin beim Modellwechsel neu konfigurieren?","acceptedAnswer":{"@type":"Answer","text":"Nein—dank des festen Alias local-translate wirkt jeder Modellwechsel in der Menüleiste sofort."}}]}</script>
+</head>
+<body>
+  <div class="wrap narrow">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/de/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>Lokale Übersetzung</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/de/tools/mac-mlx-calculator/">Rechner</a>
+          <a href="/LocalTranslate/de/guides/" class="active">Ratgeber</a>
+          <a href="/LocalTranslate/de/support/">Hilfe &amp; Support</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/immersive-translate-local-mlx-mac/">English</option><option value="/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/immersive-translate-local-mlx-mac/">繁體中文</option><option value="/LocalTranslate/ja/guides/immersive-translate-local-mlx-mac/">日本語</option><option value="/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">한국어</option><option value="/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/" selected>Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/de/">Lokale Übersetzung</a> › <a href="/LocalTranslate/de/guides/">Ratgeber</a> › <span>Immersive Translate mit lokalem Apple Silicon MLX verbinden (Ohne Ollama-CORS)</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>Immersive Translate mit lokalem Apple Silicon MLX verbinden (Ohne Ollama-CORS)</h1>
+        <p class="meta">2026-12-06 · Lokale Übersetzung</p>
+        <figure class="lt-guide-hero">
+          <img src="/LocalTranslate/img/de/7_settings.webp" alt="Immersive Translate mit lokalem Apple Silicon MLX verbinden (Ohne Ollama-CORS)">
+        </figure>
+      <p>Wer Immersive Translate mit Ollama betreibt, stößt oft auf <code>Failed to fetch</code>-CORS-Fehler. <strong>LocalTranslate</strong> startet per Klick einen lokalen OpenAI-kompatiblen Server mit festem Modell-Alias <code>local-translate</code>.</p>
+      <pre><code>API-URL:   http://127.0.0.1:18081/v1/chat/completions
+Modell:    local-translate
+API-Key:   local-translate</code></pre>
+      <p>Berechnen Sie Ihre jährliche Ersparnis im <a href="/LocalTranslate/de/tools/api-cost-calculator/">API-Sparrechner</a>.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_de_g_imm&mt=8" target="_blank" rel="noopener">Im Mac App Store laden</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_de_g_imm" target="_blank" rel="noopener">Zu Chrome hinzufügen</a>
+          <a class="button secondary" href="/LocalTranslate/de/tools/api-cost-calculator/">Zum Online-Rechner →</a>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <h3>Muss ich das Plugin beim Modellwechsel neu konfigurieren?</h3>
+        <p>Nein—dank des festen Alias local-translate wirkt jeder Modellwechsel in der Menüleiste sofort.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">Weitere Ratgeber</h2>
+        <ul>
+        <li><a href="/LocalTranslate/de/guides/safari-offline-bilingual-translate/">Webseiten in Safari auf dem Mac 100% offline zweisprachig übersetzen</a></li>
+        <li><a href="/LocalTranslate/de/guides/apple-silicon-mlx-translation-models/">Die besten lokalen MLX-Übersetzungsmodelle für 8 GB, 16 GB &amp; 32 GB Macs</a></li>
+        <li><a href="/LocalTranslate/de/guides/free-bilingual-chrome-extension-ollama-deepseek/">Kostenlose zweisprachige Chrome-Erweiterung für Ollama, LM Studio, DeepSeek &amp; OpenAI</a></li>
+        <li><a href="/LocalTranslate/de/guides/private-offline-translation-mac/">Vertrauliche Dokumente &amp; Code 100% offline auf dem Mac übersetzen</a></li>
+        <li><a href="/LocalTranslate/de/guides/local-openai-compatible-translation-server-mac/">Lokalen OpenAI-kompatiblen Übersetzungsserver auf dem Mac betreiben</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/de/support/">Hilfe &amp; Support</a> · <a href="/LocalTranslate/de/privacy/">Datenschutzerklärung</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Nutzungsbedingungen (EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>

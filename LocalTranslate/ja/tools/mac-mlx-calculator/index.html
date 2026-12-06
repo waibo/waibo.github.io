@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apple Silicon Mac 向け MLX 翻訳モデル・メモリ計算ツール（M1–M4）| ローカル翻訳</title>
+  <meta name="description" content="M1/M2/M3/M4 チップとユニファイドメモリ（8GB–64GB）から、最も快適なオフライン MLX 翻訳モデル・消費メモリ・TTFT・生成速度を即座に試算。">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/ja/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LocalTranslate/fr/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LocalTranslate/es/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LocalTranslate/es-mx/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LocalTranslate/pt-br/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LocalTranslate/it/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LocalTranslate/ru/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LocalTranslate/ar/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LocalTranslate/th/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LocalTranslate/nl/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LocalTranslate/vi/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LocalTranslate/id/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LocalTranslate/tr/tools/mac-mlx-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/tools/mac-mlx-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Apple Silicon Mac 向け MLX 翻訳モデル・メモリ計算ツール（M1–M4）| ローカル翻訳">
+  <meta property="og:description" content="M1/M2/M3/M4 チップとユニファイドメモリ（8GB–64GB）から、最も快適なオフライン MLX 翻訳モデル・消費メモリ・TTFT・生成速度を即座に試算。">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/ja/tools/mac-mlx-calculator/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/ja/1_overview.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Apple Silicon Mac 向け MLX 翻訳モデル・メモリ計算ツール（M1–M4）| ローカル翻訳">
+  <meta name="twitter:description" content="M1/M2/M3/M4 チップとユニファイドメモリ（8GB–64GB）から、最も快適なオフライン MLX 翻訳モデル・消費メモリ・TTFT・生成速度を即座に試算。">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/ja/1_overview.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script defer src="/LocalTranslate/tools.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Apple Silicon MLX 翻訳モデル診断ツール","url":"https://nicerhythm.net/LocalTranslate/ja/tools/mac-mlx-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (Web Browser)","inLanguage":"ja","description":"M1/M2/M3/M4 チップとユニファイドメモリ（8GB–64GB）から、最も快適なオフライン MLX 翻訳モデル・消費メモリ・TTFT・生成速度を即座に試算。","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ローカル翻訳","item":"https://nicerhythm.net/LocalTranslate/ja/"},{"@type":"ListItem","position":2,"name":"MLX モデル診断","item":"https://nicerhythm.net/LocalTranslate/ja/tools/mac-mlx-calculator/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"8GB メモリの M1/M2 Mac でもオフライン翻訳は快適に動きますか？","acceptedAnswer":{"@type":"Answer","text":"はい。約 1.1 GB の Hy-MT2 1.8B（4-bit）や約 2.6 GB の TranslateGemma 4B（4-bit）を使えば、Safari や Chrome を開きながらでもスワップを抑えて快適に翻訳できます。"}},{"@type":"Question","name":"なぜ Mac では MLX が高速なのですか？","acceptedAnswer":{"@type":"Answer","text":"Apple MLX はユニファイドメモリのゼロコピーと Metal GPU に最適化されており、汎用バックエンドより 15%〜30% 高いスループットと低い初回トークン遅延（TTFT）を実現します。"}}]}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/ja/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>ローカル翻訳</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/ja/tools/mac-mlx-calculator/" class="active">計算ツール</a>
+          <a href="/LocalTranslate/ja/guides/">実践ガイド</a>
+          <a href="/LocalTranslate/ja/support/">ヘルプとサポート</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/tools/mac-mlx-calculator/">English</option><option value="/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">简体中文</option><option value="/LocalTranslate/zh-hant/tools/mac-mlx-calculator/">繁體中文</option><option value="/LocalTranslate/ja/tools/mac-mlx-calculator/" selected>日本語</option><option value="/LocalTranslate/ko/tools/mac-mlx-calculator/">한국어</option><option value="/LocalTranslate/de/tools/mac-mlx-calculator/">Deutsch</option><option value="/LocalTranslate/fr/tools/mac-mlx-calculator/">Français</option><option value="/LocalTranslate/es/tools/mac-mlx-calculator/">Español (España)</option><option value="/LocalTranslate/es-mx/tools/mac-mlx-calculator/">Español (México)</option><option value="/LocalTranslate/pt-br/tools/mac-mlx-calculator/">Português (Brasil)</option><option value="/LocalTranslate/it/tools/mac-mlx-calculator/">Italiano</option><option value="/LocalTranslate/ru/tools/mac-mlx-calculator/">Русский</option><option value="/LocalTranslate/ar/tools/mac-mlx-calculator/">العربية</option><option value="/LocalTranslate/th/tools/mac-mlx-calculator/">ไทย</option><option value="/LocalTranslate/nl/tools/mac-mlx-calculator/">Nederlands</option><option value="/LocalTranslate/vi/tools/mac-mlx-calculator/">Tiếng Việt</option><option value="/LocalTranslate/id/tools/mac-mlx-calculator/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/tools/mac-mlx-calculator/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/ja/">ローカル翻訳</a> › <span>MLX モデル診断</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100% Local · No Sign-Up</span>
+        <h1>Apple Silicon MLX 翻訳モデル診断ツール</h1>
+        <p>8GB や 16GB の Mac でどの MLX 翻訳モデルが快適に動くか、お使いのスペックを選んで確認しましょう。</p>
+      </section>
+
+      <section id="lt-mlx-calc" class="lt-calc-grid">
+        <div class="lt-panel">
+          <div class="pb-field">
+            <label for="lt-chip">Apple Silicon Chip</label>
+            <select id="lt-chip">
+              <option value="m1">Apple M1 (Base)</option>
+              <option value="m1-pro">Apple M1 Pro</option>
+              <option value="m1-max">Apple M1 Max / Ultra</option>
+              <option value="m2">Apple M2 (Base)</option>
+              <option value="m2-pro">Apple M2 Pro</option>
+              <option value="m2-max">Apple M2 Max / Ultra</option>
+              <option value="m3">Apple M3 (Base)</option>
+              <option value="m3-pro">Apple M3 Pro</option>
+              <option value="m3-max">Apple M3 Max</option>
+              <option value="m4" selected>Apple M4 (Base)</option>
+              <option value="m4-pro">Apple M4 Pro</option>
+              <option value="m4-max">Apple M4 Max</option>
+            </select>
+          </div>
+          <div class="pb-field">
+            <label for="lt-ram">Unified Memory (RAM)</label>
+            <select id="lt-ram">
+              <option value="8">8 GB</option>
+              <option value="16" selected>16 GB</option>
+              <option value="24">24 GB</option>
+              <option value="32">32 GB</option>
+              <option value="64">64 GB+</option>
+            </select>
+          </div>
+          <div class="pb-field">
+            <label for="lt-goal">Translation Priority</label>
+            <select id="lt-goal">
+              <option value="fast">Fastest &amp; Lowest RAM (Bilingual Web)</option>
+              <option value="balanced" selected>Balanced Speed &amp; Quality (Daily Work)</option>
+              <option value="quality">Highest Nuance &amp; Long Context</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="lt-panel">
+          <div>
+            <span class="lt-stat-label">Recommended MLX Model</span>
+            <div id="lt-out-model" class="lt-result-model">TranslateGemma 4B · 4-bit (MLX)</div>
+          </div>
+          <p id="lt-out-note" class="lt-result-note"></p>
+          <div class="lt-stats">
+            <div class="lt-stat"><span class="lt-stat-label">Est. RAM Footprint</span><span id="lt-out-ram" class="lt-stat-val">—</span></div>
+            <div class="lt-stat"><span class="lt-stat-label">Est. Decode Speed</span><span id="lt-out-speed" class="lt-stat-val">—</span></div>
+            <div class="lt-stat"><span class="lt-stat-label">Est. First Token (TTFT)</span><span id="lt-out-ttft" class="lt-stat-val">—</span></div>
+            <div class="lt-stat"><span class="lt-stat-label">Safe RAM Headroom</span><span id="lt-out-headroom" class="lt-stat-val">—</span></div>
+          </div>
+          <div class="lt-bar-track"><div id="lt-ram-bar" class="lt-bar-fill" style="width:45%"></div></div>
+        </div>
+      </section>
+
+      <section class="pb-upsell">
+        <div>
+          <h3>Run it locally on your Mac in 1 click — zero Terminal, zero CORS errors</h3>
+          <p>LocalTranslate bundles 7 curated MLX models (starting at ~1 GB), built-in Safari bilingual extension, Chrome extension, real TTFT benchmarks, and a localhost OpenAI-compatible server.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_ja_t_mlx&mt=8" target="_blank" rel="noopener">Mac App Store でダウンロード</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_ja_t_mlx" target="_blank" rel="noopener">Chrome 拡張機能を追加</a>
+        </div>
+      </section>
+
+      <article class="card">
+        <h2>Frequently Asked Questions</h2>
+        <h3>8GB メモリの M1/M2 Mac でもオフライン翻訳は快適に動きますか？</h3>
+        <p>はい。約 1.1 GB の Hy-MT2 1.8B（4-bit）や約 2.6 GB の TranslateGemma 4B（4-bit）を使えば、Safari や Chrome を開きながらでもスワップを抑えて快適に翻訳できます。</p>
+        <h3>なぜ Mac では MLX が高速なのですか？</h3>
+        <p>Apple MLX はユニファイドメモリのゼロコピーと Metal GPU に最適化されており、汎用バックエンドより 15%〜30% 高いスループットと低い初回トークン遅延（TTFT）を実現します。</p>
+      </article>
+
+      <div class="links">
+        <a href="/LocalTranslate/ja/tools/api-cost-calculator/">API 節約試算</a> ·
+        <a href="/LocalTranslate/ja/guides/">実践ガイド</a> ·
+        <a href="/LocalTranslate/ja/">ローカル翻訳</a>
+      </div>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/ja/support/">ヘルプとサポート</a> · <a href="/LocalTranslate/ja/privacy/">プライバシーポリシー</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">利用規約（EULA）</a></span>
+    </footer>
+  </div>
+</body>
+</html>

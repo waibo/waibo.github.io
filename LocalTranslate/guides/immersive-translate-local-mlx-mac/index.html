@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connect Immersive Translate to Local MLX on Mac (Zero Ollama CORS Errors) | LocalTranslate</title>
+  <meta name="description" content="Tired of Failed to fetch errors, OLLAMA_ORIGINS terminal hacks, and reconfiguring model names? Connect Immersive Translate or any OpenAI-compatible plugin to LocalTranslate in 30 seconds.">
+  <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LocalTranslate/zh-hant/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LocalTranslate/ja/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LocalTranslate — NiceRhythm">
+  <meta property="og:title" content="Connect Immersive Translate to Local MLX on Mac (Zero Ollama CORS Errors) | LocalTranslate">
+  <meta property="og:description" content="Tired of Failed to fetch errors, OLLAMA_ORIGINS terminal hacks, and reconfiguring model names? Connect Immersive Translate or any OpenAI-compatible plugin to LocalTranslate in 30 seconds.">
+  <meta property="og:url" content="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
+  <meta property="og:image" content="https://nicerhythm.net/LocalTranslate/img/en/7_settings.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Connect Immersive Translate to Local MLX on Mac (Zero Ollama CORS Errors) | LocalTranslate">
+  <meta name="twitter:description" content="Tired of Failed to fetch errors, OLLAMA_ORIGINS terminal hacks, and reconfiguring model names? Connect Immersive Translate or any OpenAI-compatible plugin to LocalTranslate in 30 seconds.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LocalTranslate/img/en/7_settings.webp">
+  <link rel="icon" href="/LocalTranslate/icon.png">
+  <link rel="apple-touch-icon" href="/LocalTranslate/icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/LocalTranslate/site.css">
+  <script defer src="/LocalTranslate/site.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Use Immersive Translate Locally on Mac Without Ollama CORS Headaches","description":"Tired of Failed to fetch errors, OLLAMA_ORIGINS terminal hacks, and reconfiguring model names? Connect Immersive Translate or any OpenAI-compatible plugin to LocalTranslate in 30 seconds.","inLanguage":"en","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/en/7_settings.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LocalTranslate","item":"https://nicerhythm.net/LocalTranslate/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://nicerhythm.net/LocalTranslate/guides/"},{"@type":"ListItem","position":3,"name":"Use Immersive Translate Locally on Mac Without Ollama CORS Headaches","item":"https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why do I get 'Failed to fetch' when connecting Immersive Translate to Ollama?","acceptedAnswer":{"@type":"Answer","text":"Browser extensions send cross-origin requests that Ollama blocks by default unless you restart it with OLLAMA_ORIGINS=\"*\". LocalTranslate's localhost gateway handles browser plugin requests natively with zero Terminal flags."}},{"@type":"Question","name":"Do I need to update my plugin settings when I switch MLX models?","acceptedAnswer":{"@type":"Answer","text":"No. Because LocalTranslate exposes the stable alias local-translate, changing the active model in the menu bar takes effect immediately for every connected plugin."}}]}</script>
+</head>
+<body>
+  <div class="wrap narrow">
+    <header class="site">
+      <a class="brand" href="/LocalTranslate/"><img src="/LocalTranslate/icon.png" alt="LocalTranslate" width="28" height="28"><span>LocalTranslate</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LocalTranslate/tools/mac-mlx-calculator/">Calculators</a>
+          <a href="/LocalTranslate/guides/" class="active">Guides</a>
+          <a href="/LocalTranslate/support/">Help &amp; Support</a>
+        </nav>
+        <select id="lt-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LocalTranslate/guides/immersive-translate-local-mlx-mac/" selected>English</option><option value="/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">简体中文</option><option value="/LocalTranslate/zh-hant/guides/immersive-translate-local-mlx-mac/">繁體中文</option><option value="/LocalTranslate/ja/guides/immersive-translate-local-mlx-mac/">日本語</option><option value="/LocalTranslate/ko/guides/immersive-translate-local-mlx-mac/">한국어</option><option value="/LocalTranslate/de/guides/immersive-translate-local-mlx-mac/">Deutsch</option><option value="/LocalTranslate/fr/">Français</option><option value="/LocalTranslate/es/">Español (España)</option><option value="/LocalTranslate/es-mx/">Español (México)</option><option value="/LocalTranslate/pt-br/">Português (Brasil)</option><option value="/LocalTranslate/it/">Italiano</option><option value="/LocalTranslate/ru/">Русский</option><option value="/LocalTranslate/ar/">العربية</option><option value="/LocalTranslate/th/">ไทย</option><option value="/LocalTranslate/nl/">Nederlands</option><option value="/LocalTranslate/vi/">Tiếng Việt</option><option value="/LocalTranslate/id/">Bahasa Indonesia</option><option value="/LocalTranslate/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/LocalTranslate/">LocalTranslate</a> › <a href="/LocalTranslate/guides/">Guides</a> › <span>Use Immersive Translate Locally on Mac Without Ollama CORS Headaches</span>
+      </nav>
+
+      <article class="card guide-article">
+        <h1>Use Immersive Translate Locally on Mac Without Ollama CORS Headaches</h1>
+        <p class="meta">2026-12-06 · LocalTranslate</p>
+        <figure class="lt-guide-hero">
+          <img src="/LocalTranslate/img/en/7_settings.webp" alt="Use Immersive Translate Locally on Mac Without Ollama CORS Headaches">
+        </figure>
+      <p>Many Mac users try to hook <strong>Immersive Translate</strong> or similar browser translation plugins up to Ollama so they can stop paying cloud API fees—only to hit <code>Failed to fetch</code> CORS errors, Terminal environment variable hacks (<code>OLLAMA_ORIGINS="*"</code>), and slow generic chat models.</p>
+      <h2>Why LocalTranslate Is Built Specifically for Browser Translation Plugins</h2>
+      <ul>
+        <li><strong>Zero Terminal, zero CORS config:</strong> Toggle the local server on from the macOS menu bar and it immediately listens on <code>http://127.0.0.1:18081/v1/chat/completions</code>.</li>
+        <li><strong>Fixed model alias (<code>local-translate</code>):</strong> Switch between Hy-MT2 1.8B, TranslateGemma 4B, or custom Hugging Face MLX models from the menu bar <em>without ever editing your browser plugin settings again</em>.</li>
+        <li><strong>Higher throughput on Apple Silicon:</strong> Native MLX inference + configurable decode concurrency (1–2 Free, 3–4 Pro) keeps full-page translation snappy.</li>
+      </ul>
+      <h2>Exact 3-Field Configuration</h2>
+      <pre><code>API Endpoint: http://127.0.0.1:18081/v1/chat/completions
+Model Name:   local-translate
+API Key:      local-translate (any non-empty string)</code></pre>
+      <p>Want to see how much switching away from DeepL or OpenAI API saves you every year? Check our <a href="/LocalTranslate/tools/api-cost-calculator/">Translation API Cost Savings Calculator</a>. Prefer zero configuration? Try our official Chrome &amp; Safari extensions which auto-connect to LocalTranslate out of the box.</p>
+
+        <div class="guide-cta-bar">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id1091891953?pt=1155883&ct=web_lt_en_g_imm&mt=8" target="_blank" rel="noopener">Download on the Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb?utm_source=nicerhythm&utm_medium=seo&utm_campaign=lt_en_g_imm" target="_blank" rel="noopener">Add to Chrome</a>
+          <a class="button secondary" href="/LocalTranslate/tools/api-cost-calculator/">Open Interactive Calculator →</a>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+        <h3>Why do I get &#x27;Failed to fetch&#x27; when connecting Immersive Translate to Ollama?</h3>
+        <p>Browser extensions send cross-origin requests that Ollama blocks by default unless you restart it with OLLAMA_ORIGINS=&quot;*&quot;. LocalTranslate&#x27;s localhost gateway handles browser plugin requests natively with zero Terminal flags.</p>
+        <h3>Do I need to update my plugin settings when I switch MLX models?</h3>
+        <p>No. Because LocalTranslate exposes the stable alias local-translate, changing the active model in the menu bar takes effect immediately for every connected plugin.</p>
+      </article>
+
+      <section class="card guide-related" aria-labelledby="related-heading">
+        <h2 id="related-heading">Related Guides</h2>
+        <ul>
+        <li><a href="/LocalTranslate/guides/safari-offline-bilingual-translate/">How to Translate Webpages Bilingually Offline in Safari on Mac</a></li>
+        <li><a href="/LocalTranslate/guides/apple-silicon-mlx-translation-models/">Best Local MLX Translation Models for 8GB, 16GB &amp; 32GB Macs</a></li>
+        <li><a href="/LocalTranslate/guides/free-bilingual-chrome-extension-ollama-deepseek/">Free Bilingual Chrome Extension for Ollama, LM Studio, DeepSeek &amp; OpenAI</a></li>
+        <li><a href="/LocalTranslate/guides/private-offline-translation-mac/">Private Offline Translation on Mac for Legal, Medical &amp; Engineering Work</a></li>
+        <li><a href="/LocalTranslate/guides/local-openai-compatible-translation-server-mac/">Run a Local OpenAI-Compatible Translation Server on Mac (Zero API Bills)</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer class="site">
+      <span>© 2026 <a href="/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span>
+      <span><a href="/LocalTranslate/support/">Help &amp; Support</a> · <a href="/LocalTranslate/privacy/">Privacy Policy</a> · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a></span>
+    </footer>
+  </div>
+</body>
+</html>
