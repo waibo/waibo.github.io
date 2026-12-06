@@ -1,9 +1,7 @@
 // 语言选择：?lang= > 上次手动选择 > 浏览器语言 > 英文
 (function () {
   var root = document.documentElement;
-  var supported = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "fr", "es", "es-MX", "de", "pt-BR", "it", "ru", "ar", "th", "nl"];
-  // 页面可以用 <html data-langs="..."> 声明自己支持的语言（LocalTranslate 多了越南语、印尼语、土耳其语）
-  if (root.getAttribute("data-langs")) supported = root.getAttribute("data-langs").split(" ");
+  var supported = ["zh-Hans", "zh-Hant", "en", "ja", "ko", "fr", "es", "es-MX", "de", "pt-BR", "it", "ru", "ar", "th", "nl", "vi", "id", "tr"];
 
   function normalize(tag) {
     if (!tag) return null;
