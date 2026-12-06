@@ -20,6 +20,10 @@
 
 .wrap { max-width: 960px; }
 .hero img.icon { box-shadow: 0 12px 30px rgba(20, 70, 160, 0.28); }
+.hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 4px; }
+.hero-actions .button { margin: 0; }
+.button.secondary { background: var(--card); color: var(--accent); border: 1px solid var(--line); }
+.button.secondary:hover { background: var(--bg); }
 .lead { max-width: 760px; margin: 8px auto 28px; text-align: center; color: var(--muted); }
 h2 { font-size: 22px; margin: 44px 0 4px; }
 

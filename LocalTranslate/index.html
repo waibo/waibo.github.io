@@ -40,31 +40,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>本地翻译</h1>
         <p class="tagline">Apple Silicon 本机离线翻译</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">在 Mac App Store 下载</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">在 Mac App Store 下载</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">安装 Chrome 扩展</a>
+        </div>
       </section>
       <p class="lead">本地翻译（LocalTranslate）是一款专为 Apple Silicon Mac 打造的本机离线翻译应用。它既可以直接提供内置「快捷翻译」，也能在本机部署 OpenAI 兼容接口供翻译类浏览器插件调用——让你免去云端翻译 API 按量付费与额度限制，且原文与译文完全在本地处理，不离开你的设备。</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/zh-Hans/1_overview.webp" width="1440" height="900" alt="">
       <h2>核心功能亮点</h2>
       <section class="features">
         <div class="feature">
-          <h3>浏览器插件本地部署，省去云端 API 费用</h3>
-          <p>在 127.0.0.1 提供 OpenAI 兼容本地接口，兼容 OpenAI 接口的翻译类浏览器插件填入本机地址即可直接调用 Apple Silicon 本地模型，零 Token API 账单；对外固定模型别名 local-translate，切换模型无需改动插件配置，支持在设置中自定义端口（1024–65535）与并发解码数量。</p>
+          <h3>官方 Chrome / Safari 双语网页翻译扩展</h3>
+          <p>支持 49 种目标语言、双语对照与仅看译文一键切换、4 款精选译文样式、尽量保持原排版与本地哈希缓存（不落盘原文）。Safari 扩展随 Mac 应用内置；Chrome 扩展除零配置连本机外，也开放支持 Ollama、LM Studio、OpenAI、DeepSeek 等任意 OpenAI 兼容接口。</p>
         </div>
         <div class="feature">
-          <h3>精选模型中心</h3>
-          <p>内置 6 款开源 MLX 翻译模型清单，按需下载模型权重，支持暂停与断点续传、国内镜像源切换及随时清理本地权重。</p>
+          <h3>浏览器插件本地部署，省去云端 API 费用</h3>
+          <p>在 127.0.0.1:18081 提供 OpenAI 兼容本地接口，兼容 OpenAI 接口的翻译类浏览器插件填入本机地址即可直接调用 Apple Silicon 本地模型，零 Token API 账单；对外固定模型别名 local-translate，切换模型无需改动插件配置，支持自定义端口（1024–65535）与并发解码数量（免费 1–2 槽，Pro 解锁 3–4 槽）。</p>
+        </div>
+        <div class="feature">
+          <h3>精选模型中心与自定义 MLX 模型</h3>
+          <p>内置 7 款开源 MLX 翻译模型（默认推荐约 1 GB 的极速模型 Hy-MT2 1.8B · 4-bit），按需下载并支持暂停续传与镜像源切换；Pro 支持在线搜索与导入任意兼容的 Hugging Face MLX 模型，并可自由维护可复用的提示词模板与停止符。</p>
         </div>
         <div class="feature">
           <h3>内置「快捷翻译」工作台</h3>
           <p>无需安装浏览器插件即可独立使用，支持源语言自动检测、多语种互译、流式输出与一键复制，并实时显示输出 Token、生成速度与首字延迟。</p>
         </div>
         <div class="feature">
-          <h3>本机实测性能数据</h3>
-          <p>按模型记录本机实测的平均、最高、最低生成速度与首字延迟（TTFT），在「模型中心」与菜单栏切换模型时直观呈现，并在「运行数据」中提供近 7 天速度趋势与近 15 分钟活跃吞吐图表。</p>
+          <h3>本机实测性能数据与一键重置</h3>
+          <p>按模型记录本机实测的平均、最高、最低生成速度与首字延迟（TTFT），在「服务概览」、「模型中心」与菜单栏切换模型时直观呈现，并在「运行数据」中提供近 7 天速度趋势、近 15 分钟活跃吞吐图表及一键重置数据功能。</p>
         </div>
         <div class="feature">
-          <h3>菜单栏常驻与开机自启</h3>
-          <p>从菜单栏快速查看运行状态与今日剩余免费额度、开关本地网关、一键切换已下载模型；支持登录时自动启动。</p>
+          <h3>菜单栏常驻与一键快速切模</h3>
+          <p>从菜单栏和服务概览均可一键切换已下载模型（菜单栏直铺最多 6 款，超出自动滚动），实时查看运行状态与今日剩余免费额度；支持登录时自动启动。</p>
         </div>
         <div class="feature">
           <h3>iCloud 跨重装续传</h3>
@@ -81,6 +88,8 @@
         <img class="shot" src="/LocalTranslate/img/zh-Hans/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/zh-Hans/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/zh-Hans/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hans/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hans/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">帮助与支持</a>
@@ -93,31 +102,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>本地翻譯</h1>
         <p class="tagline">Apple Silicon 本機離線翻譯</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">在 Mac App Store 下載</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">在 Mac App Store 下載</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">安裝 Chrome 擴充功能</a>
+        </div>
       </section>
       <p class="lead">本地翻譯（LocalTranslate）是一款專為 Apple Silicon Mac 打造的本機離線翻譯應用。它既可以直接提供內建「快速翻譯」，也能在本機部署 OpenAI 相容介面供翻譯類瀏覽器外掛呼叫——讓你免去雲端翻譯 API 按量付費與額度限制，且原文與譯文完全在本地處理，不離開你的裝置。</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/zh-Hant/1_overview.webp" width="1440" height="900" alt="">
       <h2>核心功能亮點</h2>
       <section class="features">
         <div class="feature">
-          <h3>瀏覽器外掛本地部署，省去雲端 API 費用</h3>
-          <p>在 127.0.0.1 提供 OpenAI 相容本地介面，相容 OpenAI 介面的翻譯類瀏覽器外掛填入本機位址即可直接呼叫 Apple Silicon 本地模型，零 Token API 帳單；對外固定模型別名 local-translate，切換模型無需改動外掛設定，支援在設定中自訂連接埠（1024–65535）與並行解碼數量。</p>
+          <h3>官方 Chrome / Safari 雙語網頁翻譯擴充功能</h3>
+          <p>支援 49 種目標語言、雙語對照與僅看譯文一鍵切換、4 款精選譯文樣式、盡量保持原排版與本機雜湊快取（不儲存原文）。Safari 擴充功能隨 Mac 應用內建；Chrome 擴充功能除零設定連本機外，也開放支援 Ollama、LM Studio、OpenAI、DeepSeek 等任意 OpenAI 相容介面。</p>
         </div>
         <div class="feature">
-          <h3>精選模型中心</h3>
-          <p>內建 6 款開源 MLX 翻譯模型清單，按需下載模型權重，支援暫停與續傳、鏡像來源切換及隨時清理本地權重。</p>
+          <h3>瀏覽器外掛本地部署，省去雲端 API 費用</h3>
+          <p>在 127.0.0.1:18081 提供 OpenAI 相容本地介面，相容 OpenAI 介面的翻譯類瀏覽器外掛填入本機位址即可直接呼叫 Apple Silicon 本地模型，零 Token API 帳單；對外固定模型別名 local-translate，切換模型無需改動外掛設定，支援自訂連接埠（1024–65535）與並行解碼數量（免費 1–2 槽，Pro 解鎖 3–4 槽）。</p>
+        </div>
+        <div class="feature">
+          <h3>精選模型中心與自訂 MLX 模型</h3>
+          <p>內建 7 款開源 MLX 翻譯模型（預設推薦約 1 GB 的極速入門模型 Hy-MT2 1.8B · 4-bit），按需下載並支援暫停續傳與鏡像來源切換；Pro 支援線上搜尋並匯入任意相容的 Hugging Face MLX 模型，並可自由維護可重複使用的提示詞範本與停止符。</p>
         </div>
         <div class="feature">
           <h3>內建「快速翻譯」工作台</h3>
           <p>無需安裝瀏覽器外掛即可獨立使用，支援來源語言自動偵測、多語種互譯、串流輸出與一鍵複製，並即時顯示輸出 Token、生成速度與首字延遲。</p>
         </div>
         <div class="feature">
-          <h3>本機實測效能數據</h3>
-          <p>按模型記錄本機實測的平均、最高、最低生成速度與首字延遲（TTFT），在「模型中心」與選單列切換模型時直覺呈現，並在「運行數據」中提供近 7 天速度趨勢與近 15 分鐘活躍吞吐圖表。</p>
+          <h3>本機實測效能數據與一鍵重置</h3>
+          <p>按模型記錄本機實測的平均、最高、最低生成速度與首字延遲（TTFT），在「服務概覽」、「模型中心」與選單列切換模型時直覺呈現，並在「運行數據」中提供近 7 天速度趨勢、近 15 分鐘活躍吞吐圖表及一鍵重置數據功能。</p>
         </div>
         <div class="feature">
-          <h3>選單列常駐與登入時啟動</h3>
-          <p>從選單列快速查看運行狀態與今日剩餘免費額度、開關本地閘道、一鍵切換已下載模型；支援登入時自動啟動。</p>
+          <h3>選單列常駐與一鍵快速切模</h3>
+          <p>從選單列與服務概覽均可一鍵切換已下載模型（選單列直列最多 6 款，超出自動捲動），即時查看運行狀態與今日剩餘免費額度；支援登入時自動啟動。</p>
         </div>
         <div class="feature">
           <h3>iCloud 跨重裝續傳</h3>
@@ -134,6 +150,8 @@
         <img class="shot" src="/LocalTranslate/img/zh-Hant/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/zh-Hant/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/zh-Hant/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hant/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/zh-Hant/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">說明與支援</a>
@@ -146,31 +164,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>LocalTranslate</h1>
         <p class="tagline">Offline Translation for Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Download on the Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Download on the Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Add to Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate brings fast, private, on-device translation to Apple Silicon Macs. Use it standalone with Quick Translate, or run it as a local OpenAI-compatible backend for browser translation plugins—saving on recurring cloud translation API fees while keeping every word on your Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/en/1_overview.webp" width="1440" height="900" alt="">
       <h2>Key Features</h2>
       <section class="features">
         <div class="feature">
-          <h3>Local Backend for Browser Plugins (Zero Cloud API Fees)</h3>
-          <p>Serves a localhost OpenAI-compatible endpoint on 127.0.0.1 so OpenAI-compatible browser translation plugins can translate directly on your Mac with no per-token cloud API bills. Uses a fixed model alias (local-translate), letting you switch models anytime without changing plugin settings, with customizable port (1024–65535) and decode concurrency.</p>
+          <h3>Official Chrome &amp; Safari Bilingual Extensions</h3>
+          <p>Translate webpages into 49 languages with bilingual or translation-only modes, 4 curated styles, faithful layout preservation, and a privacy-first hash-keyed local cache. Safari extension is built into LocalTranslate for Mac; the Chrome extension works both zero-config with LocalTranslate and standalone with Ollama, LM Studio, OpenAI, DeepSeek, or any OpenAI-compatible API.</p>
         </div>
         <div class="feature">
-          <h3>Curated Model Catalog</h3>
-          <p>Download any of 6 curated open-source MLX translation models on demand, with pause/resume support, Hugging Face or mirror source selection, and one-click local storage cleanup.</p>
+          <h3>Local Backend for Browser Plugins (Zero Cloud API Fees)</h3>
+          <p>Serves a localhost OpenAI-compatible endpoint on 127.0.0.1:18081 so OpenAI-compatible browser translation plugins can translate directly on your Mac with no per-token cloud API bills. Uses a fixed model alias (local-translate), letting you switch models anytime without changing plugin settings, with customizable port (1024–65535) and decode concurrency (1–2 Free, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Curated Catalog &amp; Custom Hugging Face MLX Models</h3>
+          <p>Download any of 7 curated open-source MLX translation models on demand (led by the ~1 GB starter model Hy-MT2 1.8B · 4-bit), with pause/resume and mirror source support. Pro lets you search and import any compatible Hugging Face MLX model and manage reusable prompt templates and stop sequences.</p>
         </div>
         <div class="feature">
           <h3>Built-in Quick Translate</h3>
           <p>Translate directly inside the app with no browser plugin required. Features automatic source language detection, multilingual translation, streaming output, one-click copy, and live token, speed, and TTFT readouts.</p>
         </div>
         <div class="feature">
-          <h3>Real On-Device Benchmarks</h3>
-          <p>Tracks actual average, maximum, and minimum token speed and time to first token (TTFT) per model on your Mac—shown inline in Models and the menu bar switcher, plus 7-day speed trends and 15-minute active throughput charts in Metrics.</p>
+          <h3>Real On-Device Benchmarks &amp; Data Reset</h3>
+          <p>Tracks actual average, maximum, and minimum token speed and time to first token (TTFT) per model on your Mac—shown inline in Overview, Models, and the menu bar switcher, plus 7-day speed trends, 15-minute active throughput charts, and one-click metrics reset.</p>
         </div>
         <div class="feature">
-          <h3>Menu Bar Utility &amp; Launch at Login</h3>
-          <p>Check gateway status and remaining daily free time, toggle the local server, and switch installed models directly from the menu bar, with native Launch at Login support.</p>
+          <h3>Menu Bar Utility &amp; Quick Switching</h3>
+          <p>Switch installed models directly from the Overview page or menu bar (up to 6 models shown directly, scrollable beyond that), check gateway status and remaining daily free tokens, toggle the local server, and enable Launch at Login.</p>
         </div>
         <div class="feature">
           <h3>iCloud Sync Across Reinstalls</h3>
@@ -187,6 +212,8 @@
         <img class="shot" src="/LocalTranslate/img/en/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/en/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/en/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/en/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/en/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Help &amp; Support</a>
@@ -199,31 +226,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>ローカル翻訳</h1>
         <p class="tagline">Apple Silicon向けオフライン翻訳</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store でダウンロード</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store でダウンロード</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Chrome 拡張機能を追加</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate は、Apple Silicon Mac のために設計されたオフライン翻訳アプリです。内蔵の「クイック翻訳」を単体で使えるほか、OpenAI 互換のローカルゲートウェイとしてブラウザ翻訳拡張機能に接続でき、クラウド翻訳 API の従量課金を抑えながら、すべての原文と訳文を Mac 内で完結させます。</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/ja/1_overview.webp" width="1440" height="900" alt="">
       <h2>主な機能</h2>
       <section class="features">
         <div class="feature">
-          <h3>ブラウザ翻訳拡張のローカル運用で API 料金を節約</h3>
-          <p>127.0.0.1 で OpenAI 互換エンドポイントを提供。OpenAI 互換の翻訳拡張機能からローカルモデルを直接呼び出せるため、クラウド API のトークン課金が不要です。固定モデルエイリアス（local-translate）により、拡張機能側の設定を変えずにモデルを切り替え可能。ポート（1024〜65535）や同時実行数も設定できます。</p>
+          <h3>公式 Chrome / Safari バイリンガル翻訳拡張機能</h3>
+          <p>49 言語対応、対訳・訳文のみの切替、4 種類のスタイル、レイアウト保持、原文を保存しないローカルハッシュキャッシュを搭載。Safari 拡張機能は Mac アプリに同梱、Chrome 拡張機能は Ollama・LM Studio・OpenAI・DeepSeek などの OpenAI 互換 API でも単体動作します。</p>
         </div>
         <div class="feature">
-          <h3>厳選モデルカタログ</h3>
-          <p>6つのオープンソース MLX 翻訳モデルをオンデマンドでダウンロード。一時停止・再開、ダウンロード元（Hugging Face / ミラー）の切替、不要モデルのワンクリック削除に対応。</p>
+          <h3>ブラウザ翻訳拡張のローカル運用で API 料金を節約</h3>
+          <p>127.0.0.1:18081 で OpenAI 互換エンドポイントを提供。OpenAI 互換の翻訳拡張機能からローカルモデルを直接呼び出せるため、クラウド API のトークン課金が不要です。固定モデルエイリアス（local-translate）により、拡張機能側の設定を変えずにモデルを切り替え可能。ポート（1024〜65535）や同時実行数（無料 1〜2、Pro 3〜4）も設定できます。</p>
+        </div>
+        <div class="feature">
+          <h3>厳選モデルカタログ＆カスタム MLX モデル</h3>
+          <p>約 1 GB の高速入門モデル「Hy-MT2 1.8B · 4-bit」を含む 7 つの厳選オープンソース MLX 翻訳モデルをオンデマンドでダウンロード。一時停止・再開、ミラー切替に対応し、Pro では互換性のある Hugging Face MLX モデルのオンライン検索・インポートや、再利用可能なプロンプトテンプレート・停止語の管理も利用できます。</p>
         </div>
         <div class="feature">
           <h3>内蔵「クイック翻訳」</h3>
           <p>ブラウザ拡張なしで即座に翻訳可能。翻訳元の自動検出、多言語翻訳、ストリーミング出力、ワンクリックコピーに加え、トークン数・生成速度・TTFT をリアルタイム表示します。</p>
         </div>
         <div class="feature">
-          <h3>本機での実測ベンチマーク</h3>
-          <p>モデルごとの平均・最高・最低速度と初回トークン遅延（TTFT）を自動記録。「モデル」画面やメニューバー切替時に確認でき、「統計」画面では過去7日間の速度推移と直近15分のアクティブ処理量をグラフ表示します。</p>
+          <h3>本機での実測ベンチマーク＆データリセット</h3>
+          <p>モデルごとの平均・最高・最低速度と初回トークン遅延（TTFT）を自動記録。「概要」「モデル」画面やメニューバー切替時に確認でき、「統計」画面では過去7日間の速度推移と直近15分のアクティブ処理量グラフ、ワンクリックのデータリセットを提供します。</p>
         </div>
         <div class="feature">
-          <h3>メニューバー常駐・ログイン時起動</h3>
-          <p>稼働状態や無料枠の残り時間確認、ゲートウェイのオン／オフ、モデル切替をメニューバーから素早く操作可能。</p>
+          <h3>メニューバー常駐＆ワンクリックモデル切替</h3>
+          <p>概要画面やメニューバー（最大6モデルを直接表示、超過時はスクロール）からモデルを即座に切り替え、稼働状態や無料トークン残量の確認、ゲートウェイ操作、ログイン時起動を行えます。</p>
         </div>
         <div class="feature">
           <h3>iCloud 同期</h3>
@@ -240,6 +274,8 @@
         <img class="shot" src="/LocalTranslate/img/ja/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ja/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ja/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ja/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ja/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">ヘルプとサポート</a>
@@ -252,31 +288,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>로컬 번역</h1>
         <p class="tagline">Apple Silicon 오프라인 로컬 번역</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store에서 다운로드</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store에서 다운로드</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Chrome 확장 프로그램 추가</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate는 Apple Silicon Mac을 위해 설계된 빠르고 안전한 오프라인 번역 앱입니다. 내장된 &#x27;빠른 번역&#x27;으로 단독 사용할 수 있을 뿐 아니라, OpenAI 호환 로컬 게이트웨이로 동작해 브라우저 번역 플러그인에 연결할 수 있어 클라우드 번역 API 비용을 절감하면서 모든 원문과 번역문을 Mac 안에만 보관합니다.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/ko/1_overview.webp" width="1440" height="900" alt="">
       <h2>주요 기능</h2>
       <section class="features">
         <div class="feature">
-          <h3>브라우저 번역 플러그인 로컬 배포 (클라우드 API 비용 절감)</h3>
-          <p>127.0.0.1에서 OpenAI 호환 로컬 엔드포인트를 제공합니다. OpenAI 호환 브라우저 번역 플러그인에 로컬 주소만 입력하면 토큰당 API 요금 없이 Apple Silicon 로컬 모델을 바로 사용할 수 있습니다. 고정 모델 별칭(local-translate) 덕분에 플러그인 설정을 바꾸지 않고 언제든 모델을 전환할 수 있으며, 포트(1024–65535)와 동시 처리 수도 자유롭게 설정할 수 있습니다.</p>
+          <h3>공식 Chrome / Safari 이중언어 웹 번역 확장 프로그램</h3>
+          <p>49개 언어, 이중언어/번역문 전용 전환, 4가지 스타일, 원본 레이아웃 보존, 원문을 저장하지 않는 로컬 해시 캐시를 지원합니다. Safari 확장 프로그램은 Mac 앱에 내장되어 있으며, Chrome 확장 프로그램은 Ollama·LM Studio·OpenAI·DeepSeek 등 모든 OpenAI 호환 API와 독립 실행도 가능합니다.</p>
         </div>
         <div class="feature">
-          <h3>엄선된 모델 카탈로그</h3>
-          <p>6가지 오픈소스 MLX 번역 모델을 필요할 때 다운로드하며 일시정지·이어받기, 다운로드 소스 선택(Hugging Face / 미러) 및 원클릭 로컬 저장 공간 정리를 지원합니다.</p>
+          <h3>브라우저 번역 플러그인 로컬 배포 (클라우드 API 비용 절감)</h3>
+          <p>127.0.0.1:18081에서 OpenAI 호환 로컬 엔드포인트를 제공합니다. OpenAI 호환 브라우저 번역 플러그인에 로컬 주소만 입력하면 토큰당 API 요금 없이 Apple Silicon 로컬 모델을 바로 사용할 수 있습니다. 고정 모델 별칭(local-translate) 덕분에 플러그인 설정을 바꾸지 않고 언제든 모델을 전환할 수 있으며, 포트(1024–65535)와 동시 처리 수(무료 1–2, Pro 3–4)도 자유롭게 설정할 수 있습니다.</p>
+        </div>
+        <div class="feature">
+          <h3>엄선된 모델 카탈로그 &amp; 사용자 지정 MLX 모델</h3>
+          <p>약 1 GB 경량 모델 Hy-MT2 1.8B · 4-bit를 포함한 7가지 오픈소스 MLX 번역 모델을 필요할 때 다운로드하며 일시정지·이어받기, 미러 소스 선택을 지원합니다. Pro에서는 호환되는 Hugging Face MLX 모델을 온라인 검색·가져오기하고 재사용 가능한 프롬프트 템플릿과 중지 시퀀스를 관리할 수 있습니다.</p>
         </div>
         <div class="feature">
           <h3>내장 &#x27;빠른 번역&#x27; 작업 공간</h3>
           <p>브라우저 플러그인 없이도 앱 내에서 바로 번역할 수 있습니다. 원본 언어 자동 감지, 다국어 번역, 실시간 스트리밍 출력, 원클릭 복사 및 토큰 수·속도·TTFT 실시간 표시를 지원합니다.</p>
         </div>
         <div class="feature">
-          <h3>실제 로컬 벤치마크</h3>
-          <p>Mac에서 측정된 모델별 평균·최고·최저 속도와 첫 토큰 지연 시간(TTFT)을 기록하여 &#x27;모델&#x27; 화면과 메뉴 막대 전환 목록에 바로 표시하고, &#x27;성능 데이터&#x27;에서 최근 7일 속도 추세와 최근 15분 활성 처리량 차트를 제공합니다.</p>
+          <h3>실제 로컬 벤치마크 &amp; 데이터 초기화</h3>
+          <p>Mac에서 측정된 모델별 평균·최고·최저 속도와 첫 토큰 지연 시간(TTFT)을 기록하여 &#x27;개요&#x27;, &#x27;모델&#x27; 화면과 메뉴 막대 전환 목록에 바로 표시하고, &#x27;성능 데이터&#x27;에서 최근 7일 속도 추세, 최근 15분 활성 처리량 차트 및 원클릭 데이터 초기화를 제공합니다.</p>
         </div>
         <div class="feature">
-          <h3>메뉴 막대 유틸리티 및 로그인 시 실행</h3>
-          <p>메뉴 막대에서 게이트웨이 상태와 남은 무료 시간을 확인하고 로컬 서버 켜기/끄기 및 모델 전환을 빠르게 수행할 수 있습니다.</p>
+          <h3>메뉴 막대 유틸리티 &amp; 빠른 모델 전환</h3>
+          <p>개요 화면과 메뉴 막대(최대 6개 모델 직접 표시, 초과 시 스크롤)에서 즉시 모델을 전환하고 게이트웨이 상태와 남은 무료 토큰 확인, 로그인 시 자동 실행을 설정할 수 있습니다.</p>
         </div>
         <div class="feature">
           <h3>iCloud 동기화</h3>
@@ -293,6 +336,8 @@
         <img class="shot" src="/LocalTranslate/img/ko/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ko/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ko/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ko/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ko/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">도움말 및 지원</a>
@@ -305,31 +350,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Traduction Locale</h1>
         <p class="tagline">Traduction hors ligne sur Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Télécharger dans le Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Télécharger dans le Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Ajouter à Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate apporte une traduction rapide, privée et hors ligne aux Mac Apple Silicon. Utilisez l&#x27;outil intégré « Traduction rapide » ou exécutez l&#x27;app comme passerelle locale compatible OpenAI pour vos extensions de traduction dans le navigateur : vous évitez les frais récurrents d&#x27;API cloud tout en gardant chaque mot sur votre Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/fr/1_overview.webp" width="1440" height="900" alt="">
       <h2>Fonctionnalités clés</h2>
       <section class="features">
         <div class="feature">
-          <h3>Passerelle locale pour extensions navigateur (zéro frais d&#x27;API cloud)</h3>
-          <p>expose un point de terminaison local compatible OpenAI sur 127.0.0.1 pour connecter vos extensions de traduction compatibles OpenAI directement aux modèles sur votre Mac, sans facturation au jeton. L&#x27;alias de modèle fixe (local-translate) permet de changer de modèle à tout moment sans modifier les réglages de l&#x27;extension, avec port personnalisable (1024–65535) et concurrence réglable.</p>
+          <h3>Extensions officielles Chrome et Safari</h3>
+          <p>Traduisez vos pages web en 49 langues en mode bilingue ou traduction seule, avec 4 styles soignés, respect de la mise en page et cache local par hachage. L’extension Safari est intégrée à l’app Mac ; l’extension Chrome fonctionne aussi en autonomie avec Ollama, LM Studio, OpenAI ou DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Catalogue de modèles sélectionnés</h3>
-          <p>téléchargez à la demande 6 modèles de traduction MLX open source, avec mise en pause/reprise, choix de la source de téléchargement et suppression locale en un clic.</p>
+          <h3>Passerelle locale pour extensions navigateur (zéro frais d&#x27;API cloud)</h3>
+          <p>expose un point de terminaison local compatible OpenAI sur 127.0.0.1:18081 pour connecter vos extensions de traduction compatibles OpenAI directement aux modèles sur votre Mac, sans facturation au jeton. L&#x27;alias de modèle fixe (local-translate) permet de changer de modèle à tout moment sans modifier les réglages de l&#x27;extension, avec port personnalisable (1024–65535) et concurrence réglable (1–2 gratuit, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Catalogue sélectionné et modèles MLX personnalisés</h3>
+          <p>téléchargez à la demande 7 modèles de traduction MLX open source (dont le modèle léger d&#x27;environ 1 Go Hy-MT2 1.8B · 4-bit), avec pause/reprise et choix du miroir. Pro permet de rechercher et d&#x27;importer tout modèle Hugging Face MLX compatible et de gérer des modèles d&#x27;invite réutilisables.</p>
         </div>
         <div class="feature">
           <h3>Traduction rapide intégrée</h3>
           <p>traduisez directement dans l&#x27;app sans aucune extension. Détection automatique de la langue source, traduction multilingue, affichage en continu, copie en un clic et indicateurs en direct (jetons, vitesse et TTFT).</p>
         </div>
         <div class="feature">
-          <h3>Mesures réelles sur votre Mac</h3>
-          <p>enregistre la vitesse moyenne, maximale et minimale ainsi que le temps jusqu&#x27;au premier jeton (TTFT) par modèle — affichés dans « Modèles » et la barre de menus, avec graphiques sur 7 jours et débit actif sur 15 minutes dans « Statistiques ».</p>
+          <h3>Mesures réelles et réinitialisation en un clic</h3>
+          <p>enregistre la vitesse moyenne, maximale et minimale ainsi que le temps jusqu&#x27;au premier jeton (TTFT) par modèle — affichés dans « Vue d&#x27;ensemble », « Modèles » et la barre de menus, avec graphiques sur 7 jours, débit actif sur 15 minutes et réinitialisation des données dans « Statistiques ».</p>
         </div>
         <div class="feature">
-          <h3>Barre de menus et ouverture automatique</h3>
-          <p>consultez l&#x27;état de la passerelle et votre temps gratuit restant, activez ou arrêtez le serveur local et changez de modèle depuis la barre de menus.</p>
+          <h3>Barre de menus et changement rapide</h3>
+          <p>changez de modèle en un clic depuis Vue d&#x27;ensemble ou la barre de menus (jusqu&#x27;à 6 modèles visibles directement, défilement au-delà), consultez l&#x27;état et les jetons gratuits restants et activez l&#x27;ouverture au démarrage.</p>
         </div>
         <div class="feature">
           <h3>Synchronisation iCloud</h3>
@@ -346,6 +398,8 @@
         <img class="shot" src="/LocalTranslate/img/fr/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/fr/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/fr/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/fr/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/fr/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Aide et assistance</a>
@@ -358,31 +412,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Traducción Local</h1>
         <p class="tagline">Traducción sin conexión en Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Descargar en el Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Descargar en el Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Añadir a Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate ofrece traducción rápida, privada y sin conexión para Mac con Apple Silicon. Úsala de forma independiente con «Traducción rápida» o ejecútala como servidor local compatible con OpenAI para plugins de traducción del navegador: ahorra en costes recurrentes de API en la nube mientras tus textos nunca salen de tu Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/es/1_overview.webp" width="1440" height="900" alt="">
       <h2>Funciones principales</h2>
       <section class="features">
         <div class="feature">
-          <h3>Servidor local para plugins de navegador (sin costes de API en la nube)</h3>
-          <p>ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable.</p>
+          <h3>Extensiones oficiales para Chrome y Safari</h3>
+          <p>Traduce páginas web a 49 idiomas en modo bilingüe o solo traducción, con 4 estilos cuidados, diseño fiel al original y caché local por hash. La extensión de Safari viene integrada en la app para Mac; la de Chrome también funciona de forma independiente con Ollama, LM Studio, OpenAI o DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Catálogo de modelos seleccionados</h3>
-          <p>descarga bajo demanda 6 modelos MLX de código abierto para traducción, con pausa/reanudación, selección de fuente de descarga y limpieza local en un clic.</p>
+          <h3>Servidor local para plugins de navegador (sin costes de API en la nube)</h3>
+          <p>ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1:18081 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable (1–2 Gratis, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Catálogo seleccionado y modelos MLX personalizados</h3>
+          <p>descarga bajo demanda 7 modelos MLX de código abierto (encabezados por el modelo ligero de ~1 GB Hy-MT2 1.8B · 4-bit), con pausa/reanudación y cambio de espejo. Pro permite buscar e importar cualquier modelo MLX compatible de Hugging Face y gestionar plantillas de prompts reutilizables.</p>
         </div>
         <div class="feature">
           <h3>Traducción rápida integrada</h3>
           <p>traduce directamente en la app sin instalar ningún plugin. Incluye detección automática del idioma de origen, traducción multilingüe, salida en streaming, copia en un clic y métricas en vivo de tokens, velocidad y TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Métricas reales en tu dispositivo</h3>
-          <p>registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en «Modelos» y la barra de menús, junto con gráficos de 7 días y rendimiento activo de 15 minutos en «Estadísticas».</p>
+          <h3>Métricas reales y restablecimiento en un clic</h3>
+          <p>registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en «Resumen», «Modelos» y la barra de menús, junto con gráficos de 7 días, rendimiento activo de 15 minutos y restablecimiento de datos en «Estadísticas».</p>
         </div>
         <div class="feature">
-          <h3>Barra de menús y apertura al iniciar sesión</h3>
-          <p>comprueba el estado y el tiempo gratuito restante, enciende o apaga el servidor local y cambia de modelo al instante desde la barra de menús.</p>
+          <h3>Barra de menús y cambio rápido</h3>
+          <p>cambia de modelo al instante desde Resumen o la barra de menús (hasta 6 modelos visibles directamente y desplazamiento para más), consulta el estado y los tokens gratuitos restantes y activa la apertura al iniciar sesión.</p>
         </div>
         <div class="feature">
           <h3>Sincronización con iCloud</h3>
@@ -399,6 +460,8 @@
         <img class="shot" src="/LocalTranslate/img/es/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/es/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/es/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Ayuda y soporte</a>
@@ -411,31 +474,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Traducción Local</h1>
         <p class="tagline">Traducción sin conexión en Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Descargar en el Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Descargar en el Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Agregar a Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate ofrece traducción rápida, privada y sin conexión para Mac con Apple Silicon. Úsala de forma independiente con “Traducción rápida” o ejecútala como servidor local compatible con OpenAI para plugins de traducción del navegador: ahorra en costes recurrentes de API en la nube mientras tus textos nunca salen de tu Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/es-MX/1_overview.webp" width="1440" height="900" alt="">
       <h2>Funciones principales</h2>
       <section class="features">
         <div class="feature">
-          <h3>Servidor local para plugins de navegador (sin costes de API en la nube)</h3>
-          <p>ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable.</p>
+          <h3>Extensiones oficiales para Chrome y Safari</h3>
+          <p>Traduce páginas web a 49 idiomas en modo bilingüe o solo traducción, con 4 estilos cuidados, diseño fiel al original y caché local por hash. La extensión de Safari viene integrada en la app para Mac; la de Chrome también funciona de forma independiente con Ollama, LM Studio, OpenAI o DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Catálogo de modelos seleccionados</h3>
-          <p>descarga bajo demanda 6 modelos MLX de código abierto para traducción, con pausa/reanudación, selección de fuente de descarga y limpieza local en un clic.</p>
+          <h3>Servidor local para plugins de navegador (sin costes de API en la nube)</h3>
+          <p>ofrece un punto de enlace local compatible con OpenAI en 127.0.0.1:18081 para que los plugins de traducción compatibles con OpenAI usen modelos locales sin facturas por token. Incluye alias de modelo fijo (local-translate) para cambiar de modelo sin tocar los ajustes del plugin, además de puerto configurable (1024–65535) y concurrencia ajustable (1–2 Gratis, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Catálogo seleccionado y modelos MLX personalizados</h3>
+          <p>descarga bajo demanda 7 modelos MLX de código abierto (encabezados por el modelo ligero de ~1 GB Hy-MT2 1.8B · 4-bit), con pausa/reanudación y cambio de espejo. Pro permite buscar e importar cualquier modelo MLX compatible de Hugging Face y gestionar plantillas de prompts reutilizables.</p>
         </div>
         <div class="feature">
           <h3>Traducción rápida integrada</h3>
           <p>traduce directamente en la app sin instalar ningún plugin. Incluye detección automática del idioma de origen, traducción multilingüe, salida en streaming, copia en un clic y métricas en vivo de tokens, velocidad y TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Métricas reales en tu dispositivo</h3>
-          <p>registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en “Modelos” y la barra de menús, junto con gráficos de 7 días y rendimiento activo de 15 minutos en “Estadísticas”.</p>
+          <h3>Métricas reales y restablecimiento en un clic</h3>
+          <p>registra velocidad media, máxima y mínima y tiempo al primer token (TTFT) por modelo en tu Mac — visibles en “Resumen”, “Modelos” y la barra de menús, junto con gráficos de 7 días, rendimiento activo de 15 minutos y restablecimiento de datos en “Estadísticas”.</p>
         </div>
         <div class="feature">
-          <h3>Barra de menús y apertura al iniciar sesión</h3>
-          <p>comprueba el estado y el tiempo gratuito restante, enciende o apaga el servidor local y cambia de modelo al instante desde la barra de menús.</p>
+          <h3>Barra de menús y cambio rápido</h3>
+          <p>cambia de modelo al instante desde Resumen o la barra de menús (hasta 6 modelos visibles directamente y desplazamiento para más), consulta el estado y los tokens gratuitos restantes y activa la apertura al iniciar sesión.</p>
         </div>
         <div class="feature">
           <h3>Sincronización con iCloud</h3>
@@ -452,6 +522,8 @@
         <img class="shot" src="/LocalTranslate/img/es-MX/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/es-MX/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/es-MX/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es-MX/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/es-MX/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Ayuda y soporte</a>
@@ -464,31 +536,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Lokale Übersetzung</h1>
         <p class="tagline">Offline-Übersetzung für Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Im Mac App Store laden</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Im Mac App Store laden</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Zu Chrome hinzufügen</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate bringt schnelle, private Offline-Übersetzung auf Apple Silicon Macs. Nutzen Sie die integrierte „Schnellübersetzung“ direkt in der App oder betreiben Sie LocalTranslate als lokales OpenAI-kompatibles Backend für Browser-Übersetzungs-Plugins – so sparen Sie laufende Cloud-API-Gebühren, und kein einziges Wort verlässt Ihren Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/de/1_overview.webp" width="1440" height="900" alt="">
       <h2>Hauptfunktionen</h2>
       <section class="features">
         <div class="feature">
-          <h3>Lokales Backend für Browser-Plugins (keine Cloud-API-Kosten)</h3>
-          <p>Stellt unter 127.0.0.1 einen OpenAI-kompatiblen Endpunkt bereit, damit kompatible Übersetzungs-Plugins direkt auf lokale Modelle zugreifen können – ohne Token-Abrechnung. Dank festem Modell-Alias (local-translate) wechseln Sie Modelle jederzeit, ohne Plugin-Einstellungen zu ändern. Port (1024–65535) und Parallelität sind frei konfigurierbar.</p>
+          <h3>Offizielle Chrome- &amp; Safari-Erweiterungen</h3>
+          <p>Übersetze Webseiten in 49 Sprachen zweisprachig oder rein übersetzt – mit 4 Stilen, originalgetreuem Layout und lokalem Hash-Cache. Die Safari-Erweiterung ist in der Mac-App enthalten; die Chrome-Erweiterung läuft auch eigenständig mit Ollama, LM Studio, OpenAI oder DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Kuratierter Modellkatalog</h3>
-          <p>Laden Sie 6 ausgewählte Open-Source-MLX-Übersetzungsmodelle bei Bedarf herunter – mit Pause/Fortsetzen, wählbarer Download-Quelle und Ein-Klick-Speicherbereinigung.</p>
+          <h3>Lokales Backend für Browser-Plugins (keine Cloud-API-Kosten)</h3>
+          <p>Stellt unter 127.0.0.1:18081 einen OpenAI-kompatiblen Endpunkt bereit, damit kompatible Übersetzungs-Plugins direkt auf lokale Modelle zugreifen können – ohne Token-Abrechnung. Dank festem Modell-Alias (local-translate) wechseln Sie Modelle jederzeit, ohne Plugin-Einstellungen zu ändern. Port (1024–65535) und Parallelität (1–2 Gratis, 3–4 Pro) sind frei konfigurierbar.</p>
+        </div>
+        <div class="feature">
+          <h3>Kuratierter Modellkatalog &amp; eigene MLX-Modelle</h3>
+          <p>Laden Sie 7 ausgewählte Open-Source-MLX-Übersetzungsmodelle bei Bedarf herunter (angeführt vom ~1 GB schnellen Einstiegsmodell Hy-MT2 1.8B · 4-bit), mit Pause/Fortsetzen und Mirror-Wahl. Mit Pro suchen und importieren Sie beliebige kompatible Hugging-Face-MLX-Modelle und verwalten wiederverwendbare Prompt-Vorlagen.</p>
         </div>
         <div class="feature">
           <h3>Integrierte Schnellübersetzung</h3>
           <p>Direkt in der App übersetzen, ganz ohne Browser-Plugin. Mit automatischer Spracherkennung, Streaming-Ausgabe, Ein-Klick-Kopie sowie Live-Anzeige von Token, Geschwindigkeit und TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Echte lokale Messwerte</h3>
-          <p>Erfasst Durchschnitts-, Maximal- und Minimalgeschwindigkeit sowie Time-to-First-Token (TTFT) pro Modell auf Ihrem Mac – direkt sichtbar unter „Modelle“ und in der Menüleiste, ergänzt durch 7-Tage-Verlauf und 15-Minuten-Durchsatz unter „Leistung“.</p>
+          <h3>Echte lokale Messwerte &amp; Daten-Reset</h3>
+          <p>Erfasst Durchschnitts-, Maximal- und Minimalgeschwindigkeit sowie Time-to-First-Token (TTFT) pro Modell auf Ihrem Mac – direkt sichtbar in „Übersicht“, „Modelle“ und der Menüleiste, ergänzt durch 7-Tage-Verlauf, 15-Minuten-Durchsatz und Ein-Klick-Reset unter „Leistung“.</p>
         </div>
         <div class="feature">
-          <h3>Menüleiste &amp; Autostart</h3>
-          <p>Status, verbleibende Gratiszeit, Gateway-Schalter und Modellwechsel direkt in der Menüleiste sowie nativer Start bei der Anmeldung.</p>
+          <h3>Menüleiste &amp; schneller Modellwechsel</h3>
+          <p>Wechseln Sie Modelle per Klick in der Übersicht oder Menüleiste (bis zu 6 Modelle direkt sichtbar, darüber scrollbar), prüfen Sie Status und verbleibende Gratis-Token und aktivieren Sie den Start bei Anmeldung.</p>
         </div>
         <div class="feature">
           <h3>iCloud-Sync über Neuinstallationen</h3>
@@ -505,6 +584,8 @@
         <img class="shot" src="/LocalTranslate/img/de/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/de/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/de/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/de/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/de/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Hilfe &amp; Support</a>
@@ -517,31 +598,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Tradução Local</h1>
         <p class="tagline">Tradução offline para Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Baixar na Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Baixar na Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Usar no Chrome</a>
+        </div>
       </section>
       <p class="lead">O LocalTranslate traz tradução rápida, privada e offline para Macs com Apple Silicon. Use de forma independente com a «Tradução Rápida» ou execute como backend local compatível com OpenAI para plugins de tradução no navegador — economizando em taxas recorrentes de API na nuvem enquanto seus textos nunca saem do seu Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/pt-BR/1_overview.webp" width="1440" height="900" alt="">
       <h2>Principais recursos</h2>
       <section class="features">
         <div class="feature">
-          <h3>Backend local para plugins de navegador (zero custos de API na nuvem)</h3>
-          <p>oferece um endpoint local compatível com OpenAI em 127.0.0.1 para que plugins de tradução compatíveis com OpenAI traduzam diretamente no seu Mac sem cobrança por token. Com alias de modelo fixo (local-translate), troque de modelo a qualquer momento sem alterar as configurações do plugin, com porta (1024–65535) e concorrência ajustáveis.</p>
+          <h3>Extensões oficiais para Chrome e Safari</h3>
+          <p>Traduza páginas em 49 idiomas nos modos bilíngue ou só tradução, com 4 estilos, preservação de layout e cache local por hash. A extensão do Safari já vem no app para Mac; a do Chrome também funciona de forma independente com Ollama, LM Studio, OpenAI ou DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Catálogo selecionado de modelos</h3>
-          <p>baixe sob demanda 6 modelos MLX de código aberto para tradução, com pausa/retomada, escolha da fonte de download e limpeza local em um clique.</p>
+          <h3>Backend local para plugins de navegador (zero custos de API na nuvem)</h3>
+          <p>oferece um endpoint local compatível com OpenAI em 127.0.0.1:18081 para que plugins de tradução compatíveis com OpenAI traduzam diretamente no seu Mac sem cobrança por token. Com alias de modelo fixo (local-translate), troque de modelo a qualquer momento sem alterar as configurações do plugin, com porta (1024–65535) e concorrência ajustáveis (1–2 Grátis, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Catálogo selecionado e modelos MLX personalizados</h3>
+          <p>baixe sob demanda 7 modelos MLX de código aberto (liderados pelo modelo rápido de ~1 GB Hy-MT2 1.8B · 4-bit), com pausa/retomada e seleção de espelho. O Pro permite buscar e importar qualquer modelo MLX compatível do Hugging Face e gerenciar modelos de prompt reutilizáveis.</p>
         </div>
         <div class="feature">
           <h3>Tradução Rápida integrada</h3>
           <p>traduza direto no app sem precisar de plugin. Inclui detecção automática de idioma, tradução multilíngue, saída em streaming, cópia com um clique e leitura em tempo real de tokens, velocidade e TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Métricas reais no dispositivo</h3>
-          <p>registra velocidade média, máxima e mínima e tempo até o primeiro token (TTFT) por modelo no seu Mac — exibidos em «Modelos» e na barra de menus, além de gráficos de 7 dias e taxa ativa de 15 minutos em «Métricas».</p>
+          <h3>Métricas reais e redefinição em um clique</h3>
+          <p>registra velocidade média, máxima e mínima e tempo até o primeiro token (TTFT) por modelo no seu Mac — exibidos em «Visão Geral», «Modelos» e na barra de menus, além de gráficos de 7 dias, taxa ativa de 15 minutos e limpeza de métricas em um clique.</p>
         </div>
         <div class="feature">
-          <h3>Barra de menus e início automático</h3>
-          <p>acompanhe o status e o tempo grátis restante, ligue ou desligue o servidor local e troque de modelo rapidamente pela barra de menus.</p>
+          <h3>Barra de menus e troca rápida</h3>
+          <p>alterne entre modelos instalados na Visão Geral ou na barra de menus (até 6 modelos visíveis diretamente, rolagem para mais), acompanhe o status e os tokens grátis restantes e ative a abertura no login.</p>
         </div>
         <div class="feature">
           <h3>Sincronização via iCloud</h3>
@@ -558,6 +646,8 @@
         <img class="shot" src="/LocalTranslate/img/pt-BR/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/pt-BR/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/pt-BR/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/pt-BR/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/pt-BR/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Ajuda e suporte</a>
@@ -570,31 +660,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Traduzione Locale</h1>
         <p class="tagline">Traduzione offline per Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Scarica dal Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Scarica dal Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Aggiungi a Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate porta traduzioni veloci, private e offline sui Mac con Apple Silicon. Usala in autonomia con «Traduzione rapida» oppure come backend locale compatibile OpenAI per i plugin di traduzione del browser: risparmi sui costi ricorrenti delle API cloud mantenendo ogni parola sul tuo Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/it/1_overview.webp" width="1440" height="900" alt="">
       <h2>Funzionalità principali</h2>
       <section class="features">
         <div class="feature">
-          <h3>Backend locale per plugin browser (zero costi API cloud)</h3>
-          <p>fornisce un endpoint locale compatibile OpenAI su 127.0.0.1 per collegare plugin di traduzione compatibili OpenAI ai modelli sul tuo Mac senza addebiti per token. L&#x27;alias fisso (local-translate) consente di cambiare modello senza modificare le impostazioni del plugin, con porta (1024–65535) e concorrenza personalizzabili.</p>
+          <h3>Estensioni ufficiali per Chrome e Safari</h3>
+          <p>Traduci pagine web in 49 lingue in modalità bilingue o sola traduzione, con 4 stili, layout fedele e cache locale basata su hash. L’estensione Safari è integrata nell’app Mac; l’estensione Chrome funziona anche in autonomia con Ollama, LM Studio, OpenAI o DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Catalogo di modelli selezionati</h3>
-          <p>scarica su richiesta 6 modelli MLX open source per la traduzione, con pausa/ripresa, scelta dell&#x27;origine di download e rimozione locale in un clic.</p>
+          <h3>Backend locale per plugin browser (zero costi API cloud)</h3>
+          <p>fornisce un endpoint locale compatibile OpenAI su 127.0.0.1:18081 per collegare plugin di traduzione compatibili OpenAI ai modelli sul tuo Mac senza addebiti per token. L&#x27;alias fisso (local-translate) consente di cambiare modello senza modificare le impostazioni del plugin, con porta (1024–65535) e concorrenza personalizzabili (1–2 Gratis, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Catalogo selezionato e modelli MLX personalizzati</h3>
+          <p>scarica su richiesta 7 modelli MLX open source (guidati dal modello leggero da ~1 GB Hy-MT2 1.8B · 4-bit), con pausa/ripresa e scelta del mirror. Pro consente di cercare e importare qualsiasi modello Hugging Face MLX compatibile e di gestire template di prompt riutilizzabili.</p>
         </div>
         <div class="feature">
           <h3>Traduzione rapida integrata</h3>
           <p>traduci direttamente nell&#x27;app senza plugin. Rilevamento automatico della lingua, traduzione multilingua, output in streaming, copia rapida e metriche live di token, velocità e TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Misurazioni reali sul dispositivo</h3>
-          <p>registra velocità media, massima e minima e tempo al primo token (TTFT) per modello sul tuo Mac — visibili in «Modelli» e nella barra dei menu, più grafici a 7 giorni e throughput attivo degli ultimi 15 minuti in «Statistiche».</p>
+          <h3>Misurazioni reali e ripristino rapido</h3>
+          <p>registra velocità media, massima e minima e tempo al primo token (TTFT) per modello sul tuo Mac — visibili in «Panoramica», «Modelli» e nella barra dei menu, più grafici a 7 giorni, throughput attivo degli ultimi 15 minuti e ripristino dati in «Statistiche».</p>
         </div>
         <div class="feature">
-          <h3>Barra dei menu e avvio al login</h3>
-          <p>controlla lo stato e il tempo gratuito residuo, attiva o disattiva il server locale e cambia modello direttamente dalla barra dei menu.</p>
+          <h3>Barra dei menu e cambio rapido</h3>
+          <p>cambia modello in un clic da Panoramica o barra dei menu (fino a 6 modelli visibili subito, scorrimento oltre), controlla stato e token gratuiti residui e abilita l&#x27;avvio al login.</p>
         </div>
         <div class="feature">
           <h3>Sincronizzazione iCloud</h3>
@@ -611,6 +708,8 @@
         <img class="shot" src="/LocalTranslate/img/it/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/it/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/it/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/it/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/it/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Aiuto e supporto</a>
@@ -623,31 +722,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Локальный перевод</h1>
         <p class="tagline">Офлайн-перевод для Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Загрузить в Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Загрузить в Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Установить для Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate — быстрый и приватный офлайн-переводчик для Mac на Apple Silicon. Пользуйтесь встроенным окном «Быстрый перевод» или разверните локальный OpenAI-совместимый шлюз для браузерных плагинов перевода — экономьте на облачных API, не отправляя ни слова за пределы вашего Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/ru/1_overview.webp" width="1440" height="900" alt="">
       <h2>Ключевые возможности</h2>
       <section class="features">
         <div class="feature">
-          <h3>Локальный шлюз для браузерных плагинов (без расходов на API)</h3>
-          <p>запускает локальный OpenAI-совместимый сервер на 127.0.0.1, чтобы совместимые плагины перевода работали на моделях вашего Mac без оплаты за токены. Фиксированный псевдоним модели (local-translate) позволяет менять модели без перенастройки плагина; порт (1024–65535) и параллельность настраиваются.</p>
+          <h3>Официальные расширения для Chrome и Safari</h3>
+          <p>Переводите веб-страницы на 49 языков в двуязычном режиме или режиме только перевода с 4 стилями, сохранением верстки и локальным хеш-кэшем. Расширение Safari встроено в приложение для Mac, а расширение Chrome также работает автономно с Ollama, LM Studio, OpenAI и DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Каталог проверенных моделей</h3>
-          <p>загружайте по требованию любую из 6 открытых моделей MLX с паузой и докачкой, выбором источника загрузки и удалением файлов в один клик.</p>
+          <h3>Локальный шлюз для браузерных плагинов (без расходов на API)</h3>
+          <p>запускает локальный OpenAI-совместимый сервер на 127.0.0.1:18081, чтобы совместимые плагины перевода работали на моделях вашего Mac без оплаты за токены. Фиксированный псевдоним модели (local-translate) позволяет менять модели без перенастройки плагина; порт (1024–65535) и параллельность (1–2 Бесплатно, 3–4 Pro) настраиваются.</p>
+        </div>
+        <div class="feature">
+          <h3>Каталог моделей и свои MLX-модели</h3>
+          <p>загружайте по требованию 7 проверенных открытых моделей MLX (во главе с лёгкой моделью ~1 ГБ Hy-MT2 1.8B · 4-bit) с паузой, докачкой и выбором зеркала. В Pro доступны онлайн-поиск и импорт любых совместимых моделей Hugging Face MLX, а также менеджер переиспользуемых шаблонов промптов.</p>
         </div>
         <div class="feature">
           <h3>Встроенный «Быстрый перевод»</h3>
           <p>переводите прямо в приложении без плагинов. Автоопределение языка, потоковый вывод, копирование в один клик и живые показатели токенов, скорости и TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Реальные локальные замеры</h3>
-          <p>отслеживает среднюю, максимальную и минимальную скорость и время до первого токена (TTFT) для каждой модели — данные видны в «Модели» и строке меню, а в «Статистике» доступны графики за 7 дней и активный поток за 15 минут.</p>
+          <h3>Реальные замеры и сброс статистики</h3>
+          <p>отслеживает среднюю, максимальную и минимальную скорость и время до первого токена (TTFT) для каждой модели — данные видны в «Обзоре», «Моделях» и строке меню, а в «Статистике» доступны графики за 7 дней, активный поток за 15 минут и сброс данных в один клик.</p>
         </div>
         <div class="feature">
-          <h3>Строка меню и автозапуск</h3>
-          <p>проверяйте статус и остаток бесплатного времени, включайте/отключайте шлюз и меняйте модели прямо из строки меню.</p>
+          <h3>Строка меню и быстрое переключение</h3>
+          <p>переключайте модели из «Обзора» или строки меню (до 6 моделей сразу, дальше прокрутка), проверяйте статус и остаток бесплатных токенов и включайте автозапуск.</p>
         </div>
         <div class="feature">
           <h3>Синхронизация iCloud</h3>
@@ -664,6 +770,8 @@
         <img class="shot" src="/LocalTranslate/img/ru/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ru/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ru/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ru/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ru/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Помощь и поддержка</a>
@@ -676,31 +784,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>الترجمة المحلية</h1>
         <p class="tagline">ترجمة محلية دون إنترنت لـ Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">التنزيل من Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">التنزيل من Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">إضافة إلى Chrome</a>
+        </div>
       </section>
       <p class="lead">يوفر LocalTranslate ترجمة سريعة وخاصة دون إنترنت لأجهزة Mac المزوّدة بشرائح Apple Silicon. استخدم «ترجمة سريعة» المدمجة مباشرة، أو شغّل التطبيق كبوابة محلية متوافقة مع OpenAI لإضافات الترجمة في المتصفح — لتوفير رسوم واجهات الترجمة السحابية مع إبقاء كل كلمة على جهازك.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/ar/1_overview.webp" width="1440" height="900" alt="">
       <h2>المزايا الرئيسية</h2>
       <section class="features">
         <div class="feature">
-          <h3>بوابة محلية لإضافات المتصفح دون رسوم API سحابية</h3>
-          <p>يوفّر نقطة اتصال محلية متوافقة مع OpenAI على العنوان 127.0.0.1 لتمكين إضافات الترجمة المتوافقة من استخدام النماذج المحلية على Mac دون فواتير لكل رمز. بفضل الاسم المستعار الثابت (local-translate) يمكنك تبديل النموذج في أي وقت دون تعديل إعدادات الإضافة، مع إمكانية تخصيص المنفذ (1024–65535) ومستوى التزامن.</p>
+          <h3>إضافات Chrome وSafari الرسمية للترجمة الثنائية</h3>
+          <p>ترجم صفحات الويب إلى 49 لغة بوضع ثنائي اللغة أو الترجمة فقط مع 4 أنماط، وحفاظ على التنسيق الأصلي، وذاكرة تخزين مؤقت محلية آمنة. إضافة Safari مدمجة مع تطبيق Mac، وتعمل إضافة Chrome أيضاً بشكل مستقل مع Ollama وLM Studio وOpenAI وDeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>مكتبة نماذج مختارة</h3>
-          <p>نزّل أياً من 6 نماذج MLX مفتوحة المصدر عند الحاجة، مع دعم الإيقاف المؤقت والاستئناف واختيار مصدر التنزيل وحذف الملفات المحلية بنقرة واحدة.</p>
+          <h3>بوابة محلية لإضافات المتصفح دون رسوم API سحابية</h3>
+          <p>يوفّر نقطة اتصال محلية متوافقة مع OpenAI على العنوان 127.0.0.1:18081 لتمكين إضافات الترجمة المتوافقة من استخدام النماذج المحلية على Mac دون فواتير لكل رمز. بفضل الاسم المستعار الثابت (local-translate) يمكنك تبديل النموذج في أي وقت دون تعديل إعدادات الإضافة، مع تخصيص المنفذ (1024–65535) ومستوى التزامن (1–2 مجاني، 3–4 لـ Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>مكتبة نماذج مختارة ونماذج MLX مخصصة</h3>
+          <p>نزّل أياً من 7 نماذج MLX مفتوحة المصدر عند الحاجة (يتقدمها نموذج البداية الخفيف بحجم ~1 غيغابايت Hy-MT2 1.8B · 4-bit)، مع الإيقاف المؤقت والاستئناف وتبديل المرآة. يتيح Pro البحث والاستيراد لأي نموذج Hugging Face MLX متوافق وإدارة قوالب المطالبات القابلة لإعادة الاستخدام.</p>
         </div>
         <div class="feature">
           <h3>«ترجمة سريعة» مدمجة</h3>
           <p>ترجم داخل التطبيق دون الحاجة لأي إضافة متصفح، مع اكتشاف تلقائي للغة المصدر، وترجمة متعددة اللغات، وعرض فوري، ونسخ بنقرة واحدة، وقراءات حية للرموز والسرعة وزمن أول رمز (TTFT).</p>
         </div>
         <div class="feature">
-          <h3>قياسات أداء حقيقية على جهازك</h3>
-          <p>يسجل متوسط وأعلى وأدنى سرعة وزمن أول رمز لكل نموذج — وتظهر مباشرة في «النماذج» وشريط القوائم، إلى جانب رسوم بيانية لآخر 7 أيام ومعدل الإنتاج النشط لآخر 15 دقيقة في «الإحصاءات».</p>
+          <h3>قياسات أداء حقيقية وإعادة تعيين بنقرة واحدة</h3>
+          <p>يسجل متوسط وأعلى وأدنى سرعة وزمن أول رمز لكل نموذج — وتظهر مباشرة في «نظرة عامة» و«النماذج» وشريط القوائم، إلى جانب رسوم بيانية لآخر 7 أيام ومعدل الإنتاج النشط لآخر 15 دقيقة وخيار إعادة تعيين البيانات في «الإحصاءات».</p>
         </div>
         <div class="feature">
-          <h3>أداة شريط القوائم والتشغيل عند تسجيل الدخول</h3>
-          <p>راقب حالة البوابة والوقت المجاني المتبقي، وشغّل الخادم المحلي أو أوقفه، وبدّل النماذج مباشرة من شريط القوائم.</p>
+          <h3>شريط القوائم والتبديل السريع</h3>
+          <p>بدّل النماذج المثبتة مباشرة من «نظرة عامة» أو شريط القوائم (حتى 6 نماذج ظاهرة مباشرة والتمرير لما يزيد)، وراقب الحالة والرموز المجانية المتبقية والتشغيل عند تسجيل الدخول.</p>
         </div>
         <div class="feature">
           <h3>مزامنة iCloud بعد إعادة التثبيت</h3>
@@ -717,6 +832,8 @@
         <img class="shot" src="/LocalTranslate/img/ar/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ar/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/ar/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ar/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/ar/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">المساعدة والدعم</a>
@@ -729,31 +846,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>แปลภาษาในเครื่อง</h1>
         <p class="tagline">แปลภาษาออฟไลน์บน Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">ดาวน์โหลดจาก Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">ดาวน์โหลดจาก Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">เพิ่มใน Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate นำการแปลภาษาที่รวดเร็ว เป็นส่วนตัว และทำงานออฟไลน์มาสู่ Mac ที่ใช้ Apple Silicon ใช้งานได้ทันทีด้วยฟีเจอร์ «แปลด่วน» ในตัว หรือเปิดเป็นเกตเวย์โลคัลที่รองรับ OpenAI สำหรับปลั๊กอินแปลภาษาบนเบราว์เซอร์ ช่วยประหยัดค่า API บนคลาวด์โดยที่ข้อความของคุณไม่ออกจากเครื่อง</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/th/1_overview.webp" width="1440" height="900" alt="">
       <h2>จุดเด่นหลัก</h2>
       <section class="features">
         <div class="feature">
-          <h3>รันปลั๊กอินแปลภาษาบนเครื่อง ไม่เสียค่า API คลาวด์</h3>
-          <p>เปิดจุดเชื่อมต่อโลคัลที่รองรับ OpenAI บน 127.0.0.1 ให้ปลั๊กอินแปลภาษาที่รองรับเรียกใช้โมเดลบน Mac ได้โดยไม่ต้องจ่ายค่าโทเค็น ใช้ชื่อแทนโมเดลคงที่ (local-translate) เปลี่ยนโมเดลได้ทันทีโดยไม่ต้องแก้ค่าปลั๊กอิน พร้อมปรับพอร์ต (1024–65535) และการทำงานพร้อมกันได้</p>
+          <h3>ส่วนขยาย Chrome และ Safari อย่างเป็นทางการ</h3>
+          <p>แปลหน้าเว็บ 49 ภาษาแบบสองภาษาหรือเฉพาะคำแปล พร้อม 4 สไตล์ รักษาโครงสร้างหน้าเว็บเดิม และแคชแฮชในเครื่อง ส่วนขยาย Safari มาพร้อมแอป Mac ส่วน Chrome ใช้งานได้ทั้งแบบเชื่อมต่ออัตโนมัติและใช้งานอิสระกับ Ollama, LM Studio, OpenAI หรือ DeepSeek</p>
         </div>
         <div class="feature">
-          <h3>คลังโมเดลคัดสรร</h3>
-          <p>ดาวน์โหลด 6 โมเดล MLX โอเพนซอร์สตามต้องการ รองรับการพัก/ดาวน์โหลดต่อ เลือกแหล่งดาวน์โหลด และลบไฟล์โมเดลในเครื่องได้ในคลิกเดียว</p>
+          <h3>รันปลั๊กอินแปลภาษาบนเครื่อง ไม่เสียค่า API คลาวด์</h3>
+          <p>เปิดจุดเชื่อมต่อโลคัลที่รองรับ OpenAI บน 127.0.0.1:18081 ให้ปลั๊กอินแปลภาษาที่รองรับเรียกใช้โมเดลบน Mac ได้โดยไม่ต้องจ่ายค่าโทเค็น ใช้ชื่อแทนโมเดลคงที่ (local-translate) เปลี่ยนโมเดลได้ทันทีโดยไม่ต้องแก้ค่าปลั๊กอิน พร้อมปรับพอร์ต (1024–65535) และการทำงานพร้อมกัน (ฟรี 1–2 ช่อง, Pro 3–4 ช่อง)</p>
+        </div>
+        <div class="feature">
+          <h3>คลังโมเดลคัดสรรและโมเดล MLX กำหนดเอง</h3>
+          <p>ดาวน์โหลด 7 โมเดล MLX โอเพนซอร์สตามต้องการ (นำโดยโมเดลเริ่มต้นขนาด ~1 GB Hy-MT2 1.8B · 4-bit) รองรับการพัก/ดาวน์โหลดต่อและสลับมิเรอร์ รุ่น Pro ค้นหาและนำเข้าโมเดล Hugging Face MLX ที่รองรับพร้อมจัดการเทมเพลตพรอมต์ที่ใช้ซ้ำได้</p>
         </div>
         <div class="feature">
           <h3>«แปลด่วน» ในตัว</h3>
           <p>แปลได้ทันทีในแอปโดยไม่ต้องลงปลั๊กอิน รองรับการตรวจจับภาษาอัตโนมัติ แปลหลายภาษา แสดงผลแบบสตรีม คัดลอกในคลิกเดียว พร้อมแสดงโทเค็น ความเร็ว และ TTFT แบบเรียลไทม์</p>
         </div>
         <div class="feature">
-          <h3>ผลวัดประสิทธิภาพจริงในเครื่อง</h3>
-          <p>บันทึกความเร็วเฉลี่ย สูงสุด ต่ำสุด และเวลาถึงโทเค็นแรก (TTFT) แยกตามโมเดล แสดงในหน้า «โมเดล» และแถบเมนู พร้อมกราฟ 7 วันและปริมาณงาน 15 นาทีล่าสุดในหน้า «สถิติ»</p>
+          <h3>ผลวัดประสิทธิภาพจริงและรีเซ็ตข้อมูลในคลิกเดียว</h3>
+          <p>บันทึกความเร็วเฉลี่ย สูงสุด ต่ำสุด และเวลาถึงโทเค็นแรก (TTFT) แยกตามโมเดล แสดงในหน้า «ภาพรวม» «โมเดล» และแถบเมนู พร้อมกราฟ 7 วัน ปริมาณงาน 15 นาทีล่าสุด และปุ่มรีเซ็ตข้อมูลในหน้า «สถิติ»</p>
         </div>
         <div class="feature">
-          <h3>แถบเมนูและเปิดเมื่อเข้าสู่ระบบ</h3>
-          <p>ดูสถานะและเวลาฟรีคงเหลือ เปิด/ปิดเกตเวย์ และสลับโมเดลได้จากแถบเมนูทันที</p>
+          <h3>แถบเมนูและสลับโมเดลรวดเร็ว</h3>
+          <p>สลับโมเดลที่ติดตั้งได้จากหน้าภาพรวมหรือแถบเมนู (แสดงสูงสุด 6 โมเดลโดยตรง เกินกว่านั้นเลื่อนดูได้) ตรวจสถานะ โควตาโทเค็นฟรีคงเหลือ และเปิดเมื่อเข้าสู่ระบบ</p>
         </div>
         <div class="feature">
           <h3>ซิงก์ iCloud ข้ามการติดตั้งใหม่</h3>
@@ -770,6 +894,8 @@
         <img class="shot" src="/LocalTranslate/img/th/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/th/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/th/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/th/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/th/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">ความช่วยเหลือและการสนับสนุน</a>
@@ -782,31 +908,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Lokaal Vertalen</h1>
         <p class="tagline">Offline vertalen voor Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Download in de Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Download in de Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Toevoegen aan Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate brengt snelle, privé offline vertaling naar Macs met Apple Silicon. Gebruik de ingebouwde functie &#x27;Snel vertalen&#x27; of draai de app als lokale OpenAI-compatibele backend voor vertaalplug-ins in je browser — zo bespaar je op terugkerende cloud-API-kosten terwijl je tekst je Mac nooit verlaat.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/nl/1_overview.webp" width="1440" height="900" alt="">
       <h2>Belangrijkste functies</h2>
       <section class="features">
         <div class="feature">
-          <h3>Lokale backend voor browserplug-ins (geen cloud-API-kosten)</h3>
-          <p>biedt een lokaal OpenAI-compatibel eindpunt op 127.0.0.1 zodat compatibele vertaalplug-ins rechtstreeks op je Mac vertalen zonder kosten per token. Met een vaste modelalias (local-translate) wissel je van model zonder plug-ininstellingen aan te passen; poort (1024–65535) en gelijktijdigheid zijn instelbaar.</p>
+          <h3>Officiële Chrome- en Safari-extensies</h3>
+          <p>Vertaal webpagina’s in 49 talen tweetalig of alleen vertaald, met 4 stijlen, behoud van lay-out en lokale hash-cache. De Safari-extensie zit in de Mac-app; de Chrome-extensie werkt ook zelfstandig met Ollama, LM Studio, OpenAI of DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Geselecteerde modelcatalogus</h3>
-          <p>download 6 open-source MLX-vertaalmodellen op aanvraag, met pauzeren/hervatten, keuze van downloadbron en opruimen met één klik.</p>
+          <h3>Lokale backend voor browserplug-ins (geen cloud-API-kosten)</h3>
+          <p>biedt een lokaal OpenAI-compatibel eindpunt op 127.0.0.1:18081 zodat compatibele vertaalplug-ins rechtstreeks op je Mac vertalen zonder kosten per token. Met een vaste modelalias (local-translate) wissel je van model zonder plug-ininstellingen aan te passen; poort (1024–65535) en gelijktijdigheid (1–2 Gratis, 3–4 Pro) zijn instelbaar.</p>
+        </div>
+        <div class="feature">
+          <h3>Geselecteerde catalogus &amp; eigen MLX-modellen</h3>
+          <p>download 7 open-source MLX-vertaalmodellen op aanvraag (met het snelle ~1 GB startmodel Hy-MT2 1.8B · 4-bit voorop), met pauzeren/hervatten en spiegelkeuze. Pro laat je compatibele Hugging Face MLX-modellen online zoeken en importeren en herbruikbare promptsjablonen beheren.</p>
         </div>
         <div class="feature">
           <h3>Ingebouwd &#x27;Snel vertalen&#x27;</h3>
           <p>vertaal direct in de app zonder browserplug-in. Inclusief automatische taaldetectie, meertalig vertalen, streaming uitvoer, snel kopiëren en live weergave van tokens, snelheid en TTFT.</p>
         </div>
         <div class="feature">
-          <h3>Echte lokale metingen</h3>
-          <p>houdt gemiddelde, maximale en minimale snelheid en tijd tot eerste token (TTFT) per model bij — zichtbaar in &#x27;Modellen&#x27; en de menubalk, plus 7-daagse trends en 15-minuten doorvoer onder &#x27;Statistieken&#x27;.</p>
+          <h3>Echte lokale metingen &amp; reset met één klik</h3>
+          <p>houdt gemiddelde, maximale en minimale snelheid en tijd tot eerste token (TTFT) per model bij — zichtbaar in &#x27;Overzicht&#x27;, &#x27;Modellen&#x27; en de menubalk, plus 7-daagse trends, 15-minuten doorvoer en gegevensreset in &#x27;Statistieken&#x27;.</p>
         </div>
         <div class="feature">
-          <h3>Menubalk &amp; automatisch starten</h3>
-          <p>bekijk status en resterende gratis tijd, schakel de lokale server in of uit en wissel direct van model vanuit de menubalk.</p>
+          <h3>Menubalk &amp; snel wisselen</h3>
+          <p>wissel direct van model vanuit Overzicht of de menubalk (tot 6 modellen direct zichtbaar, daarboven scrollbaar), bekijk status en resterende gratis tokens en start automatisch bij inloggen.</p>
         </div>
         <div class="feature">
           <h3>iCloud-synchronisatie</h3>
@@ -823,6 +956,8 @@
         <img class="shot" src="/LocalTranslate/img/nl/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/nl/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/nl/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/nl/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/nl/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Hulp en ondersteuning</a>
@@ -835,31 +970,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Dịch Cục Bộ</h1>
         <p class="tagline">Dịch ngoại tuyến cho Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Tải về trên Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Tải về trên Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Thêm vào Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate mang đến trải nghiệm dịch nhanh, riêng tư và ngoại tuyến cho máy Mac dùng Apple Silicon. Bạn có thể dùng độc lập tính năng «Dịch nhanh» tích hợp hoặc chạy như máy chủ cục bộ tương thích OpenAI cho các tiện ích dịch trên trình duyệt — tiết kiệm chi phí API đám mây mà văn bản không bao giờ rời khỏi máy Mac.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/vi/1_overview.webp" width="1440" height="900" alt="">
       <h2>Tính năng nổi bật</h2>
       <section class="features">
         <div class="feature">
-          <h3>Triển khai cục bộ cho tiện ích trình duyệt (không tốn phí API đám mây)</h3>
-          <p>cung cấp điểm cuối cục bộ tương thích OpenAI tại 127.0.0.1 để các tiện ích dịch tương thích gọi trực tiếp mô hình trên Mac mà không phát sinh hóa đơn theo token. Bí danh mô hình cố định (local-translate) giúp đổi mô hình bất cứ lúc nào không cần sửa cài đặt tiện ích; hỗ trợ tùy chỉnh cổng (1024–65535) và số luồng đồng thời.</p>
+          <h3>Tiện ích Chrome &amp; Safari chính thức</h3>
+          <p>Dịch trang web sang 49 ngôn ngữ ở chế độ song ngữ hoặc chỉ bản dịch với 4 kiểu hiển thị, giữ nguyên bố cục và bộ nhớ đệm mã băm cục bộ. Tiện ích Safari đi kèm ứng dụng Mac; tiện ích Chrome cũng chạy độc lập với Ollama, LM Studio, OpenAI hoặc DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Danh mục mô hình chọn lọc</h3>
-          <p>tải theo nhu cầu 6 mô hình MLX mã nguồn mở, hỗ trợ tạm dừng/tiếp tục, chọn nguồn tải và dọn bộ nhớ cục bộ chỉ với một lần bấm.</p>
+          <h3>Triển khai cục bộ cho tiện ích trình duyệt (không tốn phí API đám mây)</h3>
+          <p>cung cấp điểm cuối cục bộ tương thích OpenAI tại 127.0.0.1:18081 để các tiện ích dịch tương thích gọi trực tiếp mô hình trên Mac mà không phát sinh hóa đơn theo token. Bí danh mô hình cố định (local-translate) giúp đổi mô hình bất cứ lúc nào không cần sửa cài đặt tiện ích; hỗ trợ tùy chỉnh cổng (1024–65535) và số luồng đồng thời (Miễn phí 1–2, Pro 3–4).</p>
+        </div>
+        <div class="feature">
+          <h3>Danh mục tuyển chọn &amp; mô hình MLX tùy chỉnh</h3>
+          <p>tải theo nhu cầu 7 mô hình MLX mã nguồn mở (nổi bật với mô hình khởi đầu ~1 GB Hy-MT2 1.8B · 4-bit), hỗ trợ tạm dừng/tiếp tục và chọn nguồn tải. Bản Pro cho phép tìm kiếm, nhập bất kỳ mô hình Hugging Face MLX tương thích nào và quản lý mẫu prompt tái sử dụng.</p>
         </div>
         <div class="feature">
           <h3>«Dịch nhanh» tích hợp sẵn</h3>
           <p>dịch trực tiếp trong ứng dụng không cần cài tiện ích trình duyệt. Tự động nhận diện ngôn ngữ, dịch đa ngôn ngữ, hiển thị trực tiếp, sao chép một chạm và hiển thị Token, tốc độ, TTFT theo thời gian thực.</p>
         </div>
         <div class="feature">
-          <h3>Đo hiệu năng thực tế trên máy</h3>
-          <p>ghi nhận tốc độ trung bình, cao nhất, thấp nhất và TTFT cho từng mô hình — hiển thị ngay trong mục «Mô hình» và thanh menu, kèm biểu đồ 7 ngày và thông lượng hoạt động 15 phút trong «Thống kê».</p>
+          <h3>Đo hiệu năng thực tế &amp; đặt lại một chạm</h3>
+          <p>ghi nhận tốc độ trung bình, cao nhất, thấp nhất và TTFT cho từng mô hình — hiển thị ngay trong «Tổng quan», «Mô hình» và thanh menu, kèm biểu đồ 7 ngày, thông lượng hoạt động 15 phút và nút đặt lại dữ liệu trong «Thống kê».</p>
         </div>
         <div class="feature">
-          <h3>Tiện ích thanh menu &amp; mở khi đăng nhập</h3>
-          <p>xem trạng thái và thời gian miễn phí còn lại, bật/tắt cổng cục bộ và chuyển mô hình ngay từ thanh menu.</p>
+          <h3>Thanh menu &amp; chuyển nhanh mô hình</h3>
+          <p>chuyển mô hình ngay từ Tổng quan hoặc thanh menu (hiển thị trực tiếp tối đa 6 mô hình, cuộn khi nhiều hơn), xem trạng thái và số token miễn phí còn lại, bật khởi chạy cùng hệ thống.</p>
         </div>
         <div class="feature">
           <h3>Đồng bộ iCloud</h3>
@@ -876,6 +1018,8 @@
         <img class="shot" src="/LocalTranslate/img/vi/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/vi/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/vi/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/vi/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/vi/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Trợ giúp và hỗ trợ</a>
@@ -888,31 +1032,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Terjemahan Lokal</h1>
         <p class="tagline">Terjemahan Offline untuk Mac</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Unduh di Mac App Store</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Unduh di Mac App Store</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Tambahkan ke Chrome</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate menghadirkan terjemahan cepat, privat, dan offline untuk Mac dengan Apple Silicon. Gunakan langsung melalui fitur «Terjemahan Cepat» bawaan atau jalankan sebagai backend lokal yang kompatibel dengan OpenAI untuk plugin terjemahan browser — menghemat biaya API cloud berulang sekaligus menjaga setiap kata tetap di Mac Anda.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/id/1_overview.webp" width="1440" height="900" alt="">
       <h2>Fitur Utama</h2>
       <section class="features">
         <div class="feature">
-          <h3>Backend Lokal untuk Plugin Browser (Tanpa Biaya API Cloud)</h3>
-          <p>menyediakan endpoint lokal kompatibel OpenAI di 127.0.0.1 agar plugin terjemahan browser yang kompatibel dapat langsung menerjemahkan di Mac tanpa tagihan per token. Alias model tetap (local-translate) memungkinkan ganti model kapan saja tanpa mengubah pengaturan plugin, dengan port (1024–65535) dan konkurensi yang dapat disesuaikan.</p>
+          <h3>Ekstensi Resmi Chrome &amp; Safari</h3>
+          <p>Terjemahkan halaman web ke 49 bahasa dalam mode dwibahasa atau terjemahan saja, dengan 4 gaya, tata letak tetap rapi, dan cache hash lokal. Ekstensi Safari terintegrasi di aplikasi Mac; ekstensi Chrome juga berjalan mandiri dengan Ollama, LM Studio, OpenAI, atau DeepSeek.</p>
         </div>
         <div class="feature">
-          <h3>Katalog Model Pilihan</h3>
-          <p>unduh 6 model MLX sumber terbuka sesuai kebutuhan, lengkap dengan jeda/lanjutkan, pilihan sumber unduhan, dan pembersihan penyimpanan lokal satu klik.</p>
+          <h3>Backend Lokal untuk Plugin Browser (Tanpa Biaya API Cloud)</h3>
+          <p>menyediakan endpoint lokal kompatibel OpenAI di 127.0.0.1:18081 agar plugin terjemahan browser yang kompatibel dapat langsung menerjemahkan di Mac tanpa tagihan per token. Alias model tetap (local-translate) memungkinkan ganti model kapan saja tanpa mengubah pengaturan plugin, dengan port (1024–65535) dan konkurensi yang dapat disesuaikan (1–2 Gratis, 3–4 Pro).</p>
+        </div>
+        <div class="feature">
+          <h3>Katalog Pilihan &amp; Model MLX Kustom</h3>
+          <p>unduh 7 model MLX sumber terbuka sesuai kebutuhan (dipimpin model awal ~1 GB Hy-MT2 1.8B · 4-bit), lengkap dengan jeda/lanjutkan dan pilihan mirror. Pro memungkinkan pencarian dan impor model Hugging Face MLX yang kompatibel serta pengelolaan templat prompt pakai ulang.</p>
         </div>
         <div class="feature">
           <h3>«Terjemahan Cepat» Bawaan</h3>
           <p>terjemahkan langsung di aplikasi tanpa plugin browser. Mendukung deteksi bahasa otomatis, terjemahan multibahasa, keluaran streaming, salin satu klik, serta info Token, kecepatan, dan TTFT secara langsung.</p>
         </div>
         <div class="feature">
-          <h3>Tolok Ukur Nyata di Perangkat</h3>
-          <p>mencatat kecepatan rata-rata, maksimum, minimum, dan TTFT per model di Mac Anda — tampil di menu «Model» dan bilah menu, plus grafik tren 7 hari dan throughput aktif 15 menit di «Statistik».</p>
+          <h3>Tolok Ukur Nyata &amp; Reset Satu Klik</h3>
+          <p>mencatat kecepatan rata-rata, maksimum, minimum, dan TTFT per model di Mac Anda — tampil di «Ringkasan», «Model», dan bilah menu, plus grafik tren 7 hari, throughput aktif 15 menit, dan tombol reset data di «Statistik».</p>
         </div>
         <div class="feature">
-          <h3>Utilitas Bilah Menu &amp; Jalankan saat Masuk</h3>
-          <p>pantau status dan sisa waktu gratis, nyalakan/matikan server lokal, dan ganti model langsung dari bilah menu.</p>
+          <h3>Bilah Menu &amp; Ganti Model Cepat</h3>
+          <p>ganti model langsung dari Ringkasan atau bilah menu (hingga 6 model tampil langsung, dapat digulir bila lebih banyak), pantau status dan sisa token gratis, serta aktifkan jalankan saat masuk.</p>
         </div>
         <div class="feature">
           <h3>Sinkronisasi iCloud</h3>
@@ -929,6 +1080,8 @@
         <img class="shot" src="/LocalTranslate/img/id/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/id/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/id/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/id/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/id/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Bantuan &amp; dukungan</a>
@@ -941,31 +1094,38 @@
         <img class="icon" src="/LocalTranslate/icon.png" alt="">
         <h1>Yerel Çeviri</h1>
         <p class="tagline">Mac için Çevrimdışı Çeviri</p>
-        <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store’dan İndirin</a>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/id1091891953" target="_blank" rel="noopener">Mac App Store’dan İndirin</a>
+          <a class="button secondary" href="https://chromewebstore.google.com/detail/impabinfodjobnkkamkiechgelnfkbpb" target="_blank" rel="noopener">Chrome’a Ekle</a>
+        </div>
       </section>
       <p class="lead">LocalTranslate, Apple Silicon Mac&#x27;ler için hızlı, gizli ve çevrimdışı çeviri sunar. Dahili «Hızlı Çeviri» ile tek başına kullanın ya da tarayıcı çeviri eklentileri için yerel OpenAI uyumlu bir arka uç olarak çalıştırın — bulut çeviri API ücretlerinden tasarruf ederken her kelimeyi Mac&#x27;inizde tutun.</p>
       <img class="shot hero-shot" src="/LocalTranslate/img/tr/1_overview.webp" width="1440" height="900" alt="">
       <h2>Öne Çıkan Özellikler</h2>
       <section class="features">
         <div class="feature">
-          <h3>Tarayıcı Eklentileri için Yerel Arka Uç (Sıfır Bulut API Ücreti)</h3>
-          <p>127.0.0.1 üzerinde OpenAI uyumlu yerel bir uç nokta sunar; böylece uyumlu tarayıcı çeviri eklentileri token başına bulut faturası olmadan doğrudan Mac&#x27;inizdeki modelleri kullanır. Sabit model takma adı (local-translate) sayesinde eklenti ayarlarını değiştirmeden model değiştirebilir, port (1024–65535) ve eşzamanlılığı özelleştirebilirsiniz.</p>
+          <h3>Resmi Chrome ve Safari Uzantıları</h3>
+          <p>Web sayfalarını 49 dilde çift dilli veya yalnızca çeviri modunda, 4 stil, özgün düzen koruması ve yerel özet önbelleğiyle çevirin. Safari uzantısı Mac uygulamasına dahildir; Chrome uzantısı Ollama, LM Studio, OpenAI veya DeepSeek ile bağımsız olarak da çalışır.</p>
         </div>
         <div class="feature">
-          <h3>Seçkin Model Kataloğu</h3>
-          <p>6 açık kaynaklı MLX çeviri modelini isteğe bağlı indirin; duraklatma/devam etme, indirme kaynağı seçimi ve tek tıkla yerel depolama temizliği desteklenir.</p>
+          <h3>Tarayıcı Eklentileri için Yerel Arka Uç (Sıfır Bulut API Ücreti)</h3>
+          <p>127.0.0.1:18081 üzerinde OpenAI uyumlu yerel bir uç nokta sunar; böylece uyumlu tarayıcı çeviri eklentileri token başına bulut faturası olmadan doğrudan Mac&#x27;inizdeki modelleri kullanır. Sabit model takma adı (local-translate) sayesinde eklenti ayarlarını değiştirmeden model değiştirebilir, port (1024–65535) ve eşzamanlılığı (Ücretsiz 1–2, Pro 3–4) özelleştirebilirsiniz.</p>
+        </div>
+        <div class="feature">
+          <h3>Seçkin Katalog ve Özel MLX Modelleri</h3>
+          <p>~1 GB hızlı başlangıç modeli Hy-MT2 1.8B · 4-bit dahil 7 açık kaynaklı MLX çeviri modelini isteğe bağlı indirin; duraklatma/devam etme ve ayna seçimi desteklenir. Pro ile uyumlu herhangi bir Hugging Face MLX modelini çevrimiçi arayıp içe aktarabilir ve yeniden kullanılabilir istem şablonlarını yönetebilirsiniz.</p>
         </div>
         <div class="feature">
           <h3>Dahili «Hızlı Çeviri»</h3>
           <p>Tarayıcı eklentisi olmadan doğrudan uygulama içinde çeviri yapın. Otomatik dil algılama, çok dilli çeviri, anlık akış çıktısı, tek tıkla kopyalama ile canlı token, hız ve TTFT göstergeleri içerir.</p>
         </div>
         <div class="feature">
-          <h3>Gerçek Cihaz İçi Ölçümler</h3>
-          <p>Mac&#x27;inizde model başına ortalama, maksimum ve minimum hız ile ilk token süresini (TTFT) kaydeder — «Modeller» ve menü çubuğunda görünür; «İstatistikler» bölümünde 7 günlük hız eğilimleri ve son 15 dakikalık aktif işlem hacmi grafikleri sunar.</p>
+          <h3>Gerçek Cihaz İçi Ölçümler ve Tek Tıkla Sıfırlama</h3>
+          <p>Mac&#x27;inizde model başına ortalama, maksimum ve minimum hız ile ilk token süresini (TTFT) kaydeder — «Genel Bakış», «Modeller» ve menü çubuğunda görünür; «İstatistikler» bölümünde 7 günlük hız eğilimleri, son 15 dakikalık aktif işlem hacmi ve veri sıfırlama sunar.</p>
         </div>
         <div class="feature">
-          <h3>Menü Çubuğu ve Otomatik Başlatma</h3>
-          <p>Durumu ve kalan ücretsiz süreyi görün, yerel sunucuyu açıp kapatın ve menü çubuğundan hızla model değiştirin.</p>
+          <h3>Menü Çubuğu ve Hızlı Model Değiştirme</h3>
+          <p>Genel Bakış veya menü çubuğundan (doğrudan 6 modele kadar, fazlası kaydırılabilir) hızla model değiştirin, durumu ve kalan ücretsiz tokenları görün, oturum açılışında başlatmayı etkinleştirin.</p>
         </div>
         <div class="feature">
           <h3>iCloud Eşzamanlama</h3>
@@ -982,6 +1142,8 @@
         <img class="shot" src="/LocalTranslate/img/tr/3_models.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/tr/4_metrics.webp" width="1440" height="900" loading="lazy" alt="">
         <img class="shot" src="/LocalTranslate/img/tr/5_menubar.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/tr/6_templates.webp" width="1440" height="900" loading="lazy" alt="">
+        <img class="shot" src="/LocalTranslate/img/tr/7_settings.webp" width="1440" height="900" loading="lazy" alt="">
       </section>
       <div class="links">
         <a href="/LocalTranslate/support/">Yardım ve Destek</a>
