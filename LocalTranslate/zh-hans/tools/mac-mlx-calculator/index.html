@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apple Silicon Mac 本地 MLX 翻译模型与内存推荐计算器（M1–M4）| 本地翻译</title>
   <meta name="description" content="选择你的 M1/M2/M3/M4 芯片与统一内存（8GB–64GB），秒算最流畅的 MLX 离线翻译模型、内存占用、首字延迟（TTFT）与生成速度。">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/tools/mac-mlx-calculator/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">
@@ -41,6 +42,7 @@
   <link rel="stylesheet" href="/LocalTranslate/site.css">
   <script defer src="/LocalTranslate/site.js"></script>
   <script defer src="/LocalTranslate/tools.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Apple Silicon Mac 本地翻译模型与内存计算器","url":"https://nicerhythm.net/LocalTranslate/zh-hans/tools/mac-mlx-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (Web Browser)","inLanguage":"zh-Hans","description":"选择你的 M1/M2/M3/M4 芯片与统一内存（8GB–64GB），秒算最流畅的 MLX 离线翻译模型、内存占用、首字延迟（TTFT）与生成速度。","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"本地翻译","item":"https://nicerhythm.net/LocalTranslate/zh-hans/"},{"@type":"ListItem","position":2,"name":"MLX 模型计算器","item":"https://nicerhythm.net/LocalTranslate/zh-hans/tools/mac-mlx-calculator/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"8GB 内存的 M1 / M2 Mac 能流畅跑本地离线翻译吗？","acceptedAnswer":{"@type":"Answer","text":"完全可以。选择约 1.1 GB 的 Hy-MT2 1.8B（4-bit）或约 2.6 GB 的 TranslateGemma 4B（4-bit）MLX 模型，8GB Mac 仍可保留充足内存给 Safari 或 Chrome，不会触发卡顿的磁盘交换。"}},{"@type":"Question","name":"为什么 MLX 在 Mac 上比传统跨平台后端更快更省资源？","acceptedAnswer":{"@type":"Answer","text":"Apple MLX 原生利用 Apple Silicon 统一内存零拷贝与 Metal GPU 算子，在同参数量下通常比跨平台推理后端快 15%–30%，且首字响应（TTFT）更低。"}},{"@type":"Question","name":"如何在自己电脑上测出真实的 tok/s 和 TTFT？","acceptedAnswer":{"@type":"Answer","text":"本地翻译（LocalTranslate）内置每个模型的本机真实吞吐与首字延迟统计面板，下载模型后即可直接横向对比实际速度。"}}]}</script>

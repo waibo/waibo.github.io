@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Apple Silicon MLX-Übersetzungsmodell &amp; RAM-Rechner (M1–M4) | Lokale Übersetzung</title>
   <meta name="description" content="Wählen Sie Ihren Mac-Chip (M1–M4) und Arbeitsspeicher (8–64 GB), um das schnellste lokale MLX-Übersetzungsmodell samt RAM-Bedarf und Tempo zu finden.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/de/tools/mac-mlx-calculator/">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/tools/mac-mlx-calculator/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/tools/mac-mlx-calculator/">
@@ -41,6 +42,7 @@
   <link rel="stylesheet" href="/LocalTranslate/site.css">
   <script defer src="/LocalTranslate/site.js"></script>
   <script defer src="/LocalTranslate/tools.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Apple Silicon MLX-Übersetzungsmodell-Rechner","url":"https://nicerhythm.net/LocalTranslate/de/tools/mac-mlx-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (Web Browser)","inLanguage":"de","description":"Wählen Sie Ihren Mac-Chip (M1–M4) und Arbeitsspeicher (8–64 GB), um das schnellste lokale MLX-Übersetzungsmodell samt RAM-Bedarf und Tempo zu finden.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Lokale Übersetzung","item":"https://nicerhythm.net/LocalTranslate/de/"},{"@type":"ListItem","position":2,"name":"MLX-Modellrechner","item":"https://nicerhythm.net/LocalTranslate/de/tools/mac-mlx-calculator/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can an 8GB M1 or M2 Mac run offline LLM translation smoothly?","acceptedAnswer":{"@type":"Answer","text":"Yes. With a 4-bit quantized 1.8B–4B MLX model such as Hy-MT2 1.8B (~1.1 GB) or TranslateGemma 4B (~2.6 GB), an 8GB Mac keeps plenty of unified memory free for Safari or Chrome without SSD swapping."}},{"@type":"Question","name":"Why is MLX faster than generic GGUF runners on Mac?","acceptedAnswer":{"@type":"Answer","text":"Apple MLX uses Unified Memory zero-copy tensors and Metal GPU kernels tailored for M-series chips, typically delivering 15%–30% higher token throughput and lower time-to-first-token (TTFT) than cross-platform backends."}},{"@type":"Question","name":"How can I benchmark actual tok/s on my own Mac?","acceptedAnswer":{"@type":"Answer","text":"LocalTranslate includes built-in real on-device TTFT and tokens/sec telemetry per model so you can compare Hy-MT2, TranslateGemma, and custom Hugging Face MLX models on your exact machine."}}]}</script>

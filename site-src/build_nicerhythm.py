@@ -31,7 +31,8 @@ EULA = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
 TODAY = datetime.date.today().isoformat()
 
 # Optional GSC meta verification token (updated once GSC gives verification token)
-GSC_VERIFY = ""
+GSC_VERIFY = "y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0"
+CF_BEACON_TOKEN = "09022b117e8e47c5990260512d175960"
 
 ROOT = pathlib.Path(__file__).resolve().parent
 REPO = ROOT.parent
@@ -191,6 +192,7 @@ class NiceRhythmSite:
   <link rel="stylesheet" href="/assets/style.css">
   <link rel="stylesheet" href="/LocalTranslate/site.css">
   <script defer src="/LocalTranslate/site.js"></script>{extra_scripts}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "{CF_BEACON_TOKEN}"}}'></script>
 {ld_html}
 </head>"""
 
@@ -820,6 +822,7 @@ class NiceRhythmSite:
   <link rel="apple-touch-icon" href="/assets/app-icon.png">
   <link rel="stylesheet" href="/assets/style.css">
   <script src="/assets/lang.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{"token": "{CF_BEACON_TOKEN}"}}'></script>
 {json_ld_tag(ld_org)}
 {json_ld_tag(ld_list)}
 </head>

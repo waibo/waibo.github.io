@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>沉浸式翻译接入 Mac 本地模型避坑：免 Ollama CORS 报错一键配置 | 本地翻译</title>
   <meta name="description" content="受够了 Ollama 配置 OLLAMA_ORIGINS 报错、Failed to fetch 和每次换模型重改插件？用本地翻译 127.0.0.1:18081 固定别名 local-translate，30 秒零报错跑通。">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LocalTranslate/guides/immersive-translate-local-mlx-mac/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/">
@@ -28,6 +29,7 @@
   <link rel="stylesheet" href="/assets/style.css">
   <link rel="stylesheet" href="/LocalTranslate/site.css">
   <script defer src="/LocalTranslate/site.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"沉浸式翻译接入 Mac 本地 MLX 模型教程（告别 Ollama CORS 与终端折腾）","description":"受够了 Ollama 配置 OLLAMA_ORIGINS 报错、Failed to fetch 和每次换模型重改插件？用本地翻译 127.0.0.1:18081 固定别名 local-translate，30 秒零报错跑通。","inLanguage":"zh-Hans","datePublished":"2026-12-06","dateModified":"2026-12-06","image":"https://nicerhythm.net/LocalTranslate/img/zh-Hans/7_settings.webp","mainEntityOfPage":{"@type":"WebPage","@id":"https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"},"publisher":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/","logo":{"@type":"ImageObject","url":"https://nicerhythm.net/LocalTranslate/icon.png"}}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"本地翻译","item":"https://nicerhythm.net/LocalTranslate/zh-hans/"},{"@type":"ListItem","position":2,"name":"实战指南","item":"https://nicerhythm.net/LocalTranslate/zh-hans/guides/"},{"@type":"ListItem","position":3,"name":"沉浸式翻译接入 Mac 本地 MLX 模型教程（告别 Ollama CORS 与终端折腾）","item":"https://nicerhythm.net/LocalTranslate/zh-hans/guides/immersive-translate-local-mlx-mac/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么沉浸式翻译连 Ollama 老是报 Failed to fetch？","acceptedAnswer":{"@type":"Answer","text":"浏览器扩展请求本机端口属于跨域（CORS），Ollama 默认拦截跨域请求且常因 launchctl/GUI 启动方式不同导致环境变量失效。本地翻译原生面向浏览器翻译插件设计，开箱即通。"}},{"@type":"Question","name":"端口 18081 被占用怎么办？","acceptedAnswer":{"@type":"Answer","text":"在本地翻译设置中可改为 1024–65535 任意可用端口，即时生效，同步改一下插件里的端口号即可。"}}]}</script>
