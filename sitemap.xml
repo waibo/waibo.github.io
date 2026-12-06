@@ -7,6 +7,26 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://nicerhythm.net/LUTCamera/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://nicerhythm.net/LUTCamera/support/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nicerhythm.net/LUTCamera/privacy/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://nicerhythm.net/LUTCamera/terms/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://nicerhythm.net/LocalTranslate/</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>1.0</priority>

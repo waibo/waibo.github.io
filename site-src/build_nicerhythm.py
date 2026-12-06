@@ -79,6 +79,28 @@ PB_CARD = {
 }
 
 
+LUT_CAMERA_CARD = {
+    "zh-Hans": ("LUT 相机", "自定义 LUT 胶片与 RAW 相机"),
+    "zh-Hant": ("LUT 相機", "自訂 LUT 底片與 RAW 相機"),
+    "en": ("LUT Camera", "Custom LUT & RAW Film Camera"),
+    "ja": ("LUT カメラ", "独自 .cube LUT・RAW リアルタイムカメラ"),
+    "ko": ("LUT 카메라", "커스텀 .cube LUT 및 RAW 카메라"),
+    "fr": ("LUT Camera", "Caméra LUT .cube & RAW"),
+    "es": ("LUT Camera", "Cámara LUT .cube y RAW"),
+    "es-MX": ("LUT Camera", "Cámara LUT .cube y RAW"),
+    "de": ("LUT Camera", "Eigene .cube LUT & RAW Kamera"),
+    "pt-BR": ("LUT Camera", "Câmera LUT .cube e RAW"),
+    "it": ("LUT Camera", "Fotocamera LUT .cube e RAW"),
+    "ru": ("LUT Camera", "Камера с LUT .cube и RAW"),
+    "ar": ("LUT Camera", "كاميرا LUT .cube و RAW"),
+    "th": ("LUT Camera", "กล้อง LUT .cube และ RAW สด"),
+    "nl": ("LUT Camera", "Eigen .cube LUT & RAW Camera"),
+    "vi": ("LUT Camera", "Camera LUT .cube & RAW"),
+    "id": ("LUT Camera", "Kamera LUT .cube & RAW"),
+    "tr": ("LUT Camera", "Özel .cube LUT ve RAW Kamera"),
+}
+
+
 def lang_slug(code: str) -> str:
     return code.lower()
 
@@ -761,6 +783,7 @@ class NiceRhythmSite:
         blocks = []
         for c in LANGS:
             pb_name, pb_desc, hub_tag = PB_CARD[c]
+            lut_name, lut_desc = LUT_CAMERA_CARD[c]
             lt_name = CONTENT[c]["brand"]
             lt_desc = CONTENT[c]["tagline"]
             blocks.append(f"""    <div data-lang="{c}">
@@ -773,6 +796,13 @@ class NiceRhythmSite:
           <div>
             <h3>{html.escape(pb_name)}</h3>
             <p>{html.escape(pb_desc)}</p>
+          </div>
+        </a>
+        <a class="app-row" href="/LUTCamera/">
+          <img src="/LUTCamera/app-icon.png" alt="LUT Camera">
+          <div>
+            <h3>{html.escape(lut_name)}</h3>
+            <p>{html.escape(lut_desc)}</p>
           </div>
         </a>
         <a class="app-row" href="{lt_prefix(c)}">
@@ -799,7 +829,8 @@ class NiceRhythmSite:
             "name": "Apps by NiceRhythm",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "PhotoBorder: White EXIF Frame", "url": PB_ORIGIN + "/"},
-                {"@type": "ListItem", "position": 2, "name": "LocalTranslate: Offline MLX Translation for Mac", "url": ORIGIN + "/LocalTranslate/"},
+                {"@type": "ListItem", "position": 2, "name": "LUT Camera: Film & RAW", "url": ORIGIN + "/LUTCamera/"},
+                {"@type": "ListItem", "position": 3, "name": "LocalTranslate: Offline MLX Translation for Mac", "url": ORIGIN + "/LocalTranslate/"},
             ],
         }
         gsc_tag = f'\n  <meta name="google-site-verification" content="{GSC_VERIFY}">' if GSC_VERIFY else ""
@@ -808,12 +839,12 @@ class NiceRhythmSite:
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NiceRhythm — Focused macOS &amp; iOS Apps (LocalTranslate &amp; PhotoBorder)</title>
-  <meta name="description" content="Indie macOS and iOS apps by NiceRhythm: LocalTranslate (100% offline Apple Silicon MLX translation with Safari &amp; Chrome extensions) and PhotoBorder (EXIF white photo frames).">{gsc_tag}
+  <title>NiceRhythm — Focused macOS &amp; iOS Apps (PhotoBorder, LUT Camera &amp; LocalTranslate)</title>
+  <meta name="description" content="Indie macOS and iOS apps by NiceRhythm: PhotoBorder (EXIF white photo frames), LUT Camera (live .cube/.xmp 3D LUT &amp; RAW camera), and LocalTranslate (100% offline Apple Silicon MLX translation).">{gsc_tag}
   <link rel="canonical" href="{ORIGIN}/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="NiceRhythm">
-  <meta property="og:title" content="NiceRhythm — LocalTranslate &amp; PhotoBorder">
+  <meta property="og:title" content="NiceRhythm — PhotoBorder, LUT Camera &amp; LocalTranslate">
   <meta property="og:description" content="Focused, privacy-first macOS &amp; iOS apps by NiceRhythm.">
   <meta property="og:url" content="{ORIGIN}/">
   <meta property="og:image" content="{ORIGIN}/LocalTranslate/img/en/1_overview.webp">
@@ -835,7 +866,7 @@ class NiceRhythmSite:
 {chr(10).join(blocks)}
     <footer class="site">
       <span>© 2026 NiceRhythm</span>
-      <span><a href="{PB_ORIGIN}/">PhotoBorder</a> · <a href="/LocalTranslate/">LocalTranslate</a></span>
+      <span><a href="{PB_ORIGIN}/">PhotoBorder</a> · <a href="/LUTCamera/">LUT Camera</a> · <a href="/LocalTranslate/">LocalTranslate</a></span>
     </footer>
   </div>
 </body>
@@ -845,7 +876,13 @@ class NiceRhythmSite:
     def write(self):
         # 1. Developer Hub
         (REPO / "index.html").write_text(self.render_developer_hub())
-        self.sitemap_entries = [(f"{ORIGIN}/", "0.9", None)]
+        self.sitemap_entries = [
+            (f"{ORIGIN}/", "0.9", None),
+            (f"{ORIGIN}/LUTCamera/", "0.9", None),
+            (f"{ORIGIN}/LUTCamera/support/", "0.7", None),
+            (f"{ORIGIN}/LUTCamera/privacy/", "0.4", None),
+            (f"{ORIGIN}/LUTCamera/terms/", "0.4", None),
+        ]
 
         # 2. LocalTranslate 18-language core + interactive tools
         core_subpaths = ["", "support", "privacy"] + [f"tools/{slug}" for slug in TOOL_SLUGS]
@@ -907,12 +944,11 @@ class NiceRhythmSite:
 </html>
 """)
 
-        # 4. robots.txt & sitemap.xml (keep LUTCamera & site-src out of search engines per Decision 2A)
+        # 4. robots.txt & sitemap.xml
         (REPO / "robots.txt").write_text(
             "User-agent: *\n"
             "Allow: /\n"
-            "Disallow: /site-src/\n"
-            "Disallow: /LUTCamera/\n\n"
+            "Disallow: /site-src/\n\n"
             f"Sitemap: {ORIGIN}/sitemap.xml\n"
         )
         (REPO / "sitemap.xml").write_text(self.build_sitemap())
