@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUT 카메라 — .cube / .xmp 실시간 3D LUT iPhone 필름 &amp; RAW 카메라</title>
+  <meta name="description" content="나만의 .cube LUT 또는 Adobe .xmp 고급 프로필을 불러와 iPhone 뷰파인더에서 실시간으로 필름 색감을 확인하세요. 14가지 필름 룩, 48MP HEIC·12MP Bayer RAW DNG 동시 저장, 암실 RGB 히스토그램 지원.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ko/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="LUT 카메라 — .cube / .xmp 실시간 3D LUT iPhone 필름 &amp; RAW 카메라">
+  <meta property="og:description" content="나만의 .cube LUT 또는 Adobe .xmp 고급 프로필을 불러와 iPhone 뷰파인더에서 실시간으로 필름 색감을 확인하세요. 14가지 필름 룩, 48MP HEIC·12MP Bayer RAW DNG 동시 저장, 암실 RGB 히스토그램 지원.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/ko/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LUT 카메라 — .cube / .xmp 실시간 3D LUT iPhone 필름 &amp; RAW 카메라">
+  <meta name="twitter:description" content="나만의 .cube LUT 또는 Adobe .xmp 고급 프로필을 불러와 iPhone 뷰파인더에서 실시간으로 필름 색감을 확인하세요. 14가지 필름 룩, 48MP HEIC·12MP Bayer RAW DNG 동시 저장, 암실 RGB 히스토그램 지원.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"ko","url":"https://nicerhythm.net/LUTCamera/ko/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ko/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/darkroom-exif.webp"],"description":"나만의 .cube LUT 또는 Adobe .xmp 고급 프로필을 불러와 iPhone 뷰파인더에서 실시간으로 필름 색감을 확인하세요. 14가지 필름 룩, 48MP HEIC·12MP Bayer RAW DNG 동시 저장, 암실 RGB 히스토그램 지원.","featureList":["내 LUT를 뷰파인더에서 바로","14가지 내장 필름 룩","원본이나 RAW도 함께 저장","48MP & 부드러운 아크 줌","EXIF 정보 & 암실 편집기","모든 처리는 기기에서"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ko/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 LUT는 어떻게 가져오나요?","acceptedAnswer":{"@type":"Answer","text":"필터 바의 ‘내 LUT’를 탭한 다음 ‘LUT 가져오기’를 탭하고, ‘파일’에서 .cube 파일이나 Adobe 향상된 프로필(.xmp)을 선택하세요(파일당 최대 20MB). 파일은 기기에서 분석되어 33³ 룩업 테이블로 변환되며 업로드되지 않습니다. 가져온 LUT는 필터 바에 표시되고 뷰파인더에 바로 적용됩니다. Lightroom 슬라이더 설정만 담긴 .xmp 프리셋은 3D LUT 테이블이 없어 가져올 수 없습니다. 일반 텍스트가 아니라는 메시지가 뜨는 .cube 파일은 UTF-8 텍스트로 다시 내보내 주세요."}},{"@type":"Question","name":"필터 강도 조절이나 원본 비교는 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"필터를 선택한 뒤 한 번 더 탭하면 강도를 조절할 수 있습니다. 뷰파인더를 길게 누르면 필터 없는 화면을 볼 수 있고, 손을 떼면 돌아옵니다. 외부 LUT는 40–60% 강도에서 가장 자연스러운 경우가 많습니다."}},{"@type":"Question","name":"무료 버전에는 무엇이 있고, Pro는 무엇을 더하나요?","acceptedAnswer":{"@type":"Answer","text":"무료 버전에는 14가지 내장 필터 전체, 24fps 실시간 필터 바, 원본 HEIC 함께 저장, 48MP 촬영, 암실 미리보기, 커스텀 LUT 1개(언제든 교체 가능)가 포함되며 하루 6장까지 촬영할 수 있습니다. 횟수는 기기의 현지 날짜를 따르며 자정에 초기화됩니다. 원본도 함께 저장하면 보정 사진과 원본을 합쳐 1장으로 계산합니다. Pro는 무제한 촬영, 고속 연사(2/3/5/10 fps), RAW DNG 함께 저장, 최대 50개의 커스텀 LUT와 기기 간 iCloud 동기화, 암실 광량 보정 저장을 제공합니다."}},{"@type":"Question","name":"원본이나 RAW도 함께 저장하려면?","acceptedAnswer":{"@type":"Answer","text":"뷰파인더 위쪽의 화질 버튼(‘12MP’ 등으로 표시)을 탭하고 ‘원본 저장’에서 선택하세요: 보정 사진만 저장 : LUT를 적용한 사진만 저장합니다.; 원본 HEIC도 저장 : 필터가 적용되지 않은 원본도 저장합니다. 무료로 쓸 수 있습니다.; RAW DNG도 저장 : Lightroom 같은 앱에서 편집할 수 있는 12MP 표준 DNG도 저장합니다. Pro 기능이며 RAW 촬영을 지원하는 후면 렌즈에서 쓸 수 있습니다."}},{"@type":"Question","name":"48MP 옵션이 없는 이유는?","acceptedAnswer":{"@type":"Answer","text":"48MP는 4800만 화소 촬영을 지원하는 기기와 렌즈에서만 나타납니다. 전면 카메라처럼 지원하지 않는 렌즈에서는 화질 메뉴에 12MP만 표시됩니다."}},{"@type":"Question","name":"최근 찍은 사진과 암실 편집기는 어디에 있나요?","acceptedAnswer":{"@type":"Answer","text":"촬영 후 왼쪽 아래 썸네일을 탭하면 Apple ‘사진’에서 최근 촬영한 사진을 바로 둘러보고, 고정폭 EXIF 정보(초점 거리, 조리개, 셔터 속도, ISO, 해상도)를 확인할 수 있습니다. 오른쪽 위의 슬라이더 아이콘을 탭하면 내장 암실 편집기가 열리며 실시간 RGB 히스토그램, 원탭 선명하게, 6가지 광량 슬라이더, LUT 바로 전환 기능을 사용할 수 있습니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/ko/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ko/support/">도움말 및 지원</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/">English</option><option value="/LUTCamera/zh-hans/">简体中文</option><option value="/LUTCamera/zh-hant/">繁體中文</option><option value="/LUTCamera/ja/">日本語</option><option value="/LUTCamera/ko/" selected>한국어</option><option value="/LUTCamera/fr/">Français</option><option value="/LUTCamera/es/">Español (España)</option><option value="/LUTCamera/es-mx/">Español (México)</option><option value="/LUTCamera/de/">Deutsch</option><option value="/LUTCamera/pt-br/">Português (Brasil)</option><option value="/LUTCamera/it/">Italiano</option><option value="/LUTCamera/ru/">Русский</option><option value="/LUTCamera/ar/">العربية</option><option value="/LUTCamera/th/">ไทย</option><option value="/LUTCamera/nl/">Nederlands</option><option value="/LUTCamera/vi/">Tiếng Việt</option><option value="/LUTCamera/id/">Bahasa Indonesia</option><option value="/LUTCamera/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <img class="icon" src="/LUTCamera/app-icon.png" alt="LUT Camera" width="112" height="112">
+        <h1>LUT Camera</h1>
+        <p class="tagline">커스텀 LUT와 RAW 필름 카메라</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_home&mt=8" target="_blank" rel="noopener">App Store에서 다운로드</a>
+          <a class="button secondary" href="/LUTCamera/ko/support/">도움말 및 FAQ</a>
+        </div>
+        <p class="trial-note">무료 다운로드 · 하루 6장 무료 · 월간/연간 Pro 7일 무료 체험 제공</p>
+      </section>
+
+      <section aria-labelledby="gallery-title">
+        <div class="section-head">
+          <h2 id="gallery-title">촬영 전 뷰파인더에서 LUT 색감을 실시간으로</h2>
+          <p>네이티브 Metal 3D LUT 뷰파인더, 14가지 내장 필름 룩, 48MP / RAW DNG 동시 저장, 내장 암실 보정.</p>
+        </div>
+        <div class="gallery">
+        <figure><img src="/LUTCamera/assets/gallery/ko/live-lut.webp" alt="LUT 카메라 iPhone 뷰파인더에서 3D LUT와 24fps 실시간 필터 스트립 적용" loading="eager" width="420" height="913"><figcaption>실시간 .cube / .xmp LUT 뷰파인더</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/ko/film-looks.webp" alt="포트레이트 필름, 비비드 슬라이드, 틸 &amp; 오렌지, 흑백 등 14가지 내장 필름 스타일" loading="eager" width="420" height="913"><figcaption>14가지 내장 필름 룩</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/ko/raw-heic.webp" alt="완성 사진과 함께 원본 HEIC 또는 12MP Bayer RAW DNG 동시 저장 메뉴" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/ko/darkroom-exif.webp" alt="EXIF 촬영 정보, 실시간 RGB 히스토그램 및 6가지 암실 조명 슬라이더" loading="lazy" width="420" height="913"><figcaption>EXIF 정보 및 암실 보정</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="features-title">
+        <div class="section-head">
+          <h2 id="features-title">필름 색감과 스틸 사진을 위한 설계</h2>
+          <p>계정 없음, 업로드 없음. iPhone, iPad, iPhone Duo 완벽 지원.</p>
+        </div>
+        <div class="features">
+        <div class="feature"><h3>내 LUT를 뷰파인더에서 바로</h3><p>.cube 파일이나 Adobe 향상된 프로필(.xmp)을 가져오면 네이티브 Metal 3D LUT 파이프라인과 24fps 실시간 필터 바로 최종 색감을 바로 확인할 수 있습니다. 모든 필터가 개별 강도를 기억하며, 길게 누르면 원본과 비교할 수 있습니다.</p></div>
+        <div class="feature"><h3>14가지 내장 필름 룩</h3><p>틸 &amp; 오렌지, 청량한 감성, 선명한 슬라이드, 햇살, 청량, 부드럽게, 인물 필름, 빈티지, 골든 아워, 다큐멘터리, 무디와 세 가지 흑백 룩을 한 번에 전환하세요.</p></div>
+        <div class="feature"><h3>원본이나 RAW도 함께 저장</h3><p>보정 사진과 함께 필터가 적용되지 않은 원본 HEIC를 저장할 수 있습니다. Pro에서는 지원되는 후면 렌즈에서 12MP Bayer RAW DNG도 함께 저장하고, 초당 2/3/5/10장의 고속 연사 촬영도 지원합니다.</p></div>
+        <div class="feature"><h3>48MP &amp; 부드러운 아크 줌</h3><p>지원되는 기기와 렌즈에서 48MP로 촬영하고, 4:3, 3:2, 16:9, 1:1 비율과 35mm 환산 초점 거리를 실시간 표시하는 아크 줌 다이얼을 사용할 수 있습니다.</p></div>
+        <div class="feature"><h3>EXIF 정보 &amp; 암실 편집기</h3><p>로컬 중복 사본 없이 Apple ‘사진’에서 최근 촬영 사진을 바로 둘러보고, 고정폭 EXIF 정보를 확인하며 실시간 RGB 히스토그램, 원탭 선명하게, 6가지 톤 슬라이더로 빛을 다듬으세요.</p></div>
+        <div class="feature"><h3>모든 처리는 기기에서</h3><p>계정도, 분석 도구도, 서버도 없습니다. 사진은 기기와 ‘사진’ 앱에만 남습니다. iPhone, iPad, iPhone Duo에 맞춰 설계되었습니다.</p></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="faq-title">
+        <div class="section-head">
+          <h2 id="faq-title">자주 묻는 질문</h2>
+          <p>.cube / .xmp LUT 가져오기, RAW DNG 저장, 암실 보정 및 Pro 안내.</p>
+        </div>
+        <div class="lut-faq">
+        <details open><summary>내 LUT는 어떻게 가져오나요?</summary><p>필터 바의 ‘내 LUT’를 탭한 다음 ‘LUT 가져오기’를 탭하고, ‘파일’에서 .cube 파일이나 Adobe 향상된 프로필(.xmp)을 선택하세요(파일당 최대 20MB). 파일은 기기에서 분석되어 33³ 룩업 테이블로 변환되며 업로드되지 않습니다. 가져온 LUT는 필터 바에 표시되고 뷰파인더에 바로 적용됩니다. Lightroom 슬라이더 설정만 담긴 .xmp 프리셋은 3D LUT 테이블이 없어 가져올 수 없습니다. 일반 텍스트가 아니라는 메시지가 뜨는 .cube 파일은 UTF-8 텍스트로 다시 내보내 주세요.</p></details>
+        <details><summary>필터 강도 조절이나 원본 비교는 어떻게 하나요?</summary><p>필터를 선택한 뒤 한 번 더 탭하면 강도를 조절할 수 있습니다. 뷰파인더를 길게 누르면 필터 없는 화면을 볼 수 있고, 손을 떼면 돌아옵니다. 외부 LUT는 40–60% 강도에서 가장 자연스러운 경우가 많습니다.</p></details>
+        <details><summary>무료 버전에는 무엇이 있고, Pro는 무엇을 더하나요?</summary><p>무료 버전에는 14가지 내장 필터 전체, 24fps 실시간 필터 바, 원본 HEIC 함께 저장, 48MP 촬영, 암실 미리보기, 커스텀 LUT 1개(언제든 교체 가능)가 포함되며 하루 6장까지 촬영할 수 있습니다. 횟수는 기기의 현지 날짜를 따르며 자정에 초기화됩니다. 원본도 함께 저장하면 보정 사진과 원본을 합쳐 1장으로 계산합니다. Pro는 무제한 촬영, 고속 연사(2/3/5/10 fps), RAW DNG 함께 저장, 최대 50개의 커스텀 LUT와 기기 간 iCloud 동기화, 암실 광량 보정 저장을 제공합니다.</p></details>
+        <details><summary>원본이나 RAW도 함께 저장하려면?</summary><p>뷰파인더 위쪽의 화질 버튼(‘12MP’ 등으로 표시)을 탭하고 ‘원본 저장’에서 선택하세요: 보정 사진만 저장 : LUT를 적용한 사진만 저장합니다.; 원본 HEIC도 저장 : 필터가 적용되지 않은 원본도 저장합니다. 무료로 쓸 수 있습니다.; RAW DNG도 저장 : Lightroom 같은 앱에서 편집할 수 있는 12MP 표준 DNG도 저장합니다. Pro 기능이며 RAW 촬영을 지원하는 후면 렌즈에서 쓸 수 있습니다.</p></details>
+        <details><summary>48MP 옵션이 없는 이유는?</summary><p>48MP는 4800만 화소 촬영을 지원하는 기기와 렌즈에서만 나타납니다. 전면 카메라처럼 지원하지 않는 렌즈에서는 화질 메뉴에 12MP만 표시됩니다.</p></details>
+        <details><summary>최근 찍은 사진과 암실 편집기는 어디에 있나요?</summary><p>촬영 후 왼쪽 아래 썸네일을 탭하면 Apple ‘사진’에서 최근 촬영한 사진을 바로 둘러보고, 고정폭 EXIF 정보(초점 거리, 조리개, 셔터 속도, ISO, 해상도)를 확인할 수 있습니다. 오른쪽 위의 슬라이더 아이콘을 탭하면 내장 암실 편집기가 열리며 실시간 RGB 히스토그램, 원탭 선명하게, 6가지 광량 슬라이더, LUT 바로 전환 기능을 사용할 수 있습니다.</p></details>
+        </div>
+        <p class="lut-faq-more"><a href="/LUTCamera/ko/support/">도움말에서 전체 15개 질문 보기 →</a></p>
+      </section>
+
+      <aside class="pb-upsell" aria-label="PhotoBorder">
+        <div>
+          <h3>PhotoBorder와 함께 쓰기</h3>
+          <p>LUT 카메라로 필름 색감을 바로 촬영한 뒤, PhotoBorder로 화이트 프레임과 EXIF 촬영 정보를 깔끔하게 담아보세요.</p>
+        </div>
+        <a class="button secondary" href="https://photoborder.net/ko/">PhotoBorder 보기 →</a>
+      </aside>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ko/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
+  </div>
+</body>
+</html>

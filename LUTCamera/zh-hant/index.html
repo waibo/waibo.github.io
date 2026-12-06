@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LUT 相機 — 支援 .cube / .xmp 即時 3D LUT 的 iPhone 底片與 RAW 相機</title>
+  <meta name="description" content="匯入自訂 .cube LUT 或 Adobe .xmp 增強型描述檔，iPhone 取景畫面即時所見即所得。內建 14 款底片風格、48MP HEIC、12MP Bayer RAW DNG 雙存與暗房 RGB 直方圖，100% 裝置本機處理。">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/zh-hant/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:title" content="LUT 相機 — 支援 .cube / .xmp 即時 3D LUT 的 iPhone 底片與 RAW 相機">
+  <meta property="og:description" content="匯入自訂 .cube LUT 或 Adobe .xmp 增強型描述檔，iPhone 取景畫面即時所見即所得。內建 14 款底片風格、48MP HEIC、12MP Bayer RAW DNG 雙存與暗房 RGB 直方圖，100% 裝置本機處理。">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/zh-hant/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LUT 相機 — 支援 .cube / .xmp 即時 3D LUT 的 iPhone 底片與 RAW 相機">
+  <meta name="twitter:description" content="匯入自訂 .cube LUT 或 Adobe .xmp 增強型描述檔，iPhone 取景畫面即時所見即所得。內建 14 款底片風格、48MP HEIC、12MP Bayer RAW DNG 雙存與暗房 RGB 直方圖，100% 裝置本機處理。">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT 相機","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"zh-Hant","url":"https://nicerhythm.net/LUTCamera/zh-hant/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_zhtw_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/zh-hant/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/zh-hant/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/zh-hant/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/zh-hant/darkroom-exif.webp"],"description":"匯入自訂 .cube LUT 或 Adobe .xmp 增強型描述檔，iPhone 取景畫面即時所見即所得。內建 14 款底片風格、48MP HEIC、12MP Bayer RAW DNG 雙存與暗房 RGB 直方圖，100% 裝置本機處理。","featureList":["自訂 LUT，取景即成片","14 款內建底片風格","同時儲存原片或 RAW","4800 萬像素與流暢弧形變焦","EXIF 參數與暗房精修","全部在裝置上處理"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT 相機","item":"https://nicerhythm.net/LUTCamera/zh-hant/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"怎麼匯入自己的 LUT？","acceptedAnswer":{"@type":"Answer","text":"點濾鏡列中的「我的 LUT」，再點「匯入 LUT」，從「檔案」中選擇 .cube 或 Adobe 增強型描述檔（.xmp），單一檔案最大 20 MB。檔案在本機解析並統一轉換為 33³ 查找表，不會上傳。匯入後它會出現在濾鏡列中，取景時即時生效。 只包含 Lightroom 調色滑桿、沒有 3D LUT 表的 .xmp 預設集無法匯入；提示「不是純文字」的 .cube 檔案，請重新以 UTF-8 文字格式輸出。"}},{"@type":"Question","name":"怎麼調整濾鏡強度、對比原始畫面？","acceptedAnswer":{"@type":"Answer","text":"選取一款濾鏡後再點它一次，即可調整強度。長按取景畫面可以暫時查看未套濾鏡的原始畫面，放開即恢復。外部 LUT 通常在 40%–60% 強度時效果更自然。"}},{"@type":"Question","name":"免費版包含什麼？Pro 多了什麼？","acceptedAnswer":{"@type":"Answer","text":"免費版包含全部 14 款內建濾鏡、24fps 即時濾鏡列、同時儲存原始 HEIC、48MP 拍攝、暗房預覽和 1 個自訂 LUT（可隨時替換），每天可拍攝 6 張。額度依裝置本地日期在午夜重設；同時儲存原片時，成片和原片合計只算 1 張。 Pro 提供不限次數拍攝、高速連拍（2/3/5/10 張/秒）、同時儲存 RAW DNG、最多 50 個自訂 LUT 及跨裝置 iCloud 同步，以及儲存暗房光線調整。"}},{"@type":"Question","name":"怎麼同時儲存原片或 RAW？","acceptedAnswer":{"@type":"Answer","text":"點取景畫面上方的畫質按鈕（顯示如「12MP」），在「原片儲存」中選擇： 僅儲存成片 ：只儲存套用 LUT 後的照片。; 同時儲存原始 HEIC ：另存一張未套濾鏡的原片，免費可用。; 同時儲存 RAW DNG ：另存一張 1200 萬像素的標準 DNG，適合在 Lightroom 等軟體中後製。此項為 Pro 功能，僅在支援 RAW 拍攝的後置鏡頭上可用。"}},{"@type":"Question","name":"為什麼沒有 48MP 選項？","acceptedAnswer":{"@type":"Answer","text":"48MP 只在支援 4800 萬像素拍攝的機型和鏡頭上出現。切換到不支援的鏡頭（例如前置鏡頭）時，畫質選單中只會顯示 12MP。"}},{"@type":"Question","name":"最近拍的照片在哪裡看？怎麼使用暗房編輯器？","acceptedAnswer":{"@type":"Answer","text":"拍照後點左下角的縮圖，即可直接從 Apple「照片」圖庫瀏覽最近拍攝的照片，並查看等寬字體顯示的 EXIF 參數（焦距、光圈、快門速度、ISO 與解析度）。點右上角的滑桿圖示即可開啟內建暗房編輯器，使用即時 RGB 直方圖、一鍵通透、6 項光線滑桿與即時濾鏡切換細修照片。"}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/zh-hant/"><img src="/LUTCamera/app-icon.png" alt="LUT 相機" width="28" height="28"><span>LUT 相機</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/zh-hant/support/">說明與支援</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/">English</option><option value="/LUTCamera/zh-hans/">简体中文</option><option value="/LUTCamera/zh-hant/" selected>繁體中文</option><option value="/LUTCamera/ja/">日本語</option><option value="/LUTCamera/ko/">한국어</option><option value="/LUTCamera/fr/">Français</option><option value="/LUTCamera/es/">Español (España)</option><option value="/LUTCamera/es-mx/">Español (México)</option><option value="/LUTCamera/de/">Deutsch</option><option value="/LUTCamera/pt-br/">Português (Brasil)</option><option value="/LUTCamera/it/">Italiano</option><option value="/LUTCamera/ru/">Русский</option><option value="/LUTCamera/ar/">العربية</option><option value="/LUTCamera/th/">ไทย</option><option value="/LUTCamera/nl/">Nederlands</option><option value="/LUTCamera/vi/">Tiếng Việt</option><option value="/LUTCamera/id/">Bahasa Indonesia</option><option value="/LUTCamera/tr/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <img class="icon" src="/LUTCamera/app-icon.png" alt="LUT 相機" width="112" height="112">
+        <h1>LUT 相機</h1>
+        <p class="tagline">自訂 LUT 底片與 RAW 相機</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_zhtw_home&mt=8" target="_blank" rel="noopener">在 App Store 下載</a>
+          <a class="button secondary" href="/LUTCamera/zh-hant/support/">說明與常見問題</a>
+        </div>
+        <p class="trial-note">免費下載 · 每日免費拍 6 張 · Pro 月費與年費方案均含 7 天免費試用</p>
+      </section>
+
+      <section aria-labelledby="gallery-title">
+        <div class="section-head">
+          <h2 id="gallery-title">取景即成片，即時預覽最終底片色</h2>
+          <p>原生 Metal 3D LUT 取景、14 款內建底片風格、48MP 與 RAW DNG 雙存，以及內建暗房光線精修。</p>
+        </div>
+        <div class="gallery">
+        <figure><img src="/LUTCamera/assets/gallery/zh-hant/live-lut.webp" alt="LUT 相機 iPhone 即時取景畫面，Metal 管線即時套用 3D LUT 與 24fps 濾鏡列" loading="eager" width="420" height="913"><figcaption>自訂 .cube / .xmp 即時取景</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/zh-hant/film-looks.webp" alt="LUT 相機 14 款內建底片色彩風格，一鍵切換人像底片、鮮豔正片與黑白" loading="eager" width="420" height="913"><figcaption>14 款內建底片風格</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/zh-hant/raw-heic.webp" alt="LUT 相機畫質選單，成片外可同時儲存原始 HEIC 或 1200 萬像素 Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48MP HEIC 與 RAW DNG 雙存</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/zh-hant/darkroom-exif.webp" alt="LUT 相機最近拍攝檢視，顯示 EXIF 拍攝參數、即時 RGB 直方圖與六項暗房調光滑桿" loading="lazy" width="420" height="913"><figcaption>EXIF 參數與暗房精修</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="features-title">
+        <div class="section-head">
+          <h2 id="features-title">專為底片直出與靜態攝影而生</h2>
+          <p>免註冊、不上傳，完整支援 iPhone、iPad 與 iPhone Duo。</p>
+        </div>
+        <div class="features">
+        <div class="feature"><h3>自訂 LUT，取景即成片</h3><p>匯入 .cube 或 Adobe 增強型描述檔（.xmp），以原生 Metal 3D LUT 管線即時套用，搭配 24fps 即時濾鏡縮圖列所見即所得。每款濾鏡各自記住強度，長按取景畫面即可對比原始畫面。</p></div>
+        <div class="feature"><h3>14 款內建底片風格</h3><p>青橙、日系清新、鮮豔正片、暖陽、清冷、柔和、人像底片、褪色復古、金色時光、紀實、暗調和三款黑白，一鍵切換。</p></div>
+        <div class="feature"><h3>同時儲存原片或 RAW</h3><p>成片之外，可同時儲存未套濾鏡的原始 HEIC；Pro 還可在支援的後置鏡頭上同時儲存 1200 萬像素 Bayer RAW DNG，並支援 2/3/5/10 張/秒高速連拍。</p></div>
+        <div class="feature"><h3>4800 萬像素與流暢弧形變焦</h3><p>在支援的機型和鏡頭上以 48MP 拍攝，提供 4:3、3:2、16:9、1:1 四種畫面比例，以及即時顯示 35mm 等效焦距的弧形變焦刻度盤。</p></div>
+        <div class="feature"><h3>EXIF 參數與暗房精修</h3><p>直連系統「照片」圖庫回看最近拍攝（零本機照片副本），以等寬字體呈現 EXIF 拍攝參數，並透過即時 RGB 直方圖、一鍵通透與 6 項調光滑桿細修光線。</p></div>
+        <div class="feature"><h3>全部在裝置上處理</h3><p>沒有帳號、沒有統計、沒有伺服器。照片只存在你的裝置和「照片」中——專為 iPhone、iPad 與 iPhone Duo 打造。</p></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="faq-title">
+        <div class="section-head">
+          <h2 id="faq-title">常見問題</h2>
+          <p>關於 .cube / .xmp 自訂 LUT、RAW DNG 雙存、暗房調光與 Pro 的快速解答。</p>
+        </div>
+        <div class="lut-faq">
+        <details open><summary>怎麼匯入自己的 LUT？</summary><p>點濾鏡列中的「我的 LUT」，再點「匯入 LUT」，從「檔案」中選擇 .cube 或 Adobe 增強型描述檔（.xmp），單一檔案最大 20 MB。檔案在本機解析並統一轉換為 33³ 查找表，不會上傳。匯入後它會出現在濾鏡列中，取景時即時生效。 只包含 Lightroom 調色滑桿、沒有 3D LUT 表的 .xmp 預設集無法匯入；提示「不是純文字」的 .cube 檔案，請重新以 UTF-8 文字格式輸出。</p></details>
+        <details><summary>怎麼調整濾鏡強度、對比原始畫面？</summary><p>選取一款濾鏡後再點它一次，即可調整強度。長按取景畫面可以暫時查看未套濾鏡的原始畫面，放開即恢復。外部 LUT 通常在 40%–60% 強度時效果更自然。</p></details>
+        <details><summary>免費版包含什麼？Pro 多了什麼？</summary><p>免費版包含全部 14 款內建濾鏡、24fps 即時濾鏡列、同時儲存原始 HEIC、48MP 拍攝、暗房預覽和 1 個自訂 LUT（可隨時替換），每天可拍攝 6 張。額度依裝置本地日期在午夜重設；同時儲存原片時，成片和原片合計只算 1 張。 Pro 提供不限次數拍攝、高速連拍（2/3/5/10 張/秒）、同時儲存 RAW DNG、最多 50 個自訂 LUT 及跨裝置 iCloud 同步，以及儲存暗房光線調整。</p></details>
+        <details><summary>怎麼同時儲存原片或 RAW？</summary><p>點取景畫面上方的畫質按鈕（顯示如「12MP」），在「原片儲存」中選擇： 僅儲存成片 ：只儲存套用 LUT 後的照片。; 同時儲存原始 HEIC ：另存一張未套濾鏡的原片，免費可用。; 同時儲存 RAW DNG ：另存一張 1200 萬像素的標準 DNG，適合在 Lightroom 等軟體中後製。此項為 Pro 功能，僅在支援 RAW 拍攝的後置鏡頭上可用。</p></details>
+        <details><summary>為什麼沒有 48MP 選項？</summary><p>48MP 只在支援 4800 萬像素拍攝的機型和鏡頭上出現。切換到不支援的鏡頭（例如前置鏡頭）時，畫質選單中只會顯示 12MP。</p></details>
+        <details><summary>最近拍的照片在哪裡看？怎麼使用暗房編輯器？</summary><p>拍照後點左下角的縮圖，即可直接從 Apple「照片」圖庫瀏覽最近拍攝的照片，並查看等寬字體顯示的 EXIF 參數（焦距、光圈、快門速度、ISO 與解析度）。點右上角的滑桿圖示即可開啟內建暗房編輯器，使用即時 RGB 直方圖、一鍵通透、6 項光線滑桿與即時濾鏡切換細修照片。</p></details>
+        </div>
+        <p class="lut-faq-more"><a href="/LUTCamera/zh-hant/support/">閱讀全部 15 題說明與支援 →</a></p>
+      </section>
+
+      <aside class="pb-upsell" aria-label="PhotoBorder">
+        <div>
+          <h3>搭配白邊相框 PhotoBorder</h3>
+          <p>用 LUT 相機直出底片色後，透過同工作室出品的 PhotoBorder 一鍵加上畫廊白邊並印上 EXIF 拍攝參數。</p>
+        </div>
+        <a class="button secondary" href="https://photoborder.net/zh-hant/">探索 PhotoBorder →</a>
+      </aside>
+    </main>
+    <footer class="site"><span>© 2026 LUT 相機 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/zh-hant/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hant/support/">說明與支援</a> · <a href="/LUTCamera/zh-hant/privacy/">隱私權政策</a> · <a href="/LUTCamera/zh-hant/terms/">Pro 服務條款</a></span></footer>
+  </div>
+</body>
+</html>

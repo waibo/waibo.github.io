@@ -1,742 +1,157 @@
 <!doctype html>
-<html lang="zh-Hans" data-ui="zh-Hans">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>LUT 相机 - 自定义 LUT 胶片与 RAW 相机</title>
-  <meta name="title-zh-Hans" content="LUT 相机 - 自定义 LUT 胶片与 RAW 相机">
-  <meta name="title-zh-Hant" content="LUT 相機 - 自訂 LUT 底片與 RAW 相機">
-  <meta name="title-en" content="LUT Camera - Custom LUT &amp; RAW Film Camera">
-  <meta name="title-ja" content="LUT Camera - カスタム LUT と RAW のフィルムカメラ">
-  <meta name="title-ko" content="LUT Camera - 커스텀 LUT와 RAW 필름 카메라">
-  <meta name="title-fr" content="LUT Camera - Appareil photo argentique LUT et RAW">
-  <meta name="title-es" content="LUT Camera - Cámara analógica con LUT y RAW">
-  <meta name="title-es-MX" content="LUT Camera - Cámara analógica con LUT y RAW">
-  <meta name="title-de" content="LUT Camera - Filmkamera mit eigenen LUTs und RAW">
-  <meta name="title-pt-BR" content="LUT Camera - Câmera analógica com LUT e RAW">
-  <meta name="title-it" content="LUT Camera - Fotocamera a pellicola con LUT e RAW">
-  <meta name="title-ru" content="LUT Camera - Плёночная камера с LUT и RAW">
-  <meta name="title-ar" content="LUT Camera - كاميرا أفلام بجداول LUT مخصصة وRAW">
-  <meta name="title-th" content="LUT Camera - กล้องฟิล์มที่ใช้ LUT ของคุณเองและ RAW">
-  <meta name="title-nl" content="LUT Camera - Filmcamera met eigen LUT’s en RAW">
-  <meta name="title-vi" content="LUT Camera - Custom LUT &amp; RAW Film Camera">
-  <meta name="title-id" content="LUT Camera - Custom LUT &amp; RAW Film Camera">
-  <meta name="title-tr" content="LUT Camera - Custom LUT &amp; RAW Film Camera">
-  <meta name="description" content="Load your own .cube or .xmp LUTs and see the final look live in the viewfinder.">
+  <title>LUT Camera — Live .cube &amp; .xmp 3D LUT Film &amp; RAW Camera for iPhone</title>
+  <meta name="description" content="Import your own .cube LUTs or Adobe .xmp Enhanced Profiles and see the final film look live in your iPhone viewfinder. 14 film looks, 48MP HEIC, 12MP Bayer RAW DNG, Darkroom RGB histogram, 100% on-device.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="LUT Camera — Live .cube &amp; .xmp 3D LUT Film &amp; RAW Camera for iPhone">
+  <meta property="og:description" content="Import your own .cube LUTs or Adobe .xmp Enhanced Profiles and see the final film look live in your iPhone viewfinder. 14 film looks, 48MP HEIC, 12MP Bayer RAW DNG, Darkroom RGB histogram, 100% on-device.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LUT Camera — Live .cube &amp; .xmp 3D LUT Film &amp; RAW Camera for iPhone">
+  <meta name="twitter:description" content="Import your own .cube LUTs or Adobe .xmp Enhanced Profiles and see the final film look live in your iPhone viewfinder. 14 film looks, 48MP HEIC, 12MP Bayer RAW DNG, Darkroom RGB histogram, 100% on-device.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
   <link rel="icon" href="/LUTCamera/app-icon.png">
   <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
   <link rel="stylesheet" href="/assets/style.css">
-  <script src="/assets/lang.js"></script>
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"en","url":"https://nicerhythm.net/LUTCamera/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_en_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/en/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/en/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/en/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/en/darkroom-exif.webp"],"description":"Import your own .cube LUTs or Adobe .xmp Enhanced Profiles and see the final film look live in your iPhone viewfinder. 14 film looks, 48MP HEIC, 12MP Bayer RAW DNG, Darkroom RGB histogram, 100% on-device.","featureList":["Your LUTs, live in the viewfinder","14 built-in film looks","Save the original or RAW too","48MP & smooth arc zoom","EXIF specs & Darkroom editor","All on your device"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I import my own LUT?","acceptedAnswer":{"@type":"Answer","text":"Tap “My LUTs” in the filter strip, then “Import LUT”, and pick a .cube file or an Adobe Enhanced Profile (.xmp) from Files, up to 20 MB each. The file is parsed on your device and converted to a 33³ lookup table, with no uploads. It then appears in the filter strip and works live in the viewfinder. .xmp presets that only contain Lightroom slider settings have no 3D LUT table and can’t be imported. If a .cube file is reported as not plain text, re-export it as UTF-8 text."}},{"@type":"Question","name":"How do I set filter strength or compare with the original?","acceptedAnswer":{"@type":"Answer","text":"Select a filter, then tap it again to adjust its strength. Touch and hold the viewfinder to see the unfiltered view; let go to return. External LUTs often look most natural at 40–60% strength."}},{"@type":"Question","name":"What’s free, and what does Pro add?","acceptedAnswer":{"@type":"Answer","text":"The free version includes all 14 built-in filters, 24fps live filter strip, saving an original HEIC alongside, 48MP capture, Darkroom preview, and 1 custom LUT (replace it anytime), with 6 captures per day. The allowance follows your device’s local date and resets at midnight. When you also save the original, the finished photo and the original together count as one capture. Pro adds unlimited captures, high-speed burst (2/3/5/10 fps), saving a RAW DNG alongside, up to 50 custom LUTs with iCloud sync across your devices, and saving Darkroom light adjustments."}},{"@type":"Question","name":"How do I save the original or RAW too?","acceptedAnswer":{"@type":"Answer","text":"Tap the quality button above the viewfinder (it shows something like “12MP”) and choose under Original capture: Save finished photo only : saves just the photo with your LUT applied.; Also save original HEIC : also saves an unfiltered original. Free to use.; Also save RAW DNG : also saves a 12MP standard DNG for editing in apps like Lightroom. This is a Pro feature, available on rear lenses that support RAW capture."}},{"@type":"Question","name":"Why is there no 48MP option?","acceptedAnswer":{"@type":"Answer","text":"48MP appears only on devices and lenses that support 48-megapixel capture. On other lenses, such as the front camera, the quality menu shows 12MP only."}},{"@type":"Question","name":"Where do I find my recent photos and Darkroom editor?","acceptedAnswer":{"@type":"Answer","text":"After you shoot, tap the thumbnail at the bottom left to browse your recent captures directly from Apple Photos, complete with monospaced EXIF specs (focal length, aperture, shutter speed, ISO, and resolution). Tap the sliders icon in the top-right corner to open the built-in Darkroom editor with live RGB histogram, Auto Clarity, 6 light sliders, and inline LUT switching."}}]}</script>
 </head>
 <body>
-  <div class="wrap">
+  <div class="wrap wide">
     <header class="site">
-      <a class="brand" href="/"><span data-lang="zh-Hans">首页</span><span data-lang="zh-Hant">首頁</span><span data-lang="en">Home</span><span data-lang="ja">ホーム</span><span data-lang="ko">홈</span><span data-lang="fr">Accueil</span><span data-lang="es">Inicio</span><span data-lang="es-MX">Inicio</span><span data-lang="de">Startseite</span><span data-lang="pt-BR">Início</span><span data-lang="it">Home</span><span data-lang="ru">Главная</span><span data-lang="ar">الرئيسية</span><span data-lang="th">หน้าแรก</span><span data-lang="nl">Home</span><span data-lang="vi">Home</span><span data-lang="id">Home</span><span data-lang="tr">Home</span></a>
-      <select class="lang-select" aria-label="Language"><option value="zh-Hans">简体中文</option><option value="zh-Hant">繁體中文</option><option value="en">English</option><option value="ja">日本語</option><option value="ko">한국어</option><option value="fr">Français</option><option value="es">Español (España)</option><option value="es-MX">Español (México)</option><option value="de">Deutsch</option><option value="pt-BR">Português (Brasil)</option><option value="it">Italiano</option><option value="ru">Русский</option><option value="ar">العربية</option><option value="th">ไทย</option><option value="nl">Nederlands</option><option value="vi">Tiếng Việt</option><option value="id">Bahasa Indonesia</option><option value="tr">Türkçe</option></select>
+      <a class="brand" href="/LUTCamera/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/support/">Help &amp; Support</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/" selected>English</option><option value="/LUTCamera/zh-hans/">简体中文</option><option value="/LUTCamera/zh-hant/">繁體中文</option><option value="/LUTCamera/ja/">日本語</option><option value="/LUTCamera/ko/">한국어</option><option value="/LUTCamera/fr/">Français</option><option value="/LUTCamera/es/">Español (España)</option><option value="/LUTCamera/es-mx/">Español (México)</option><option value="/LUTCamera/de/">Deutsch</option><option value="/LUTCamera/pt-br/">Português (Brasil)</option><option value="/LUTCamera/it/">Italiano</option><option value="/LUTCamera/ru/">Русский</option><option value="/LUTCamera/ar/">العربية</option><option value="/LUTCamera/th/">ไทย</option><option value="/LUTCamera/nl/">Nederlands</option><option value="/LUTCamera/vi/">Tiếng Việt</option><option value="/LUTCamera/id/">Bahasa Indonesia</option><option value="/LUTCamera/tr/">Türkçe</option></select>
+      </div>
     </header>
-    <div data-lang="zh-Hans">
+    <div id="lut-lang-banner" class="lang-banner" hidden data-lang-map="{&quot;zh-Hans&quot;: {&quot;url&quot;: &quot;/LUTCamera/zh-hans/&quot;, &quot;label&quot;: &quot;切换到简体中文版 →&quot;}, &quot;zh-Hant&quot;: {&quot;url&quot;: &quot;/LUTCamera/zh-hant/&quot;, &quot;label&quot;: &quot;切換至繁體中文版 →&quot;}, &quot;ja&quot;: {&quot;url&quot;: &quot;/LUTCamera/ja/&quot;, &quot;label&quot;: &quot;日本語ページに切り替える →&quot;}, &quot;ko&quot;: {&quot;url&quot;: &quot;/LUTCamera/ko/&quot;, &quot;label&quot;: &quot;한국어 페이지로 이동 →&quot;}, &quot;fr&quot;: {&quot;url&quot;: &quot;/LUTCamera/fr/&quot;, &quot;label&quot;: &quot;Passer en français →&quot;}, &quot;es&quot;: {&quot;url&quot;: &quot;/LUTCamera/es/&quot;, &quot;label&quot;: &quot;Cambiar a español →&quot;}, &quot;es-MX&quot;: {&quot;url&quot;: &quot;/LUTCamera/es-mx/&quot;, &quot;label&quot;: &quot;Cambiar a Español (México) →&quot;}, &quot;de&quot;: {&quot;url&quot;: &quot;/LUTCamera/de/&quot;, &quot;label&quot;: &quot;Auf Deutsch wechseln →&quot;}, &quot;pt-BR&quot;: {&quot;url&quot;: &quot;/LUTCamera/pt-br/&quot;, &quot;label&quot;: &quot;Mudar para Português (Brasil) →&quot;}, &quot;it&quot;: {&quot;url&quot;: &quot;/LUTCamera/it/&quot;, &quot;label&quot;: &quot;Passa all&#x27;italiano →&quot;}, &quot;ru&quot;: {&quot;url&quot;: &quot;/LUTCamera/ru/&quot;, &quot;label&quot;: &quot;Перейти на русскую версию →&quot;}, &quot;ar&quot;: {&quot;url&quot;: &quot;/LUTCamera/ar/&quot;, &quot;label&quot;: &quot;التبديل إلى العربية ←&quot;}, &quot;th&quot;: {&quot;url&quot;: &quot;/LUTCamera/th/&quot;, &quot;label&quot;: &quot;เปลี่ยนเป็นภาษาไทย →&quot;}, &quot;nl&quot;: {&quot;url&quot;: &quot;/LUTCamera/nl/&quot;, &quot;label&quot;: &quot;Schakel over naar Nederlands →&quot;}, &quot;vi&quot;: {&quot;url&quot;: &quot;/LUTCamera/vi/&quot;, &quot;label&quot;: &quot;Chuyển sang Tiếng Việt →&quot;}, &quot;id&quot;: {&quot;url&quot;: &quot;/LUTCamera/id/&quot;, &quot;label&quot;: &quot;Beralih ke Bahasa Indonesia →&quot;}, &quot;tr&quot;: {&quot;url&quot;: &quot;/LUTCamera/tr/&quot;, &quot;label&quot;: &quot;Türkçe sayfaya geç →&quot;}}"><a href="#"></a><button type="button" aria-label="Close">&times;</button></div>
+    <main>
       <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT 相机</h1>
-        <p class="tagline">自定义 LUT 胶片与 RAW 相机</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">在 App Store 下载</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>自定义 LUT，取景即成片</h3>
-          <p>导入 .cube 或 Adobe 增强配置文件（.xmp），原生 Metal 管线实时套用，底部 24fps 实时滤镜缩略图条所见即所得。每款滤镜独立记忆强度，长按取景画面即时对比原图。</p>
-        </div>
-        <div class="feature">
-          <h3>14 款内置胶片风格</h3>
-          <p>青橙、日系清新、鲜艳正片、日光暖调、清冷、柔和、人像胶片、褪色复古、金色时光、纪实、暗调和三款黑白，一键切换。</p>
-        </div>
-        <div class="feature">
-          <h3>同时保存原片或 RAW</h3>
-          <p>成片之外，可同时保存未套滤镜的原片 HEIC；Pro 还可在支持的后置镜头上同时保存 1200 万像素 Bayer RAW DNG，并支持 2/3/5/10 张/秒高速连拍。</p>
-        </div>
-        <div class="feature">
-          <h3>4800 万像素与连续变焦</h3>
-          <p>在支持的机型和镜头上以 48MP 拍摄，支持 4:3、3:2、16:9、1:1 画幅与带等效焦距读数的弧形变焦刻度盘。</p>
-        </div>
-        <div class="feature">
-          <h3>EXIF 参数与暗房精修</h3>
-          <p>直连系统「照片」库回看最近拍摄（零本地照片副本），照片下方展示焦距、光圈、快门、ISO 等 EXIF 参数，并内置实时 RGB 直方图、一键通透与六项暗房调光。</p>
-        </div>
-        <div class="feature">
-          <h3>全部在设备上处理</h3>
-          <p>没有账号、没有统计、没有服务器。照片只存在你的设备和「照片」里，适配 iPhone、iPad 与 iPhone Duo。</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">帮助与支持</a>
-        <a href="/LUTCamera/privacy/">隐私政策</a>
-        <a href="/LUTCamera/terms/">Pro 服务条款</a>
-      </div>
-    </div>
-    <div data-lang="zh-Hant">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT 相機</h1>
-        <p class="tagline">自訂 LUT 底片與 RAW 相機</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">在 App Store 下載</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>自訂 LUT，取景即成片</h3>
-          <p>匯入 .cube 或 Adobe 增強型描述檔（.xmp），取景畫面即時套用，按下快門直接得到成片。再點一次濾鏡可調整強度，長按取景畫面可對比原始畫面。</p>
-        </div>
-        <div class="feature">
-          <h3>14 款內建底片風格</h3>
-          <p>青橙、日系清新、鮮豔正片、暖陽、清冷、人像底片、金色時光、紀實、暗調和三款黑白，一鍵切換。</p>
-        </div>
-        <div class="feature">
-          <h3>同時儲存原片或 RAW</h3>
-          <p>成片之外，可同時儲存未套濾鏡的原始 HEIC；Pro 還可在支援的後置鏡頭上同時儲存 1200 萬像素 RAW DNG。</p>
-        </div>
-        <div class="feature">
-          <h3>4800 萬像素</h3>
-          <p>在支援的機型和鏡頭上以 48MP 拍攝，提供 4:3、3:2、16:9、1:1 四種畫面比例。</p>
-        </div>
-        <div class="feature">
-          <h3>最近成片</h3>
-          <p>拍完點左下角縮圖，瀏覽最近 24 張成片，直接分享或刪除。</p>
-        </div>
-        <div class="feature">
-          <h3>全部在裝置上處理</h3>
-          <p>沒有帳號、沒有統計、沒有伺服器。照片只存在你的裝置和「照片」中。</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">說明與支援</a>
-        <a href="/LUTCamera/privacy/">隱私權政策</a>
-        <a href="/LUTCamera/terms/">Pro 服務條款</a>
-      </div>
-    </div>
-    <div data-lang="en">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
+        <img class="icon" src="/LUTCamera/app-icon.png" alt="LUT Camera" width="112" height="112">
         <h1>LUT Camera</h1>
-        <p class="tagline">Custom LUT & RAW Film Camera</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Download on the App Store</a>
+        <p class="tagline">Custom LUT &amp; RAW Film Camera</p>
+        <div class="hero-actions">
+          <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_en_home&mt=8" target="_blank" rel="noopener">Download on the App Store</a>
+          <a class="button secondary" href="/LUTCamera/support/">Help &amp; FAQ</a>
+        </div>
+        <p class="trial-note">Free to download · 6 captures/day free · Monthly &amp; yearly Pro include a 7-day free trial</p>
       </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Your LUTs, live in the viewfinder</h3>
-          <p>Import .cube files or Adobe Enhanced Profiles (.xmp) with a native Metal 3D LUT pipeline and a 24fps live filter strip. Every filter remembers its own strength, and press-and-hold compares with the original.</p>
+
+      <section aria-labelledby="gallery-title">
+        <div class="section-head">
+          <h2 id="gallery-title">See Your LUT Live Before You Shoot</h2>
+          <p>Native Metal 3D LUT viewfinder, 14 built-in film looks, 48MP / RAW DNG dual capture, and built-in Darkroom light editing.</p>
         </div>
-        <div class="feature">
-          <h3>14 built-in film looks</h3>
-          <p>Teal &amp; Orange, Airy, Vivid Slide, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody and three black-and-white looks, one tap away.</p>
-        </div>
-        <div class="feature">
-          <h3>Save the original or RAW too</h3>
-          <p>Alongside the finished photo, save an unfiltered original HEIC. With Pro, also save a 12MP Bayer RAW DNG on supported rear lenses and shoot high-speed bursts at 2/3/5/10 fps.</p>
-        </div>
-        <div class="feature">
-          <h3>48MP &amp; smooth arc zoom</h3>
-          <p>Shoot at 48MP on supported devices and lenses, in 4:3, 3:2, 16:9 or 1:1, with an arc zoom dial showing live 35mm-equivalent focal length.</p>
-        </div>
-        <div class="feature">
-          <h3>EXIF specs &amp; Darkroom editor</h3>
-          <p>Browse recent shots directly from Apple Photos with zero duplicate local copies, view monospaced EXIF specs, and refine light with a live RGB histogram, Auto Clarity, and 6 tone sliders.</p>
-        </div>
-        <div class="feature">
-          <h3>All on your device</h3>
-          <p>No accounts, no analytics, no servers. Your photos stay on your device and in Photos—designed for iPhone, iPad, and iPhone Duo.</p>
+        <div class="gallery">
+        <figure><img src="/LUTCamera/assets/gallery/en/live-lut.webp" alt="LUT Camera iPhone live viewfinder applying a custom 3D LUT with 24fps live filter strip" loading="eager" width="420" height="913"><figcaption>Live .cube &amp; .xmp LUT viewfinder</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/en/film-looks.webp" alt="LUT Camera 14 built-in film simulations including Portrait Film, Vivid Slide, Teal &amp; Orange, and B&amp;W" loading="eager" width="420" height="913"><figcaption>14 built-in film looks</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/en/raw-heic.webp" alt="LUT Camera quality menu saving finished photo alongside original HEIC or 12MP Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
+        <figure><img src="/LUTCamera/assets/gallery/en/darkroom-exif.webp" alt="LUT Camera recent photo view with monospaced EXIF metadata, live RGB histogram, and 6 Darkroom tone sliders" loading="lazy" width="420" height="913"><figcaption>EXIF specs &amp; Darkroom editor</figcaption></figure>
         </div>
       </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Help &amp; Support</a>
-        <a href="/LUTCamera/privacy/">Privacy Policy</a>
-        <a href="/LUTCamera/terms/">Pro Terms of Service</a>
-      </div>
-    </div>
-    <div data-lang="ja">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">カスタム LUT と RAW のフィルムカメラ</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">App Store からダウンロード</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>自分の LUT をそのままファインダーに</h3>
-          <p>.cube ファイルや Adobe 拡張プロファイル（.xmp）を読み込むと、構図を決めながら仕上がりの色を確認できます。シャッターを切れば完成した写真に。フィルタをもう一度タップすると強さを調整でき、ファインダーを長押しすると元の画と比較できます。</p>
+
+      <section aria-labelledby="features-title">
+        <div class="section-head">
+          <h2 id="features-title">Built for Film Color &amp; Stills Photography</h2>
+          <p>Zero accounts, zero cloud uploads—pure speed and color accuracy on iPhone, iPad, and iPhone Duo.</p>
         </div>
-        <div class="feature">
-          <h3>14 種類の内蔵フィルムルック</h3>
-          <p>ティール＆オレンジ、エアリー、鮮やかリバーサル、陽だまり、クリア、ポートレートフィルム、ゴールデンアワー、ドキュメンタリー、ムーディー、3 種類のモノクロをワンタップで。</p>
-        </div>
-        <div class="feature">
-          <h3>オリジナルや RAW も同時に保存</h3>
-          <p>仕上がり写真と一緒に、フィルタなしの HEIC 原本も保存できます。Pro なら対応する背面レンズで 12MP の RAW DNG も同時に保存できます。</p>
-        </div>
-        <div class="feature">
-          <h3>48MP</h3>
-          <p>対応するデバイスとレンズでは 48MP で撮影できます。画面比率は 4:3、3:2、16:9、1:1 から選べます。</p>
-        </div>
-        <div class="feature">
-          <h3>最近の撮影</h3>
-          <p>撮影後にサムネールをタップすると、直近 24 枚をすぐに見返して、その場で共有や削除ができます。</p>
-        </div>
-        <div class="feature">
-          <h3>すべてデバイス上で処理</h3>
-          <p>アカウントも、解析も、サーバもありません。写真はあなたのデバイスと「写真」の中だけにあります。</p>
+        <div class="features">
+        <div class="feature"><h3>Your LUTs, live in the viewfinder</h3><p>Import .cube files or Adobe Enhanced Profiles (.xmp) with a native Metal 3D LUT pipeline and a 24fps live filter strip. Every filter remembers its own strength, and press-and-hold compares with the original.</p></div>
+        <div class="feature"><h3>14 built-in film looks</h3><p>Teal &amp; Orange, Airy, Vivid Slide, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody and three black-and-white looks, one tap away.</p></div>
+        <div class="feature"><h3>Save the original or RAW too</h3><p>Alongside the finished photo, save an unfiltered original HEIC. With Pro, also save a 12MP Bayer RAW DNG on supported rear lenses and shoot high-speed bursts at 2/3/5/10 fps.</p></div>
+        <div class="feature"><h3>48MP &amp; smooth arc zoom</h3><p>Shoot at 48MP on supported devices and lenses, in 4:3, 3:2, 16:9 or 1:1, with an arc zoom dial showing live 35mm-equivalent focal length.</p></div>
+        <div class="feature"><h3>EXIF specs &amp; Darkroom editor</h3><p>Browse recent shots directly from Apple Photos with zero duplicate local copies, view monospaced EXIF specs, and refine light with a live RGB histogram, Auto Clarity, and 6 tone sliders.</p></div>
+        <div class="feature"><h3>All on your device</h3><p>No accounts, no analytics, no servers. Your photos stay on your device and in Photos—designed for iPhone, iPad, and iPhone Duo.</p></div>
         </div>
       </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">ヘルプとサポート</a>
-        <a href="/LUTCamera/privacy/">プライバシーポリシー</a>
-        <a href="/LUTCamera/terms/">Pro 利用規約</a>
-      </div>
-    </div>
-    <div data-lang="ko">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">커스텀 LUT와 RAW 필름 카메라</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">App Store에서 다운로드</a>
+
+      <section aria-labelledby="faq-title">
+        <div class="section-head">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+          <p>Quick answers about .cube / .xmp LUTs, RAW DNG capture, Darkroom editing, and Pro.</p>
+        </div>
+        <div class="lut-faq">
+        <details open><summary>How do I import my own LUT?</summary><p>Tap “My LUTs” in the filter strip, then “Import LUT”, and pick a .cube file or an Adobe Enhanced Profile (.xmp) from Files, up to 20 MB each. The file is parsed on your device and converted to a 33³ lookup table, with no uploads. It then appears in the filter strip and works live in the viewfinder. .xmp presets that only contain Lightroom slider settings have no 3D LUT table and can’t be imported. If a .cube file is reported as not plain text, re-export it as UTF-8 text.</p></details>
+        <details><summary>How do I set filter strength or compare with the original?</summary><p>Select a filter, then tap it again to adjust its strength. Touch and hold the viewfinder to see the unfiltered view; let go to return. External LUTs often look most natural at 40–60% strength.</p></details>
+        <details><summary>What’s free, and what does Pro add?</summary><p>The free version includes all 14 built-in filters, 24fps live filter strip, saving an original HEIC alongside, 48MP capture, Darkroom preview, and 1 custom LUT (replace it anytime), with 6 captures per day. The allowance follows your device’s local date and resets at midnight. When you also save the original, the finished photo and the original together count as one capture. Pro adds unlimited captures, high-speed burst (2/3/5/10 fps), saving a RAW DNG alongside, up to 50 custom LUTs with iCloud sync across your devices, and saving Darkroom light adjustments.</p></details>
+        <details><summary>How do I save the original or RAW too?</summary><p>Tap the quality button above the viewfinder (it shows something like “12MP”) and choose under Original capture: Save finished photo only : saves just the photo with your LUT applied.; Also save original HEIC : also saves an unfiltered original. Free to use.; Also save RAW DNG : also saves a 12MP standard DNG for editing in apps like Lightroom. This is a Pro feature, available on rear lenses that support RAW capture.</p></details>
+        <details><summary>Why is there no 48MP option?</summary><p>48MP appears only on devices and lenses that support 48-megapixel capture. On other lenses, such as the front camera, the quality menu shows 12MP only.</p></details>
+        <details><summary>Where do I find my recent photos and Darkroom editor?</summary><p>After you shoot, tap the thumbnail at the bottom left to browse your recent captures directly from Apple Photos, complete with monospaced EXIF specs (focal length, aperture, shutter speed, ISO, and resolution). Tap the sliders icon in the top-right corner to open the built-in Darkroom editor with live RGB histogram, Auto Clarity, 6 light sliders, and inline LUT switching.</p></details>
+        </div>
+        <p class="lut-faq-more"><a href="/LUTCamera/support/">Read all 15 questions in Help &amp; Support →</a></p>
       </section>
-      <section class="features">
-        <div class="feature">
-          <h3>내 LUT를 뷰파인더에서 바로</h3>
-          <p>.cube 파일이나 Adobe 향상된 프로필(.xmp)을 가져오면 구도를 잡는 동안 최종 색감을 볼 수 있습니다. 셔터를 누르면 완성된 사진이 저장됩니다. 필터를 한 번 더 탭하면 강도를 조절하고, 뷰파인더를 길게 누르면 원본과 비교할 수 있습니다.</p>
-        </div>
-        <div class="feature">
-          <h3>14가지 내장 필름 룩</h3>
-          <p>틸 &amp; 오렌지, 청량한 감성, 선명한 슬라이드, 햇살, 청량, 인물 필름, 골든 아워, 다큐멘터리, 무디와 세 가지 흑백 룩을 한 번에 전환하세요.</p>
-        </div>
-        <div class="feature">
-          <h3>원본이나 RAW도 함께 저장</h3>
-          <p>보정 사진과 함께 필터가 적용되지 않은 원본 HEIC를 저장할 수 있습니다. Pro에서는 지원되는 후면 렌즈에서 12MP RAW DNG도 함께 저장합니다.</p>
-        </div>
-        <div class="feature">
-          <h3>48MP</h3>
-          <p>지원되는 기기와 렌즈에서 48MP로 촬영하고, 4:3, 3:2, 16:9, 1:1 비율 중에서 고를 수 있습니다.</p>
-        </div>
-        <div class="feature">
-          <h3>최근 촬영</h3>
-          <p>촬영 후 썸네일을 탭하면 최근 24장을 둘러보고 바로 공유하거나 삭제할 수 있습니다.</p>
-        </div>
-        <div class="feature">
-          <h3>모든 처리는 기기에서</h3>
-          <p>계정도, 분석 도구도, 서버도 없습니다. 사진은 기기와 ‘사진’ 앱에만 남습니다.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">도움말 및 지원</a>
-        <a href="/LUTCamera/privacy/">개인정보 처리방침</a>
-        <a href="/LUTCamera/terms/">Pro 이용약관</a>
-      </div>
-    </div>
-    <div data-lang="fr">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Appareil photo argentique LUT et RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Télécharger dans l’App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Vos LUT en direct dans le viseur</h3>
-          <p>Importez des fichiers .cube ou des profils améliorés Adobe (.xmp) et voyez le rendu pendant que vous cadrez. Appuyez sur le déclencheur et la photo est prête. Touchez à nouveau un filtre pour régler son intensité, et maintenez le doigt sur le viseur pour comparer avec l’original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 rendus argentiques intégrés</h3>
-          <p>Bleu-orange, Aérien, Diapo vive, Soleil, Fraîcheur, Film portrait, Heure dorée, Documentaire, Sombre et trois noir et blanc, à portée d’un toucher.</p>
-        </div>
-        <div class="feature">
-          <h3>Enregistrez aussi l’original ou le RAW</h3>
-          <p>En plus de la photo finale, enregistrez un original HEIC sans filtre. Avec Pro, enregistrez aussi un RAW DNG de 12 Mpx sur les objectifs arrière compatibles.</p>
-        </div>
-        <div class="feature">
-          <h3>48 Mpx</h3>
-          <p>Photographiez en 48 Mpx sur les appareils et objectifs compatibles, en 4:3, 3:2, 16:9 ou 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Prises récentes</h3>
-          <p>Touchez la vignette après la prise pour parcourir vos 24 dernières photos, puis partagez-les ou supprimez-les sur place.</p>
-        </div>
-        <div class="feature">
-          <h3>Tout sur votre appareil</h3>
-          <p>Pas de compte, pas d’analyse, pas de serveur. Vos photos restent sur votre appareil et dans Photos.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Aide et assistance</a>
-        <a href="/LUTCamera/privacy/">Politique de confidentialité</a>
-        <a href="/LUTCamera/terms/">Conditions Pro</a>
-      </div>
-    </div>
-    <div data-lang="es">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Cámara analógica con LUT y RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Descargar en el App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Tus LUT, en directo en el visor</h3>
-          <p>Importa archivos .cube o perfiles mejorados de Adobe (.xmp) y mira el resultado mientras encuadras. Pulsa el obturador y tendrás la foto terminada. Toca de nuevo un filtro para ajustar su intensidad y mantén pulsado el visor para compararlo con el original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 estilos analógicos integrados</h3>
-          <p>Verde azulado y naranja, Luminoso, Diapositiva viva, Sol cálido, Frío nítido, Película retrato, Hora dorada, Documental, Melancólico y tres de blanco y negro, a un toque.</p>
-        </div>
-        <div class="feature">
-          <h3>Guarda también el original o el RAW</h3>
-          <p>Además de la foto final, guarda un HEIC original sin filtro. Con Pro, guarda también un RAW DNG de 12 MP en los objetivos traseros compatibles.</p>
-        </div>
-        <div class="feature">
-          <h3>48 MP</h3>
-          <p>Haz fotos a 48 MP en los dispositivos y objetivos compatibles, en 4:3, 3:2, 16:9 o 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Capturas recientes</h3>
-          <p>Toca la miniatura después de disparar para ver tus 24 últimas capturas y compartirlas o eliminarlas ahí mismo.</p>
-        </div>
-        <div class="feature">
-          <h3>Todo en tu dispositivo</h3>
-          <p>Sin cuentas, sin analíticas, sin servidores. Tus fotos se quedan en tu dispositivo y en Fotos.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Ayuda y soporte</a>
-        <a href="/LUTCamera/privacy/">Política de privacidad</a>
-        <a href="/LUTCamera/terms/">Condiciones de Pro</a>
-      </div>
-    </div>
-    <div data-lang="es-MX">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Cámara analógica con LUT y RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Descargar en el App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Tus LUT, en vivo en el visor</h3>
-          <p>Importa archivos .cube o perfiles mejorados de Adobe (.xmp) y mira el resultado mientras encuadras. Presiona el obturador y tendrás la foto terminada. Toca de nuevo un filtro para ajustar su intensidad y mantén presionado el visor para compararlo con el original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 estilos analógicos integrados</h3>
-          <p>Verde azulado y naranja, Luminoso, Diapositiva viva, Sol cálido, Frío nítido, Película retrato, Hora dorada, Documental, Melancólico y tres de blanco y negro, a un toque.</p>
-        </div>
-        <div class="feature">
-          <h3>Guarda también el original o el RAW</h3>
-          <p>Además de la foto final, guarda un HEIC original sin filtro. Con Pro, guarda también un RAW DNG de 12 MP en los lentes traseros compatibles.</p>
-        </div>
-        <div class="feature">
-          <h3>48 MP</h3>
-          <p>Toma fotos a 48 MP en los dispositivos y lentes compatibles, en 4:3, 3:2, 16:9 o 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Capturas recientes</h3>
-          <p>Toca la miniatura después de disparar para ver tus 24 últimas capturas y compartirlas o eliminarlas ahí mismo.</p>
-        </div>
-        <div class="feature">
-          <h3>Todo en tu dispositivo</h3>
-          <p>Sin cuentas, sin analíticas, sin servidores. Tus fotos se quedan en tu dispositivo y en Fotos.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Ayuda y soporte</a>
-        <a href="/LUTCamera/privacy/">Política de privacidad</a>
-        <a href="/LUTCamera/terms/">Condiciones de Pro</a>
-      </div>
-    </div>
-    <div data-lang="de">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Filmkamera mit eigenen LUTs und RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Im App Store laden</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Deine LUTs live im Sucher</h3>
-          <p>Importiere .cube-Dateien oder Adobe-erweiterte Profile (.xmp) und sieh den Look schon beim Fotografieren. Auslöser drücken, und das fertige Foto ist da. Tippe einen Filter erneut an, um die Stärke einzustellen, und halte den Sucher gedrückt, um mit dem Original zu vergleichen.</p>
-        </div>
-        <div class="feature">
-          <h3>14 integrierte Film-Looks</h3>
-          <p>Petrol &amp; Orange, Luftig, Dia lebendig, Sonnig, Kühl, Porträtfilm, Goldene Stunde, Dokumentarisch, Düster und drei Schwarzweiß-Looks – mit einem Tippen.</p>
-        </div>
-        <div class="feature">
-          <h3>Original oder RAW zusätzlich sichern</h3>
-          <p>Neben dem fertigen Foto kannst du ein ungefiltertes HEIC-Original sichern. Mit Pro sicherst du auf unterstützten Rückkameras zusätzlich ein 12-MP-RAW-DNG.</p>
-        </div>
-        <div class="feature">
-          <h3>48 MP</h3>
-          <p>Fotografiere mit 48 MP auf unterstützten Geräten und Objektiven, in 4:3, 3:2, 16:9 oder 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Letzte Aufnahmen</h3>
-          <p>Tippe nach der Aufnahme auf die Miniatur, um deine letzten 24 Aufnahmen anzusehen und direkt zu teilen oder zu löschen.</p>
-        </div>
-        <div class="feature">
-          <h3>Alles auf deinem Gerät</h3>
-          <p>Keine Accounts, keine Analyse, keine Server. Deine Fotos bleiben auf deinem Gerät und in Fotos.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Hilfe &amp; Support</a>
-        <a href="/LUTCamera/privacy/">Datenschutzrichtlinie</a>
-        <a href="/LUTCamera/terms/">Pro-Nutzungsbedingungen</a>
-      </div>
-    </div>
-    <div data-lang="pt-BR">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Câmera analógica com LUT e RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Baixar na App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Seus LUTs ao vivo no visor</h3>
-          <p>Importe arquivos .cube ou perfis aprimorados da Adobe (.xmp) e veja o visual enquanto enquadra. Aperte o obturador e a foto final está pronta. Toque de novo em um filtro para ajustar a intensidade e mantenha o dedo no visor para comparar com o original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 visuais analógicos integrados</h3>
-          <p>Azul e laranja, Leve, Slide vívido, Sol, Frio, Filme retrato, Hora dourada, Documental, Sombrio e três em preto e branco, a um toque.</p>
-        </div>
-        <div class="feature">
-          <h3>Salve também o original ou o RAW</h3>
-          <p>Além da foto final, salve um HEIC original sem filtro. Com o Pro, salve também um RAW DNG de 12 MP nas câmeras traseiras compatíveis.</p>
-        </div>
-        <div class="feature">
-          <h3>48 MP</h3>
-          <p>Fotografe em 48 MP nos dispositivos e lentes compatíveis, em 4:3, 3:2, 16:9 ou 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Capturas recentes</h3>
-          <p>Toque na miniatura depois de fotografar para ver suas 24 últimas capturas e compartilhar ou apagar na hora.</p>
-        </div>
-        <div class="feature">
-          <h3>Tudo no seu dispositivo</h3>
-          <p>Sem contas, sem análises, sem servidores. Suas fotos ficam no seu dispositivo e no Fotos.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Ajuda e suporte</a>
-        <a href="/LUTCamera/privacy/">Política de privacidade</a>
-        <a href="/LUTCamera/terms/">Termos do Pro</a>
-      </div>
-    </div>
-    <div data-lang="it">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Fotocamera a pellicola con LUT e RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Scarica su App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Le tue LUT dal vivo nel mirino</h3>
-          <p>Importa file .cube o profili avanzati Adobe (.xmp) e guarda il look mentre inquadri. Premi l’otturatore ed ecco la foto finita. Tocca di nuovo un filtro per regolarne l’intensità e tieni premuto il mirino per confrontare con l’originale.</p>
-        </div>
-        <div class="feature">
-          <h3>14 look a pellicola integrati</h3>
-          <p>Verde acqua e arancio, Arioso, Diapositiva viva, Sole, Freddo, Pellicola ritratto, Ora d’oro, Documentario, Cupo e tre bianco e nero, a portata di tocco.</p>
-        </div>
-        <div class="feature">
-          <h3>Salva anche l’originale o il RAW</h3>
-          <p>Oltre alla foto finale, salva un originale HEIC senza filtro. Con Pro, salva anche un RAW DNG da 12 MP sugli obiettivi posteriori compatibili.</p>
-        </div>
-        <div class="feature">
-          <h3>48 MP</h3>
-          <p>Scatta a 48 MP su dispositivi e obiettivi compatibili, in 4:3, 3:2, 16:9 o 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Scatti recenti</h3>
-          <p>Dopo lo scatto tocca la miniatura per sfogliare gli ultimi 24 scatti e condividerli o eliminarli subito.</p>
-        </div>
-        <div class="feature">
-          <h3>Tutto sul tuo dispositivo</h3>
-          <p>Niente account, niente analisi, niente server. Le tue foto restano sul tuo dispositivo e in Foto.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Aiuto e supporto</a>
-        <a href="/LUTCamera/privacy/">Informativa sulla privacy</a>
-        <a href="/LUTCamera/terms/">Termini di Pro</a>
-      </div>
-    </div>
-    <div data-lang="ru">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Плёночная камера с LUT и RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Загрузить в App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Ваши LUT прямо в видоискателе</h3>
-          <p>Импортируйте файлы .cube или расширенные профили Adobe (.xmp) и видите итоговый цвет во время съёмки. Нажмите на затвор — и готовый снимок у вас. Коснитесь фильтра ещё раз, чтобы настроить силу, и удерживайте видоискатель, чтобы сравнить с оригиналом.</p>
-        </div>
-        <div class="feature">
-          <h3>14 встроенных плёночных стилей</h3>
-          <p>Бирюза и оранж, Воздушный, Яркий слайд, Солнце, Прохлада, Портретная плёнка, Золотой час, Документальный, Мрачный и три чёрно-белых — в одно касание.</p>
-        </div>
-        <div class="feature">
-          <h3>Сохраняйте также оригинал или RAW</h3>
-          <p>Вместе с готовым снимком можно сохранить оригинал HEIC без фильтра. С Pro на поддерживаемых тыловых камерах сохраняется ещё и RAW DNG на 12 Мп.</p>
-        </div>
-        <div class="feature">
-          <h3>48 Мп</h3>
-          <p>Снимайте в 48 Мп на поддерживаемых устройствах и объективах, в форматах 4:3, 3:2, 16:9 или 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Последние снимки</h3>
-          <p>После съёмки коснитесь миниатюры, чтобы просмотреть последние 24 снимка и сразу поделиться ими или удалить.</p>
-        </div>
-        <div class="feature">
-          <h3>Всё на вашем устройстве</h3>
-          <p>Без аккаунтов, аналитики и серверов. Ваши фото остаются на устройстве и в «Фото».</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Помощь и поддержка</a>
-        <a href="/LUTCamera/privacy/">Политика конфиденциальности</a>
-        <a href="/LUTCamera/terms/">Условия Pro</a>
-      </div>
-    </div>
-    <div data-lang="ar">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">كاميرا أفلام بجداول LUT مخصصة وRAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">تنزيل من App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>جداول LUT الخاصة بك مباشرةً في المعاينة</h3>
-          <p>استورد ملفات ‎.cube‎ أو ملفات تعريف Adobe المحسّنة (‎.xmp‎) وشاهد المظهر أثناء ضبط اللقطة. اضغط زر الالتقاط لتحصل على الصورة النهائية. اضغط على الفلتر مرة أخرى لضبط شدته، والمس المعاينة مطولًا للمقارنة مع الأصل.</p>
-        </div>
-        <div class="feature">
-          <h3>14 مظهرًا سينمائيًا مدمجًا</h3>
-          <p>أزرق وبرتقالي، منعش، شريحة زاهية، مشمس، بارد، فيلم بورتريه، الساعة الذهبية، وثائقي، داكن، وثلاثة مظاهر بالأبيض والأسود، بلمسة واحدة.</p>
-        </div>
-        <div class="feature">
-          <h3>احفظ الأصل أو RAW أيضًا</h3>
-          <p>إلى جانب الصورة النهائية، احفظ صورة HEIC أصلية بلا فلتر. ومع Pro، احفظ أيضًا ملف RAW DNG بدقة 12 ميغابكسل على العدسات الخلفية المدعومة.</p>
-        </div>
-        <div class="feature">
-          <h3>48 ميغابكسل</h3>
-          <p>التقط بدقة 48 ميغابكسل على الأجهزة والعدسات المدعومة، بنسب 4:3 أو 3:2 أو 16:9 أو 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>اللقطات الأخيرة</h3>
-          <p>بعد الالتقاط، اضغط على الصورة المصغّرة لتصفح آخر 24 لقطة ومشاركتها أو حذفها فورًا.</p>
-        </div>
-        <div class="feature">
-          <h3>كل شيء على جهازك</h3>
-          <p>لا حسابات ولا تحليلات ولا خوادم. تبقى صورك على جهازك وفي تطبيق الصور.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">المساعدة والدعم</a>
-        <a href="/LUTCamera/privacy/">سياسة الخصوصية</a>
-        <a href="/LUTCamera/terms/">شروط خدمة Pro</a>
-      </div>
-    </div>
-    <div data-lang="th">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">กล้องฟิล์มที่ใช้ LUT ของคุณเองและ RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">ดาวน์โหลดบน App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>LUT ของคุณ เห็นสดในช่องมองภาพ</h3>
-          <p>นำเข้าไฟล์ .cube หรือโปรไฟล์ขั้นสูงของ Adobe (.xmp) แล้วเห็นโทนสีขณะจัดองค์ประกอบ กดชัตเตอร์ก็ได้ภาพสำเร็จทันที แตะฟิลเตอร์อีกครั้งเพื่อปรับความเข้ม และแตะค้างที่ช่องมองภาพเพื่อเทียบกับภาพต้นฉบับ</p>
-        </div>
-        <div class="feature">
-          <h3>โทนฟิล์มในตัว 14 แบบ</h3>
-          <p>ทีลแอนด์ออเรนจ์ โปร่งสบาย สไลด์สีสด แดดอุ่น เย็นใส ฟิล์มพอร์ตเทรต โกลเด้นอาวร์ สารคดี มู้ดดี้ และขาวดำอีก 3 แบบ เปลี่ยนได้ในแตะเดียว</p>
-        </div>
-        <div class="feature">
-          <h3>บันทึกต้นฉบับหรือ RAW ไปพร้อมกัน</h3>
-          <p>นอกจากภาพสำเร็จ ยังบันทึก HEIC ต้นฉบับที่ไม่ใส่ฟิลเตอร์ได้ด้วย และด้วย Pro ยังบันทึก RAW DNG 12MP บนเลนส์หลังที่รองรับได้อีก</p>
-        </div>
-        <div class="feature">
-          <h3>48MP</h3>
-          <p>ถ่ายที่ 48MP บนอุปกรณ์และเลนส์ที่รองรับ ในสัดส่วน 4:3, 3:2, 16:9 หรือ 1:1</p>
-        </div>
-        <div class="feature">
-          <h3>ภาพที่ถ่ายล่าสุด</h3>
-          <p>หลังถ่าย แตะภาพย่อเพื่อดูภาพ 24 ภาพล่าสุด แล้วแชร์หรือลบได้ทันที</p>
-        </div>
-        <div class="feature">
-          <h3>ทุกอย่างอยู่บนอุปกรณ์ของคุณ</h3>
-          <p>ไม่มีบัญชี ไม่มีการวิเคราะห์ ไม่มีเซิร์ฟเวอร์ รูปภาพของคุณอยู่แค่บนอุปกรณ์และในแอปรูปภาพ</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">ความช่วยเหลือและการสนับสนุน</a>
-        <a href="/LUTCamera/privacy/">นโยบายความเป็นส่วนตัว</a>
-        <a href="/LUTCamera/terms/">ข้อกำหนดการให้บริการ Pro</a>
-      </div>
-    </div>
-    <div data-lang="nl">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Filmcamera met eigen LUT’s en RAW</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Download in de App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Je eigen LUT’s live in de zoeker</h3>
-          <p>Importeer .cube-bestanden of Adobe-uitgebreide profielen (.xmp) en zie de look terwijl je kadreert. Druk af en de foto is klaar. Tik nogmaals op een filter om de sterkte in te stellen en houd de zoeker ingedrukt om met het origineel te vergelijken.</p>
-        </div>
-        <div class="feature">
-          <h3>14 ingebouwde filmlooks</h3>
-          <p>Teal &amp; oranje, Luchtig, Levendige dia, Zonnig, Koel, Portretfilm, Gouden uur, Documentair, Sfeervol en drie zwart-witlooks, met één tik.</p>
-        </div>
-        <div class="feature">
-          <h3>Bewaar ook het origineel of RAW</h3>
-          <p>Bewaar naast de bewerkte foto een ongefilterd HEIC-origineel. Met Pro bewaar je op ondersteunde camera’s aan de achterkant ook een 12-MP-RAW-DNG.</p>
-        </div>
-        <div class="feature">
-          <h3>48 MP</h3>
-          <p>Fotografeer met 48 MP op ondersteunde apparaten en lenzen, in 4:3, 3:2, 16:9 of 1:1.</p>
-        </div>
-        <div class="feature">
-          <h3>Recente opnamen</h3>
-          <p>Tik na het fotograferen op de miniatuur om je laatste 24 opnamen te bekijken en ze meteen te delen of te verwijderen.</p>
-        </div>
-        <div class="feature">
-          <h3>Alles op je apparaat</h3>
-          <p>Geen accounts, geen analyse, geen servers. Je foto’s blijven op je apparaat en in Foto’s.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Hulp en ondersteuning</a>
-        <a href="/LUTCamera/privacy/">Privacybeleid</a>
-        <a href="/LUTCamera/terms/">Pro-gebruiksvoorwaarden</a>
-      </div>
-    </div>
-    <div data-lang="vi">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Custom LUT & RAW Film Camera</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Download on the App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Your LUTs, live in the viewfinder</h3>
-          <p>Import .cube files or Adobe Enhanced Profiles (.xmp) with a native Metal 3D LUT pipeline and a 24fps live filter strip. Every filter remembers its own strength, and press-and-hold compares with the original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 built-in film looks</h3>
-          <p>Teal &amp; Orange, Airy, Vivid Slide, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody and three black-and-white looks, one tap away.</p>
-        </div>
-        <div class="feature">
-          <h3>Save the original or RAW too</h3>
-          <p>Alongside the finished photo, save an unfiltered original HEIC. With Pro, also save a 12MP Bayer RAW DNG on supported rear lenses and shoot high-speed bursts at 2/3/5/10 fps.</p>
-        </div>
-        <div class="feature">
-          <h3>48MP &amp; smooth arc zoom</h3>
-          <p>Shoot at 48MP on supported devices and lenses, in 4:3, 3:2, 16:9 or 1:1, with an arc zoom dial showing live 35mm-equivalent focal length.</p>
-        </div>
-        <div class="feature">
-          <h3>EXIF specs &amp; Darkroom editor</h3>
-          <p>Browse recent shots directly from Apple Photos with zero duplicate local copies, view monospaced EXIF specs, and refine light with a live RGB histogram, Auto Clarity, and 6 tone sliders.</p>
-        </div>
-        <div class="feature">
-          <h3>All on your device</h3>
-          <p>No accounts, no analytics, no servers. Your photos stay on your device and in Photos—designed for iPhone, iPad, and iPhone Duo.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Help &amp; Support</a>
-        <a href="/LUTCamera/privacy/">Privacy Policy</a>
-        <a href="/LUTCamera/terms/">Pro Terms of Service</a>
-      </div>
-    </div>
-    <div data-lang="id">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Custom LUT & RAW Film Camera</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Download on the App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Your LUTs, live in the viewfinder</h3>
-          <p>Import .cube files or Adobe Enhanced Profiles (.xmp) with a native Metal 3D LUT pipeline and a 24fps live filter strip. Every filter remembers its own strength, and press-and-hold compares with the original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 built-in film looks</h3>
-          <p>Teal &amp; Orange, Airy, Vivid Slide, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody and three black-and-white looks, one tap away.</p>
-        </div>
-        <div class="feature">
-          <h3>Save the original or RAW too</h3>
-          <p>Alongside the finished photo, save an unfiltered original HEIC. With Pro, also save a 12MP Bayer RAW DNG on supported rear lenses and shoot high-speed bursts at 2/3/5/10 fps.</p>
-        </div>
-        <div class="feature">
-          <h3>48MP &amp; smooth arc zoom</h3>
-          <p>Shoot at 48MP on supported devices and lenses, in 4:3, 3:2, 16:9 or 1:1, with an arc zoom dial showing live 35mm-equivalent focal length.</p>
-        </div>
-        <div class="feature">
-          <h3>EXIF specs &amp; Darkroom editor</h3>
-          <p>Browse recent shots directly from Apple Photos with zero duplicate local copies, view monospaced EXIF specs, and refine light with a live RGB histogram, Auto Clarity, and 6 tone sliders.</p>
-        </div>
-        <div class="feature">
-          <h3>All on your device</h3>
-          <p>No accounts, no analytics, no servers. Your photos stay on your device and in Photos—designed for iPhone, iPad, and iPhone Duo.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Help &amp; Support</a>
-        <a href="/LUTCamera/privacy/">Privacy Policy</a>
-        <a href="/LUTCamera/terms/">Pro Terms of Service</a>
-      </div>
-    </div>
-    <div data-lang="tr">
-      <section class="hero">
-        <img class="icon" src="/LUTCamera/app-icon.png" alt="">
-        <h1>LUT Camera</h1>
-        <p class="tagline">Custom LUT & RAW Film Camera</p>
-        <a class="button" href="https://apps.apple.com/app/id944131067" target="_blank" rel="noopener">Download on the App Store</a>
-      </section>
-      <section class="features">
-        <div class="feature">
-          <h3>Your LUTs, live in the viewfinder</h3>
-          <p>Import .cube files or Adobe Enhanced Profiles (.xmp) with a native Metal 3D LUT pipeline and a 24fps live filter strip. Every filter remembers its own strength, and press-and-hold compares with the original.</p>
-        </div>
-        <div class="feature">
-          <h3>14 built-in film looks</h3>
-          <p>Teal &amp; Orange, Airy, Vivid Slide, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody and three black-and-white looks, one tap away.</p>
-        </div>
-        <div class="feature">
-          <h3>Save the original or RAW too</h3>
-          <p>Alongside the finished photo, save an unfiltered original HEIC. With Pro, also save a 12MP Bayer RAW DNG on supported rear lenses and shoot high-speed bursts at 2/3/5/10 fps.</p>
-        </div>
-        <div class="feature">
-          <h3>48MP &amp; smooth arc zoom</h3>
-          <p>Shoot at 48MP on supported devices and lenses, in 4:3, 3:2, 16:9 or 1:1, with an arc zoom dial showing live 35mm-equivalent focal length.</p>
-        </div>
-        <div class="feature">
-          <h3>EXIF specs &amp; Darkroom editor</h3>
-          <p>Browse recent shots directly from Apple Photos with zero duplicate local copies, view monospaced EXIF specs, and refine light with a live RGB histogram, Auto Clarity, and 6 tone sliders.</p>
-        </div>
-        <div class="feature">
-          <h3>All on your device</h3>
-          <p>No accounts, no analytics, no servers. Your photos stay on your device and in Photos—designed for iPhone, iPad, and iPhone Duo.</p>
-        </div>
-      </section>
-      <div class="links">
-        <a href="/LUTCamera/support/">Help &amp; Support</a>
-        <a href="/LUTCamera/privacy/">Privacy Policy</a>
-        <a href="/LUTCamera/terms/">Pro Terms of Service</a>
-      </div>
-    </div>
-    <footer class="site">© 2026 NiceRhythm</footer>
+
+      <aside class="pb-upsell" aria-label="PhotoBorder">
+        <div>
+          <h3>Pair with PhotoBorder</h3>
+          <p>After shooting film color straight out of LUT Camera, add gallery white borders and print EXIF focal length &amp; aperture with PhotoBorder.</p>
+        </div>
+        <a class="button secondary" href="https://photoborder.net/">Explore PhotoBorder →</a>
+      </aside>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span><span><a href="/LUTCamera/support/">Help &amp; Support</a> · <a href="/LUTCamera/privacy/">Privacy Policy</a> · <a href="/LUTCamera/terms/">Pro Terms of Service</a></span></footer>
   </div>
 </body>
 </html>
