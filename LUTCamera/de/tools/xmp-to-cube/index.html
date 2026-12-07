@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kostenloser .xmp zu .cube 3D-LUT-Konverter Online — Adobe Profil zu LUT</title>
+  <meta name="description" content="Wandle Adobe Lightroom &amp; Camera Raw .xmp Enhanced Profiles (crs:RGBTable) 100 % lokal im Browser in standardmäßige 33³- oder 17³-.cube-3D-LUTs um — inklusive Live-Fotovorschau.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/de/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/tools/xmp-to-cube/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Kostenloser .xmp zu .cube 3D-LUT-Konverter Online — Adobe Profil zu LUT">
+  <meta property="og:description" content="Wandle Adobe Lightroom &amp; Camera Raw .xmp Enhanced Profiles (crs:RGBTable) 100 % lokal im Browser in standardmäßige 33³- oder 17³-.cube-3D-LUTs um — inklusive Live-Fotovorschau.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/de/tools/xmp-to-cube/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kostenloser .xmp zu .cube 3D-LUT-Konverter Online — Adobe Profil zu LUT">
+  <meta name="twitter:description" content="Wandle Adobe Lightroom &amp; Camera Raw .xmp Enhanced Profiles (crs:RGBTable) 100 % lokal im Browser in standardmäßige 33³- oder 17³-.cube-3D-LUTs um — inklusive Live-Fotovorschau.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="/LUTCamera/assets/lut-engine.js"></script>
+  <script defer src="/LUTCamera/assets/tool-xmp2cube.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Adobe .xmp zu .cube 3D-LUT-Konverter","description":"Wandle Adobe Lightroom & Camera Raw .xmp Enhanced Profiles (crs:RGBTable) 100 % lokal im Browser in standardmäßige 33³- oder 17³-.cube-3D-LUTs um — inklusive Live-Fotovorschau.","url":"https://nicerhythm.net/LUTCamera/de/tools/xmp-to-cube/","applicationCategory":"PhotographyApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/de/"},{"@type":"ListItem","position":3,"name":".xmp zu .cube Konverter","item":"https://nicerhythm.net/LUTCamera/de/tools/xmp-to-cube/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kann dieses Tool jedes Lightroom-.xmp-Preset in eine .cube-LUT konvertieren?","acceptedAnswer":{"@type":"Answer","text":"Es konvertiert Adobe Enhanced Profiles (.xmp-Dateien mit eingebetteter 3D-LUT via crs:RGBTable, typisch für Kameraprofile und Film-Packs). Klassische Lightroom-Presets mit reinen Reglerwerten enthalten keine 3D-LUT und müssen zuerst per HALD CLUT in Lightroom gerendert werden."}},{"@type":"Question","name":"Verliert die Umwandlung von .xmp zu .cube an Farbqualität?","acceptedAnswer":{"@type":"Answer","text":"Nein. Adobe speichert RGBTable-Punkte mit 16-Bit-Präzision. Beim Export als standardmäßige 33³-.cube-Datei mit 6 Nachkommastellen ist die Farbwiedergabe mathematisch präzise und visuell nicht zu unterscheiden."}},{"@type":"Question","name":"Werden meine gekauften .xmp-Profile irgendwo hochgeladen?","acceptedAnswer":{"@type":"Answer","text":"Niemals. Dekodierung und .cube-Serialisierung laufen zu 100 % lokal im Arbeitsspeicher deines Browsers. Deine Profildateien verlassen deinen Computer oder dein Smartphone nicht."}},{"@type":"Question","name":"Welche Ziel-Gittergröße soll ich wählen — 33³ oder 17³?","acceptedAnswer":{"@type":"Answer","text":"Wähle 33³ (35.937 Punkte, ~1 MB) für praktisch alle Einsatzzwecke: LUT Camera auf dem iPhone, DaVinci Resolve, Premiere Pro, Final Cut Pro und fast alle externen Kameramonitore. Wähle 17³ nur, wenn ein älterer Hardware-Monitor winzige Dateien verlangt."}},{"@type":"Question","name":"Kann ich .xmp-Dateien direkt ohne Konvertierung in LUT Camera auf dem iPhone importieren?","acceptedAnswer":{"@type":"Answer","text":"Ja! LUT Camera nutzt exakt denselben crs:RGBTable-Decoder nativ in Swift — importiere .xmp-Profile einfach aus der iOS-Dateien-App und fotografiere sofort live."}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/de/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/de/tools/lut-preview/" class="active">Kostenlose LUT-Tools</a>
+          <a href="/LUTCamera/de/support/">Hilfe &amp; Support</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/tools/xmp-to-cube/">English</option><option value="/LUTCamera/zh-hans/tools/xmp-to-cube/">简体中文</option><option value="/LUTCamera/zh-hant/tools/xmp-to-cube/">繁體中文</option><option value="/LUTCamera/ja/tools/xmp-to-cube/">日本語</option><option value="/LUTCamera/ko/tools/xmp-to-cube/">한국어</option><option value="/LUTCamera/fr/tools/xmp-to-cube/">Français</option><option value="/LUTCamera/es/tools/xmp-to-cube/">Español (España)</option><option value="/LUTCamera/es-mx/tools/xmp-to-cube/">Español (México)</option><option value="/LUTCamera/de/tools/xmp-to-cube/" selected>Deutsch</option><option value="/LUTCamera/pt-br/tools/xmp-to-cube/">Português (Brasil)</option><option value="/LUTCamera/it/tools/xmp-to-cube/">Italiano</option><option value="/LUTCamera/ru/tools/xmp-to-cube/">Русский</option><option value="/LUTCamera/ar/tools/xmp-to-cube/">العربية</option><option value="/LUTCamera/th/tools/xmp-to-cube/">ไทย</option><option value="/LUTCamera/nl/tools/xmp-to-cube/">Nederlands</option><option value="/LUTCamera/vi/tools/xmp-to-cube/">Tiếng Việt</option><option value="/LUTCamera/id/tools/xmp-to-cube/">Bahasa Indonesia</option><option value="/LUTCamera/tr/tools/xmp-to-cube/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/de/">LUT Camera</a> ›
+        <span>.xmp zu .cube Konverter</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100 % lokal im Browser · Null Uploads</span>
+        <h1>Adobe .xmp zu .cube 3D-LUT-Konverter</h1>
+        <p>Dekodiere 3D-RGBTables aus Adobe Camera Raw &amp; Lightroom Enhanced Profiles (.xmp) in saubere, universelle .cube-LUTs für iPhone-Kameras, DaVinci Resolve, Premiere Pro und Final Cut Pro — ohne Upload.</p>
+      </section>
+
+      <section id="lut-xmp-tool" data-sample="/LUTCamera/assets/sample-photo.jpg">
+        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "Aktive LUT: {name} (33³ · 100 % lokal)", "photoLoaded": "Foto geladen: {name} (bleibt auf deinem Gerät)", "lutLoaded": "Eigene LUT geladen: {name} — 100 % lokal", "fileTooLarge": "Datei überschreitet das 25-MB-Browserlimit.", "unsupportedLut": "Bitte wähle eine .cube- oder Adobe-.xmp-Datei.", "photoErr": "Dieses Foto konnte nicht dekodiert werden. Versuche JPEG, PNG oder WebP.", "parseErr": "Datei konnte nicht geparst werden: ", "xmpOk": "Adobe RGBTable ({size}³) lokal dekodiert — bereit für .cube-Export", "xmpSliderErr": "Diese .xmp-Datei ist ein Lightroom-Regler-Preset ({n} Reglerwerte) ohne eingebettete 3D-RGBTable-LUT. Nur Adobe Enhanced Profiles (.xmp mit crs:RGBTable) lassen sich verlustfrei in eine 3D-.cube-LUT umwandeln.", "xmpNoLutErr": "Keine crs:RGBTable-3D-LUT in dieser .xmp-Datei gefunden.", "cubeOk": "Gültige .cube-LUT ({rows} RGB-Zeilen) — bereit zum Resampling & Bereinigen", "rowMismatch": "Unvollständige .cube-Datei: {expected} RGB-Zeilen erwartet, {found} gefunden.", "cleanedNotice": "Automatisch bereinigt: ", "statSourceGrid": "Quell-3D-Gitter", "statGamma": "Eingebettetes Gamma", "statOutputGrid": "Ziel-.cube-Gitter", "statEstSize": "Geschätzte .cube-Größe", "statInput": "Eingabegitter", "statInputSize": "Dateigröße vorher", "statOutputSize": "Ausgabegröße", "statDelta": "Max. Farbabweichung"}</script>
+        <input id="xmp-file-input" type="file" accept=".xmp,application/xml,text/xml" hidden>
+
+        <div id="xmp-error" class="pb-exif-banner warn" hidden style="margin-bottom:14px;"></div>
+
+        <div id="xmp-dropzone" class="pb-dropzone" onclick="if(event.target.tagName!=='BUTTON')document.getElementById('xmp-file-input').click()">
+          <h2>Adobe .xmp Enhanced Profile hier ablegen</h2>
+          <p>Dekodiert crs:RGBTable-3D-LUTs lokal im Browser — deine Dateien verlassen niemals dein Gerät.</p>
+          <div class="pb-drop-actions">
+            <button type="button" class="button" onclick="document.getElementById('xmp-file-input').click()">.xmp-Datei wählen</button>
+            <button type="button" id="xmp-sample-btn" class="button secondary">Beispiel-.xmp-Profil testen</button>
+          </div>
+        </div>
+
+        <div id="xmp-workspace" class="pb-workspace" hidden>
+          <div class="pb-stage">
+            <canvas id="xmp-canvas"></canvas>
+            <div class="pb-field" style="margin-top:12px;text-align:start;">
+              <label for="xmp-split"><span>Vorher-/Nachher-Vergleich</span></label>
+              <input id="xmp-split" type="range" min="0" max="100" value="50">
+            </div>
+            <div class="pb-stage-bar">
+              <button type="button" id="xmp-another" class="button secondary">Andere Datei laden</button>
+              <button type="button" id="xmp-download" class="button">Standard-.cube herunterladen</button>
+            </div>
+          </div>
+
+          <div class="pb-controls">
+            <div id="xmp-status" class="pb-exif-banner ok"></div>
+            <div id="xmp-meta" class="lut-stats-grid"></div>
+
+            <div class="pb-field">
+              <label for="xmp-target-size">Ziel-3D-Gittergröße</label>
+              <select id="xmp-target-size">
+                <option value="33" selected>33³ (35.937 Pkt. · Ideal für iPhone &amp; Monitore)</option>
+                <option value="17">17³ (4.913 Pkt. · Ultraleicht)</option>
+                <option value="orig">Original-Gittergröße behalten</option>
+              </select>
+            </div>
+
+            <div class="pb-field">
+              <label for="xmp-title-input">Bereinigter LUT-Titel (TITLE-Header)</label>
+              <input id="xmp-title-input" type="text" maxlength="80">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="pb-upsell">
+        <div>
+          <h3>Gute Nachricht: LUT Camera liest .xmp-Profile nativ auf dem iPhone</h3>
+          <p>Du musst vor dem Fotografieren gar nicht erst konvertieren — LUT Camera importiert sowohl .xmp Enhanced Profiles als auch .cube-LUTs direkt auf deinem iPhone inklusive iCloud-Sync.</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_de_tool_xmp2cube&mt=8" target="_blank" rel="noopener">LUT Camera laden</a>
+      </aside>
+
+      <article class="card">
+        <h2>So werden Adobe .xmp Enhanced Profiles in .cube umgewandelt</h2>
+
+        <p>In einem Adobe Enhanced Profile (<code>.xmp</code>) steckt die 3D-Farbtabelle in einem <code>crs:Table_&lt;ID&gt;</code>-Attribut, kodiert in Adobes Little-Endian-ASCII85-Variante mit vorangestellter 4-Byte-Rohgröße und zlib-Deflate-Kompression. Darin liegt eine modulare 16-Bit-Delta-RGB-Tabelle, bei der Blau am schnellsten variiert.</p>
+        <ul>
+          <li><strong>Verlustfreie Extraktion</strong>: Das Tool dekodiert ACR-ASCII85, entpackt den zlib-Datenstrom über die native Browser-API <code>DecompressionStream</code>, rekonstruiert jeden 16-Bit-RGB-Wert, berücksichtigt Linear-zu-sRGB-Gamma-Flags automatisch und transponiert die Tabelle in die Standard-<code>.cube</code>-Reihenfolge (Rot am schnellsten).</li>
+          <li><strong>Enhanced Profile vs. Regler-Preset</strong>: Wenn du ein normales Lightroom-Entwicklungs-Preset ablegst, das nur Regler (<code>crs:Exposure2012</code>, <code>crs:Contrast2012</code> usw.) ohne <code>crs:RGBTable</code> enthält, erkennt das Tool das sofort und zeigt die Anzahl gefundener Regler an.</li>
+          <li><strong>Sofortige Sichtprüfung</strong>: Prüfe die dekodierte LUT direkt am Beispielfoto mit Vorher/Nachher-Regler, bevor du deine saubere 33³- oder 17³-<code>.cube</code>-Datei herunterlädst.</li>
+        </ul>
+        <h2>Häufige Fragen</h2>
+        <h3>Kann dieses Tool jedes Lightroom-.xmp-Preset in eine .cube-LUT konvertieren?</h3>
+        <p>Es konvertiert Adobe Enhanced Profiles (.xmp-Dateien mit eingebetteter 3D-LUT via crs:RGBTable, typisch für Kameraprofile und Film-Packs). Klassische Lightroom-Presets mit reinen Reglerwerten enthalten keine 3D-LUT und müssen zuerst per HALD CLUT in Lightroom gerendert werden.</p>
+        <h3>Verliert die Umwandlung von .xmp zu .cube an Farbqualität?</h3>
+        <p>Nein. Adobe speichert RGBTable-Punkte mit 16-Bit-Präzision. Beim Export als standardmäßige 33³-.cube-Datei mit 6 Nachkommastellen ist die Farbwiedergabe mathematisch präzise und visuell nicht zu unterscheiden.</p>
+        <h3>Werden meine gekauften .xmp-Profile irgendwo hochgeladen?</h3>
+        <p>Niemals. Dekodierung und .cube-Serialisierung laufen zu 100 % lokal im Arbeitsspeicher deines Browsers. Deine Profildateien verlassen deinen Computer oder dein Smartphone nicht.</p>
+        <h3>Welche Ziel-Gittergröße soll ich wählen — 33³ oder 17³?</h3>
+        <p>Wähle 33³ (35.937 Punkte, ~1 MB) für praktisch alle Einsatzzwecke: LUT Camera auf dem iPhone, DaVinci Resolve, Premiere Pro, Final Cut Pro und fast alle externen Kameramonitore. Wähle 17³ nur, wenn ein älterer Hardware-Monitor winzige Dateien verlangt.</p>
+        <h3>Kann ich .xmp-Dateien direkt ohne Konvertierung in LUT Camera auf dem iPhone importieren?</h3>
+        <p>Ja! LUT Camera nutzt exakt denselben crs:RGBTable-Decoder nativ in Swift — importiere .xmp-Profile einfach aus der iOS-Dateien-App und fotografiere sofort live.</p>
+      </article>
+
+      <section aria-labelledby="related-tools-title">
+        <div class="section-head">
+          <h2 id="related-tools-title">Weitere kostenlose Browser-LUT-Tools</h2>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/de/tools/lut-preview/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>Online .cube &amp; .xmp 3D-LUT-Fotovorschau</h3><p>Prüfe deine eigenen .cube- oder Adobe-.xmp-LUTs — oder teste alle 14 Filmlooks von LUT Camera — auf jedem Foto mit Echtzeit-Intensität, Vorher/Nachher-Vergleich und RGB-Histogramm. Nichts wird hochgeladen.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
+        <a class="tool-card" href="/LUTCamera/de/tools/cube-resizer/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>.cube LUT 65³ → 33³ Resampler &amp; Validator</h3><p>Verkleinere schwere 65-Punkt-.cube-LUTs (~8 MB) zu schnellen, mobiltauglichen 33³- (~1 MB) oder 17³-LUTs, repariere defekte Header, konvertiere 1D-LUTs in 3D und prüfe das Farb-Delta — 100 % lokal.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/de/">PhotoBorder</a></span><span><a href="/LUTCamera/de/tools/lut-preview/">Kostenlose LUT-Tools</a> · <a href="/LUTCamera/de/support/">Hilfe &amp; Support</a> · <a href="/LUTCamera/de/privacy/">Datenschutzrichtlinie</a> · <a href="/LUTCamera/de/terms/">Pro-Nutzungsbedingungen</a></span></footer>
+  </div>
+</body>
+</html>

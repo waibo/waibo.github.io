@@ -67,12 +67,64 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"ja","url":"https://nicerhythm.net/LUTCamera/ja/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ja_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ja/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/darkroom-exif.webp"],"description":"お気に入りの .cube LUT や Adobe .xmp 拡張プロファイルを iPhone カメラに読み込み、ファインダーで仕上がりをリアルタイム確認。14 種のフィルムルック、48MP HEIC・12MP Bayer RAW DNG 同時保存、暗室 RGB ヒストグラム搭載。","featureList":["自分の LUT をそのままファインダーに","14 種類の内蔵フィルムルック","オリジナルや RAW も同時に保存","48MP と滑らかなアークズーム","EXIF 表示と暗室エディタ","すべてデバイス上で処理"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ja/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"自分の LUT を読み込むには？","acceptedAnswer":{"@type":"Answer","text":"フィルタバーの「マイ LUT」をタップし、「LUT を読み込む」から「ファイル」で .cube ファイルまたは Adobe 拡張プロファイル（.xmp）を選びます（1 ファイル 20 MB まで）。ファイルはデバイス上で解析されて 33³ のルックアップテーブルに変換され、アップロードはされません。読み込んだ LUT はフィルタバーに表示され、ファインダーにそのまま反映されます。 Lightroom のスライダー設定だけを含む .xmp プリセットには 3D LUT テーブルがないため読み込めません。「プレーンテキストではありません」と表示される .cube ファイルは、UTF-8 テキストとして書き出し直してください。"}},{"@type":"Question","name":"フィルタの強さの調整や、元の画との比較は？","acceptedAnswer":{"@type":"Answer","text":"フィルタを選んだあと、もう一度タップすると強さを調整できます。ファインダーを長押しするとフィルタなしの画を確認でき、指を離すと元に戻ります。外部の LUT は 40〜60% くらいの強さが自然に見えることが多いです。"}},{"@type":"Question","name":"無料版でできることと、Pro で増えることは？","acceptedAnswer":{"@type":"Answer","text":"無料版では、14 種類すべての内蔵フィルタ、24fps ライブフィルタバー、HEIC 原本の同時保存、48MP 撮影、暗室プレビュー、カスタム LUT 1 個（いつでも入れ替え可能）が使え、1 日 6 枚まで撮影できます。回数はデバイスのローカル日付に従い、午前 0 時にリセットされます。原本も同時保存した場合、仕上がり写真と原本を合わせて 1 枚と数えます。 Pro では、撮影回数が無制限になり、高速連写（2/3/5/10 枚/秒）、RAW DNG の同時保存、最大 50 個のカスタム LUT とデバイス間の iCloud 同期、暗室でのライト調整の保存が使えます。"}},{"@type":"Question","name":"オリジナルや RAW も保存するには？","acceptedAnswer":{"@type":"Answer","text":"ファインダー上部の画質ボタン（「12MP」などと表示）をタップし、「オリジナルの保存」から選びます： 仕上がり写真のみ保存 ：LUT を適用した写真だけを保存します。; HEIC 原本も保存 ：フィルタなしの原本も保存します。無料で使えます。; RAW DNG も保存 ：Lightroom などで編集できる 12MP の標準 DNG も保存します。Pro 機能で、RAW 撮影に対応する背面レンズで使えます。"}},{"@type":"Question","name":"48MP の項目がないのはなぜ？","acceptedAnswer":{"@type":"Answer","text":"48MP は、4800 万画素撮影に対応するデバイスとレンズでのみ表示されます。前面カメラなど対応していないレンズでは、画質メニューに 12MP だけが表示されます。"}},{"@type":"Question","name":"最近撮った写真や暗室エディタはどこにありますか？","acceptedAnswer":{"@type":"Answer","text":"撮影後、左下のサムネールをタップすると、Apple「写真」から最近の撮影を直接見返せます。焦点距離、絞り、シャッタースピード、ISO、解像度などの EXIF 情報も等幅フォントで表示されます。右上のスライダーアイコンをタップすると内蔵の暗室エディタが開き、リアルタイム RGB ヒストグラム、ワンタップ透明感、6 つのライト調整スライダー、LUT の切り替えが使えます。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"自分の LUT を読み込むには？","acceptedAnswer":{"@type":"Answer","text":"フィルタバーの「マイ LUT」をタップし、「LUT を読み込む」から「ファイル」で .cube ファイルまたは Adobe 拡張プロファイル（.xmp）を選びます（1 ファイル 20 MB まで）。ファイルはデバイス上で解析されて 33³ のルックアップテーブルに変換され、アップロードはされません。読み込んだ LUT はフィルタバーに表示され、ファインダーにそのまま反映されます。 Lightroom のスライダー設定だけを含む .xmp プリセットには 3D LUT テーブルがないため読み込めません。「プレーンテキストではありません」と表示される .cube ファイルは、UTF-8 テキストとして書き出し直してください。"}},{"@type":"Question","name":"フィルタの強さの調整や、元の画との比較は？","acceptedAnswer":{"@type":"Answer","text":"フィルタを選んだあと、もう一度タップすると強さを調整できます。ファインダーを長押しするとフィルタなしの画を確認でき、指を離すと元に戻ります。外部の LUT は 40〜60% くらいの強さが自然に見えることが多いです。"}},{"@type":"Question","name":"無料版でできることと、Pro で増えることは？","acceptedAnswer":{"@type":"Answer","text":"無料版では、14 種類すべての内蔵フィルタ、24fps ライブフィルタバー、HEIC 原本の同時保存、48MP 撮影、暗室プレビュー、カスタム LUT 1 個（いつでも入れ替え可能）が使え、1 日 6 枚まで撮影できます。回数はデバイスのローカル日付に従い、午前 0 時にリセットされます。原本も同時保存した場合、仕上がり写真と原本を合わせて 1 枚と数えます。 Pro では、撮影回数が無制限になり、高速連写（2/3/5/10 枚/秒）、RAW DNG の同時保存、最大 50 個のカスタム LUT とデバイス間の iCloud 同期、暗室でのライト調整の保存が使えます。"}},{"@type":"Question","name":"オリジナルや RAW も保存するには？","acceptedAnswer":{"@type":"Answer","text":"ファインダー上部の画質ボタン（「12MP」などと表示）をタップし、「オリジナルの保存」から選びます： 仕上がり写真のみ保存 ：LUT を適用した写真だけを保存します。 HEIC 原本も保存 ：フィルタなしの原本も保存します。無料で使えます。 RAW DNG も保存 ：Lightroom などで編集できる 12MP の標準 DNG も保存します。Pro 機能で、RAW 撮影に対応する背面レンズで使えます。"}},{"@type":"Question","name":"48MP の項目がないのはなぜ？","acceptedAnswer":{"@type":"Answer","text":"48MP は、4800 万画素撮影に対応するデバイスとレンズでのみ表示されます。前面カメラなど対応していないレンズでは、画質メニューに 12MP だけが表示されます。"}},{"@type":"Question","name":"最近撮った写真や暗室エディタはどこにありますか？","acceptedAnswer":{"@type":"Answer","text":"撮影後、左下のサムネールをタップすると、Apple「写真」から最近の撮影を直接見返せます。焦点距離、絞り、シャッタースピード、ISO、解像度などの EXIF 情報も等幅フォントで表示されます。右上のスライダーアイコンをタップすると内蔵の暗室エディタが開き、リアルタイム RGB ヒストグラム、ワンタップ透明感、6 つのライト調整スライダー、LUT の切り替えが使えます。"}}]}</script>
 </head>
 <body>
   <div class="wrap wide">
@@ -80,6 +132,7 @@
       <a class="brand" href="/LUTCamera/ja/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ja/tools/lut-preview/">無料 LUT ツール</a>
           <a href="/LUTCamera/ja/support/">ヘルプとサポート</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -93,7 +146,7 @@
         <p class="tagline">カスタム LUT と RAW のフィルムカメラ</p>
         <div class="hero-actions">
           <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ja_home&mt=8" target="_blank" rel="noopener">App Store からダウンロード</a>
-          <a class="button secondary" href="/LUTCamera/ja/support/">ヘルプ・FAQ</a>
+          <a class="button secondary" href="/LUTCamera/ja/tools/lut-preview/">無料 LUT ツール</a>
         </div>
         <p class="trial-note">無料ダウンロード · 1日6枚まで無料 · 月額・年額 Pro は7日間無料トライアル付き</p>
       </section>
@@ -108,6 +161,18 @@
         <figure><img src="/LUTCamera/assets/gallery/ja/film-looks.webp" alt="ポートレートフィルム、鮮やかポジ、ティール＆オレンジ、モノクロなど 14 種の内蔵スタイル" loading="eager" width="420" height="913"><figcaption>内蔵フィルムルック 14 種類</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ja/raw-heic.webp" alt="LUT 適用後の写真と同時にオリジナル HEIC または 12MP Bayer RAW DNG を保存" loading="lazy" width="420" height="913"><figcaption>48MP HEIC・12MP RAW DNG 同時保存</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ja/darkroom-exif.webp" alt="撮影データ EXIF 表示、リアルタイム RGB ヒストグラム、6 つの暗室ライト調整スライダー" loading="lazy" width="420" height="913"><figcaption>EXIF 情報と暗室トーン補正</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">無料オンライン 3D LUT ツール</h2>
+          <p>.cube / .xmp LUT のリアルタイムプレビュー、Adobe 拡張プロファイルの変換、65³ LUT のスマホ向け最適化をブラウザ完結・完全プライベートで。</p>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/ja/tools/lut-preview/"><span class="badge">100% ブラウザローカル処理 · アップロード一切なし</span><h3>.cube / .xmp 3D LUT オンラインプレビュー</h3><p>お手持ちの .cube や Adobe .xmp LUT、または LUT カメラ内蔵 14 種のフィルムルックを好きな写真で即確認。強度調整・分割比較・RGB ヒストグラム対応、画像は一切アップロードされません。</p><span class="guide-more">無料ツールを開く →</span></a>
+        <a class="tool-card" href="/LUTCamera/ja/tools/xmp-to-cube/"><span class="badge">100% ブラウザローカル処理 · アップロード一切なし</span><h3>Adobe .xmp → .cube 3D LUT 変換ツール</h3><p>Adobe Camera Raw / Lightroom 拡張プロファイル（.xmp）内の 3D RGBTable をローカル復号し、iPhone カメラ・DaVinci Resolve・Premiere Pro・Final Cut Pro で使える標準 .cube LUT へ変換します。</p><span class="guide-more">無料ツールを開く →</span></a>
+        <a class="tool-card" href="/LUTCamera/ja/tools/cube-resizer/"><span class="badge">100% ブラウザローカル処理 · アップロード一切なし</span><h3>65点 → 33点 .cube LUT リサイズ＆検証修復ツール</h3><p>約 8 MB の 65³ .cube LUT を軽量な 33³（約 1 MB）や 17³ へ圧縮変換。破損ヘッダーの修正、1D LUT の 3D 変換、最大色差（Delta）チェックまで 100% ローカルで完了します。</p><span class="guide-more">無料ツールを開く →</span></a>
         </div>
       </section>
 
@@ -135,7 +200,7 @@
         <details open><summary>自分の LUT を読み込むには？</summary><p>フィルタバーの「マイ LUT」をタップし、「LUT を読み込む」から「ファイル」で .cube ファイルまたは Adobe 拡張プロファイル（.xmp）を選びます（1 ファイル 20 MB まで）。ファイルはデバイス上で解析されて 33³ のルックアップテーブルに変換され、アップロードはされません。読み込んだ LUT はフィルタバーに表示され、ファインダーにそのまま反映されます。 Lightroom のスライダー設定だけを含む .xmp プリセットには 3D LUT テーブルがないため読み込めません。「プレーンテキストではありません」と表示される .cube ファイルは、UTF-8 テキストとして書き出し直してください。</p></details>
         <details><summary>フィルタの強さの調整や、元の画との比較は？</summary><p>フィルタを選んだあと、もう一度タップすると強さを調整できます。ファインダーを長押しするとフィルタなしの画を確認でき、指を離すと元に戻ります。外部の LUT は 40〜60% くらいの強さが自然に見えることが多いです。</p></details>
         <details><summary>無料版でできることと、Pro で増えることは？</summary><p>無料版では、14 種類すべての内蔵フィルタ、24fps ライブフィルタバー、HEIC 原本の同時保存、48MP 撮影、暗室プレビュー、カスタム LUT 1 個（いつでも入れ替え可能）が使え、1 日 6 枚まで撮影できます。回数はデバイスのローカル日付に従い、午前 0 時にリセットされます。原本も同時保存した場合、仕上がり写真と原本を合わせて 1 枚と数えます。 Pro では、撮影回数が無制限になり、高速連写（2/3/5/10 枚/秒）、RAW DNG の同時保存、最大 50 個のカスタム LUT とデバイス間の iCloud 同期、暗室でのライト調整の保存が使えます。</p></details>
-        <details><summary>オリジナルや RAW も保存するには？</summary><p>ファインダー上部の画質ボタン（「12MP」などと表示）をタップし、「オリジナルの保存」から選びます： 仕上がり写真のみ保存 ：LUT を適用した写真だけを保存します。; HEIC 原本も保存 ：フィルタなしの原本も保存します。無料で使えます。; RAW DNG も保存 ：Lightroom などで編集できる 12MP の標準 DNG も保存します。Pro 機能で、RAW 撮影に対応する背面レンズで使えます。</p></details>
+        <details><summary>オリジナルや RAW も保存するには？</summary><p>ファインダー上部の画質ボタン（「12MP」などと表示）をタップし、「オリジナルの保存」から選びます： 仕上がり写真のみ保存 ：LUT を適用した写真だけを保存します。 HEIC 原本も保存 ：フィルタなしの原本も保存します。無料で使えます。 RAW DNG も保存 ：Lightroom などで編集できる 12MP の標準 DNG も保存します。Pro 機能で、RAW 撮影に対応する背面レンズで使えます。</p></details>
         <details><summary>48MP の項目がないのはなぜ？</summary><p>48MP は、4800 万画素撮影に対応するデバイスとレンズでのみ表示されます。前面カメラなど対応していないレンズでは、画質メニューに 12MP だけが表示されます。</p></details>
         <details><summary>最近撮った写真や暗室エディタはどこにありますか？</summary><p>撮影後、左下のサムネールをタップすると、Apple「写真」から最近の撮影を直接見返せます。焦点距離、絞り、シャッタースピード、ISO、解像度などの EXIF 情報も等幅フォントで表示されます。右上のスライダーアイコンをタップすると内蔵の暗室エディタが開き、リアルタイム RGB ヒストグラム、ワンタップ透明感、6 つのライト調整スライダー、LUT の切り替えが使えます。</p></details>
         </div>
@@ -150,7 +215,7 @@
         <a class="button secondary" href="https://photoborder.net/ja/">PhotoBorder を見る →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ja/">PhotoBorder</a></span><span><a href="/LUTCamera/ja/support/">ヘルプとサポート</a> · <a href="/LUTCamera/ja/privacy/">プライバシーポリシー</a> · <a href="/LUTCamera/ja/terms/">Pro 利用規約</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ja/">PhotoBorder</a></span><span><a href="/LUTCamera/ja/tools/lut-preview/">無料 LUT ツール</a> · <a href="/LUTCamera/ja/support/">ヘルプとサポート</a> · <a href="/LUTCamera/ja/privacy/">プライバシーポリシー</a> · <a href="/LUTCamera/ja/terms/">Pro 利用規約</a></span></footer>
   </div>
 </body>
 </html>

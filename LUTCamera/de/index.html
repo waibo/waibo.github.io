@@ -67,12 +67,64 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"de","url":"https://nicerhythm.net/LUTCamera/de/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_de_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/de/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/de/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/de/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/de/darkroom-exif.webp"],"description":"Importiere eigene .cube-LUTs oder Adobe-.xmp-Profile und sieh den fertigen Filmlook live im iPhone-Sucher. 14 Filmlooks, 48MP HEIC, 12MP Bayer RAW DNG, Dunkelkammer mit RGB-Histogramm, 100 % lokal.","featureList":["Deine LUTs live im Sucher","14 integrierte Film-Looks","Original oder RAW zusätzlich sichern","48 MP & flüssiger Bogenzoom","EXIF-Daten & Dunkelkammer-Editor","Alles auf deinem Gerät"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/de/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie importiere ich meinen eigenen LUT?","acceptedAnswer":{"@type":"Answer","text":"Tippe in der Filterleiste auf „Meine LUTs“ und dann auf „LUT importieren“ und wähle in Dateien eine .cube-Datei oder ein Adobe-erweitertes Profil (.xmp), jeweils bis 20 MB. Die Datei wird auf deinem Gerät ausgewertet und in eine 33³-Nachschlagetabelle umgewandelt, ohne Upload. Danach erscheint sie in der Filterleiste und wirkt live im Sucher. .xmp-Vorgaben, die nur Lightroom-Regler enthalten, haben keine 3D-LUT-Tabelle und lassen sich nicht importieren. Wird eine .cube-Datei als „kein reiner Text“ gemeldet, exportiere sie erneut als UTF-8-Text."}},{"@type":"Question","name":"Wie stelle ich die Filterstärke ein oder vergleiche mit dem Original?","acceptedAnswer":{"@type":"Answer","text":"Wähle einen Filter und tippe ihn erneut an, um die Stärke einzustellen. Halte den Sucher gedrückt, um das ungefilterte Bild zu sehen; lass los, um zurückzukehren. Externe LUTs wirken oft bei 40–60 % am natürlichsten."}},{"@type":"Question","name":"Was ist kostenlos, und was bietet Pro zusätzlich?","acceptedAnswer":{"@type":"Answer","text":"Die kostenlose Version enthält alle 14 integrierten Filter, die 24-fps-Live-Filterleiste, das zusätzliche Sichern eines HEIC-Originals, Aufnahmen mit 48 MP, die Dunkelkammer-Vorschau und 1 eigenen LUT (jederzeit austauschbar), mit 6 Aufnahmen pro Tag. Das Kontingent richtet sich nach dem lokalen Datum deines Geräts und wird um Mitternacht zurückgesetzt. Sicherst du das Original zusätzlich, zählen fertiges Foto und Original zusammen als eine Aufnahme. Pro bietet unbegrenzte Aufnahmen, Highspeed-Serienaufnahmen (2/3/5/10 fps), das zusätzliche Sichern eines RAW-DNG, bis zu 50 eigene LUTs mit iCloud-Synchronisierung zwischen deinen Geräten sowie das Sichern von Dunkelkammer-Lichtanpassungen."}},{"@type":"Question","name":"Wie sichere ich zusätzlich das Original oder RAW?","acceptedAnswer":{"@type":"Answer","text":"Tippe auf die Qualitätstaste über dem Sucher (sie zeigt z. B. „12MP“) und wähle unter „Original speichern“: Nur fertiges Foto speichern : sichert nur das Foto mit deinem LUT.; HEIC-Original zusätzlich speichern : sichert zusätzlich ein ungefiltertes Original. Kostenlos.; RAW-DNG zusätzlich speichern : sichert zusätzlich ein standardmäßiges 12-MP-DNG zur Bearbeitung in Apps wie Lightroom. Eine Pro-Funktion, verfügbar auf Rückkameras mit RAW-Unterstützung."}},{"@type":"Question","name":"Warum gibt es keine 48-MP-Option?","acceptedAnswer":{"@type":"Answer","text":"48 MP erscheint nur auf Geräten und Objektiven, die Aufnahmen mit 48 Megapixeln unterstützen. Bei anderen Objektiven, etwa der Frontkamera, zeigt das Qualitätsmenü nur 12MP."}},{"@type":"Question","name":"Wo finde ich meine letzten Fotos und den Dunkelkammer-Editor?","acceptedAnswer":{"@type":"Answer","text":"Tippe nach der Aufnahme unten links auf die Miniatur, um deine letzten Aufnahmen direkt aus Apple Fotos anzusehen – inklusive EXIF-Daten in Festbreitenschrift (Brennweite, Blende, Belichtungszeit, ISO und Auflösung). Tippe oben rechts auf das Regler-Symbol, um den integrierten Dunkelkammer-Editor mit Live-RGB-Histogramm, Auto-Klarheit, 6 Lichtreglern und direktem LUT-Wechsel zu öffnen."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Wie importiere ich meinen eigenen LUT?","acceptedAnswer":{"@type":"Answer","text":"Tippe in der Filterleiste auf „Meine LUTs“ und dann auf „LUT importieren“ und wähle in Dateien eine .cube-Datei oder ein Adobe-erweitertes Profil (.xmp), jeweils bis 20 MB. Die Datei wird auf deinem Gerät ausgewertet und in eine 33³-Nachschlagetabelle umgewandelt, ohne Upload. Danach erscheint sie in der Filterleiste und wirkt live im Sucher. .xmp-Vorgaben, die nur Lightroom-Regler enthalten, haben keine 3D-LUT-Tabelle und lassen sich nicht importieren. Wird eine .cube-Datei als „kein reiner Text“ gemeldet, exportiere sie erneut als UTF-8-Text."}},{"@type":"Question","name":"Wie stelle ich die Filterstärke ein oder vergleiche mit dem Original?","acceptedAnswer":{"@type":"Answer","text":"Wähle einen Filter und tippe ihn erneut an, um die Stärke einzustellen. Halte den Sucher gedrückt, um das ungefilterte Bild zu sehen; lass los, um zurückzukehren. Externe LUTs wirken oft bei 40–60 % am natürlichsten."}},{"@type":"Question","name":"Was ist kostenlos, und was bietet Pro zusätzlich?","acceptedAnswer":{"@type":"Answer","text":"Die kostenlose Version enthält alle 14 integrierten Filter, die 24-fps-Live-Filterleiste, das zusätzliche Sichern eines HEIC-Originals, Aufnahmen mit 48 MP, die Dunkelkammer-Vorschau und 1 eigenen LUT (jederzeit austauschbar), mit 6 Aufnahmen pro Tag. Das Kontingent richtet sich nach dem lokalen Datum deines Geräts und wird um Mitternacht zurückgesetzt. Sicherst du das Original zusätzlich, zählen fertiges Foto und Original zusammen als eine Aufnahme. Pro bietet unbegrenzte Aufnahmen, Highspeed-Serienaufnahmen (2/3/5/10 fps), das zusätzliche Sichern eines RAW-DNG, bis zu 50 eigene LUTs mit iCloud-Synchronisierung zwischen deinen Geräten sowie das Sichern von Dunkelkammer-Lichtanpassungen."}},{"@type":"Question","name":"Wie sichere ich zusätzlich das Original oder RAW?","acceptedAnswer":{"@type":"Answer","text":"Tippe auf die Qualitätstaste über dem Sucher (sie zeigt z. B. „12MP“) und wähle unter „Original speichern“: Nur fertiges Foto speichern : sichert nur das Foto mit deinem LUT. HEIC-Original zusätzlich speichern : sichert zusätzlich ein ungefiltertes Original. Kostenlos. RAW-DNG zusätzlich speichern : sichert zusätzlich ein standardmäßiges 12-MP-DNG zur Bearbeitung in Apps wie Lightroom. Eine Pro-Funktion, verfügbar auf Rückkameras mit RAW-Unterstützung."}},{"@type":"Question","name":"Warum gibt es keine 48-MP-Option?","acceptedAnswer":{"@type":"Answer","text":"48 MP erscheint nur auf Geräten und Objektiven, die Aufnahmen mit 48 Megapixeln unterstützen. Bei anderen Objektiven, etwa der Frontkamera, zeigt das Qualitätsmenü nur 12MP."}},{"@type":"Question","name":"Wo finde ich meine letzten Fotos und den Dunkelkammer-Editor?","acceptedAnswer":{"@type":"Answer","text":"Tippe nach der Aufnahme unten links auf die Miniatur, um deine letzten Aufnahmen direkt aus Apple Fotos anzusehen – inklusive EXIF-Daten in Festbreitenschrift (Brennweite, Blende, Belichtungszeit, ISO und Auflösung). Tippe oben rechts auf das Regler-Symbol, um den integrierten Dunkelkammer-Editor mit Live-RGB-Histogramm, Auto-Klarheit, 6 Lichtreglern und direktem LUT-Wechsel zu öffnen."}}]}</script>
 </head>
 <body>
   <div class="wrap wide">
@@ -80,6 +132,7 @@
       <a class="brand" href="/LUTCamera/de/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/de/tools/lut-preview/">Kostenlose LUT-Tools</a>
           <a href="/LUTCamera/de/support/">Hilfe &amp; Support</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -93,7 +146,7 @@
         <p class="tagline">Filmkamera mit eigenen LUTs und RAW</p>
         <div class="hero-actions">
           <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_de_home&mt=8" target="_blank" rel="noopener">Im App Store laden</a>
-          <a class="button secondary" href="/LUTCamera/de/support/">Hilfe &amp; FAQ</a>
+          <a class="button secondary" href="/LUTCamera/de/tools/lut-preview/">Kostenlose LUT-Tools</a>
         </div>
         <p class="trial-note">Kostenloser Download · 6 Aufnahmen/Tag gratis · Pro Monat &amp; Jahr inkl. 7 Tage gratis testen</p>
       </section>
@@ -108,6 +161,18 @@
         <figure><img src="/LUTCamera/assets/gallery/de/film-looks.webp" alt="14 eingebaute Filmstile wie Portrait Film, Vivid Slide, Teal &amp; Orange und Schwarz-Weiß" loading="eager" width="420" height="913"><figcaption>14 integrierte Filmlooks</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/de/raw-heic.webp" alt="Qualitätsmenü zum gleichzeitigen Speichern von Original-HEIC oder 12MP Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/de/darkroom-exif.webp" alt="Letzte Aufnahmen mit EXIF-Daten, Live-RGB-Histogramm und 6 Lichtreglern" loading="lazy" width="420" height="913"><figcaption>EXIF-Daten &amp; Dunkelkammer</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">Kostenlose Online-3D-LUT-Tools</h2>
+          <p>.cube- und .xmp-LUTs live testen, Adobe-Enhanced-Profile konvertieren und 65³-LUTs für Mobilgeräte optimieren — 100 % privat im Browser.</p>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/de/tools/lut-preview/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>Online .cube &amp; .xmp 3D-LUT-Fotovorschau</h3><p>Prüfe deine eigenen .cube- oder Adobe-.xmp-LUTs — oder teste alle 14 Filmlooks von LUT Camera — auf jedem Foto mit Echtzeit-Intensität, Vorher/Nachher-Vergleich und RGB-Histogramm. Nichts wird hochgeladen.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
+        <a class="tool-card" href="/LUTCamera/de/tools/xmp-to-cube/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>Adobe .xmp zu .cube 3D-LUT-Konverter</h3><p>Dekodiere 3D-RGBTables aus Adobe Camera Raw &amp; Lightroom Enhanced Profiles (.xmp) in saubere, universelle .cube-LUTs für iPhone-Kameras, DaVinci Resolve, Premiere Pro und Final Cut Pro — ohne Upload.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
+        <a class="tool-card" href="/LUTCamera/de/tools/cube-resizer/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>.cube LUT 65³ → 33³ Resampler &amp; Validator</h3><p>Verkleinere schwere 65-Punkt-.cube-LUTs (~8 MB) zu schnellen, mobiltauglichen 33³- (~1 MB) oder 17³-LUTs, repariere defekte Header, konvertiere 1D-LUTs in 3D und prüfe das Farb-Delta — 100 % lokal.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
         </div>
       </section>
 
@@ -135,7 +200,7 @@
         <details open><summary>Wie importiere ich meinen eigenen LUT?</summary><p>Tippe in der Filterleiste auf „Meine LUTs“ und dann auf „LUT importieren“ und wähle in Dateien eine .cube-Datei oder ein Adobe-erweitertes Profil (.xmp), jeweils bis 20 MB. Die Datei wird auf deinem Gerät ausgewertet und in eine 33³-Nachschlagetabelle umgewandelt, ohne Upload. Danach erscheint sie in der Filterleiste und wirkt live im Sucher. .xmp-Vorgaben, die nur Lightroom-Regler enthalten, haben keine 3D-LUT-Tabelle und lassen sich nicht importieren. Wird eine .cube-Datei als „kein reiner Text“ gemeldet, exportiere sie erneut als UTF-8-Text.</p></details>
         <details><summary>Wie stelle ich die Filterstärke ein oder vergleiche mit dem Original?</summary><p>Wähle einen Filter und tippe ihn erneut an, um die Stärke einzustellen. Halte den Sucher gedrückt, um das ungefilterte Bild zu sehen; lass los, um zurückzukehren. Externe LUTs wirken oft bei 40–60 % am natürlichsten.</p></details>
         <details><summary>Was ist kostenlos, und was bietet Pro zusätzlich?</summary><p>Die kostenlose Version enthält alle 14 integrierten Filter, die 24-fps-Live-Filterleiste, das zusätzliche Sichern eines HEIC-Originals, Aufnahmen mit 48 MP, die Dunkelkammer-Vorschau und 1 eigenen LUT (jederzeit austauschbar), mit 6 Aufnahmen pro Tag. Das Kontingent richtet sich nach dem lokalen Datum deines Geräts und wird um Mitternacht zurückgesetzt. Sicherst du das Original zusätzlich, zählen fertiges Foto und Original zusammen als eine Aufnahme. Pro bietet unbegrenzte Aufnahmen, Highspeed-Serienaufnahmen (2/3/5/10 fps), das zusätzliche Sichern eines RAW-DNG, bis zu 50 eigene LUTs mit iCloud-Synchronisierung zwischen deinen Geräten sowie das Sichern von Dunkelkammer-Lichtanpassungen.</p></details>
-        <details><summary>Wie sichere ich zusätzlich das Original oder RAW?</summary><p>Tippe auf die Qualitätstaste über dem Sucher (sie zeigt z. B. „12MP“) und wähle unter „Original speichern“: Nur fertiges Foto speichern : sichert nur das Foto mit deinem LUT.; HEIC-Original zusätzlich speichern : sichert zusätzlich ein ungefiltertes Original. Kostenlos.; RAW-DNG zusätzlich speichern : sichert zusätzlich ein standardmäßiges 12-MP-DNG zur Bearbeitung in Apps wie Lightroom. Eine Pro-Funktion, verfügbar auf Rückkameras mit RAW-Unterstützung.</p></details>
+        <details><summary>Wie sichere ich zusätzlich das Original oder RAW?</summary><p>Tippe auf die Qualitätstaste über dem Sucher (sie zeigt z. B. „12MP“) und wähle unter „Original speichern“: Nur fertiges Foto speichern : sichert nur das Foto mit deinem LUT. HEIC-Original zusätzlich speichern : sichert zusätzlich ein ungefiltertes Original. Kostenlos. RAW-DNG zusätzlich speichern : sichert zusätzlich ein standardmäßiges 12-MP-DNG zur Bearbeitung in Apps wie Lightroom. Eine Pro-Funktion, verfügbar auf Rückkameras mit RAW-Unterstützung.</p></details>
         <details><summary>Warum gibt es keine 48-MP-Option?</summary><p>48 MP erscheint nur auf Geräten und Objektiven, die Aufnahmen mit 48 Megapixeln unterstützen. Bei anderen Objektiven, etwa der Frontkamera, zeigt das Qualitätsmenü nur 12MP.</p></details>
         <details><summary>Wo finde ich meine letzten Fotos und den Dunkelkammer-Editor?</summary><p>Tippe nach der Aufnahme unten links auf die Miniatur, um deine letzten Aufnahmen direkt aus Apple Fotos anzusehen – inklusive EXIF-Daten in Festbreitenschrift (Brennweite, Blende, Belichtungszeit, ISO und Auflösung). Tippe oben rechts auf das Regler-Symbol, um den integrierten Dunkelkammer-Editor mit Live-RGB-Histogramm, Auto-Klarheit, 6 Lichtreglern und direktem LUT-Wechsel zu öffnen.</p></details>
         </div>
@@ -150,7 +215,7 @@
         <a class="button secondary" href="https://photoborder.net/de/">PhotoBorder entdecken →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/de/">PhotoBorder</a></span><span><a href="/LUTCamera/de/support/">Hilfe &amp; Support</a> · <a href="/LUTCamera/de/privacy/">Datenschutzrichtlinie</a> · <a href="/LUTCamera/de/terms/">Pro-Nutzungsbedingungen</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/de/">PhotoBorder</a></span><span><a href="/LUTCamera/de/tools/lut-preview/">Kostenlose LUT-Tools</a> · <a href="/LUTCamera/de/support/">Hilfe &amp; Support</a> · <a href="/LUTCamera/de/privacy/">Datenschutzrichtlinie</a> · <a href="/LUTCamera/de/terms/">Pro-Nutzungsbedingungen</a></span></footer>
   </div>
 </body>
 </html>

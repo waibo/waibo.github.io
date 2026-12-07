@@ -67,12 +67,64 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"id","url":"https://nicerhythm.net/LUTCamera/id/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_id_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/id/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/id/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/id/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/id/darkroom-exif.webp"],"description":"Impor file .cube atau Adobe .xmp Enhanced Profile milikmu dan lihat warna film langsung di jendela bidik iPhone. 14 gaya film, 48MP HEIC, 12MP Bayer RAW DNG, kamar gelap dengan histogram RGB, 100% di perangkat.","featureList":["LUT Anda, langsung di jendela bidik","14 tampilan film bawaan","Simpan foto asli atau RAW juga","48MP & zoom busur yang mulus","Spesifikasi EXIF & editor Kamar Gelap","Semua diproses di perangkat Anda"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/id/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara mengimpor LUT saya sendiri?","acceptedAnswer":{"@type":"Answer","text":"Ketuk “LUT Saya” di strip filter, lalu ketuk “Impor LUT”, dan pilih file .cube atau Profil Disempurnakan Adobe (.xmp) dari File, masing-masing hingga 20 MB. File diproses di perangkat Anda dan dikonversi menjadi tabel pencarian 33³ tanpa unggahan apa pun. LUT tersebut kemudian muncul di strip filter dan langsung bekerja di jendela bidik. Preset .xmp yang hanya berisi pengaturan penggeser Lightroom tidak memiliki tabel 3D LUT dan tidak dapat diimpor. Jika file .cube dilaporkan bukan teks biasa, ekspor ulang sebagai teks UTF-8."}},{"@type":"Question","name":"Bagaimana cara mengatur kekuatan filter atau membandingkan dengan aslinya?","acceptedAnswer":{"@type":"Answer","text":"Pilih sebuah filter, lalu ketuk lagi untuk mengatur kekuatannya. Sentuh dan tahan jendela bidik untuk melihat tampilan tanpa filter; lepaskan untuk kembali. LUT eksternal sering kali terlihat paling alami pada kekuatan 40–60%."}},{"@type":"Question","name":"Apa yang gratis, dan apa tambahan di Pro?","acceptedAnswer":{"@type":"Answer","text":"Versi gratis mencakup seluruh 14 filter bawaan, strip filter langsung 24fps, menyimpan HEIC asli bersamaan, pemotretan 48MP, pratinjau Kamar Gelap, dan 1 LUT kustom (dapat diganti kapan saja), dengan batas 6 jepretan per hari. Kuota mengikuti tanggal lokal perangkat Anda dan direset pada tengah malam. Saat Anda juga menyimpan foto asli, foto hasil akhir dan foto asli bersama-sama dihitung sebagai satu jepretan. Pro menambahkan jepretan tanpa batas, pemotretan beruntun cepat (2/3/5/10 fps), menyimpan RAW DNG bersamaan, hingga 50 LUT kustom dengan sinkronisasi iCloud antar perangkat Anda, serta menyimpan penyesuaian cahaya Kamar Gelap."}},{"@type":"Question","name":"Bagaimana cara menyimpan foto asli atau RAW juga?","acceptedAnswer":{"@type":"Answer","text":"Ketuk tombol kualitas di atas jendela bidik (menampilkan teks seperti “12MP”) lalu pilih di bawah Simpan asli: Simpan foto hasil saja : hanya menyimpan foto yang sudah diterapkan LUT.; Simpan juga HEIC asli : menyimpan pula foto asli tanpa filter. Gratis digunakan.; Simpan juga RAW DNG : menyimpan pula file DNG standar 12MP untuk diedit di aplikasi seperti Lightroom. Ini adalah fitur Pro, tersedia pada lensa belakang yang mendukung pengambilan RAW."}},{"@type":"Question","name":"Mengapa tidak ada opsi 48MP?","acceptedAnswer":{"@type":"Answer","text":"Opsi 48MP hanya muncul pada perangkat dan lensa yang mendukung pemotretan 48 megapiksel. Pada lensa lain, seperti kamera depan, menu kualitas hanya menampilkan 12MP."}},{"@type":"Question","name":"Di mana saya bisa menemukan foto terbaru dan editor Kamar Gelap?","acceptedAnswer":{"@type":"Answer","text":"Setelah memotret, ketuk gambar mini di kiri bawah untuk menelusuri jepretan terbaru langsung dari Apple Foto, lengkap dengan spesifikasi EXIF berjarak tetap (panjang fokus, bukaan, kecepatan rana, ISO, dan resolusi). Ketuk ikon penggeser di sudut kanan atas untuk membuka editor Kamar Gelap bawaan dengan histogram RGB langsung, Kejernihan Otomatis, 6 penggeser cahaya, dan pergantian LUT langsung."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara mengimpor LUT saya sendiri?","acceptedAnswer":{"@type":"Answer","text":"Ketuk “LUT Saya” di strip filter, lalu ketuk “Impor LUT”, dan pilih file .cube atau Profil Disempurnakan Adobe (.xmp) dari File, masing-masing hingga 20 MB. File diproses di perangkat Anda dan dikonversi menjadi tabel pencarian 33³ tanpa unggahan apa pun. LUT tersebut kemudian muncul di strip filter dan langsung bekerja di jendela bidik. Preset .xmp yang hanya berisi pengaturan penggeser Lightroom tidak memiliki tabel 3D LUT dan tidak dapat diimpor. Jika file .cube dilaporkan bukan teks biasa, ekspor ulang sebagai teks UTF-8."}},{"@type":"Question","name":"Bagaimana cara mengatur kekuatan filter atau membandingkan dengan aslinya?","acceptedAnswer":{"@type":"Answer","text":"Pilih sebuah filter, lalu ketuk lagi untuk mengatur kekuatannya. Sentuh dan tahan jendela bidik untuk melihat tampilan tanpa filter; lepaskan untuk kembali. LUT eksternal sering kali terlihat paling alami pada kekuatan 40–60%."}},{"@type":"Question","name":"Apa yang gratis, dan apa tambahan di Pro?","acceptedAnswer":{"@type":"Answer","text":"Versi gratis mencakup seluruh 14 filter bawaan, strip filter langsung 24fps, menyimpan HEIC asli bersamaan, pemotretan 48MP, pratinjau Kamar Gelap, dan 1 LUT kustom (dapat diganti kapan saja), dengan batas 6 jepretan per hari. Kuota mengikuti tanggal lokal perangkat Anda dan direset pada tengah malam. Saat Anda juga menyimpan foto asli, foto hasil akhir dan foto asli bersama-sama dihitung sebagai satu jepretan. Pro menambahkan jepretan tanpa batas, pemotretan beruntun cepat (2/3/5/10 fps), menyimpan RAW DNG bersamaan, hingga 50 LUT kustom dengan sinkronisasi iCloud antar perangkat Anda, serta menyimpan penyesuaian cahaya Kamar Gelap."}},{"@type":"Question","name":"Bagaimana cara menyimpan foto asli atau RAW juga?","acceptedAnswer":{"@type":"Answer","text":"Ketuk tombol kualitas di atas jendela bidik (menampilkan teks seperti “12MP”) lalu pilih di bawah Simpan asli: Simpan foto hasil saja : hanya menyimpan foto yang sudah diterapkan LUT. Simpan juga HEIC asli : menyimpan pula foto asli tanpa filter. Gratis digunakan. Simpan juga RAW DNG : menyimpan pula file DNG standar 12MP untuk diedit di aplikasi seperti Lightroom. Ini adalah fitur Pro, tersedia pada lensa belakang yang mendukung pengambilan RAW."}},{"@type":"Question","name":"Mengapa tidak ada opsi 48MP?","acceptedAnswer":{"@type":"Answer","text":"Opsi 48MP hanya muncul pada perangkat dan lensa yang mendukung pemotretan 48 megapiksel. Pada lensa lain, seperti kamera depan, menu kualitas hanya menampilkan 12MP."}},{"@type":"Question","name":"Di mana saya bisa menemukan foto terbaru dan editor Kamar Gelap?","acceptedAnswer":{"@type":"Answer","text":"Setelah memotret, ketuk gambar mini di kiri bawah untuk menelusuri jepretan terbaru langsung dari Apple Foto, lengkap dengan spesifikasi EXIF berjarak tetap (panjang fokus, bukaan, kecepatan rana, ISO, dan resolusi). Ketuk ikon penggeser di sudut kanan atas untuk membuka editor Kamar Gelap bawaan dengan histogram RGB langsung, Kejernihan Otomatis, 6 penggeser cahaya, dan pergantian LUT langsung."}}]}</script>
 </head>
 <body>
   <div class="wrap wide">
@@ -80,6 +132,7 @@
       <a class="brand" href="/LUTCamera/id/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/id/tools/lut-preview/">Alat LUT Gratis</a>
           <a href="/LUTCamera/id/support/">Bantuan &amp; Dukungan</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -93,7 +146,7 @@
         <p class="tagline">Kamera Film LUT Kustom &amp;amp; RAW</p>
         <div class="hero-actions">
           <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_id_home&mt=8" target="_blank" rel="noopener">Unduh di App Store</a>
-          <a class="button secondary" href="/LUTCamera/id/support/">Bantuan &amp; FAQ</a>
+          <a class="button secondary" href="/LUTCamera/id/tools/lut-preview/">Alat LUT Gratis</a>
         </div>
         <p class="trial-note">Unduh gratis · 6 foto/hari gratis · Paket Pro bulanan &amp; tahunan termasuk uji coba gratis 7 hari</p>
       </section>
@@ -108,6 +161,18 @@
         <figure><img src="/LUTCamera/assets/gallery/id/film-looks.webp" alt="14 simulasi film bawaan termasuk Portrait Film, Vivid Slide, Teal &amp; Orange, dan hitam-putih" loading="eager" width="420" height="913"><figcaption>14 gaya film bawaan</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/id/raw-heic.webp" alt="Simpan hasil foto bersamaan dengan HEIC asli atau 12MP Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/id/darkroom-exif.webp" alt="Tinjau foto terbaru dengan data EXIF, histogram RGB langsung, dan 6 penggeser cahaya" loading="lazy" width="420" height="913"><figcaption>Info EXIF &amp; kamar gelap</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">Alat 3D LUT Online Gratis</h2>
+          <p>Pratinjau LUT .cube dan .xmp, konversi Adobe Enhanced Profile, dan optimalkan LUT 65³ untuk ponsel — 100% privat di browser Anda.</p>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/id/tools/lut-preview/"><span class="badge">100% Lokal di Browser · Tanpa Unggah File</span><h3>Pratinjau Foto 3D LUT .cube &amp; .xmp Online</h3><p>Uji file .cube atau Adobe .xmp LUT milik Anda sendiri — atau coba semua 14 look film bawaan LUT Camera — pada foto apa pun dengan kontrol intensitas langsung, perbandingan split, dan histogram RGB tanpa unggah ke server.</p><span class="guide-more">Buka alat gratis →</span></a>
+        <a class="tool-card" href="/LUTCamera/id/tools/xmp-to-cube/"><span class="badge">100% Lokal di Browser · Tanpa Unggah File</span><h3>Konverter Adobe .xmp ke .cube 3D LUT</h3><p>Dekode 3D RGBTable dari Adobe Camera Raw &amp; Lightroom Enhanced Profile (.xmp) menjadi file .cube universal yang bersih untuk kamera iPhone, DaVinci Resolve, Premiere Pro, dan Final Cut Pro — tanpa unggah.</p><span class="guide-more">Buka alat gratis →</span></a>
+        <a class="tool-card" href="/LUTCamera/id/tools/cube-resizer/"><span class="badge">100% Lokal di Browser · Tanpa Unggah File</span><h3>Resampler &amp; Validator .cube LUT 65³ → 33³</h3><p>Kecilkan file .cube 65 titik yang berat (~8 MB) menjadi 33³ (~1 MB) atau 17³ yang cepat untuk ponsel, perbaiki header rusak, ubah 1D LUT ke 3D, dan cek delta akurasi warna — 100% lokal.</p><span class="guide-more">Buka alat gratis →</span></a>
         </div>
       </section>
 
@@ -135,7 +200,7 @@
         <details open><summary>Bagaimana cara mengimpor LUT saya sendiri?</summary><p>Ketuk “LUT Saya” di strip filter, lalu ketuk “Impor LUT”, dan pilih file .cube atau Profil Disempurnakan Adobe (.xmp) dari File, masing-masing hingga 20 MB. File diproses di perangkat Anda dan dikonversi menjadi tabel pencarian 33³ tanpa unggahan apa pun. LUT tersebut kemudian muncul di strip filter dan langsung bekerja di jendela bidik. Preset .xmp yang hanya berisi pengaturan penggeser Lightroom tidak memiliki tabel 3D LUT dan tidak dapat diimpor. Jika file .cube dilaporkan bukan teks biasa, ekspor ulang sebagai teks UTF-8.</p></details>
         <details><summary>Bagaimana cara mengatur kekuatan filter atau membandingkan dengan aslinya?</summary><p>Pilih sebuah filter, lalu ketuk lagi untuk mengatur kekuatannya. Sentuh dan tahan jendela bidik untuk melihat tampilan tanpa filter; lepaskan untuk kembali. LUT eksternal sering kali terlihat paling alami pada kekuatan 40–60%.</p></details>
         <details><summary>Apa yang gratis, dan apa tambahan di Pro?</summary><p>Versi gratis mencakup seluruh 14 filter bawaan, strip filter langsung 24fps, menyimpan HEIC asli bersamaan, pemotretan 48MP, pratinjau Kamar Gelap, dan 1 LUT kustom (dapat diganti kapan saja), dengan batas 6 jepretan per hari. Kuota mengikuti tanggal lokal perangkat Anda dan direset pada tengah malam. Saat Anda juga menyimpan foto asli, foto hasil akhir dan foto asli bersama-sama dihitung sebagai satu jepretan. Pro menambahkan jepretan tanpa batas, pemotretan beruntun cepat (2/3/5/10 fps), menyimpan RAW DNG bersamaan, hingga 50 LUT kustom dengan sinkronisasi iCloud antar perangkat Anda, serta menyimpan penyesuaian cahaya Kamar Gelap.</p></details>
-        <details><summary>Bagaimana cara menyimpan foto asli atau RAW juga?</summary><p>Ketuk tombol kualitas di atas jendela bidik (menampilkan teks seperti “12MP”) lalu pilih di bawah Simpan asli: Simpan foto hasil saja : hanya menyimpan foto yang sudah diterapkan LUT.; Simpan juga HEIC asli : menyimpan pula foto asli tanpa filter. Gratis digunakan.; Simpan juga RAW DNG : menyimpan pula file DNG standar 12MP untuk diedit di aplikasi seperti Lightroom. Ini adalah fitur Pro, tersedia pada lensa belakang yang mendukung pengambilan RAW.</p></details>
+        <details><summary>Bagaimana cara menyimpan foto asli atau RAW juga?</summary><p>Ketuk tombol kualitas di atas jendela bidik (menampilkan teks seperti “12MP”) lalu pilih di bawah Simpan asli: Simpan foto hasil saja : hanya menyimpan foto yang sudah diterapkan LUT. Simpan juga HEIC asli : menyimpan pula foto asli tanpa filter. Gratis digunakan. Simpan juga RAW DNG : menyimpan pula file DNG standar 12MP untuk diedit di aplikasi seperti Lightroom. Ini adalah fitur Pro, tersedia pada lensa belakang yang mendukung pengambilan RAW.</p></details>
         <details><summary>Mengapa tidak ada opsi 48MP?</summary><p>Opsi 48MP hanya muncul pada perangkat dan lensa yang mendukung pemotretan 48 megapiksel. Pada lensa lain, seperti kamera depan, menu kualitas hanya menampilkan 12MP.</p></details>
         <details><summary>Di mana saya bisa menemukan foto terbaru dan editor Kamar Gelap?</summary><p>Setelah memotret, ketuk gambar mini di kiri bawah untuk menelusuri jepretan terbaru langsung dari Apple Foto, lengkap dengan spesifikasi EXIF berjarak tetap (panjang fokus, bukaan, kecepatan rana, ISO, dan resolusi). Ketuk ikon penggeser di sudut kanan atas untuk membuka editor Kamar Gelap bawaan dengan histogram RGB langsung, Kejernihan Otomatis, 6 penggeser cahaya, dan pergantian LUT langsung.</p></details>
         </div>
@@ -150,7 +215,7 @@
         <a class="button secondary" href="https://photoborder.net/id/">Lihat PhotoBorder →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/id/">PhotoBorder</a></span><span><a href="/LUTCamera/id/support/">Bantuan &amp; Dukungan</a> · <a href="/LUTCamera/id/privacy/">Kebijakan Privasi</a> · <a href="/LUTCamera/id/terms/">Ketentuan Layanan Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/id/">PhotoBorder</a></span><span><a href="/LUTCamera/id/tools/lut-preview/">Alat LUT Gratis</a> · <a href="/LUTCamera/id/support/">Bantuan &amp; Dukungan</a> · <a href="/LUTCamera/id/privacy/">Kebijakan Privasi</a> · <a href="/LUTCamera/id/terms/">Ketentuan Layanan Pro</a></span></footer>
   </div>
 </body>
 </html>

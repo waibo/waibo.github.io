@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ar/"},{"@type":"ListItem","position":3,"name":"المساعدة والدعم","item":"https://nicerhythm.net/LUTCamera/ar/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أستورد جدول LUT خاصًا بي؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على «جداول LUT الخاصة بي» في شريط الفلاتر، ثم «استيراد LUT»، واختر من تطبيق الملفات ملف ‎.cube‎ أو ملف تعريف Adobe محسّنًا (‎.xmp‎) بحجم يصل إلى 20 ميغابايت لكل ملف. يُحلَّل الملف على جهازك ويُحوَّل إلى جدول بحث 33³ دون أي رفع. ثم يظهر في شريط الفلاتر ويعمل مباشرةً في المعاينة. إعدادات ‎.xmp‎ المسبقة التي تحتوي على أشرطة تمرير Lightroom فقط لا تتضمن جدول LUT ثلاثي الأبعاد ولا يمكن استيرادها. إذا ظهر أن ملف ‎.cube‎ ليس نصًا عاديًا، فأعد تصديره كنص UTF-8."}},{"@type":"Question","name":"كيف أضبط شدة الفلتر أو أقارن مع الأصل؟","acceptedAnswer":{"@type":"Answer","text":"اختر فلترًا ثم اضغط عليه مرة أخرى لضبط شدته. المس المعاينة مطولًا لرؤية الصورة بلا فلتر، وارفع إصبعك للعودة. غالبًا ما تبدو جداول LUT الخارجية أكثر طبيعية بشدة بين 40 و60٪."}},{"@type":"Question","name":"ما المجاني وما الذي يضيفه Pro؟","acceptedAnswer":{"@type":"Answer","text":"تتضمن النسخة المجانية جميع الفلاتر المدمجة الـ14، وشريط الفلاتر المباشر بسرعة 24 إطارًا/ثانية، وحفظ HEIC الأصلي أيضًا، والالتقاط بدقة 48 ميغابكسل، ومعاينة الغرفة المظلمة، وجدول LUT مخصصًا واحدًا (يمكن استبداله في أي وقت)، مع 6 لقطات يوميًا. يتبع العدّاد التاريخ المحلي لجهازك ويُعاد ضبطه عند منتصف الليل. إذا حفظت الأصل أيضًا، تُحسب الصورة النهائية والأصل معًا لقطة واحدة. يضيف Pro لقطات غير محدودة، والتصوير المتتابع فائق السرعة (2/3/5/10 صور/ثانية)، وحفظ RAW DNG أيضًا، وحتى 50 جدول LUT مخصصًا مع المزامنة بين أجهزتك عبر iCloud، وحفظ تعديلات الإضاءة في الغرفة المظلمة."}},{"@type":"Question","name":"كيف أحفظ الأصل أو RAW أيضًا؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على زر الجودة أعلى المعاينة (يعرض مثلًا «12MP») واختر ضمن «حفظ الأصل»: حفظ الصورة النهائية فقط : يحفظ الصورة مع LUT فقط.; حفظ HEIC الأصلي أيضًا : يحفظ أيضًا نسخة أصلية بلا فلتر. مجانًا.; حفظ RAW DNG أيضًا : يحفظ أيضًا ملف DNG قياسيًا بدقة 12 ميغابكسل للتحرير في تطبيقات مثل Lightroom. ميزة Pro، متاحة على العدسات الخلفية التي تدعم التقاط RAW."}},{"@type":"Question","name":"لماذا لا يظهر خيار 48 ميغابكسل؟","acceptedAnswer":{"@type":"Answer","text":"يظهر خيار 48 ميغابكسل فقط على الأجهزة والعدسات التي تدعم الالتقاط بدقة 48 ميغابكسل. على العدسات الأخرى، مثل الكاميرا الأمامية، تعرض قائمة الجودة 12MP فقط."}},{"@type":"Question","name":"أين أجد صوري الأخيرة ومحرر الغرفة المظلمة؟","acceptedAnswer":{"@type":"Answer","text":"بعد الالتقاط، اضغط على الصورة المصغّرة في الزاوية السفلية اليسرى لتصفّح لقطاتك الأخيرة مباشرةً من تطبيق الصور من Apple، مع عرض بيانات EXIF بخط أحادي العرض (البعد البؤري وفتحة العدسة وسرعة الغالق وISO والدقة). واضغط على أيقونة أشرطة التمرير في الزاوية العلوية اليمنى لفتح محرر الغرفة المظلمة المدمج المزوّد بمخطط بياني مباشر RGB، و«وضوح تلقائي»، و6 أشرطة تمرير للإضاءة، وتبديل فوري لجداول LUT."}},{"@type":"Question","name":"الكاميرا لا تفتح","acceptedAnswer":{"@type":"Answer","text":"انتقل إلى الإعدادات › الخصوصية والأمن › الكاميرا وفعّل LUT Camera."}},{"@type":"Question","name":"يفشل الحفظ مع رسالة عن الوصول إلى الصور","acceptedAnswer":{"@type":"Answer","text":"انتقل إلى الإعدادات › الخصوصية والأمن › الصور › LUT Camera واختر «إضافة الصور فقط» أو «الوصول الكامل». لحذف اللقطات الأخيرة داخل التطبيق، اختر «الوصول الكامل»."}},{"@type":"Question","name":"هل تتضمن صوري الموقع؟","acceptedAnswer":{"@type":"Answer","text":"ليس افتراضيًا. فعّل «الموقع» في إعدادات التطبيق › الكاميرا لتتضمن الصور التي تلتقطها موقع GPS. أوقفه ويتوقف التطبيق عن تحديد موقعك."}},{"@type":"Question","name":"أي نطاق ألوان وصيغة تصدير أختار؟","acceptedAnswer":{"@type":"Answer","text":"في إعدادات التطبيق › الكاميرا، يمكن أن يكون «نطاق الألوان» «مطابق للنظام» (Display P3 على الأجهزة ذات النطاق الواسع) أو sRGB. اختر sRGB إذا كانت صورك ستُنشر على منصات ضعيفة في إدارة الألوان. ويمكن أن تكون «صيغة التصدير» HEIC (ملفات أصغر) أو JPEG (توافق أوسع)."}},{"@type":"Question","name":"كيف أغيّر لغة التطبيق؟","acceptedAnswer":{"@type":"Answer","text":"اخترها من إعدادات التطبيق › اللغة › لغة التطبيق، أو اختر «افتراضي النظام»."}},{"@type":"Question","name":"اختفى Pro بعد تغيير الهاتف أو إعادة التثبيت","acceptedAnswer":{"@type":"Answer","text":"سجّل الدخول إلى App Store باستخدام Apple ID الذي اشتريت به، ثم اضغط على «استعادة المشتريات» في شاشة الترقية."}},{"@type":"Question","name":"كيف ألغي اشتراكي؟","acceptedAnswer":{"@type":"Answer","text":"انتقل إلى الإعدادات › [اسمك] › الاشتراكات، واختر LUT Camera ثم ألغِ الاشتراك، أو اضغط على «إدارة الاشتراكات» في إعدادات التطبيق. يبقى Pro مفعّلًا حتى نهاية الفترة الحالية."}},{"@type":"Question","name":"كيف أطلب استردادًا؟","acceptedAnswer":{"@type":"Answer","text":"تتولى Apple المدفوعات. تفضل بزيارة reportaproblem.apple.com لطلب الاسترداد."}},{"@type":"Question","name":"هل تُرفع صوري؟","acceptedAnswer":{"@type":"Answer","text":"لا. تتم المعالجة كلها على جهازك. راجع سياسة الخصوصية ."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أستورد جدول LUT خاصًا بي؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على «جداول LUT الخاصة بي» في شريط الفلاتر، ثم «استيراد LUT»، واختر من تطبيق الملفات ملف ‎.cube‎ أو ملف تعريف Adobe محسّنًا (‎.xmp‎) بحجم يصل إلى 20 ميغابايت لكل ملف. يُحلَّل الملف على جهازك ويُحوَّل إلى جدول بحث 33³ دون أي رفع. ثم يظهر في شريط الفلاتر ويعمل مباشرةً في المعاينة. إعدادات ‎.xmp‎ المسبقة التي تحتوي على أشرطة تمرير Lightroom فقط لا تتضمن جدول LUT ثلاثي الأبعاد ولا يمكن استيرادها. إذا ظهر أن ملف ‎.cube‎ ليس نصًا عاديًا، فأعد تصديره كنص UTF-8."}},{"@type":"Question","name":"كيف أضبط شدة الفلتر أو أقارن مع الأصل؟","acceptedAnswer":{"@type":"Answer","text":"اختر فلترًا ثم اضغط عليه مرة أخرى لضبط شدته. المس المعاينة مطولًا لرؤية الصورة بلا فلتر، وارفع إصبعك للعودة. غالبًا ما تبدو جداول LUT الخارجية أكثر طبيعية بشدة بين 40 و60٪."}},{"@type":"Question","name":"ما المجاني وما الذي يضيفه Pro؟","acceptedAnswer":{"@type":"Answer","text":"تتضمن النسخة المجانية جميع الفلاتر المدمجة الـ14، وشريط الفلاتر المباشر بسرعة 24 إطارًا/ثانية، وحفظ HEIC الأصلي أيضًا، والالتقاط بدقة 48 ميغابكسل، ومعاينة الغرفة المظلمة، وجدول LUT مخصصًا واحدًا (يمكن استبداله في أي وقت)، مع 6 لقطات يوميًا. يتبع العدّاد التاريخ المحلي لجهازك ويُعاد ضبطه عند منتصف الليل. إذا حفظت الأصل أيضًا، تُحسب الصورة النهائية والأصل معًا لقطة واحدة. يضيف Pro لقطات غير محدودة، والتصوير المتتابع فائق السرعة (2/3/5/10 صور/ثانية)، وحفظ RAW DNG أيضًا، وحتى 50 جدول LUT مخصصًا مع المزامنة بين أجهزتك عبر iCloud، وحفظ تعديلات الإضاءة في الغرفة المظلمة."}},{"@type":"Question","name":"كيف أحفظ الأصل أو RAW أيضًا؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على زر الجودة أعلى المعاينة (يعرض مثلًا «12MP») واختر ضمن «حفظ الأصل»: حفظ الصورة النهائية فقط : يحفظ الصورة مع LUT فقط. حفظ HEIC الأصلي أيضًا : يحفظ أيضًا نسخة أصلية بلا فلتر. مجانًا. حفظ RAW DNG أيضًا : يحفظ أيضًا ملف DNG قياسيًا بدقة 12 ميغابكسل للتحرير في تطبيقات مثل Lightroom. ميزة Pro، متاحة على العدسات الخلفية التي تدعم التقاط RAW."}},{"@type":"Question","name":"لماذا لا يظهر خيار 48 ميغابكسل؟","acceptedAnswer":{"@type":"Answer","text":"يظهر خيار 48 ميغابكسل فقط على الأجهزة والعدسات التي تدعم الالتقاط بدقة 48 ميغابكسل. على العدسات الأخرى، مثل الكاميرا الأمامية، تعرض قائمة الجودة 12MP فقط."}},{"@type":"Question","name":"أين أجد صوري الأخيرة ومحرر الغرفة المظلمة؟","acceptedAnswer":{"@type":"Answer","text":"بعد الالتقاط، اضغط على الصورة المصغّرة في الزاوية السفلية اليسرى لتصفّح لقطاتك الأخيرة مباشرةً من تطبيق الصور من Apple، مع عرض بيانات EXIF بخط أحادي العرض (البعد البؤري وفتحة العدسة وسرعة الغالق وISO والدقة). واضغط على أيقونة أشرطة التمرير في الزاوية العلوية اليمنى لفتح محرر الغرفة المظلمة المدمج المزوّد بمخطط بياني مباشر RGB، و«وضوح تلقائي»، و6 أشرطة تمرير للإضاءة، وتبديل فوري لجداول LUT."}},{"@type":"Question","name":"الكاميرا لا تفتح","acceptedAnswer":{"@type":"Answer","text":"انتقل إلى الإعدادات › الخصوصية والأمن › الكاميرا وفعّل LUT Camera."}},{"@type":"Question","name":"يفشل الحفظ مع رسالة عن الوصول إلى الصور","acceptedAnswer":{"@type":"Answer","text":"انتقل إلى الإعدادات › الخصوصية والأمن › الصور › LUT Camera واختر «إضافة الصور فقط» أو «الوصول الكامل». لحذف اللقطات الأخيرة داخل التطبيق، اختر «الوصول الكامل»."}},{"@type":"Question","name":"هل تتضمن صوري الموقع؟","acceptedAnswer":{"@type":"Answer","text":"ليس افتراضيًا. فعّل «الموقع» في إعدادات التطبيق › الكاميرا لتتضمن الصور التي تلتقطها موقع GPS. أوقفه ويتوقف التطبيق عن تحديد موقعك."}},{"@type":"Question","name":"أي نطاق ألوان وصيغة تصدير أختار؟","acceptedAnswer":{"@type":"Answer","text":"في إعدادات التطبيق › الكاميرا، يمكن أن يكون «نطاق الألوان» «مطابق للنظام» (Display P3 على الأجهزة ذات النطاق الواسع) أو sRGB. اختر sRGB إذا كانت صورك ستُنشر على منصات ضعيفة في إدارة الألوان. ويمكن أن تكون «صيغة التصدير» HEIC (ملفات أصغر) أو JPEG (توافق أوسع)."}},{"@type":"Question","name":"كيف أغيّر لغة التطبيق؟","acceptedAnswer":{"@type":"Answer","text":"اخترها من إعدادات التطبيق › اللغة › لغة التطبيق، أو اختر «افتراضي النظام»."}},{"@type":"Question","name":"اختفى Pro بعد تغيير الهاتف أو إعادة التثبيت","acceptedAnswer":{"@type":"Answer","text":"سجّل الدخول إلى App Store باستخدام Apple ID الذي اشتريت به، ثم اضغط على «استعادة المشتريات» في شاشة الترقية."}},{"@type":"Question","name":"كيف ألغي اشتراكي؟","acceptedAnswer":{"@type":"Answer","text":"انتقل إلى الإعدادات › [اسمك] › الاشتراكات، واختر LUT Camera ثم ألغِ الاشتراك، أو اضغط على «إدارة الاشتراكات» في إعدادات التطبيق. يبقى Pro مفعّلًا حتى نهاية الفترة الحالية."}},{"@type":"Question","name":"كيف أطلب استردادًا؟","acceptedAnswer":{"@type":"Answer","text":"تتولى Apple المدفوعات. تفضل بزيارة reportaproblem.apple.com لطلب الاسترداد."}},{"@type":"Question","name":"هل تُرفع صوري؟","acceptedAnswer":{"@type":"Answer","text":"لا. تتم المعالجة كلها على جهازك. راجع سياسة الخصوصية ."}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/ar/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ar/tools/lut-preview/">أدوات LUT مجانية</a>
           <a href="/LUTCamera/ar/support/" class="active">المساعدة والدعم</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ar_support&mt=8" target="_blank" rel="noopener">تنزيل من App Store</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ar/">PhotoBorder</a></span><span><a href="/LUTCamera/ar/support/">المساعدة والدعم</a> · <a href="/LUTCamera/ar/privacy/">سياسة الخصوصية</a> · <a href="/LUTCamera/ar/terms/">شروط خدمة Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ar/">PhotoBorder</a></span><span><a href="/LUTCamera/ar/tools/lut-preview/">أدوات LUT مجانية</a> · <a href="/LUTCamera/ar/support/">المساعدة والدعم</a> · <a href="/LUTCamera/ar/privacy/">سياسة الخصوصية</a> · <a href="/LUTCamera/ar/terms/">شروط خدمة Pro</a></span></footer>
   </div>
 </body>
 </html>

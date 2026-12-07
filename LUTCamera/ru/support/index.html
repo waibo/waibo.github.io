@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ru/"},{"@type":"ListItem","position":3,"name":"Помощь и поддержка","item":"https://nicerhythm.net/LUTCamera/ru/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как импортировать свой LUT?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь «Мои LUT» на панели фильтров, затем «Импорт LUT» и выберите в «Файлах» файл .cube или расширенный профиль Adobe (.xmp) размером до 20 МБ. Файл обрабатывается на устройстве и преобразуется в таблицу 33³ без загрузки куда-либо. После этого он появляется на панели фильтров и сразу работает в видоискателе. Пресеты .xmp, содержащие только ползунки Lightroom, не имеют 3D-таблицы LUT и не импортируются. Если о файле .cube сообщается, что это не обычный текст, экспортируйте его заново как текст UTF-8."}},{"@type":"Question","name":"Как настроить силу фильтра или сравнить с оригиналом?","acceptedAnswer":{"@type":"Answer","text":"Выберите фильтр и коснитесь его ещё раз, чтобы настроить силу. Удерживайте видоискатель, чтобы увидеть изображение без фильтра; отпустите, чтобы вернуться. Сторонние LUT обычно выглядят естественнее всего на 40–60 %."}},{"@type":"Question","name":"Что доступно бесплатно и что добавляет Pro?","acceptedAnswer":{"@type":"Answer","text":"Бесплатная версия включает все 14 встроенных фильтров, живую ленту фильтров на 24 кадра/с, сохранение оригинала HEIC, съёмку в 48 Мп, предпросмотр в «Фотолаборатории» и 1 собственный LUT (его можно заменить в любой момент) — до 6 снимков в день. Счётчик идёт по местной дате устройства и сбрасывается в полночь. Если вы сохраняете и оригинал, готовый снимок и оригинал вместе считаются за один. Pro добавляет неограниченную съёмку, скоростную серийную съёмку (2/3/5/10 кадров/с), сохранение RAW DNG, до 50 собственных LUT с синхронизацией между вашими устройствами через iCloud и сохранение коррекции света в «Фотолаборатории»."}},{"@type":"Question","name":"Как сохранять также оригинал или RAW?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь кнопки качества над видоискателем (на ней, например, «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с LUT.; Сохранять также оригинал HEIC : дополнительно сохраняется оригинал без фильтра. Бесплатно.; Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom. Функция Pro, доступна на тыловых камерах с поддержкой RAW."}},{"@type":"Question","name":"Почему нет варианта 48 Мп?","acceptedAnswer":{"@type":"Answer","text":"48 Мп появляется только на устройствах и объективах с поддержкой съёмки в 48 мегапикселей. На других объективах, например фронтальной камере, в меню качества есть только 12MP."}},{"@type":"Question","name":"Где найти последние снимки и редактор «Фотолаборатория»?","acceptedAnswer":{"@type":"Answer","text":"После съёмки коснитесь миниатюры в левом нижнем углу, чтобы просматривать последние снимки прямо из «Фото» Apple с моноширинными параметрами EXIF (фокусное расстояние, диафрагма, выдержка, ISO и разрешение). Коснитесь значка ползунков в правом верхнем углу, чтобы открыть встроенный редактор «Фотолаборатория» с живой RGB-гистограммой, «Автопрозрачностью», 6 ползунками света и мгновенным переключением LUT."}},{"@type":"Question","name":"Камера не открывается","acceptedAnswer":{"@type":"Answer","text":"Откройте «Настройки» › «Конфиденциальность и безопасность» › «Камера» и включите LUT Camera."}},{"@type":"Question","name":"Не удаётся сохранить снимок из-за доступа к фото","acceptedAnswer":{"@type":"Answer","text":"Откройте «Настройки» › «Конфиденциальность и безопасность» › «Фото» › LUT Camera и выберите «Только добавление фото» или «Полный доступ». Чтобы удалять последние снимки в приложении, выберите «Полный доступ»."}},{"@type":"Question","name":"Содержат ли снимки геопозицию?","acceptedAnswer":{"@type":"Answer","text":"По умолчанию нет. Включите «Место» в настройках приложения в разделе «Камера», и ваши снимки будут содержать GPS-координаты. Выключите — и приложение перестанет определять геопозицию."}},{"@type":"Question","name":"Какое цветовое пространство и формат экспорта выбрать?","acceptedAnswer":{"@type":"Answer","text":"В настройках приложения в разделе «Камера» цветовое пространство может быть «Как в системе» (Display P3 на устройствах с широким цветовым охватом) или sRGB. Выберите sRGB, если снимки публикуются на платформах со слабым управлением цветом. Формат экспорта — HEIC (файлы меньше) или JPEG (лучшая совместимость)."}},{"@type":"Question","name":"Как сменить язык приложения?","acceptedAnswer":{"@type":"Answer","text":"Выберите его в настройках приложения: «Язык» › «Язык приложения», или выберите «Как в системе»."}},{"@type":"Question","name":"Pro пропал после смены телефона или переустановки","acceptedAnswer":{"@type":"Answer","text":"Войдите в App Store с Apple ID, с которого делали покупку, и коснитесь «Восстановить покупки» на экране подписки."}},{"@type":"Question","name":"Как отменить подписку?","acceptedAnswer":{"@type":"Answer","text":"Откройте «Настройки» › [ваше имя] › «Подписки», выберите LUT Camera и отмените или коснитесь «Управление подписками» в настройках приложения. Pro будет действовать до конца текущего периода."}},{"@type":"Question","name":"Как запросить возврат?","acceptedAnswer":{"@type":"Answer","text":"Платежи обрабатывает Apple. Запросить возврат можно на reportaproblem.apple.com ."}},{"@type":"Question","name":"Загружаются ли мои фото куда-либо?","acceptedAnswer":{"@type":"Answer","text":"Нет. Всё обрабатывается на вашем устройстве. Подробнее — в политике конфиденциальности ."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как импортировать свой LUT?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь «Мои LUT» на панели фильтров, затем «Импорт LUT» и выберите в «Файлах» файл .cube или расширенный профиль Adobe (.xmp) размером до 20 МБ. Файл обрабатывается на устройстве и преобразуется в таблицу 33³ без загрузки куда-либо. После этого он появляется на панели фильтров и сразу работает в видоискателе. Пресеты .xmp, содержащие только ползунки Lightroom, не имеют 3D-таблицы LUT и не импортируются. Если о файле .cube сообщается, что это не обычный текст, экспортируйте его заново как текст UTF-8."}},{"@type":"Question","name":"Как настроить силу фильтра или сравнить с оригиналом?","acceptedAnswer":{"@type":"Answer","text":"Выберите фильтр и коснитесь его ещё раз, чтобы настроить силу. Удерживайте видоискатель, чтобы увидеть изображение без фильтра; отпустите, чтобы вернуться. Сторонние LUT обычно выглядят естественнее всего на 40–60 %."}},{"@type":"Question","name":"Что доступно бесплатно и что добавляет Pro?","acceptedAnswer":{"@type":"Answer","text":"Бесплатная версия включает все 14 встроенных фильтров, живую ленту фильтров на 24 кадра/с, сохранение оригинала HEIC, съёмку в 48 Мп, предпросмотр в «Фотолаборатории» и 1 собственный LUT (его можно заменить в любой момент) — до 6 снимков в день. Счётчик идёт по местной дате устройства и сбрасывается в полночь. Если вы сохраняете и оригинал, готовый снимок и оригинал вместе считаются за один. Pro добавляет неограниченную съёмку, скоростную серийную съёмку (2/3/5/10 кадров/с), сохранение RAW DNG, до 50 собственных LUT с синхронизацией между вашими устройствами через iCloud и сохранение коррекции света в «Фотолаборатории»."}},{"@type":"Question","name":"Как сохранять также оригинал или RAW?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь кнопки качества над видоискателем (на ней, например, «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с LUT. Сохранять также оригинал HEIC : дополнительно сохраняется оригинал без фильтра. Бесплатно. Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom. Функция Pro, доступна на тыловых камерах с поддержкой RAW."}},{"@type":"Question","name":"Почему нет варианта 48 Мп?","acceptedAnswer":{"@type":"Answer","text":"48 Мп появляется только на устройствах и объективах с поддержкой съёмки в 48 мегапикселей. На других объективах, например фронтальной камере, в меню качества есть только 12MP."}},{"@type":"Question","name":"Где найти последние снимки и редактор «Фотолаборатория»?","acceptedAnswer":{"@type":"Answer","text":"После съёмки коснитесь миниатюры в левом нижнем углу, чтобы просматривать последние снимки прямо из «Фото» Apple с моноширинными параметрами EXIF (фокусное расстояние, диафрагма, выдержка, ISO и разрешение). Коснитесь значка ползунков в правом верхнем углу, чтобы открыть встроенный редактор «Фотолаборатория» с живой RGB-гистограммой, «Автопрозрачностью», 6 ползунками света и мгновенным переключением LUT."}},{"@type":"Question","name":"Камера не открывается","acceptedAnswer":{"@type":"Answer","text":"Откройте «Настройки» › «Конфиденциальность и безопасность» › «Камера» и включите LUT Camera."}},{"@type":"Question","name":"Не удаётся сохранить снимок из-за доступа к фото","acceptedAnswer":{"@type":"Answer","text":"Откройте «Настройки» › «Конфиденциальность и безопасность» › «Фото» › LUT Camera и выберите «Только добавление фото» или «Полный доступ». Чтобы удалять последние снимки в приложении, выберите «Полный доступ»."}},{"@type":"Question","name":"Содержат ли снимки геопозицию?","acceptedAnswer":{"@type":"Answer","text":"По умолчанию нет. Включите «Место» в настройках приложения в разделе «Камера», и ваши снимки будут содержать GPS-координаты. Выключите — и приложение перестанет определять геопозицию."}},{"@type":"Question","name":"Какое цветовое пространство и формат экспорта выбрать?","acceptedAnswer":{"@type":"Answer","text":"В настройках приложения в разделе «Камера» цветовое пространство может быть «Как в системе» (Display P3 на устройствах с широким цветовым охватом) или sRGB. Выберите sRGB, если снимки публикуются на платформах со слабым управлением цветом. Формат экспорта — HEIC (файлы меньше) или JPEG (лучшая совместимость)."}},{"@type":"Question","name":"Как сменить язык приложения?","acceptedAnswer":{"@type":"Answer","text":"Выберите его в настройках приложения: «Язык» › «Язык приложения», или выберите «Как в системе»."}},{"@type":"Question","name":"Pro пропал после смены телефона или переустановки","acceptedAnswer":{"@type":"Answer","text":"Войдите в App Store с Apple ID, с которого делали покупку, и коснитесь «Восстановить покупки» на экране подписки."}},{"@type":"Question","name":"Как отменить подписку?","acceptedAnswer":{"@type":"Answer","text":"Откройте «Настройки» › [ваше имя] › «Подписки», выберите LUT Camera и отмените или коснитесь «Управление подписками» в настройках приложения. Pro будет действовать до конца текущего периода."}},{"@type":"Question","name":"Как запросить возврат?","acceptedAnswer":{"@type":"Answer","text":"Платежи обрабатывает Apple. Запросить возврат можно на reportaproblem.apple.com ."}},{"@type":"Question","name":"Загружаются ли мои фото куда-либо?","acceptedAnswer":{"@type":"Answer","text":"Нет. Всё обрабатывается на вашем устройстве. Подробнее — в политике конфиденциальности ."}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/ru/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a>
           <a href="/LUTCamera/ru/support/" class="active">Помощь и поддержка</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ru_support&mt=8" target="_blank" rel="noopener">Загрузить в App Store</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ru/">PhotoBorder</a></span><span><a href="/LUTCamera/ru/support/">Помощь и поддержка</a> · <a href="/LUTCamera/ru/privacy/">Политика конфиденциальности</a> · <a href="/LUTCamera/ru/terms/">Условия Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ru/">PhotoBorder</a></span><span><a href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a> · <a href="/LUTCamera/ru/support/">Помощь и поддержка</a> · <a href="/LUTCamera/ru/privacy/">Политика конфиденциальности</a> · <a href="/LUTCamera/ru/terms/">Условия Pro</a></span></footer>
   </div>
 </body>
 </html>

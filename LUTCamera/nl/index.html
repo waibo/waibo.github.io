@@ -67,12 +67,64 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"nl","url":"https://nicerhythm.net/LUTCamera/nl/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_nl_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/nl/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/nl/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/nl/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/nl/darkroom-exif.webp"],"description":"Importeer je eigen .cube-LUT's of Adobe .xmp-profielen en zie de uiteindelijke filmlook live in de iPhone-zoeker. 14 filmlooks, 48MP HEIC, 12MP Bayer RAW DNG, donkere kamer met RGB-histogram, 100% op je apparaat.","featureList":["Je eigen LUT’s live in de zoeker","14 ingebouwde filmlooks","Bewaar ook het origineel of RAW","48 MP & vloeiende boogzoom","EXIF-specs & Donkerekamer-editor","Alles op je apparaat"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/nl/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hoe importeer ik mijn eigen LUT?","acceptedAnswer":{"@type":"Answer","text":"Tik in de filterbalk op ‘Mijn LUT’s’ en daarna op ‘LUT importeren’, en kies in Bestanden een .cube-bestand of een Adobe-uitgebreid profiel (.xmp), tot 20 MB per bestand. Het bestand wordt op je apparaat verwerkt en omgezet in een 33³-opzoektabel, zonder upload. Daarna staat het in de filterbalk en werkt het live in de zoeker. .xmp-voorinstellingen met alleen Lightroom-schuifregelaars hebben geen 3D-LUT-tabel en kunnen niet worden geïmporteerd. Wordt een .cube-bestand gemeld als geen platte tekst, exporteer het dan opnieuw als UTF-8-tekst."}},{"@type":"Question","name":"Hoe stel ik de filtersterkte in of vergelijk ik met het origineel?","acceptedAnswer":{"@type":"Answer","text":"Kies een filter en tik er nogmaals op om de sterkte in te stellen. Houd de zoeker ingedrukt om het beeld zonder filter te zien; laat los om terug te gaan. Externe LUT’s zien er vaak het natuurlijkst uit op 40–60%."}},{"@type":"Question","name":"Wat is gratis en wat voegt Pro toe?","acceptedAnswer":{"@type":"Answer","text":"De gratis versie bevat alle 14 ingebouwde filters, een live filterstrook met 24 fps, ook het HEIC-origineel bewaren, opnamen met 48 MP, voorvertoning in de Donkere kamer en 1 eigen LUT (altijd te vervangen), met 6 opnamen per dag. De teller volgt de lokale datum van je apparaat en wordt om middernacht gereset. Bewaar je ook het origineel, dan tellen de bewerkte foto en het origineel samen als één opname. Pro voegt onbeperkt opnamen toe, snelle burst-opnamen (2/3/5/10 fps), ook een RAW-DNG bewaren, tot 50 eigen LUT’s met iCloud-synchronisatie tussen je apparaten en het bewaren van lichtaanpassingen in de Donkere kamer."}},{"@type":"Question","name":"Hoe bewaar ik ook het origineel of RAW?","acceptedAnswer":{"@type":"Answer","text":"Tik op de kwaliteitsknop boven de zoeker (die toont bijvoorbeeld ‘12MP’) en kies onder ‘Origineel bewaren’: Alleen de bewerkte foto bewaren : bewaart alleen de foto met je LUT.; Ook het HEIC-origineel bewaren : bewaart ook een ongefilterd origineel. Gratis.; Ook RAW-DNG bewaren : bewaart ook een standaard-DNG van 12 MP om te bewerken in apps zoals Lightroom. Een Pro-functie, beschikbaar op camera’s aan de achterkant die RAW ondersteunen."}},{"@type":"Question","name":"Waarom is er geen 48-MP-optie?","acceptedAnswer":{"@type":"Answer","text":"48 MP verschijnt alleen op apparaten en lenzen die opnamen met 48 megapixel ondersteunen. Op andere lenzen, zoals de camera aan de voorkant, toont het kwaliteitsmenu alleen 12MP."}},{"@type":"Question","name":"Waar vind ik mijn recente foto’s en de Donkerekamer-editor?","acceptedAnswer":{"@type":"Answer","text":"Tik na het fotograferen op de miniatuur linksonder om je recente opnamen rechtstreeks vanuit Apple Foto’s te bekijken, compleet met EXIF-specificaties in monospace (brandpuntsafstand, diafragma, sluitertijd, ISO en resolutie). Tik op het pictogram met schuifregelaars rechtsboven om de ingebouwde Donkerekamer-editor te openen met live RGB-histogram, Auto-helderheid, 6 lichtschuifregelaars en directe LUT-wisseling."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hoe importeer ik mijn eigen LUT?","acceptedAnswer":{"@type":"Answer","text":"Tik in de filterbalk op ‘Mijn LUT’s’ en daarna op ‘LUT importeren’, en kies in Bestanden een .cube-bestand of een Adobe-uitgebreid profiel (.xmp), tot 20 MB per bestand. Het bestand wordt op je apparaat verwerkt en omgezet in een 33³-opzoektabel, zonder upload. Daarna staat het in de filterbalk en werkt het live in de zoeker. .xmp-voorinstellingen met alleen Lightroom-schuifregelaars hebben geen 3D-LUT-tabel en kunnen niet worden geïmporteerd. Wordt een .cube-bestand gemeld als geen platte tekst, exporteer het dan opnieuw als UTF-8-tekst."}},{"@type":"Question","name":"Hoe stel ik de filtersterkte in of vergelijk ik met het origineel?","acceptedAnswer":{"@type":"Answer","text":"Kies een filter en tik er nogmaals op om de sterkte in te stellen. Houd de zoeker ingedrukt om het beeld zonder filter te zien; laat los om terug te gaan. Externe LUT’s zien er vaak het natuurlijkst uit op 40–60%."}},{"@type":"Question","name":"Wat is gratis en wat voegt Pro toe?","acceptedAnswer":{"@type":"Answer","text":"De gratis versie bevat alle 14 ingebouwde filters, een live filterstrook met 24 fps, ook het HEIC-origineel bewaren, opnamen met 48 MP, voorvertoning in de Donkere kamer en 1 eigen LUT (altijd te vervangen), met 6 opnamen per dag. De teller volgt de lokale datum van je apparaat en wordt om middernacht gereset. Bewaar je ook het origineel, dan tellen de bewerkte foto en het origineel samen als één opname. Pro voegt onbeperkt opnamen toe, snelle burst-opnamen (2/3/5/10 fps), ook een RAW-DNG bewaren, tot 50 eigen LUT’s met iCloud-synchronisatie tussen je apparaten en het bewaren van lichtaanpassingen in de Donkere kamer."}},{"@type":"Question","name":"Hoe bewaar ik ook het origineel of RAW?","acceptedAnswer":{"@type":"Answer","text":"Tik op de kwaliteitsknop boven de zoeker (die toont bijvoorbeeld ‘12MP’) en kies onder ‘Origineel bewaren’: Alleen de bewerkte foto bewaren : bewaart alleen de foto met je LUT. Ook het HEIC-origineel bewaren : bewaart ook een ongefilterd origineel. Gratis. Ook RAW-DNG bewaren : bewaart ook een standaard-DNG van 12 MP om te bewerken in apps zoals Lightroom. Een Pro-functie, beschikbaar op camera’s aan de achterkant die RAW ondersteunen."}},{"@type":"Question","name":"Waarom is er geen 48-MP-optie?","acceptedAnswer":{"@type":"Answer","text":"48 MP verschijnt alleen op apparaten en lenzen die opnamen met 48 megapixel ondersteunen. Op andere lenzen, zoals de camera aan de voorkant, toont het kwaliteitsmenu alleen 12MP."}},{"@type":"Question","name":"Waar vind ik mijn recente foto’s en de Donkerekamer-editor?","acceptedAnswer":{"@type":"Answer","text":"Tik na het fotograferen op de miniatuur linksonder om je recente opnamen rechtstreeks vanuit Apple Foto’s te bekijken, compleet met EXIF-specificaties in monospace (brandpuntsafstand, diafragma, sluitertijd, ISO en resolutie). Tik op het pictogram met schuifregelaars rechtsboven om de ingebouwde Donkerekamer-editor te openen met live RGB-histogram, Auto-helderheid, 6 lichtschuifregelaars en directe LUT-wisseling."}}]}</script>
 </head>
 <body>
   <div class="wrap wide">
@@ -80,6 +132,7 @@
       <a class="brand" href="/LUTCamera/nl/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/nl/tools/lut-preview/">Gratis LUT-tools</a>
           <a href="/LUTCamera/nl/support/">Hulp en ondersteuning</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -93,7 +146,7 @@
         <p class="tagline">Filmcamera met eigen LUT’s en RAW</p>
         <div class="hero-actions">
           <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_nl_home&mt=8" target="_blank" rel="noopener">Download in de App Store</a>
-          <a class="button secondary" href="/LUTCamera/nl/support/">Hulp &amp; FAQ</a>
+          <a class="button secondary" href="/LUTCamera/nl/tools/lut-preview/">Gratis LUT-tools</a>
         </div>
         <p class="trial-note">Gratis te downloaden · 6 foto&#x27;s/dag gratis · Maand- &amp; jaarabonnement Pro incl. 7 dagen gratis proefperiode</p>
       </section>
@@ -108,6 +161,18 @@
         <figure><img src="/LUTCamera/assets/gallery/nl/film-looks.webp" alt="14 filmstijlen waaronder Portrait Film, Vivid Slide, Teal &amp; Orange en zwart-wit" loading="eager" width="420" height="913"><figcaption>14 ingebouwde filmlooks</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/nl/raw-heic.webp" alt="Sla de bewerkte foto op samen met originele HEIC of 12MP Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/nl/darkroom-exif.webp" alt="Recente opnamen met EXIF-gegevens, live RGB-histogram en 6 lichtschuifregelaars" loading="lazy" width="420" height="913"><figcaption>EXIF-gegevens &amp; donkere kamer</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">Gratis online 3D LUT-tools</h2>
+          <p>Bekijk .cube- en .xmp-LUT&#x27;s vooraf, converteer Adobe Enhanced Profiles en optimaliseer 65³ LUT&#x27;s voor mobiel — 100% privé in je browser.</p>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/nl/tools/lut-preview/"><span class="badge">100% lokaal in je browser · Geen uploads</span><h3>Online .cube &amp; .xmp 3D LUT foto-previewer</h3><p>Test je eigen .cube- of Adobe .xmp-LUT&#x27;s — of probeer alle 14 LUT Camera filmlooks — op elke foto met live sterkte, voor/na-vergelijking en RGB-histogram. Er wordt niets geüpload.</p><span class="guide-more">Open gratis tool →</span></a>
+        <a class="tool-card" href="/LUTCamera/nl/tools/xmp-to-cube/"><span class="badge">100% lokaal in je browser · Geen uploads</span><h3>Adobe .xmp naar .cube 3D LUT converter</h3><p>Decodeer 3D RGBTables uit Adobe Camera Raw &amp; Lightroom Enhanced Profiles (.xmp) naar schone, universele .cube LUT&#x27;s voor iPhone-camera&#x27;s, DaVinci Resolve, Premiere Pro en Final Cut Pro — zonder uploads.</p><span class="guide-more">Open gratis tool →</span></a>
+        <a class="tool-card" href="/LUTCamera/nl/tools/cube-resizer/"><span class="badge">100% lokaal in je browser · Geen uploads</span><h3>.cube LUT 65³ → 33³ resampler &amp; validator</h3><p>Verklein zware 65-punts .cube LUT&#x27;s (~8 MB) naar snelle, mobielklare 33³ (~1 MB) of 17³ LUT&#x27;s, repareer defecte headers, zet 1D LUT&#x27;s om naar 3D en controleer de kleurafwijking — 100% lokaal.</p><span class="guide-more">Open gratis tool →</span></a>
         </div>
       </section>
 
@@ -135,7 +200,7 @@
         <details open><summary>Hoe importeer ik mijn eigen LUT?</summary><p>Tik in de filterbalk op ‘Mijn LUT’s’ en daarna op ‘LUT importeren’, en kies in Bestanden een .cube-bestand of een Adobe-uitgebreid profiel (.xmp), tot 20 MB per bestand. Het bestand wordt op je apparaat verwerkt en omgezet in een 33³-opzoektabel, zonder upload. Daarna staat het in de filterbalk en werkt het live in de zoeker. .xmp-voorinstellingen met alleen Lightroom-schuifregelaars hebben geen 3D-LUT-tabel en kunnen niet worden geïmporteerd. Wordt een .cube-bestand gemeld als geen platte tekst, exporteer het dan opnieuw als UTF-8-tekst.</p></details>
         <details><summary>Hoe stel ik de filtersterkte in of vergelijk ik met het origineel?</summary><p>Kies een filter en tik er nogmaals op om de sterkte in te stellen. Houd de zoeker ingedrukt om het beeld zonder filter te zien; laat los om terug te gaan. Externe LUT’s zien er vaak het natuurlijkst uit op 40–60%.</p></details>
         <details><summary>Wat is gratis en wat voegt Pro toe?</summary><p>De gratis versie bevat alle 14 ingebouwde filters, een live filterstrook met 24 fps, ook het HEIC-origineel bewaren, opnamen met 48 MP, voorvertoning in de Donkere kamer en 1 eigen LUT (altijd te vervangen), met 6 opnamen per dag. De teller volgt de lokale datum van je apparaat en wordt om middernacht gereset. Bewaar je ook het origineel, dan tellen de bewerkte foto en het origineel samen als één opname. Pro voegt onbeperkt opnamen toe, snelle burst-opnamen (2/3/5/10 fps), ook een RAW-DNG bewaren, tot 50 eigen LUT’s met iCloud-synchronisatie tussen je apparaten en het bewaren van lichtaanpassingen in de Donkere kamer.</p></details>
-        <details><summary>Hoe bewaar ik ook het origineel of RAW?</summary><p>Tik op de kwaliteitsknop boven de zoeker (die toont bijvoorbeeld ‘12MP’) en kies onder ‘Origineel bewaren’: Alleen de bewerkte foto bewaren : bewaart alleen de foto met je LUT.; Ook het HEIC-origineel bewaren : bewaart ook een ongefilterd origineel. Gratis.; Ook RAW-DNG bewaren : bewaart ook een standaard-DNG van 12 MP om te bewerken in apps zoals Lightroom. Een Pro-functie, beschikbaar op camera’s aan de achterkant die RAW ondersteunen.</p></details>
+        <details><summary>Hoe bewaar ik ook het origineel of RAW?</summary><p>Tik op de kwaliteitsknop boven de zoeker (die toont bijvoorbeeld ‘12MP’) en kies onder ‘Origineel bewaren’: Alleen de bewerkte foto bewaren : bewaart alleen de foto met je LUT. Ook het HEIC-origineel bewaren : bewaart ook een ongefilterd origineel. Gratis. Ook RAW-DNG bewaren : bewaart ook een standaard-DNG van 12 MP om te bewerken in apps zoals Lightroom. Een Pro-functie, beschikbaar op camera’s aan de achterkant die RAW ondersteunen.</p></details>
         <details><summary>Waarom is er geen 48-MP-optie?</summary><p>48 MP verschijnt alleen op apparaten en lenzen die opnamen met 48 megapixel ondersteunen. Op andere lenzen, zoals de camera aan de voorkant, toont het kwaliteitsmenu alleen 12MP.</p></details>
         <details><summary>Waar vind ik mijn recente foto’s en de Donkerekamer-editor?</summary><p>Tik na het fotograferen op de miniatuur linksonder om je recente opnamen rechtstreeks vanuit Apple Foto’s te bekijken, compleet met EXIF-specificaties in monospace (brandpuntsafstand, diafragma, sluitertijd, ISO en resolutie). Tik op het pictogram met schuifregelaars rechtsboven om de ingebouwde Donkerekamer-editor te openen met live RGB-histogram, Auto-helderheid, 6 lichtschuifregelaars en directe LUT-wisseling.</p></details>
         </div>
@@ -150,7 +215,7 @@
         <a class="button secondary" href="https://photoborder.net/nl/">Ontdek PhotoBorder →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/nl/">PhotoBorder</a></span><span><a href="/LUTCamera/nl/support/">Hulp en ondersteuning</a> · <a href="/LUTCamera/nl/privacy/">Privacybeleid</a> · <a href="/LUTCamera/nl/terms/">Pro-gebruiksvoorwaarden</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/nl/">PhotoBorder</a></span><span><a href="/LUTCamera/nl/tools/lut-preview/">Gratis LUT-tools</a> · <a href="/LUTCamera/nl/support/">Hulp en ondersteuning</a> · <a href="/LUTCamera/nl/privacy/">Privacybeleid</a> · <a href="/LUTCamera/nl/terms/">Pro-gebruiksvoorwaarden</a></span></footer>
   </div>
 </body>
 </html>

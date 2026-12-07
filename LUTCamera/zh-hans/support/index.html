@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT 相机","item":"https://nicerhythm.net/LUTCamera/zh-hans/"},{"@type":"ListItem","position":3,"name":"帮助与支持","item":"https://nicerhythm.net/LUTCamera/zh-hans/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"怎么导入自己的 LUT？","acceptedAnswer":{"@type":"Answer","text":"点滤镜栏里的「我的 LUT」，再点「导入 LUT」，从「文件」中选择 .cube 或 Adobe 增强配置文件（.xmp），单个文件最大 20 MB。文件在本机解析并统一转换为 33³ 查找表，不会上传。导入后它会出现在滤镜栏中，取景时实时生效。 只包含 Lightroom 调色滑块、没有 3D LUT 表的 .xmp 预设无法导入；提示“不是纯文本”的 .cube 文件，请重新以 UTF-8 文本格式导出。"}},{"@type":"Question","name":"怎么调滤镜强度、对比原画面？","acceptedAnswer":{"@type":"Answer","text":"选中一款滤镜后再点它一次，即可调节强度。长按取景画面可以临时查看未套滤镜的原画面，松手恢复。外部 LUT 通常在 40%–60% 强度时效果更自然。"}},{"@type":"Question","name":"免费版包含什么？Pro 多了什么？","acceptedAnswer":{"@type":"Answer","text":"免费版包含全部 14 款内置滤镜、24fps 实时滤镜条、同时保存原片 HEIC、48MP 拍摄、暗房调光预览和 1 个自定义 LUT（可随时替换），每天可拍摄 6 张。额度按设备本地日期在午夜重置；同时保存原片时，成片和原片合计只算 1 张。 Pro 提供不限次数拍摄、高速连拍（2/3/5/10 张/秒）、多镜头同时保存 RAW DNG、最多 50 个自定义 LUT 及 iCloud 跨设备同步，以及专业暗房光线调整与无损保存。"}},{"@type":"Question","name":"怎么同时保存原片或 RAW？","acceptedAnswer":{"@type":"Answer","text":"点取景画面上方的画质按钮（显示如“12MP”），在「原片保存」中选择： 仅存成片 ：只保存套用 LUT 后的照片。; 同时存原片 HEIC ：另存一张未套滤镜的原片，免费可用。; 同时存 RAW DNG ：另存一张 1200 万像素的标准 DNG，适合在 Lightroom 等软件中后期处理。此项为 Pro 功能，仅在支持 RAW 拍摄的后置镜头上可用。"}},{"@type":"Question","name":"为什么没有 48MP 选项？","acceptedAnswer":{"@type":"Answer","text":"48MP 只在支持 4800 万像素拍摄的机型和镜头上出现。切换到不支持的镜头（例如前置镜头）时，画质菜单中只会显示 12MP。"}},{"@type":"Question","name":"最近拍的照片在哪里看？怎么精修调光？","acceptedAnswer":{"@type":"Answer","text":"拍照后点左下角的缩略图，即可直连系统「照片」库回看最近拍摄的成片、原片与 RAW，照片下方显示焦距、光圈、快门、ISO 等 EXIF 参数；点右上角滑块图标可进入内置暗房，通过实时 RGB 直方图、一键通透、六项光线滑杆和滤镜切换精修照片。"}},{"@type":"Question","name":"相机打不开","acceptedAnswer":{"@type":"Answer","text":"前往「设置」›「隐私与安全性」›「相机」，打开 LUT 相机。"}},{"@type":"Question","name":"保存失败，提示照片权限","acceptedAnswer":{"@type":"Answer","text":"前往「设置」›「隐私与安全性」›「照片」› LUT 相机，选择“仅添加照片”或“完全访问”。如需在 App 内删除最近成片，请选择“完全访问”。"}},{"@type":"Question","name":"照片会带上位置吗？","acceptedAnswer":{"@type":"Answer","text":"默认不会。在 App 的「设置」›「相机」中打开「拍摄位置」后，拍摄的照片才会写入 GPS 位置。关闭后不再获取位置。"}},{"@type":"Question","name":"色域和导出格式怎么选？","acceptedAnswer":{"@type":"Answer","text":"在 App 的「设置」›「相机」中，「色域」可选“与系统一致”（支持广色域的设备为 Display P3）或 sRGB；如果照片要发到对色彩管理支持不好的平台，可选 sRGB。「导出格式」可选 HEIC（体积更小）或 JPEG（兼容性更好）。"}},{"@type":"Question","name":"怎么切换 App 语言？","acceptedAnswer":{"@type":"Answer","text":"在 App 的「设置」›「语言」›「应用语言」中选择，或选“跟随系统”。"}},{"@type":"Question","name":"换手机或重装后 Pro 不见了","acceptedAnswer":{"@type":"Answer","text":"用购买时的 Apple ID 登录 App Store，然后在升级页面点「恢复购买」。"}},{"@type":"Question","name":"怎么取消订阅？","acceptedAnswer":{"@type":"Answer","text":"前往「设置」›［你的姓名］›「订阅」，选择 LUT 相机并取消；也可以在 App 的「设置」中点「管理订阅」。取消后，Pro 在当前周期结束前仍然有效。"}},{"@type":"Question","name":"怎么申请退款？","acceptedAnswer":{"@type":"Answer","text":"付款由 Apple 处理，请访问 reportaproblem.apple.com 申请退款。"}},{"@type":"Question","name":"我的照片会被上传吗？","acceptedAnswer":{"@type":"Answer","text":"不会。所有处理都在你的设备上完成。详见 隐私政策 。"}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"怎么导入自己的 LUT？","acceptedAnswer":{"@type":"Answer","text":"点滤镜栏里的「我的 LUT」，再点「导入 LUT」，从「文件」中选择 .cube 或 Adobe 增强配置文件（.xmp），单个文件最大 20 MB。文件在本机解析并统一转换为 33³ 查找表，不会上传。导入后它会出现在滤镜栏中，取景时实时生效。 只包含 Lightroom 调色滑块、没有 3D LUT 表的 .xmp 预设无法导入；提示“不是纯文本”的 .cube 文件，请重新以 UTF-8 文本格式导出。"}},{"@type":"Question","name":"怎么调滤镜强度、对比原画面？","acceptedAnswer":{"@type":"Answer","text":"选中一款滤镜后再点它一次，即可调节强度。长按取景画面可以临时查看未套滤镜的原画面，松手恢复。外部 LUT 通常在 40%–60% 强度时效果更自然。"}},{"@type":"Question","name":"免费版包含什么？Pro 多了什么？","acceptedAnswer":{"@type":"Answer","text":"免费版包含全部 14 款内置滤镜、24fps 实时滤镜条、同时保存原片 HEIC、48MP 拍摄、暗房调光预览和 1 个自定义 LUT（可随时替换），每天可拍摄 6 张。额度按设备本地日期在午夜重置；同时保存原片时，成片和原片合计只算 1 张。 Pro 提供不限次数拍摄、高速连拍（2/3/5/10 张/秒）、多镜头同时保存 RAW DNG、最多 50 个自定义 LUT 及 iCloud 跨设备同步，以及专业暗房光线调整与无损保存。"}},{"@type":"Question","name":"怎么同时保存原片或 RAW？","acceptedAnswer":{"@type":"Answer","text":"点取景画面上方的画质按钮（显示如“12MP”），在「原片保存」中选择： 仅存成片 ：只保存套用 LUT 后的照片。 同时存原片 HEIC ：另存一张未套滤镜的原片，免费可用。 同时存 RAW DNG ：另存一张 1200 万像素的标准 DNG，适合在 Lightroom 等软件中后期处理。此项为 Pro 功能，仅在支持 RAW 拍摄的后置镜头上可用。"}},{"@type":"Question","name":"为什么没有 48MP 选项？","acceptedAnswer":{"@type":"Answer","text":"48MP 只在支持 4800 万像素拍摄的机型和镜头上出现。切换到不支持的镜头（例如前置镜头）时，画质菜单中只会显示 12MP。"}},{"@type":"Question","name":"最近拍的照片在哪里看？怎么精修调光？","acceptedAnswer":{"@type":"Answer","text":"拍照后点左下角的缩略图，即可直连系统「照片」库回看最近拍摄的成片、原片与 RAW，照片下方显示焦距、光圈、快门、ISO 等 EXIF 参数；点右上角滑块图标可进入内置暗房，通过实时 RGB 直方图、一键通透、六项光线滑杆和滤镜切换精修照片。"}},{"@type":"Question","name":"相机打不开","acceptedAnswer":{"@type":"Answer","text":"前往「设置」›「隐私与安全性」›「相机」，打开 LUT 相机。"}},{"@type":"Question","name":"保存失败，提示照片权限","acceptedAnswer":{"@type":"Answer","text":"前往「设置」›「隐私与安全性」›「照片」› LUT 相机，选择“仅添加照片”或“完全访问”。如需在 App 内删除最近成片，请选择“完全访问”。"}},{"@type":"Question","name":"照片会带上位置吗？","acceptedAnswer":{"@type":"Answer","text":"默认不会。在 App 的「设置」›「相机」中打开「拍摄位置」后，拍摄的照片才会写入 GPS 位置。关闭后不再获取位置。"}},{"@type":"Question","name":"色域和导出格式怎么选？","acceptedAnswer":{"@type":"Answer","text":"在 App 的「设置」›「相机」中，「色域」可选“与系统一致”（支持广色域的设备为 Display P3）或 sRGB；如果照片要发到对色彩管理支持不好的平台，可选 sRGB。「导出格式」可选 HEIC（体积更小）或 JPEG（兼容性更好）。"}},{"@type":"Question","name":"怎么切换 App 语言？","acceptedAnswer":{"@type":"Answer","text":"在 App 的「设置」›「语言」›「应用语言」中选择，或选“跟随系统”。"}},{"@type":"Question","name":"换手机或重装后 Pro 不见了","acceptedAnswer":{"@type":"Answer","text":"用购买时的 Apple ID 登录 App Store，然后在升级页面点「恢复购买」。"}},{"@type":"Question","name":"怎么取消订阅？","acceptedAnswer":{"@type":"Answer","text":"前往「设置」›［你的姓名］›「订阅」，选择 LUT 相机并取消；也可以在 App 的「设置」中点「管理订阅」。取消后，Pro 在当前周期结束前仍然有效。"}},{"@type":"Question","name":"怎么申请退款？","acceptedAnswer":{"@type":"Answer","text":"付款由 Apple 处理，请访问 reportaproblem.apple.com 申请退款。"}},{"@type":"Question","name":"我的照片会被上传吗？","acceptedAnswer":{"@type":"Answer","text":"不会。所有处理都在你的设备上完成。详见 隐私政策 。"}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/zh-hans/"><img src="/LUTCamera/app-icon.png" alt="LUT 相机" width="28" height="28"><span>LUT 相机</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a>
           <a href="/LUTCamera/zh-hans/support/" class="active">帮助与支持</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_zhcn_support&mt=8" target="_blank" rel="noopener">在 App Store 下载</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/zh-hans/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
+    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/zh-hans/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a> · <a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
   </div>
 </body>
 </html>

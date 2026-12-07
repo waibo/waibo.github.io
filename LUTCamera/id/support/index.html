@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/id/"},{"@type":"ListItem","position":3,"name":"Bantuan & Dukungan","item":"https://nicerhythm.net/LUTCamera/id/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara mengimpor LUT saya sendiri?","acceptedAnswer":{"@type":"Answer","text":"Ketuk “LUT Saya” di strip filter, lalu ketuk “Impor LUT”, dan pilih file .cube atau Profil Disempurnakan Adobe (.xmp) dari File, masing-masing hingga 20 MB. File diproses di perangkat Anda dan dikonversi menjadi tabel pencarian 33³ tanpa unggahan apa pun. LUT tersebut kemudian muncul di strip filter dan langsung bekerja di jendela bidik. Preset .xmp yang hanya berisi pengaturan penggeser Lightroom tidak memiliki tabel 3D LUT dan tidak dapat diimpor. Jika file .cube dilaporkan bukan teks biasa, ekspor ulang sebagai teks UTF-8."}},{"@type":"Question","name":"Bagaimana cara mengatur kekuatan filter atau membandingkan dengan aslinya?","acceptedAnswer":{"@type":"Answer","text":"Pilih sebuah filter, lalu ketuk lagi untuk mengatur kekuatannya. Sentuh dan tahan jendela bidik untuk melihat tampilan tanpa filter; lepaskan untuk kembali. LUT eksternal sering kali terlihat paling alami pada kekuatan 40–60%."}},{"@type":"Question","name":"Apa yang gratis, dan apa tambahan di Pro?","acceptedAnswer":{"@type":"Answer","text":"Versi gratis mencakup seluruh 14 filter bawaan, strip filter langsung 24fps, menyimpan HEIC asli bersamaan, pemotretan 48MP, pratinjau Kamar Gelap, dan 1 LUT kustom (dapat diganti kapan saja), dengan batas 6 jepretan per hari. Kuota mengikuti tanggal lokal perangkat Anda dan direset pada tengah malam. Saat Anda juga menyimpan foto asli, foto hasil akhir dan foto asli bersama-sama dihitung sebagai satu jepretan. Pro menambahkan jepretan tanpa batas, pemotretan beruntun cepat (2/3/5/10 fps), menyimpan RAW DNG bersamaan, hingga 50 LUT kustom dengan sinkronisasi iCloud antar perangkat Anda, serta menyimpan penyesuaian cahaya Kamar Gelap."}},{"@type":"Question","name":"Bagaimana cara menyimpan foto asli atau RAW juga?","acceptedAnswer":{"@type":"Answer","text":"Ketuk tombol kualitas di atas jendela bidik (menampilkan teks seperti “12MP”) lalu pilih di bawah Simpan asli: Simpan foto hasil saja : hanya menyimpan foto yang sudah diterapkan LUT.; Simpan juga HEIC asli : menyimpan pula foto asli tanpa filter. Gratis digunakan.; Simpan juga RAW DNG : menyimpan pula file DNG standar 12MP untuk diedit di aplikasi seperti Lightroom. Ini adalah fitur Pro, tersedia pada lensa belakang yang mendukung pengambilan RAW."}},{"@type":"Question","name":"Mengapa tidak ada opsi 48MP?","acceptedAnswer":{"@type":"Answer","text":"Opsi 48MP hanya muncul pada perangkat dan lensa yang mendukung pemotretan 48 megapiksel. Pada lensa lain, seperti kamera depan, menu kualitas hanya menampilkan 12MP."}},{"@type":"Question","name":"Di mana saya bisa menemukan foto terbaru dan editor Kamar Gelap?","acceptedAnswer":{"@type":"Answer","text":"Setelah memotret, ketuk gambar mini di kiri bawah untuk menelusuri jepretan terbaru langsung dari Apple Foto, lengkap dengan spesifikasi EXIF berjarak tetap (panjang fokus, bukaan, kecepatan rana, ISO, dan resolusi). Ketuk ikon penggeser di sudut kanan atas untuk membuka editor Kamar Gelap bawaan dengan histogram RGB langsung, Kejernihan Otomatis, 6 penggeser cahaya, dan pergantian LUT langsung."}},{"@type":"Question","name":"Kamera tidak mau terbuka","acceptedAnswer":{"@type":"Answer","text":"Buka Pengaturan › Privasi & Keamanan › Kamera dan aktifkan LUT Camera."}},{"@type":"Question","name":"Gagal menyimpan dengan pesan akses foto","acceptedAnswer":{"@type":"Answer","text":"Buka Pengaturan › Privasi & Keamanan › Foto › LUT Camera dan pilih “Hanya Tambah Foto” atau “Akses Penuh”. Untuk menghapus jepretan terbaru dari dalam Aplikasi, pilih “Akses Penuh”."}},{"@type":"Question","name":"Apakah foto saya menyertakan lokasi?","acceptedAnswer":{"@type":"Answer","text":"Tidak secara default. Aktifkan Penandaan lokasi di Pengaturan › Kamera dalam Aplikasi agar foto yang Anda ambil menyertakan lokasi GPS. Matikan jika ingin Aplikasi berhenti mengambil lokasi Anda."}},{"@type":"Question","name":"Ruang warna dan format ekspor mana yang sebaiknya saya pilih?","acceptedAnswer":{"@type":"Answer","text":"Di Pengaturan › Kamera dalam Aplikasi, Ruang warna dapat diatur ke “Ikuti sistem” (Display P3 pada perangkat warna lebar) atau sRGB. Pilih sRGB jika foto Anda diunggah ke platform dengan manajemen warna yang kurang baik. Format ekspor dapat berupa HEIC (ukuran file lebih kecil) atau JPEG (kompatibilitas lebih luas)."}},{"@type":"Question","name":"Bagaimana cara mengubah bahasa Aplikasi?","acceptedAnswer":{"@type":"Answer","text":"Pilih di Pengaturan › Bahasa › Bahasa aplikasi dalam Aplikasi, atau pilih “Default sistem”."}},{"@type":"Question","name":"Pro hilang setelah ganti ponsel atau memasang ulang","acceptedAnswer":{"@type":"Answer","text":"Masuk ke App Store menggunakan ID Apple yang Anda gunakan saat membeli, lalu ketuk “Pulihkan Pembelian” di layar peningkatan."}},{"@type":"Question","name":"Bagaimana cara membatalkan langganan?","acceptedAnswer":{"@type":"Answer","text":"Buka Pengaturan › [nama Anda] › Langganan, pilih LUT Camera lalu batalkan, atau ketuk “Kelola langganan” di Pengaturan Aplikasi. Pro tetap aktif hingga akhir periode saat ini."}},{"@type":"Question","name":"Bagaimana cara meminta pengembalian dana?","acceptedAnswer":{"@type":"Answer","text":"Pembayaran diproses oleh Apple. Kunjungi reportaproblem.apple.com untuk mengajukan pengembalian dana."}},{"@type":"Question","name":"Apakah foto saya diunggah?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Semuanya diproses di perangkat Anda. Lihat Kebijakan Privasi ."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Bagaimana cara mengimpor LUT saya sendiri?","acceptedAnswer":{"@type":"Answer","text":"Ketuk “LUT Saya” di strip filter, lalu ketuk “Impor LUT”, dan pilih file .cube atau Profil Disempurnakan Adobe (.xmp) dari File, masing-masing hingga 20 MB. File diproses di perangkat Anda dan dikonversi menjadi tabel pencarian 33³ tanpa unggahan apa pun. LUT tersebut kemudian muncul di strip filter dan langsung bekerja di jendela bidik. Preset .xmp yang hanya berisi pengaturan penggeser Lightroom tidak memiliki tabel 3D LUT dan tidak dapat diimpor. Jika file .cube dilaporkan bukan teks biasa, ekspor ulang sebagai teks UTF-8."}},{"@type":"Question","name":"Bagaimana cara mengatur kekuatan filter atau membandingkan dengan aslinya?","acceptedAnswer":{"@type":"Answer","text":"Pilih sebuah filter, lalu ketuk lagi untuk mengatur kekuatannya. Sentuh dan tahan jendela bidik untuk melihat tampilan tanpa filter; lepaskan untuk kembali. LUT eksternal sering kali terlihat paling alami pada kekuatan 40–60%."}},{"@type":"Question","name":"Apa yang gratis, dan apa tambahan di Pro?","acceptedAnswer":{"@type":"Answer","text":"Versi gratis mencakup seluruh 14 filter bawaan, strip filter langsung 24fps, menyimpan HEIC asli bersamaan, pemotretan 48MP, pratinjau Kamar Gelap, dan 1 LUT kustom (dapat diganti kapan saja), dengan batas 6 jepretan per hari. Kuota mengikuti tanggal lokal perangkat Anda dan direset pada tengah malam. Saat Anda juga menyimpan foto asli, foto hasil akhir dan foto asli bersama-sama dihitung sebagai satu jepretan. Pro menambahkan jepretan tanpa batas, pemotretan beruntun cepat (2/3/5/10 fps), menyimpan RAW DNG bersamaan, hingga 50 LUT kustom dengan sinkronisasi iCloud antar perangkat Anda, serta menyimpan penyesuaian cahaya Kamar Gelap."}},{"@type":"Question","name":"Bagaimana cara menyimpan foto asli atau RAW juga?","acceptedAnswer":{"@type":"Answer","text":"Ketuk tombol kualitas di atas jendela bidik (menampilkan teks seperti “12MP”) lalu pilih di bawah Simpan asli: Simpan foto hasil saja : hanya menyimpan foto yang sudah diterapkan LUT. Simpan juga HEIC asli : menyimpan pula foto asli tanpa filter. Gratis digunakan. Simpan juga RAW DNG : menyimpan pula file DNG standar 12MP untuk diedit di aplikasi seperti Lightroom. Ini adalah fitur Pro, tersedia pada lensa belakang yang mendukung pengambilan RAW."}},{"@type":"Question","name":"Mengapa tidak ada opsi 48MP?","acceptedAnswer":{"@type":"Answer","text":"Opsi 48MP hanya muncul pada perangkat dan lensa yang mendukung pemotretan 48 megapiksel. Pada lensa lain, seperti kamera depan, menu kualitas hanya menampilkan 12MP."}},{"@type":"Question","name":"Di mana saya bisa menemukan foto terbaru dan editor Kamar Gelap?","acceptedAnswer":{"@type":"Answer","text":"Setelah memotret, ketuk gambar mini di kiri bawah untuk menelusuri jepretan terbaru langsung dari Apple Foto, lengkap dengan spesifikasi EXIF berjarak tetap (panjang fokus, bukaan, kecepatan rana, ISO, dan resolusi). Ketuk ikon penggeser di sudut kanan atas untuk membuka editor Kamar Gelap bawaan dengan histogram RGB langsung, Kejernihan Otomatis, 6 penggeser cahaya, dan pergantian LUT langsung."}},{"@type":"Question","name":"Kamera tidak mau terbuka","acceptedAnswer":{"@type":"Answer","text":"Buka Pengaturan › Privasi & Keamanan › Kamera dan aktifkan LUT Camera."}},{"@type":"Question","name":"Gagal menyimpan dengan pesan akses foto","acceptedAnswer":{"@type":"Answer","text":"Buka Pengaturan › Privasi & Keamanan › Foto › LUT Camera dan pilih “Hanya Tambah Foto” atau “Akses Penuh”. Untuk menghapus jepretan terbaru dari dalam Aplikasi, pilih “Akses Penuh”."}},{"@type":"Question","name":"Apakah foto saya menyertakan lokasi?","acceptedAnswer":{"@type":"Answer","text":"Tidak secara default. Aktifkan Penandaan lokasi di Pengaturan › Kamera dalam Aplikasi agar foto yang Anda ambil menyertakan lokasi GPS. Matikan jika ingin Aplikasi berhenti mengambil lokasi Anda."}},{"@type":"Question","name":"Ruang warna dan format ekspor mana yang sebaiknya saya pilih?","acceptedAnswer":{"@type":"Answer","text":"Di Pengaturan › Kamera dalam Aplikasi, Ruang warna dapat diatur ke “Ikuti sistem” (Display P3 pada perangkat warna lebar) atau sRGB. Pilih sRGB jika foto Anda diunggah ke platform dengan manajemen warna yang kurang baik. Format ekspor dapat berupa HEIC (ukuran file lebih kecil) atau JPEG (kompatibilitas lebih luas)."}},{"@type":"Question","name":"Bagaimana cara mengubah bahasa Aplikasi?","acceptedAnswer":{"@type":"Answer","text":"Pilih di Pengaturan › Bahasa › Bahasa aplikasi dalam Aplikasi, atau pilih “Default sistem”."}},{"@type":"Question","name":"Pro hilang setelah ganti ponsel atau memasang ulang","acceptedAnswer":{"@type":"Answer","text":"Masuk ke App Store menggunakan ID Apple yang Anda gunakan saat membeli, lalu ketuk “Pulihkan Pembelian” di layar peningkatan."}},{"@type":"Question","name":"Bagaimana cara membatalkan langganan?","acceptedAnswer":{"@type":"Answer","text":"Buka Pengaturan › [nama Anda] › Langganan, pilih LUT Camera lalu batalkan, atau ketuk “Kelola langganan” di Pengaturan Aplikasi. Pro tetap aktif hingga akhir periode saat ini."}},{"@type":"Question","name":"Bagaimana cara meminta pengembalian dana?","acceptedAnswer":{"@type":"Answer","text":"Pembayaran diproses oleh Apple. Kunjungi reportaproblem.apple.com untuk mengajukan pengembalian dana."}},{"@type":"Question","name":"Apakah foto saya diunggah?","acceptedAnswer":{"@type":"Answer","text":"Tidak. Semuanya diproses di perangkat Anda. Lihat Kebijakan Privasi ."}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/id/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/id/tools/lut-preview/">Alat LUT Gratis</a>
           <a href="/LUTCamera/id/support/" class="active">Bantuan &amp; Dukungan</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_id_support&mt=8" target="_blank" rel="noopener">Unduh di App Store</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/id/">PhotoBorder</a></span><span><a href="/LUTCamera/id/support/">Bantuan &amp; Dukungan</a> · <a href="/LUTCamera/id/privacy/">Kebijakan Privasi</a> · <a href="/LUTCamera/id/terms/">Ketentuan Layanan Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/id/">PhotoBorder</a></span><span><a href="/LUTCamera/id/tools/lut-preview/">Alat LUT Gratis</a> · <a href="/LUTCamera/id/support/">Bantuan &amp; Dukungan</a> · <a href="/LUTCamera/id/privacy/">Kebijakan Privasi</a> · <a href="/LUTCamera/id/terms/">Ketentuan Layanan Pro</a></span></footer>
   </div>
 </body>
 </html>

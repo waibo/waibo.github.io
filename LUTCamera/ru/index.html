@@ -67,12 +67,64 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"ru","url":"https://nicerhythm.net/LUTCamera/ru/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ru_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ru/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/darkroom-exif.webp"],"description":"Импортируйте собственные .cube LUT или профили Adobe .xmp и видите итоговый плёночный цвет прямо в видоискателе iPhone. 14 плёночных стилей, 48 Мп HEIC, 12 Мп Bayer RAW DNG, фотолаборатория с RGB-гистограммой, 100% на устройстве.","featureList":["Ваши LUT прямо в видоискателе","14 встроенных плёночных стилей","Сохраняйте также оригинал или RAW","48 Мп и плавный дуговой зум","Данные EXIF и редактор «Фотолаборатория»","Всё на вашем устройстве"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ru/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как импортировать свой LUT?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь «Мои LUT» на панели фильтров, затем «Импорт LUT» и выберите в «Файлах» файл .cube или расширенный профиль Adobe (.xmp) размером до 20 МБ. Файл обрабатывается на устройстве и преобразуется в таблицу 33³ без загрузки куда-либо. После этого он появляется на панели фильтров и сразу работает в видоискателе. Пресеты .xmp, содержащие только ползунки Lightroom, не имеют 3D-таблицы LUT и не импортируются. Если о файле .cube сообщается, что это не обычный текст, экспортируйте его заново как текст UTF-8."}},{"@type":"Question","name":"Как настроить силу фильтра или сравнить с оригиналом?","acceptedAnswer":{"@type":"Answer","text":"Выберите фильтр и коснитесь его ещё раз, чтобы настроить силу. Удерживайте видоискатель, чтобы увидеть изображение без фильтра; отпустите, чтобы вернуться. Сторонние LUT обычно выглядят естественнее всего на 40–60 %."}},{"@type":"Question","name":"Что доступно бесплатно и что добавляет Pro?","acceptedAnswer":{"@type":"Answer","text":"Бесплатная версия включает все 14 встроенных фильтров, живую ленту фильтров на 24 кадра/с, сохранение оригинала HEIC, съёмку в 48 Мп, предпросмотр в «Фотолаборатории» и 1 собственный LUT (его можно заменить в любой момент) — до 6 снимков в день. Счётчик идёт по местной дате устройства и сбрасывается в полночь. Если вы сохраняете и оригинал, готовый снимок и оригинал вместе считаются за один. Pro добавляет неограниченную съёмку, скоростную серийную съёмку (2/3/5/10 кадров/с), сохранение RAW DNG, до 50 собственных LUT с синхронизацией между вашими устройствами через iCloud и сохранение коррекции света в «Фотолаборатории»."}},{"@type":"Question","name":"Как сохранять также оригинал или RAW?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь кнопки качества над видоискателем (на ней, например, «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с LUT.; Сохранять также оригинал HEIC : дополнительно сохраняется оригинал без фильтра. Бесплатно.; Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom. Функция Pro, доступна на тыловых камерах с поддержкой RAW."}},{"@type":"Question","name":"Почему нет варианта 48 Мп?","acceptedAnswer":{"@type":"Answer","text":"48 Мп появляется только на устройствах и объективах с поддержкой съёмки в 48 мегапикселей. На других объективах, например фронтальной камере, в меню качества есть только 12MP."}},{"@type":"Question","name":"Где найти последние снимки и редактор «Фотолаборатория»?","acceptedAnswer":{"@type":"Answer","text":"После съёмки коснитесь миниатюры в левом нижнем углу, чтобы просматривать последние снимки прямо из «Фото» Apple с моноширинными параметрами EXIF (фокусное расстояние, диафрагма, выдержка, ISO и разрешение). Коснитесь значка ползунков в правом верхнем углу, чтобы открыть встроенный редактор «Фотолаборатория» с живой RGB-гистограммой, «Автопрозрачностью», 6 ползунками света и мгновенным переключением LUT."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как импортировать свой LUT?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь «Мои LUT» на панели фильтров, затем «Импорт LUT» и выберите в «Файлах» файл .cube или расширенный профиль Adobe (.xmp) размером до 20 МБ. Файл обрабатывается на устройстве и преобразуется в таблицу 33³ без загрузки куда-либо. После этого он появляется на панели фильтров и сразу работает в видоискателе. Пресеты .xmp, содержащие только ползунки Lightroom, не имеют 3D-таблицы LUT и не импортируются. Если о файле .cube сообщается, что это не обычный текст, экспортируйте его заново как текст UTF-8."}},{"@type":"Question","name":"Как настроить силу фильтра или сравнить с оригиналом?","acceptedAnswer":{"@type":"Answer","text":"Выберите фильтр и коснитесь его ещё раз, чтобы настроить силу. Удерживайте видоискатель, чтобы увидеть изображение без фильтра; отпустите, чтобы вернуться. Сторонние LUT обычно выглядят естественнее всего на 40–60 %."}},{"@type":"Question","name":"Что доступно бесплатно и что добавляет Pro?","acceptedAnswer":{"@type":"Answer","text":"Бесплатная версия включает все 14 встроенных фильтров, живую ленту фильтров на 24 кадра/с, сохранение оригинала HEIC, съёмку в 48 Мп, предпросмотр в «Фотолаборатории» и 1 собственный LUT (его можно заменить в любой момент) — до 6 снимков в день. Счётчик идёт по местной дате устройства и сбрасывается в полночь. Если вы сохраняете и оригинал, готовый снимок и оригинал вместе считаются за один. Pro добавляет неограниченную съёмку, скоростную серийную съёмку (2/3/5/10 кадров/с), сохранение RAW DNG, до 50 собственных LUT с синхронизацией между вашими устройствами через iCloud и сохранение коррекции света в «Фотолаборатории»."}},{"@type":"Question","name":"Как сохранять также оригинал или RAW?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь кнопки качества над видоискателем (на ней, например, «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с LUT. Сохранять также оригинал HEIC : дополнительно сохраняется оригинал без фильтра. Бесплатно. Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom. Функция Pro, доступна на тыловых камерах с поддержкой RAW."}},{"@type":"Question","name":"Почему нет варианта 48 Мп?","acceptedAnswer":{"@type":"Answer","text":"48 Мп появляется только на устройствах и объективах с поддержкой съёмки в 48 мегапикселей. На других объективах, например фронтальной камере, в меню качества есть только 12MP."}},{"@type":"Question","name":"Где найти последние снимки и редактор «Фотолаборатория»?","acceptedAnswer":{"@type":"Answer","text":"После съёмки коснитесь миниатюры в левом нижнем углу, чтобы просматривать последние снимки прямо из «Фото» Apple с моноширинными параметрами EXIF (фокусное расстояние, диафрагма, выдержка, ISO и разрешение). Коснитесь значка ползунков в правом верхнем углу, чтобы открыть встроенный редактор «Фотолаборатория» с живой RGB-гистограммой, «Автопрозрачностью», 6 ползунками света и мгновенным переключением LUT."}}]}</script>
 </head>
 <body>
   <div class="wrap wide">
@@ -80,6 +132,7 @@
       <a class="brand" href="/LUTCamera/ru/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a>
           <a href="/LUTCamera/ru/support/">Помощь и поддержка</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -93,7 +146,7 @@
         <p class="tagline">Плёночная камера с LUT и RAW</p>
         <div class="hero-actions">
           <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ru_home&mt=8" target="_blank" rel="noopener">Загрузить в App Store</a>
-          <a class="button secondary" href="/LUTCamera/ru/support/">Справка и FAQ</a>
+          <a class="button secondary" href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a>
         </div>
         <p class="trial-note">Бесплатная загрузка · 6 снимков/день бесплатно · 7 дней бесплатно в месячной и годовой подписке Pro</p>
       </section>
@@ -108,6 +161,18 @@
         <figure><img src="/LUTCamera/assets/gallery/ru/film-looks.webp" alt="14 плёночных профилей, включая Portrait Film, Vivid Slide, Teal &amp; Orange и Ч/Б" loading="eager" width="420" height="913"><figcaption>14 встроенных плёночных стилей</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ru/raw-heic.webp" alt="Одновременное сохранение готового кадра, исходного HEIC или 12 Мп Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48 Мп HEIC + 12 Мп RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ru/darkroom-exif.webp" alt="Просмотр недавних кадров с EXIF, живой RGB-гистограммой и 6 ползунками света" loading="lazy" width="420" height="913"><figcaption>EXIF и коррекция света</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">Бесплатные онлайн-инструменты 3D LUT</h2>
+          <p>Просматривайте LUT .cube и .xmp, конвертируйте расширенные профили Adobe и оптимизируйте 65³ LUT для смартфона — 100% приватно прямо в браузере.</p>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/ru/tools/lut-preview/"><span class="badge">100% локально в браузере · Без загрузки на сервер</span><h3>Онлайн-просмотр 3D LUT .cube и .xmp на фото</h3><p>Проверьте свои .cube или Adobe .xmp LUT — или 14 плёночных стилей LUT Camera — на любом фото с регулировкой силы, шторкой сравнения и RGB-гистограммой. Ничего не загружается в сеть.</p><span class="guide-more">Открыть бесплатно →</span></a>
+        <a class="tool-card" href="/LUTCamera/ru/tools/xmp-to-cube/"><span class="badge">100% локально в браузере · Без загрузки на сервер</span><h3>Конвертер Adobe .xmp в 3D LUT .cube</h3><p>Извлекайте 3D-таблицы RGBTable из расширенных профилей Adobe Camera Raw и Lightroom (.xmp) в чистые универсальные .cube LUT для камер iPhone, DaVinci Resolve, Premiere Pro и Final Cut Pro — без загрузки на сервер.</p><span class="guide-more">Открыть бесплатно →</span></a>
+        <a class="tool-card" href="/LUTCamera/ru/tools/cube-resizer/"><span class="badge">100% локально в браузере · Без загрузки на сервер</span><h3>Ресемплер и валидатор .cube LUT 65³ → 33³</h3><p>Сжимайте тяжёлые 65-точечные .cube LUT (~8 МБ) в быстрые 33³ (~1 МБ) или 17³ для мобильных устройств, исправляйте битые заголовки, переводите 1D LUT в 3D и проверяйте дельту цвета — 100% локально.</p><span class="guide-more">Открыть бесплатно →</span></a>
         </div>
       </section>
 
@@ -135,7 +200,7 @@
         <details open><summary>Как импортировать свой LUT?</summary><p>Коснитесь «Мои LUT» на панели фильтров, затем «Импорт LUT» и выберите в «Файлах» файл .cube или расширенный профиль Adobe (.xmp) размером до 20 МБ. Файл обрабатывается на устройстве и преобразуется в таблицу 33³ без загрузки куда-либо. После этого он появляется на панели фильтров и сразу работает в видоискателе. Пресеты .xmp, содержащие только ползунки Lightroom, не имеют 3D-таблицы LUT и не импортируются. Если о файле .cube сообщается, что это не обычный текст, экспортируйте его заново как текст UTF-8.</p></details>
         <details><summary>Как настроить силу фильтра или сравнить с оригиналом?</summary><p>Выберите фильтр и коснитесь его ещё раз, чтобы настроить силу. Удерживайте видоискатель, чтобы увидеть изображение без фильтра; отпустите, чтобы вернуться. Сторонние LUT обычно выглядят естественнее всего на 40–60 %.</p></details>
         <details><summary>Что доступно бесплатно и что добавляет Pro?</summary><p>Бесплатная версия включает все 14 встроенных фильтров, живую ленту фильтров на 24 кадра/с, сохранение оригинала HEIC, съёмку в 48 Мп, предпросмотр в «Фотолаборатории» и 1 собственный LUT (его можно заменить в любой момент) — до 6 снимков в день. Счётчик идёт по местной дате устройства и сбрасывается в полночь. Если вы сохраняете и оригинал, готовый снимок и оригинал вместе считаются за один. Pro добавляет неограниченную съёмку, скоростную серийную съёмку (2/3/5/10 кадров/с), сохранение RAW DNG, до 50 собственных LUT с синхронизацией между вашими устройствами через iCloud и сохранение коррекции света в «Фотолаборатории».</p></details>
-        <details><summary>Как сохранять также оригинал или RAW?</summary><p>Коснитесь кнопки качества над видоискателем (на ней, например, «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с LUT.; Сохранять также оригинал HEIC : дополнительно сохраняется оригинал без фильтра. Бесплатно.; Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom. Функция Pro, доступна на тыловых камерах с поддержкой RAW.</p></details>
+        <details><summary>Как сохранять также оригинал или RAW?</summary><p>Коснитесь кнопки качества над видоискателем (на ней, например, «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с LUT. Сохранять также оригинал HEIC : дополнительно сохраняется оригинал без фильтра. Бесплатно. Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom. Функция Pro, доступна на тыловых камерах с поддержкой RAW.</p></details>
         <details><summary>Почему нет варианта 48 Мп?</summary><p>48 Мп появляется только на устройствах и объективах с поддержкой съёмки в 48 мегапикселей. На других объективах, например фронтальной камере, в меню качества есть только 12MP.</p></details>
         <details><summary>Где найти последние снимки и редактор «Фотолаборатория»?</summary><p>После съёмки коснитесь миниатюры в левом нижнем углу, чтобы просматривать последние снимки прямо из «Фото» Apple с моноширинными параметрами EXIF (фокусное расстояние, диафрагма, выдержка, ISO и разрешение). Коснитесь значка ползунков в правом верхнем углу, чтобы открыть встроенный редактор «Фотолаборатория» с живой RGB-гистограммой, «Автопрозрачностью», 6 ползунками света и мгновенным переключением LUT.</p></details>
         </div>
@@ -150,7 +215,7 @@
         <a class="button secondary" href="https://photoborder.net/ru/">Открыть PhotoBorder →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ru/">PhotoBorder</a></span><span><a href="/LUTCamera/ru/support/">Помощь и поддержка</a> · <a href="/LUTCamera/ru/privacy/">Политика конфиденциальности</a> · <a href="/LUTCamera/ru/terms/">Условия Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ru/">PhotoBorder</a></span><span><a href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a> · <a href="/LUTCamera/ru/support/">Помощь и поддержка</a> · <a href="/LUTCamera/ru/privacy/">Политика конфиденциальности</a> · <a href="/LUTCamera/ru/terms/">Условия Pro</a></span></footer>
   </div>
 </body>
 </html>

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>免费在线 .cube / .xmp 3D LUT 照片预览器（零上传本地处理）— LUT 相机</title>
+  <meta name="description" content="在浏览器本地直接给照片套用自定义 .cube 或 Adobe .xmp 3D LUT，支持 0–100% 强度滑杆、原图分屏对比、实时 RGB 直方图及 14 款胶片风格试用，零上传保护隐私。">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/tools/lut-preview/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/tools/lut-preview/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/tools/lut-preview/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/tools/lut-preview/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/tools/lut-preview/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/tools/lut-preview/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/tools/lut-preview/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/tools/lut-preview/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/tools/lut-preview/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/tools/lut-preview/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/tools/lut-preview/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/tools/lut-preview/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/tools/lut-preview/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/tools/lut-preview/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/tools/lut-preview/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/tools/lut-preview/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/tools/lut-preview/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/tools/lut-preview/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="免费在线 .cube / .xmp 3D LUT 照片预览器（零上传本地处理）— LUT 相机">
+  <meta property="og:description" content="在浏览器本地直接给照片套用自定义 .cube 或 Adobe .xmp 3D LUT，支持 0–100% 强度滑杆、原图分屏对比、实时 RGB 直方图及 14 款胶片风格试用，零上传保护隐私。">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="免费在线 .cube / .xmp 3D LUT 照片预览器（零上传本地处理）— LUT 相机">
+  <meta name="twitter:description" content="在浏览器本地直接给照片套用自定义 .cube 或 Adobe .xmp 3D LUT，支持 0–100% 强度滑杆、原图分屏对比、实时 RGB 直方图及 14 款胶片风格试用，零上传保护隐私。">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="/LUTCamera/assets/lut-engine.js"></script>
+  <script defer src="/LUTCamera/assets/tool-preview.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"在线 .cube & .xmp 3D LUT 照片预览器","description":"在浏览器本地直接给照片套用自定义 .cube 或 Adobe .xmp 3D LUT，支持 0–100% 强度滑杆、原图分屏对比、实时 RGB 直方图及 14 款胶片风格试用，零上传保护隐私。","url":"https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/","applicationCategory":"PhotographyApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":"zh-Hans","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT 相机","item":"https://nicerhythm.net/LUTCamera/zh-hans/"},{"@type":"ListItem","position":3,"name":"在线 LUT 预览器","item":"https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的照片或付费 .cube LUT 文件会被上传到服务器吗？","acceptedAnswer":{"@type":"Answer","text":"完全不会。所有图像渲染、.cube 解析和 .xmp 解码都在你的浏览器本地完成，页面加载后甚至可以断网继续使用。"}},{"@type":"Question","name":"支持预览哪些格式的 LUT 文件？","acceptedAnswer":{"@type":"Answer","text":"支持标准 3D .cube 文件（17³、33³、65³ 等）、1D .cube 文件（自动展开为 3D）以及包含 crs:RGBTable 的 Adobe Lightroom / Camera Raw 增强配置文件（.xmp）。"}},{"@type":"Question","name":"为什么有些 Lightroom .xmp 预设无法载入？","acceptedAnswer":{"@type":"Answer","text":"Lightroom 用 .xmp 后缀保存两种完全不同的文件：增强配置文件（内嵌真实 3D LUT 表）和调色滑块预设（仅记录曝光、对比度等滑块数值）。只有内嵌 3D 表的增强配置文件才能作为 LUT 直接套用。"}},{"@type":"Question","name":"iPhone 静态照片套用第三方 LUT 建议多少强度？","acceptedAnswer":{"@type":"Answer","text":"许多面向视频 Log 灰片调校的 .cube LUT 风格较浓，在普通 iPhone 照片上通常调至 40%–70% 强度即可保留自然肤色与电影色调。"}},{"@type":"Question","name":"能把测试满意的 .cube 或 .xmp 直接装进 iPhone 相机实时拍摄吗？","acceptedAnswer":{"@type":"Answer","text":"可以！在 LUT 相机中导入同一个 .cube 或 .xmp 文件，即可通过 Metal 管线实时取景直出，并可免费同时保存未套滤镜原片 HEIC。"}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/zh-hans/"><img src="/LUTCamera/app-icon.png" alt="LUT 相机" width="28" height="28"><span>LUT 相机</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/zh-hans/tools/lut-preview/" class="active">免费 LUT 工具</a>
+          <a href="/LUTCamera/zh-hans/support/">帮助与支持</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/tools/lut-preview/">English</option><option value="/LUTCamera/zh-hans/tools/lut-preview/" selected>简体中文</option><option value="/LUTCamera/zh-hant/tools/lut-preview/">繁體中文</option><option value="/LUTCamera/ja/tools/lut-preview/">日本語</option><option value="/LUTCamera/ko/tools/lut-preview/">한국어</option><option value="/LUTCamera/fr/tools/lut-preview/">Français</option><option value="/LUTCamera/es/tools/lut-preview/">Español (España)</option><option value="/LUTCamera/es-mx/tools/lut-preview/">Español (México)</option><option value="/LUTCamera/de/tools/lut-preview/">Deutsch</option><option value="/LUTCamera/pt-br/tools/lut-preview/">Português (Brasil)</option><option value="/LUTCamera/it/tools/lut-preview/">Italiano</option><option value="/LUTCamera/ru/tools/lut-preview/">Русский</option><option value="/LUTCamera/ar/tools/lut-preview/">العربية</option><option value="/LUTCamera/th/tools/lut-preview/">ไทย</option><option value="/LUTCamera/nl/tools/lut-preview/">Nederlands</option><option value="/LUTCamera/vi/tools/lut-preview/">Tiếng Việt</option><option value="/LUTCamera/id/tools/lut-preview/">Bahasa Indonesia</option><option value="/LUTCamera/tr/tools/lut-preview/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/zh-hans/">LUT 相机</a> ›
+        <span>在线 LUT 预览器</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100% 浏览器本地计算 · 照片与 LUT 零上传</span>
+        <h1>在线 .cube &amp; .xmp 3D LUT 照片预览器</h1>
+        <p>拖入自己的 .cube 或 Adobe .xmp 文件，或一键试用 LUT 相机内置 14 款胶片风格，支持强度调节、分屏对比与实时 RGB 直方图，全程本地运行零上传。</p>
+      </section>
+
+      <section id="lut-preview-tool" class="lut-drop-wrap" data-sample="/LUTCamera/assets/sample-photo.jpg">
+        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "当前 LUT：{name}（33³ · 100% 本地计算）", "photoLoaded": "已载入照片：{name}（仅存于本机内存）", "lutLoaded": "已载入自定义 LUT：{name} — 100% 本地解析", "fileTooLarge": "文件超过 25 MB 浏览器上限。", "unsupportedLut": "请选择 .cube 或 Adobe .xmp 文件。", "photoErr": "无法解码该图片，请尝试 JPEG、PNG 或 WebP。", "parseErr": "文件解析失败：", "xmpOk": "已本地解码 Adobe RGBTable（{size}³），可立即导出标准 .cube", "xmpSliderErr": "该 .xmp 文件是 Lightroom 滑块预设（包含 {n} 项调色滑块），内部没有嵌入 3D RGBTable LUT 表。仅含 crs:RGBTable 的 Adobe 增强配置文件（Enhanced Profile）可无损转换为 3D .cube LUT。", "xmpNoLutErr": "该 .xmp 文件中未找到 crs:RGBTable 3D 查找表。", "cubeOk": "校验通过：有效 .cube LUT（共 {rows} 行 RGB 数据），可立即降采样或清洗导出", "rowMismatch": ".cube 文件数据残缺：应有 {expected} 行 RGB 数据，实际仅找到 {found} 行。", "cleanedNotice": "已自动清洗修复：", "statSourceGrid": "原始 3D 网格", "statGamma": "内嵌 Gamma", "statOutputGrid": "输出 .cube 网格", "statEstSize": "预估 .cube 体积", "statInput": "输入网格", "statInputSize": "原文件体积", "statOutputSize": "输出网格与体积", "statDelta": "最大色彩误差"}</script>
+        <input id="lp-photo-input" type="file" accept="image/*" hidden>
+        <input id="lp-lut-input" type="file" accept=".cube,.xmp,text/plain,application/xml" hidden>
+
+        <div class="pb-workspace">
+          <div class="pb-stage">
+            <canvas id="lp-canvas"></canvas>
+            <div class="pb-stage-bar">
+              <div class="lut-btn-row">
+                <button type="button" class="button secondary" onclick="document.getElementById('lp-photo-input').click()">选择照片</button>
+                <button type="button" class="button secondary" onclick="document.getElementById('lp-lut-input').click()">载入 .cube / .xmp 文件</button>
+                <button type="button" id="lp-hold" class="button secondary">按住对比原图</button>
+              </div>
+              <button type="button" id="lp-download" class="button">导出调色 JPEG</button>
+            </div>
+          </div>
+
+          <div class="pb-controls">
+            <div id="lp-status" class="pb-exif-banner ok"></div>
+
+            <div class="pb-field">
+              <label for="lp-strength"><span>LUT 滤镜强度</span><span id="lp-strength-val">80%</span></label>
+              <input id="lp-strength" type="range" min="0" max="100" value="80">
+            </div>
+
+            <div class="pb-field">
+              <label for="lp-split"><span>原图 / 成片分屏对比</span><span id="lp-split-val">0%</span></label>
+              <input id="lp-split" type="range" min="0" max="100" value="0">
+            </div>
+
+            <div class="pb-field">
+              <label><span>实时 RGB 直方图</span></label>
+              <div class="lut-hist-box"><canvas id="lp-hist" width="280" height="64"></canvas></div>
+            </div>
+
+            <div class="pb-field">
+              <label><span>一键试用 LUT 相机 14 款内置胶片风格</span></label>
+              <div id="lp-presets" class="lut-chips"></div>
+            </div>
+
+            <button type="button" id="lp-reset-sample" class="lut-text-btn">恢复示例图</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="pb-upsell">
+        <div>
+          <h3>想在 iPhone 取景器里直接用这款 LUT 实时拍出成片？</h3>
+          <p>不必每次拍完再导入后期。把这款 .cube 或 .xmp 导入 iPhone 版 LUT 相机，原生 Metal 实时取景所见即所得，同时支持 48MP HEIC 与 12MP Bayer RAW DNG 双存。</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_zhcn_tool_preview&mt=8" target="_blank" rel="noopener">下载 iPhone 版 LUT 相机</a>
+      </aside>
+
+      <article class="card">
+        <h2>浏览器本地 3D LUT 实时预览原理</h2>
+
+        <p>3D LUT（三维色彩查找表）通过三维立方网格（常见 17³、33³ 或 65³）配合三线性插值，将每个像素的输入 RGB 精确映射到目标胶片色彩。本工具将 <strong>LUT 相机（iOS）</strong> 的核心 3D LUT 算法完整移植到浏览器 HTML5 Canvas，所有照片和 LUT 文件仅在你本机内存中运算，绝不上传至任何服务器。</p>
+        <ul>
+          <li><strong>同时支持 .cube 与 Adobe .xmp</strong>：直接拖入标准 1D/3D <code>.cube</code> 文件，或 Lightroom / Camera Raw 导出的增强配置文件（内含 <code>crs:RGBTable</code> 的 <code>.xmp</code>）。</li>
+          <li><strong>内置 14 款胶片配方</strong>：一键试看青橙、人像胶片、鲜艳正片、日系清新、纪实、暗调及三款黑白风格，直观对比不同胶片影调。</li>
+          <li><strong>实时 RGB 直方图与按住对比</strong>：长按预览画面或拖动分屏滑块即可对比原图与成片，确认肤色与高光自然后再导出高清 JPEG。</li>
+        </ul>
+        <h2>常见问题解答</h2>
+        <h3>我的照片或付费 .cube LUT 文件会被上传到服务器吗？</h3>
+        <p>完全不会。所有图像渲染、.cube 解析和 .xmp 解码都在你的浏览器本地完成，页面加载后甚至可以断网继续使用。</p>
+        <h3>支持预览哪些格式的 LUT 文件？</h3>
+        <p>支持标准 3D .cube 文件（17³、33³、65³ 等）、1D .cube 文件（自动展开为 3D）以及包含 crs:RGBTable 的 Adobe Lightroom / Camera Raw 增强配置文件（.xmp）。</p>
+        <h3>为什么有些 Lightroom .xmp 预设无法载入？</h3>
+        <p>Lightroom 用 .xmp 后缀保存两种完全不同的文件：增强配置文件（内嵌真实 3D LUT 表）和调色滑块预设（仅记录曝光、对比度等滑块数值）。只有内嵌 3D 表的增强配置文件才能作为 LUT 直接套用。</p>
+        <h3>iPhone 静态照片套用第三方 LUT 建议多少强度？</h3>
+        <p>许多面向视频 Log 灰片调校的 .cube LUT 风格较浓，在普通 iPhone 照片上通常调至 40%–70% 强度即可保留自然肤色与电影色调。</p>
+        <h3>能把测试满意的 .cube 或 .xmp 直接装进 iPhone 相机实时拍摄吗？</h3>
+        <p>可以！在 LUT 相机中导入同一个 .cube 或 .xmp 文件，即可通过 Metal 管线实时取景直出，并可免费同时保存未套滤镜原片 HEIC。</p>
+      </article>
+
+      <section aria-labelledby="related-tools-title">
+        <div class="section-head">
+          <h2 id="related-tools-title">更多免费浏览器本地 LUT 工具</h2>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/zh-hans/tools/xmp-to-cube/"><span class="badge">100% 浏览器本地计算 · 照片与 LUT 零上传</span><h3>Adobe .xmp 转 .cube 3D LUT 转换器</h3><p>本地解码 Lightroom / Camera Raw 增强配置文件（.xmp）内嵌的 3D RGBTable，一键转换为通用的标准 .cube LUT，适用于 iPhone 相机、DaVinci Resolve、Premiere Pro 与 Final Cut Pro。</p><span class="guide-more">免费使用工具 →</span></a>
+        <a class="tool-card" href="/LUTCamera/zh-hans/tools/cube-resizer/"><span class="badge">100% 浏览器本地计算 · 照片与 LUT 零上传</span><h3>.cube 65³ → 33³ LUT 降采样与校验修复器</h3><p>把 8 MB 的 65³ .cube 文件压缩 87% 为 1 MB 移动黄金标准 33³，自动清洗异常 TITLE 头、转换 1D LUT 为 3D 并实时检测色彩误差，100% 本地完成。</p><span class="guide-more">免费使用工具 →</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/zh-hans/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a> · <a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
+  </div>
+</body>
+</html>

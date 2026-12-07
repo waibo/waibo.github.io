@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/pt-br/"},{"@type":"ListItem","position":3,"name":"Ajuda e suporte","item":"https://nicerhythm.net/LUTCamera/pt-br/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como importo meu próprio LUT?","acceptedAnswer":{"@type":"Answer","text":"Toque em “Minhas LUTs” na barra de filtros e depois em “Importar LUT”, e escolha no Arquivos um arquivo .cube ou um perfil aprimorado da Adobe (.xmp), de até 20 MB cada. O arquivo é analisado no seu dispositivo e convertido em uma tabela de consulta 33³, sem envio. Depois ele aparece na barra de filtros e é aplicado ao vivo no visor. Predefinições .xmp que só contêm controles deslizantes do Lightroom não têm tabela LUT 3D e não podem ser importadas. Se um arquivo .cube for apontado como não sendo texto simples, exporte-o de novo como texto UTF-8."}},{"@type":"Question","name":"Como ajusto a intensidade do filtro ou comparo com o original?","acceptedAnswer":{"@type":"Answer","text":"Selecione um filtro e toque nele de novo para ajustar a intensidade. Mantenha o dedo no visor para ver a imagem sem filtro; solte para voltar. LUTs externos costumam ficar mais naturais entre 40% e 60%."}},{"@type":"Question","name":"O que é grátis e o que o Pro acrescenta?","acceptedAnswer":{"@type":"Answer","text":"A versão grátis inclui os 14 filtros integrados, barra de filtros ao vivo a 24 fps, salvar também o HEIC original, captura em 48 MP, pré-visualização da Câmara Escura e 1 LUT personalizado (troque quando quiser), com 6 capturas por dia. A contagem segue a data local do seu dispositivo e zera à meia-noite. Se você salvar também o original, a foto final e o original contam juntos como uma captura. O Pro acrescenta capturas ilimitadas, captura em sequência de alta velocidade (2/3/5/10 fps), salvar também um RAW DNG, até 50 LUTs personalizados com sincronização pelo iCloud entre seus dispositivos e salvar os ajustes de luz da Câmara Escura."}},{"@type":"Question","name":"Como salvo também o original ou o RAW?","acceptedAnswer":{"@type":"Answer","text":"Toque no botão de qualidade acima do visor (ele mostra algo como “12MP”) e escolha em Salvar original: Salvar só a foto final : salva só a foto com o seu LUT aplicado.; Salvar também o HEIC original : salva também um original sem filtro. Grátis.; Salvar também RAW DNG : salva também um DNG padrão de 12 MP para editar em apps como o Lightroom. É um recurso Pro, disponível nas câmeras traseiras compatíveis com captura RAW."}},{"@type":"Question","name":"Por que não aparece a opção de 48 MP?","acceptedAnswer":{"@type":"Answer","text":"48 MP só aparece nos dispositivos e lentes compatíveis com captura de 48 megapixels. Em outras lentes, como a câmera frontal, o menu de qualidade mostra apenas 12MP."}},{"@type":"Question","name":"Onde encontro minhas fotos recentes e o editor Câmara Escura?","acceptedAnswer":{"@type":"Answer","text":"Depois de fotografar, toque na miniatura no canto inferior esquerdo para navegar pelas capturas recentes diretamente do Fotos da Apple, com dados EXIF monoespaçados (distância focal, abertura, velocidade do obturador, ISO e resolução). Toque no ícone de controles deslizantes no canto superior direito para abrir o editor Câmara Escura integrado com histograma RGB ao vivo, Clareza automática, 6 controles de luz e troca rápida de LUT."}},{"@type":"Question","name":"A câmera não abre","acceptedAnswer":{"@type":"Answer","text":"Vá em Ajustes › Privacidade e Segurança › Câmera e ative o LUT Camera."}},{"@type":"Question","name":"Salvar falha com uma mensagem sobre acesso às fotos","acceptedAnswer":{"@type":"Answer","text":"Vá em Ajustes › Privacidade e Segurança › Fotos › LUT Camera e escolha “Somente Adicionar Fotos” ou “Acesso Total”. Para apagar capturas recentes dentro do app, escolha “Acesso Total”."}},{"@type":"Question","name":"Minhas fotos incluem a localização?","acceptedAnswer":{"@type":"Answer","text":"Não por padrão. Ative Local em Ajustes › Câmera do app e as fotos que você tirar incluirão a localização GPS. Desative e o app para de obter sua posição."}},{"@type":"Question","name":"Qual espaço de cor e formato da exportação devo usar?","acceptedAnswer":{"@type":"Answer","text":"Em Ajustes › Câmera do app, Espaço de cor pode ser “Igual ao sistema” (Display P3 em dispositivos com gama ampla) ou sRGB. Escolha sRGB se suas fotos vão para plataformas com gerenciamento de cor fraco. Formato da exportação pode ser HEIC (arquivos menores) ou JPEG (mais compatível)."}},{"@type":"Question","name":"Como mudo o idioma do app?","acceptedAnswer":{"@type":"Answer","text":"Escolha em Ajustes › Idioma › Idioma do app no próprio app, ou selecione “Padrão do sistema”."}},{"@type":"Question","name":"O Pro sumiu depois de trocar de celular ou reinstalar","acceptedAnswer":{"@type":"Answer","text":"Entre na App Store com o ID Apple usado na compra e toque em “Restaurar compras” na tela de upgrade."}},{"@type":"Question","name":"Como cancelo minha assinatura?","acceptedAnswer":{"@type":"Answer","text":"Vá em Ajustes › [seu nome] › Assinaturas, escolha LUT Camera e cancele, ou toque em “Gerenciar assinaturas” nos Ajustes do app. O Pro continua ativo até o fim do período atual."}},{"@type":"Question","name":"Como peço reembolso?","acceptedAnswer":{"@type":"Answer","text":"Os pagamentos são processados pela Apple. Acesse reportaproblem.apple.com para solicitar um reembolso."}},{"@type":"Question","name":"Minhas fotos são enviadas para algum lugar?","acceptedAnswer":{"@type":"Answer","text":"Não. Tudo é processado no seu dispositivo. Veja a política de privacidade ."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Como importo meu próprio LUT?","acceptedAnswer":{"@type":"Answer","text":"Toque em “Minhas LUTs” na barra de filtros e depois em “Importar LUT”, e escolha no Arquivos um arquivo .cube ou um perfil aprimorado da Adobe (.xmp), de até 20 MB cada. O arquivo é analisado no seu dispositivo e convertido em uma tabela de consulta 33³, sem envio. Depois ele aparece na barra de filtros e é aplicado ao vivo no visor. Predefinições .xmp que só contêm controles deslizantes do Lightroom não têm tabela LUT 3D e não podem ser importadas. Se um arquivo .cube for apontado como não sendo texto simples, exporte-o de novo como texto UTF-8."}},{"@type":"Question","name":"Como ajusto a intensidade do filtro ou comparo com o original?","acceptedAnswer":{"@type":"Answer","text":"Selecione um filtro e toque nele de novo para ajustar a intensidade. Mantenha o dedo no visor para ver a imagem sem filtro; solte para voltar. LUTs externos costumam ficar mais naturais entre 40% e 60%."}},{"@type":"Question","name":"O que é grátis e o que o Pro acrescenta?","acceptedAnswer":{"@type":"Answer","text":"A versão grátis inclui os 14 filtros integrados, barra de filtros ao vivo a 24 fps, salvar também o HEIC original, captura em 48 MP, pré-visualização da Câmara Escura e 1 LUT personalizado (troque quando quiser), com 6 capturas por dia. A contagem segue a data local do seu dispositivo e zera à meia-noite. Se você salvar também o original, a foto final e o original contam juntos como uma captura. O Pro acrescenta capturas ilimitadas, captura em sequência de alta velocidade (2/3/5/10 fps), salvar também um RAW DNG, até 50 LUTs personalizados com sincronização pelo iCloud entre seus dispositivos e salvar os ajustes de luz da Câmara Escura."}},{"@type":"Question","name":"Como salvo também o original ou o RAW?","acceptedAnswer":{"@type":"Answer","text":"Toque no botão de qualidade acima do visor (ele mostra algo como “12MP”) e escolha em Salvar original: Salvar só a foto final : salva só a foto com o seu LUT aplicado. Salvar também o HEIC original : salva também um original sem filtro. Grátis. Salvar também RAW DNG : salva também um DNG padrão de 12 MP para editar em apps como o Lightroom. É um recurso Pro, disponível nas câmeras traseiras compatíveis com captura RAW."}},{"@type":"Question","name":"Por que não aparece a opção de 48 MP?","acceptedAnswer":{"@type":"Answer","text":"48 MP só aparece nos dispositivos e lentes compatíveis com captura de 48 megapixels. Em outras lentes, como a câmera frontal, o menu de qualidade mostra apenas 12MP."}},{"@type":"Question","name":"Onde encontro minhas fotos recentes e o editor Câmara Escura?","acceptedAnswer":{"@type":"Answer","text":"Depois de fotografar, toque na miniatura no canto inferior esquerdo para navegar pelas capturas recentes diretamente do Fotos da Apple, com dados EXIF monoespaçados (distância focal, abertura, velocidade do obturador, ISO e resolução). Toque no ícone de controles deslizantes no canto superior direito para abrir o editor Câmara Escura integrado com histograma RGB ao vivo, Clareza automática, 6 controles de luz e troca rápida de LUT."}},{"@type":"Question","name":"A câmera não abre","acceptedAnswer":{"@type":"Answer","text":"Vá em Ajustes › Privacidade e Segurança › Câmera e ative o LUT Camera."}},{"@type":"Question","name":"Salvar falha com uma mensagem sobre acesso às fotos","acceptedAnswer":{"@type":"Answer","text":"Vá em Ajustes › Privacidade e Segurança › Fotos › LUT Camera e escolha “Somente Adicionar Fotos” ou “Acesso Total”. Para apagar capturas recentes dentro do app, escolha “Acesso Total”."}},{"@type":"Question","name":"Minhas fotos incluem a localização?","acceptedAnswer":{"@type":"Answer","text":"Não por padrão. Ative Local em Ajustes › Câmera do app e as fotos que você tirar incluirão a localização GPS. Desative e o app para de obter sua posição."}},{"@type":"Question","name":"Qual espaço de cor e formato da exportação devo usar?","acceptedAnswer":{"@type":"Answer","text":"Em Ajustes › Câmera do app, Espaço de cor pode ser “Igual ao sistema” (Display P3 em dispositivos com gama ampla) ou sRGB. Escolha sRGB se suas fotos vão para plataformas com gerenciamento de cor fraco. Formato da exportação pode ser HEIC (arquivos menores) ou JPEG (mais compatível)."}},{"@type":"Question","name":"Como mudo o idioma do app?","acceptedAnswer":{"@type":"Answer","text":"Escolha em Ajustes › Idioma › Idioma do app no próprio app, ou selecione “Padrão do sistema”."}},{"@type":"Question","name":"O Pro sumiu depois de trocar de celular ou reinstalar","acceptedAnswer":{"@type":"Answer","text":"Entre na App Store com o ID Apple usado na compra e toque em “Restaurar compras” na tela de upgrade."}},{"@type":"Question","name":"Como cancelo minha assinatura?","acceptedAnswer":{"@type":"Answer","text":"Vá em Ajustes › [seu nome] › Assinaturas, escolha LUT Camera e cancele, ou toque em “Gerenciar assinaturas” nos Ajustes do app. O Pro continua ativo até o fim do período atual."}},{"@type":"Question","name":"Como peço reembolso?","acceptedAnswer":{"@type":"Answer","text":"Os pagamentos são processados pela Apple. Acesse reportaproblem.apple.com para solicitar um reembolso."}},{"@type":"Question","name":"Minhas fotos são enviadas para algum lugar?","acceptedAnswer":{"@type":"Answer","text":"Não. Tudo é processado no seu dispositivo. Veja a política de privacidade ."}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/pt-br/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/pt-br/tools/lut-preview/">Ferramentas LUT grátis</a>
           <a href="/LUTCamera/pt-br/support/" class="active">Ajuda e suporte</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ptbr_support&mt=8" target="_blank" rel="noopener">Baixar na App Store</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/pt-br/">PhotoBorder</a></span><span><a href="/LUTCamera/pt-br/support/">Ajuda e suporte</a> · <a href="/LUTCamera/pt-br/privacy/">Política de privacidade</a> · <a href="/LUTCamera/pt-br/terms/">Termos do Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/pt-br/">PhotoBorder</a></span><span><a href="/LUTCamera/pt-br/tools/lut-preview/">Ferramentas LUT grátis</a> · <a href="/LUTCamera/pt-br/support/">Ajuda e suporte</a> · <a href="/LUTCamera/pt-br/privacy/">Política de privacidade</a> · <a href="/LUTCamera/pt-br/terms/">Termos do Pro</a></span></footer>
   </div>
 </body>
 </html>

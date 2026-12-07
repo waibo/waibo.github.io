@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>無料オンライン .xmp .cube 変換 3D LUT コンバーター — Adobe 拡張プロファイル抽出 | LUT カメラ</title>
+  <meta name="description" content="Adobe Lightroom / Camera Raw の .xmp 拡張プロファイル（crs:RGBTable）を標準 33³ / 17³ .cube 3D LUT へブラウザ内で劣化なく変換。写真プレビュー付き・アップロード不要。">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ja/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/tools/xmp-to-cube/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/tools/xmp-to-cube/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="無料オンライン .xmp .cube 変換 3D LUT コンバーター — Adobe 拡張プロファイル抽出 | LUT カメラ">
+  <meta property="og:description" content="Adobe Lightroom / Camera Raw の .xmp 拡張プロファイル（crs:RGBTable）を標準 33³ / 17³ .cube 3D LUT へブラウザ内で劣化なく変換。写真プレビュー付き・アップロード不要。">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/ja/tools/xmp-to-cube/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="無料オンライン .xmp .cube 変換 3D LUT コンバーター — Adobe 拡張プロファイル抽出 | LUT カメラ">
+  <meta name="twitter:description" content="Adobe Lightroom / Camera Raw の .xmp 拡張プロファイル（crs:RGBTable）を標準 33³ / 17³ .cube 3D LUT へブラウザ内で劣化なく変換。写真プレビュー付き・アップロード不要。">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="/LUTCamera/assets/lut-engine.js"></script>
+  <script defer src="/LUTCamera/assets/tool-xmp2cube.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Adobe .xmp → .cube 3D LUT 変換ツール","description":"Adobe Lightroom / Camera Raw の .xmp 拡張プロファイル（crs:RGBTable）を標準 33³ / 17³ .cube 3D LUT へブラウザ内で劣化なく変換。写真プレビュー付き・アップロード不要。","url":"https://nicerhythm.net/LUTCamera/ja/tools/xmp-to-cube/","applicationCategory":"PhotographyApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":"ja","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ja/"},{"@type":"ListItem","position":3,"name":".xmp → .cube 変換","item":"https://nicerhythm.net/LUTCamera/ja/tools/xmp-to-cube/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"すべての Lightroom .xmp プリセットを .cube LUT に変換できますか？","acceptedAnswer":{"@type":"Answer","text":"直接変換できるのは crs:RGBTable 3D LUT を内蔵した Adobe 拡張プロファイル（フィルムプロファイルパックやカメラプロファイルなど）のみです。露光量や HSL などのスライダー値だけの通常プリセットには 3D LUT が含まれないため、Lightroom 上で HALD CLUT 経由の書き出しが必要です。"}},{"@type":"Question","name":".xmp から .cube に変換すると画質や色精度は劣化しますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。Adobe の RGBTable は 16-bit 精度で格納されており、小数点以下 6 桁の標準 33³ .cube へ書き出しても数学的・視覚的にほぼ完全一致します。"}},{"@type":"Question","name":"購入した有料の .xmp プロファイルが外部に送信されませんか？","acceptedAnswer":{"@type":"Answer","text":"絶対に送信されません。復号と .cube 生成はすべてお使いのブラウザのメモリ内で完結し、ファイルが外部サーバーへ送られることはありません。"}},{"@type":"Question","name":"出力グリッドは 33³ と 17³ のどちらを選ぶべきですか？","acceptedAnswer":{"@type":"Answer","text":"iPhone 版 LUT カメラ、DaVinci Resolve、Premiere Pro、Final Cut Pro、多くの外部モニターなどほぼすべての用途で 33³（35,937 点・約 1 MB）が最適です。17³ は容量制限の厳しい旧型ハードウェアモニター向けです。"}},{"@type":"Question","name":"iPhone 版 LUT カメラで使う前に .cube へ変換する必要がありますか？","acceptedAnswer":{"@type":"Answer","text":"不要です。LUT カメラには Swift で実装された同一の crs:RGBTable デコーダーが内蔵されているため、iOS の「ファイル」から .xmp を直接取り込んでリアルタイム撮影できます。"}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/ja/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ja/tools/lut-preview/" class="active">無料 LUT ツール</a>
+          <a href="/LUTCamera/ja/support/">ヘルプとサポート</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/tools/xmp-to-cube/">English</option><option value="/LUTCamera/zh-hans/tools/xmp-to-cube/">简体中文</option><option value="/LUTCamera/zh-hant/tools/xmp-to-cube/">繁體中文</option><option value="/LUTCamera/ja/tools/xmp-to-cube/" selected>日本語</option><option value="/LUTCamera/ko/tools/xmp-to-cube/">한국어</option><option value="/LUTCamera/fr/tools/xmp-to-cube/">Français</option><option value="/LUTCamera/es/tools/xmp-to-cube/">Español (España)</option><option value="/LUTCamera/es-mx/tools/xmp-to-cube/">Español (México)</option><option value="/LUTCamera/de/tools/xmp-to-cube/">Deutsch</option><option value="/LUTCamera/pt-br/tools/xmp-to-cube/">Português (Brasil)</option><option value="/LUTCamera/it/tools/xmp-to-cube/">Italiano</option><option value="/LUTCamera/ru/tools/xmp-to-cube/">Русский</option><option value="/LUTCamera/ar/tools/xmp-to-cube/">العربية</option><option value="/LUTCamera/th/tools/xmp-to-cube/">ไทย</option><option value="/LUTCamera/nl/tools/xmp-to-cube/">Nederlands</option><option value="/LUTCamera/vi/tools/xmp-to-cube/">Tiếng Việt</option><option value="/LUTCamera/id/tools/xmp-to-cube/">Bahasa Indonesia</option><option value="/LUTCamera/tr/tools/xmp-to-cube/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/ja/">LUT Camera</a> ›
+        <span>.xmp → .cube 変換</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100% ブラウザローカル処理 · アップロード一切なし</span>
+        <h1>Adobe .xmp → .cube 3D LUT 変換ツール</h1>
+        <p>Adobe Camera Raw / Lightroom 拡張プロファイル（.xmp）内の 3D RGBTable をローカル復号し、iPhone カメラ・DaVinci Resolve・Premiere Pro・Final Cut Pro で使える標準 .cube LUT へ変換します。</p>
+      </section>
+
+      <section id="lut-xmp-tool" data-sample="/LUTCamera/assets/sample-photo.jpg">
+        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "適用中の LUT：{name}（33³ · 100% ローカル処理）", "photoLoaded": "写真を読み込みました：{name}（端末内のみで保持）", "lutLoaded": "カスタム LUT を読み込みました：{name} — 100% ローカル処理", "fileTooLarge": "ファイルサイズがブラウザの上限（25 MB）を超えています。", "unsupportedLut": ".cube または Adobe .xmp ファイルを選択してください。", "photoErr": "この画像をデコードできませんでした。JPEG、PNG、または WebP をお試しください。", "parseErr": "ファイルの解析に失敗しました：", "xmpOk": "Adobe RGBTable（{size}³）をローカル復号しました — .cube 出力が可能です", "xmpSliderErr": "この .xmp は Lightroom スライダープリセット（調整項目 {n} 件）であり、3D RGBTable LUT が埋め込まれていません。3D .cube LUT へ劣化なく変換できるのは crs:RGBTable を含む Adobe 拡張プロファイル（.xmp）のみです。", "xmpNoLutErr": "この .xmp ファイル内に crs:RGBTable 3D LUT が見つかりませんでした。", "cubeOk": "有効な .cube LUT（RGB データ {rows} 行）— リサンプリング・クリーニング可能です", "rowMismatch": ".cube ファイルが不完全です：{expected} 行の RGB データが必要ですが、{found} 行しか見つかりませんでした。", "cleanedNotice": "自動修正済み：", "statSourceGrid": "元の 3D グリッド", "statGamma": "内蔵ガンマ", "statOutputGrid": "出力 .cube グリッド", "statEstSize": "推定 .cube サイズ", "statInput": "入力グリッド", "statInputSize": "元ファイルサイズ", "statOutputSize": "出力グリッド・サイズ", "statDelta": "最大色差 (Delta)"}</script>
+        <input id="xmp-file-input" type="file" accept=".xmp,application/xml,text/xml" hidden>
+
+        <div id="xmp-error" class="pb-exif-banner warn" hidden style="margin-bottom:14px;"></div>
+
+        <div id="xmp-dropzone" class="pb-dropzone" onclick="if(event.target.tagName!=='BUTTON')document.getElementById('xmp-file-input').click()">
+          <h2>Adobe .xmp 拡張プロファイルをここにドロップ</h2>
+          <p>ブラウザ内で crs:RGBTable 3D LUT をローカル復号。ファイルが端末外に送信されることはありません。</p>
+          <div class="pb-drop-actions">
+            <button type="button" class="button" onclick="document.getElementById('xmp-file-input').click()">.xmp ファイルを選択</button>
+            <button type="button" id="xmp-sample-btn" class="button secondary">サンプル .xmp プロファイルで試す</button>
+          </div>
+        </div>
+
+        <div id="xmp-workspace" class="pb-workspace" hidden>
+          <div class="pb-stage">
+            <canvas id="xmp-canvas"></canvas>
+            <div class="pb-field" style="margin-top:12px;text-align:start;">
+              <label for="xmp-split"><span>ビフォー / アフター分割比較</span></label>
+              <input id="xmp-split" type="range" min="0" max="100" value="50">
+            </div>
+            <div class="pb-stage-bar">
+              <button type="button" id="xmp-another" class="button secondary">別のファイルを読み込む</button>
+              <button type="button" id="xmp-download" class="button">標準 .cube をダウンロード</button>
+            </div>
+          </div>
+
+          <div class="pb-controls">
+            <div id="xmp-status" class="pb-exif-banner ok"></div>
+            <div id="xmp-meta" class="lut-stats-grid"></div>
+
+            <div class="pb-field">
+              <label for="xmp-target-size">出力 3D グリッドサイズ</label>
+              <select id="xmp-target-size">
+                <option value="33" selected>33³（35,937 点 · iPhone・外部モニター最適）</option>
+                <option value="17">17³（4,913 点 · 超軽量）</option>
+                <option value="orig">元のグリッドサイズを維持</option>
+              </select>
+            </div>
+
+            <div class="pb-field">
+              <label for="xmp-title-input">修正後の LUT タイトル（TITLE ヘッダー）</label>
+              <input id="xmp-title-input" type="text" maxlength="80">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="pb-upsell">
+        <div>
+          <h3>実は LUT カメラなら .xmp を変換なしでそのまま読み込み可能</h3>
+          <p>撮影前に変換する必要はありません。iPhone 版 LUT カメラは .xmp 拡張プロファイルと .cube LUT の両方にネイティブ対応し、iCloud 同期もサポートしています。</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ja_tool_xmp2cube&mt=8" target="_blank" rel="noopener">LUT カメラをダウンロード</a>
+      </aside>
+
+      <article class="card">
+        <h2>Adobe .xmp 拡張プロファイルを .cube に変換する仕組み</h2>
+
+        <p>Adobe 拡張プロファイル（<code>.xmp</code>）では、3D カラーテーブルが <code>crs:Table_&lt;ID&gt;</code> 属性内に Adobe 独自のリトルエンディアン ASCII85 と zlib 圧縮形式で格納されており、展開すると青チャンネル優先の 16-bit 差分 RGB テーブルが得られます。</p>
+        <ul>
+          <li><strong>ブラウザネイティブのロスレス抽出</strong>：ACR ASCII85 の復号からブラウザ標準の <code>DecompressionStream</code> による zlib 解凍、16-bit RGB 座標の復元、Linear-to-sRGB ガンマフラグの自動処理、標準 <code>.cube</code>（赤チャンネル優先）への転置までをすべてローカルで行います。</li>
+          <li><strong>拡張プロファイルとスライダープリセットを自動判別</strong>：<code>crs:RGBTable</code> を含まずスライダー値（<code>crs:Exposure2012</code>、<code>crs:Contrast2012</code> など）のみの現像プリセットをドロップした場合は即座に検出し、含まれるスライダー数を表示します。</li>
+          <li><strong>保存前のリアルタイム色確認</strong>：抽出した LUT をサンプル写真上で分割比較プレビューしてから、クリーンな 33³ または 17³ の <code>.cube</code> をダウンロードできます。</li>
+        </ul>
+        <h2>よくある質問</h2>
+        <h3>すべての Lightroom .xmp プリセットを .cube LUT に変換できますか？</h3>
+        <p>直接変換できるのは crs:RGBTable 3D LUT を内蔵した Adobe 拡張プロファイル（フィルムプロファイルパックやカメラプロファイルなど）のみです。露光量や HSL などのスライダー値だけの通常プリセットには 3D LUT が含まれないため、Lightroom 上で HALD CLUT 経由の書き出しが必要です。</p>
+        <h3>.xmp から .cube に変換すると画質や色精度は劣化しますか？</h3>
+        <p>いいえ。Adobe の RGBTable は 16-bit 精度で格納されており、小数点以下 6 桁の標準 33³ .cube へ書き出しても数学的・視覚的にほぼ完全一致します。</p>
+        <h3>購入した有料の .xmp プロファイルが外部に送信されませんか？</h3>
+        <p>絶対に送信されません。復号と .cube 生成はすべてお使いのブラウザのメモリ内で完結し、ファイルが外部サーバーへ送られることはありません。</p>
+        <h3>出力グリッドは 33³ と 17³ のどちらを選ぶべきですか？</h3>
+        <p>iPhone 版 LUT カメラ、DaVinci Resolve、Premiere Pro、Final Cut Pro、多くの外部モニターなどほぼすべての用途で 33³（35,937 点・約 1 MB）が最適です。17³ は容量制限の厳しい旧型ハードウェアモニター向けです。</p>
+        <h3>iPhone 版 LUT カメラで使う前に .cube へ変換する必要がありますか？</h3>
+        <p>不要です。LUT カメラには Swift で実装された同一の crs:RGBTable デコーダーが内蔵されているため、iOS の「ファイル」から .xmp を直接取り込んでリアルタイム撮影できます。</p>
+      </article>
+
+      <section aria-labelledby="related-tools-title">
+        <div class="section-head">
+          <h2 id="related-tools-title">その他の無料ブラウザ LUT ツール</h2>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/ja/tools/lut-preview/"><span class="badge">100% ブラウザローカル処理 · アップロード一切なし</span><h3>.cube / .xmp 3D LUT オンラインプレビュー</h3><p>お手持ちの .cube や Adobe .xmp LUT、または LUT カメラ内蔵 14 種のフィルムルックを好きな写真で即確認。強度調整・分割比較・RGB ヒストグラム対応、画像は一切アップロードされません。</p><span class="guide-more">無料ツールを開く →</span></a>
+        <a class="tool-card" href="/LUTCamera/ja/tools/cube-resizer/"><span class="badge">100% ブラウザローカル処理 · アップロード一切なし</span><h3>65点 → 33点 .cube LUT リサイズ＆検証修復ツール</h3><p>約 8 MB の 65³ .cube LUT を軽量な 33³（約 1 MB）や 17³ へ圧縮変換。破損ヘッダーの修正、1D LUT の 3D 変換、最大色差（Delta）チェックまで 100% ローカルで完了します。</p><span class="guide-more">無料ツールを開く →</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ja/">PhotoBorder</a></span><span><a href="/LUTCamera/ja/tools/lut-preview/">無料 LUT ツール</a> · <a href="/LUTCamera/ja/support/">ヘルプとサポート</a> · <a href="/LUTCamera/ja/privacy/">プライバシーポリシー</a> · <a href="/LUTCamera/ja/terms/">Pro 利用規約</a></span></footer>
+  </div>
+</body>
+</html>

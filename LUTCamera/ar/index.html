@@ -67,12 +67,64 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 17.0+","inLanguage":"ar","url":"https://nicerhythm.net/LUTCamera/ar/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ar_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ar/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ar/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ar/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ar/darkroom-exif.webp"],"description":"استورد ملفات .cube أو ملفات Adobe .xmp المحسّنة وشاهد اللون النهائي مباشرة في معين المنظر على iPhone. 14 مظهر أفلام، 48MP HEIC، حفظ RAW DNG بدقة 12MP، وغرفة مظلمة مع مدرج RGB بالكامل على جهازك.","featureList":["جداول LUT الخاصة بك مباشرةً في المعاينة","14 مظهرًا سينمائيًا مدمجًا","احفظ الأصل أو RAW أيضًا","48 ميغابكسل وتكبير قوسي سلس","بيانات EXIF ومحرر الغرفة المظلمة","كل شيء على جهازك"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ar/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أستورد جدول LUT خاصًا بي؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على «جداول LUT الخاصة بي» في شريط الفلاتر، ثم «استيراد LUT»، واختر من تطبيق الملفات ملف ‎.cube‎ أو ملف تعريف Adobe محسّنًا (‎.xmp‎) بحجم يصل إلى 20 ميغابايت لكل ملف. يُحلَّل الملف على جهازك ويُحوَّل إلى جدول بحث 33³ دون أي رفع. ثم يظهر في شريط الفلاتر ويعمل مباشرةً في المعاينة. إعدادات ‎.xmp‎ المسبقة التي تحتوي على أشرطة تمرير Lightroom فقط لا تتضمن جدول LUT ثلاثي الأبعاد ولا يمكن استيرادها. إذا ظهر أن ملف ‎.cube‎ ليس نصًا عاديًا، فأعد تصديره كنص UTF-8."}},{"@type":"Question","name":"كيف أضبط شدة الفلتر أو أقارن مع الأصل؟","acceptedAnswer":{"@type":"Answer","text":"اختر فلترًا ثم اضغط عليه مرة أخرى لضبط شدته. المس المعاينة مطولًا لرؤية الصورة بلا فلتر، وارفع إصبعك للعودة. غالبًا ما تبدو جداول LUT الخارجية أكثر طبيعية بشدة بين 40 و60٪."}},{"@type":"Question","name":"ما المجاني وما الذي يضيفه Pro؟","acceptedAnswer":{"@type":"Answer","text":"تتضمن النسخة المجانية جميع الفلاتر المدمجة الـ14، وشريط الفلاتر المباشر بسرعة 24 إطارًا/ثانية، وحفظ HEIC الأصلي أيضًا، والالتقاط بدقة 48 ميغابكسل، ومعاينة الغرفة المظلمة، وجدول LUT مخصصًا واحدًا (يمكن استبداله في أي وقت)، مع 6 لقطات يوميًا. يتبع العدّاد التاريخ المحلي لجهازك ويُعاد ضبطه عند منتصف الليل. إذا حفظت الأصل أيضًا، تُحسب الصورة النهائية والأصل معًا لقطة واحدة. يضيف Pro لقطات غير محدودة، والتصوير المتتابع فائق السرعة (2/3/5/10 صور/ثانية)، وحفظ RAW DNG أيضًا، وحتى 50 جدول LUT مخصصًا مع المزامنة بين أجهزتك عبر iCloud، وحفظ تعديلات الإضاءة في الغرفة المظلمة."}},{"@type":"Question","name":"كيف أحفظ الأصل أو RAW أيضًا؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على زر الجودة أعلى المعاينة (يعرض مثلًا «12MP») واختر ضمن «حفظ الأصل»: حفظ الصورة النهائية فقط : يحفظ الصورة مع LUT فقط.; حفظ HEIC الأصلي أيضًا : يحفظ أيضًا نسخة أصلية بلا فلتر. مجانًا.; حفظ RAW DNG أيضًا : يحفظ أيضًا ملف DNG قياسيًا بدقة 12 ميغابكسل للتحرير في تطبيقات مثل Lightroom. ميزة Pro، متاحة على العدسات الخلفية التي تدعم التقاط RAW."}},{"@type":"Question","name":"لماذا لا يظهر خيار 48 ميغابكسل؟","acceptedAnswer":{"@type":"Answer","text":"يظهر خيار 48 ميغابكسل فقط على الأجهزة والعدسات التي تدعم الالتقاط بدقة 48 ميغابكسل. على العدسات الأخرى، مثل الكاميرا الأمامية، تعرض قائمة الجودة 12MP فقط."}},{"@type":"Question","name":"أين أجد صوري الأخيرة ومحرر الغرفة المظلمة؟","acceptedAnswer":{"@type":"Answer","text":"بعد الالتقاط، اضغط على الصورة المصغّرة في الزاوية السفلية اليسرى لتصفّح لقطاتك الأخيرة مباشرةً من تطبيق الصور من Apple، مع عرض بيانات EXIF بخط أحادي العرض (البعد البؤري وفتحة العدسة وسرعة الغالق وISO والدقة). واضغط على أيقونة أشرطة التمرير في الزاوية العلوية اليمنى لفتح محرر الغرفة المظلمة المدمج المزوّد بمخطط بياني مباشر RGB، و«وضوح تلقائي»، و6 أشرطة تمرير للإضاءة، وتبديل فوري لجداول LUT."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"كيف أستورد جدول LUT خاصًا بي؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على «جداول LUT الخاصة بي» في شريط الفلاتر، ثم «استيراد LUT»، واختر من تطبيق الملفات ملف ‎.cube‎ أو ملف تعريف Adobe محسّنًا (‎.xmp‎) بحجم يصل إلى 20 ميغابايت لكل ملف. يُحلَّل الملف على جهازك ويُحوَّل إلى جدول بحث 33³ دون أي رفع. ثم يظهر في شريط الفلاتر ويعمل مباشرةً في المعاينة. إعدادات ‎.xmp‎ المسبقة التي تحتوي على أشرطة تمرير Lightroom فقط لا تتضمن جدول LUT ثلاثي الأبعاد ولا يمكن استيرادها. إذا ظهر أن ملف ‎.cube‎ ليس نصًا عاديًا، فأعد تصديره كنص UTF-8."}},{"@type":"Question","name":"كيف أضبط شدة الفلتر أو أقارن مع الأصل؟","acceptedAnswer":{"@type":"Answer","text":"اختر فلترًا ثم اضغط عليه مرة أخرى لضبط شدته. المس المعاينة مطولًا لرؤية الصورة بلا فلتر، وارفع إصبعك للعودة. غالبًا ما تبدو جداول LUT الخارجية أكثر طبيعية بشدة بين 40 و60٪."}},{"@type":"Question","name":"ما المجاني وما الذي يضيفه Pro؟","acceptedAnswer":{"@type":"Answer","text":"تتضمن النسخة المجانية جميع الفلاتر المدمجة الـ14، وشريط الفلاتر المباشر بسرعة 24 إطارًا/ثانية، وحفظ HEIC الأصلي أيضًا، والالتقاط بدقة 48 ميغابكسل، ومعاينة الغرفة المظلمة، وجدول LUT مخصصًا واحدًا (يمكن استبداله في أي وقت)، مع 6 لقطات يوميًا. يتبع العدّاد التاريخ المحلي لجهازك ويُعاد ضبطه عند منتصف الليل. إذا حفظت الأصل أيضًا، تُحسب الصورة النهائية والأصل معًا لقطة واحدة. يضيف Pro لقطات غير محدودة، والتصوير المتتابع فائق السرعة (2/3/5/10 صور/ثانية)، وحفظ RAW DNG أيضًا، وحتى 50 جدول LUT مخصصًا مع المزامنة بين أجهزتك عبر iCloud، وحفظ تعديلات الإضاءة في الغرفة المظلمة."}},{"@type":"Question","name":"كيف أحفظ الأصل أو RAW أيضًا؟","acceptedAnswer":{"@type":"Answer","text":"اضغط على زر الجودة أعلى المعاينة (يعرض مثلًا «12MP») واختر ضمن «حفظ الأصل»: حفظ الصورة النهائية فقط : يحفظ الصورة مع LUT فقط. حفظ HEIC الأصلي أيضًا : يحفظ أيضًا نسخة أصلية بلا فلتر. مجانًا. حفظ RAW DNG أيضًا : يحفظ أيضًا ملف DNG قياسيًا بدقة 12 ميغابكسل للتحرير في تطبيقات مثل Lightroom. ميزة Pro، متاحة على العدسات الخلفية التي تدعم التقاط RAW."}},{"@type":"Question","name":"لماذا لا يظهر خيار 48 ميغابكسل؟","acceptedAnswer":{"@type":"Answer","text":"يظهر خيار 48 ميغابكسل فقط على الأجهزة والعدسات التي تدعم الالتقاط بدقة 48 ميغابكسل. على العدسات الأخرى، مثل الكاميرا الأمامية، تعرض قائمة الجودة 12MP فقط."}},{"@type":"Question","name":"أين أجد صوري الأخيرة ومحرر الغرفة المظلمة؟","acceptedAnswer":{"@type":"Answer","text":"بعد الالتقاط، اضغط على الصورة المصغّرة في الزاوية السفلية اليسرى لتصفّح لقطاتك الأخيرة مباشرةً من تطبيق الصور من Apple، مع عرض بيانات EXIF بخط أحادي العرض (البعد البؤري وفتحة العدسة وسرعة الغالق وISO والدقة). واضغط على أيقونة أشرطة التمرير في الزاوية العلوية اليمنى لفتح محرر الغرفة المظلمة المدمج المزوّد بمخطط بياني مباشر RGB، و«وضوح تلقائي»، و6 أشرطة تمرير للإضاءة، وتبديل فوري لجداول LUT."}}]}</script>
 </head>
 <body>
   <div class="wrap wide">
@@ -80,6 +132,7 @@
       <a class="brand" href="/LUTCamera/ar/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ar/tools/lut-preview/">أدوات LUT مجانية</a>
           <a href="/LUTCamera/ar/support/">المساعدة والدعم</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -93,7 +146,7 @@
         <p class="tagline">كاميرا أفلام بجداول LUT مخصصة وRAW</p>
         <div class="hero-actions">
           <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ar_home&mt=8" target="_blank" rel="noopener">تنزيل من App Store</a>
-          <a class="button secondary" href="/LUTCamera/ar/support/">المساعدة والأسئلة</a>
+          <a class="button secondary" href="/LUTCamera/ar/tools/lut-preview/">أدوات LUT مجانية</a>
         </div>
         <p class="trial-note">تنزيل مجاني · 6 لقطات يومياً مجاناً · تجربة مجانية لمدة 7 أيام مع خطط Pro الشهرية والسنوية</p>
       </section>
@@ -108,6 +161,18 @@
         <figure><img src="/LUTCamera/assets/gallery/ar/film-looks.webp" alt="14 طابع أفلام مدمجاً تشمل Portrait Film وVivid Slide والأبيض والأسود" loading="eager" width="420" height="913"><figcaption>14 مظهر أفلام مدمجاً</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ar/raw-heic.webp" alt="حفظ الصورة النهائية مع ملف HEIC الأصلي أو ملف Bayer RAW DNG بدقة 12MP" loading="lazy" width="420" height="913"><figcaption>48MP HEIC و12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ar/darkroom-exif.webp" alt="استعراض اللقطات الأخيرة مع بيانات EXIF ومدرج RGB الحي و6 منزلقات إضاءة" loading="lazy" width="420" height="913"><figcaption>بيانات EXIF والغرفة المظلمة</figcaption></figure>
+        </div>
+      </section>
+
+      <section aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title">أدوات 3D LUT مجانية عبر المتصفح</h2>
+          <p>عاين ملفات LUT بصيغة .cube و.xmp، وحوّل ملفات Adobe المحسّنة، وحسّن ملفات 65³ للهاتف — بخصوصية كاملة 100% داخل متصفحك.</p>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/ar/tools/lut-preview/"><span class="badge">100% محلي في المتصفح · بدون أي رفع للملفات</span><h3>معاين صور 3D LUT لملفات .cube و.xmp عبر المتصفح</h3><p>جرّب ملفات .cube أو Adobe .xmp الخاصة بك — أو استكشف 14 مظهر أفلام من LUT Camera — على أي صورة مع تحكم فوري بالقوة، ومقارنة بالانقسام، ومدرج RGB. لا يتم رفع أي ملف أبداً.</p><span class="guide-more">افتح الأداة المجانية ←</span></a>
+        <a class="tool-card" href="/LUTCamera/ar/tools/xmp-to-cube/"><span class="badge">100% محلي في المتصفح · بدون أي رفع للملفات</span><h3>محوّل Adobe .xmp إلى 3D LUT .cube</h3><p>فك تشفير جداول 3D RGBTable من ملفات Adobe Camera Raw وLightroom المحسّنة (.xmp) إلى ملفات .cube عالمية نظيفة لكاميرات iPhone وDaVinci Resolve وPremiere Pro وFinal Cut Pro — بدون رفع.</p><span class="guide-more">افتح الأداة المجانية ←</span></a>
+        <a class="tool-card" href="/LUTCamera/ar/tools/cube-resizer/"><span class="badge">100% محلي في المتصفح · بدون أي رفع للملفات</span><h3>محجّم وفاحص ملفات .cube LUT من 65³ ← 33³</h3><p>اختصر ملفات .cube الثقيلة بحجم 65³ (~8 ميجابايت) إلى ملفات سريعة وجاهزة للهاتف بحجم 33³ (~1 ميجابايت) أو 17³، وأصلح الترويسات المعطوبة، وحوّل 1D LUT إلى 3D مع فحص فرق الألوان — 100% محلياً.</p><span class="guide-more">افتح الأداة المجانية ←</span></a>
         </div>
       </section>
 
@@ -135,7 +200,7 @@
         <details open><summary>كيف أستورد جدول LUT خاصًا بي؟</summary><p>اضغط على «جداول LUT الخاصة بي» في شريط الفلاتر، ثم «استيراد LUT»، واختر من تطبيق الملفات ملف ‎.cube‎ أو ملف تعريف Adobe محسّنًا (‎.xmp‎) بحجم يصل إلى 20 ميغابايت لكل ملف. يُحلَّل الملف على جهازك ويُحوَّل إلى جدول بحث 33³ دون أي رفع. ثم يظهر في شريط الفلاتر ويعمل مباشرةً في المعاينة. إعدادات ‎.xmp‎ المسبقة التي تحتوي على أشرطة تمرير Lightroom فقط لا تتضمن جدول LUT ثلاثي الأبعاد ولا يمكن استيرادها. إذا ظهر أن ملف ‎.cube‎ ليس نصًا عاديًا، فأعد تصديره كنص UTF-8.</p></details>
         <details><summary>كيف أضبط شدة الفلتر أو أقارن مع الأصل؟</summary><p>اختر فلترًا ثم اضغط عليه مرة أخرى لضبط شدته. المس المعاينة مطولًا لرؤية الصورة بلا فلتر، وارفع إصبعك للعودة. غالبًا ما تبدو جداول LUT الخارجية أكثر طبيعية بشدة بين 40 و60٪.</p></details>
         <details><summary>ما المجاني وما الذي يضيفه Pro؟</summary><p>تتضمن النسخة المجانية جميع الفلاتر المدمجة الـ14، وشريط الفلاتر المباشر بسرعة 24 إطارًا/ثانية، وحفظ HEIC الأصلي أيضًا، والالتقاط بدقة 48 ميغابكسل، ومعاينة الغرفة المظلمة، وجدول LUT مخصصًا واحدًا (يمكن استبداله في أي وقت)، مع 6 لقطات يوميًا. يتبع العدّاد التاريخ المحلي لجهازك ويُعاد ضبطه عند منتصف الليل. إذا حفظت الأصل أيضًا، تُحسب الصورة النهائية والأصل معًا لقطة واحدة. يضيف Pro لقطات غير محدودة، والتصوير المتتابع فائق السرعة (2/3/5/10 صور/ثانية)، وحفظ RAW DNG أيضًا، وحتى 50 جدول LUT مخصصًا مع المزامنة بين أجهزتك عبر iCloud، وحفظ تعديلات الإضاءة في الغرفة المظلمة.</p></details>
-        <details><summary>كيف أحفظ الأصل أو RAW أيضًا؟</summary><p>اضغط على زر الجودة أعلى المعاينة (يعرض مثلًا «12MP») واختر ضمن «حفظ الأصل»: حفظ الصورة النهائية فقط : يحفظ الصورة مع LUT فقط.; حفظ HEIC الأصلي أيضًا : يحفظ أيضًا نسخة أصلية بلا فلتر. مجانًا.; حفظ RAW DNG أيضًا : يحفظ أيضًا ملف DNG قياسيًا بدقة 12 ميغابكسل للتحرير في تطبيقات مثل Lightroom. ميزة Pro، متاحة على العدسات الخلفية التي تدعم التقاط RAW.</p></details>
+        <details><summary>كيف أحفظ الأصل أو RAW أيضًا؟</summary><p>اضغط على زر الجودة أعلى المعاينة (يعرض مثلًا «12MP») واختر ضمن «حفظ الأصل»: حفظ الصورة النهائية فقط : يحفظ الصورة مع LUT فقط. حفظ HEIC الأصلي أيضًا : يحفظ أيضًا نسخة أصلية بلا فلتر. مجانًا. حفظ RAW DNG أيضًا : يحفظ أيضًا ملف DNG قياسيًا بدقة 12 ميغابكسل للتحرير في تطبيقات مثل Lightroom. ميزة Pro، متاحة على العدسات الخلفية التي تدعم التقاط RAW.</p></details>
         <details><summary>لماذا لا يظهر خيار 48 ميغابكسل؟</summary><p>يظهر خيار 48 ميغابكسل فقط على الأجهزة والعدسات التي تدعم الالتقاط بدقة 48 ميغابكسل. على العدسات الأخرى، مثل الكاميرا الأمامية، تعرض قائمة الجودة 12MP فقط.</p></details>
         <details><summary>أين أجد صوري الأخيرة ومحرر الغرفة المظلمة؟</summary><p>بعد الالتقاط، اضغط على الصورة المصغّرة في الزاوية السفلية اليسرى لتصفّح لقطاتك الأخيرة مباشرةً من تطبيق الصور من Apple، مع عرض بيانات EXIF بخط أحادي العرض (البعد البؤري وفتحة العدسة وسرعة الغالق وISO والدقة). واضغط على أيقونة أشرطة التمرير في الزاوية العلوية اليمنى لفتح محرر الغرفة المظلمة المدمج المزوّد بمخطط بياني مباشر RGB، و«وضوح تلقائي»، و6 أشرطة تمرير للإضاءة، وتبديل فوري لجداول LUT.</p></details>
         </div>
@@ -150,7 +215,7 @@
         <a class="button secondary" href="https://photoborder.net/ar/">استكشف PhotoBorder ←</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ar/">PhotoBorder</a></span><span><a href="/LUTCamera/ar/support/">المساعدة والدعم</a> · <a href="/LUTCamera/ar/privacy/">سياسة الخصوصية</a> · <a href="/LUTCamera/ar/terms/">شروط خدمة Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ar/">PhotoBorder</a></span><span><a href="/LUTCamera/ar/tools/lut-preview/">أدوات LUT مجانية</a> · <a href="/LUTCamera/ar/support/">المساعدة والدعم</a> · <a href="/LUTCamera/ar/privacy/">سياسة الخصوصية</a> · <a href="/LUTCamera/ar/terms/">شروط خدمة Pro</a></span></footer>
   </div>
 </body>
 </html>

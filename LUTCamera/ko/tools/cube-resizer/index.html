@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>무료 온라인 65포인트 33포인트 LUT 변환 · .cube 리사이저 및 오류 검사 | LUT 카메라</title>
+  <meta name="description" content="무거운 65포인트(65³) .cube LUT를 삼선형 보간으로 모바일용 33³ / 17³로 경량화하고, 행 수 검증, DOMAIN_MIN/MAX 정규화, Photoshop 깨진 TITLE 헤더까지 로컬에서 자동 복구하세요.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ko/tools/cube-resizer/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/tools/cube-resizer/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/cube-resizer/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/tools/cube-resizer/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/tools/cube-resizer/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/tools/cube-resizer/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/tools/cube-resizer/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/tools/cube-resizer/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/tools/cube-resizer/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/tools/cube-resizer/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/tools/cube-resizer/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/tools/cube-resizer/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/tools/cube-resizer/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/tools/cube-resizer/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/tools/cube-resizer/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/tools/cube-resizer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="무료 온라인 65포인트 33포인트 LUT 변환 · .cube 리사이저 및 오류 검사 | LUT 카메라">
+  <meta property="og:description" content="무거운 65포인트(65³) .cube LUT를 삼선형 보간으로 모바일용 33³ / 17³로 경량화하고, 행 수 검증, DOMAIN_MIN/MAX 정규화, Photoshop 깨진 TITLE 헤더까지 로컬에서 자동 복구하세요.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/ko/tools/cube-resizer/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="무료 온라인 65포인트 33포인트 LUT 변환 · .cube 리사이저 및 오류 검사 | LUT 카메라">
+  <meta name="twitter:description" content="무거운 65포인트(65³) .cube LUT를 삼선형 보간으로 모바일용 33³ / 17³로 경량화하고, 행 수 검증, DOMAIN_MIN/MAX 정규화, Photoshop 깨진 TITLE 헤더까지 로컬에서 자동 복구하세요.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="/LUTCamera/assets/lut-engine.js"></script>
+  <script defer src="/LUTCamera/assets/tool-resizer.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"65포인트 → 33포인트 .cube LUT 변환 및 검증기","description":"무거운 65포인트(65³) .cube LUT를 삼선형 보간으로 모바일용 33³ / 17³로 경량화하고, 행 수 검증, DOMAIN_MIN/MAX 정규화, Photoshop 깨진 TITLE 헤더까지 로컬에서 자동 복구하세요.","url":"https://nicerhythm.net/LUTCamera/ko/tools/cube-resizer/","applicationCategory":"PhotographyApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":"ko","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ko/"},{"@type":"ListItem","position":3,"name":"65포인트 → 33포인트 LUT 변환","item":"https://nicerhythm.net/LUTCamera/ko/tools/cube-resizer/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"65포인트와 33포인트 .cube LUT 사이에 눈에 보이는 화질 차이가 있나요?","acceptedAnswer":{"@type":"Answer","text":"사진 및 필름 색보정에서는 사실상 차이가 없습니다. 실시간 최대 색상 오차(Max Color Delta) 표시에서 확인되듯 65³에서 33³로 변환 시 채널 차이는 보통 0.5% 미만이며 용량은 약 87% 줄어듭니다."}},{"@type":"Question","name":"iPhone이나 외장 모니터에서 .cube 파일이 로드되지 않는 이유는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"대표적인 원인 3가지는 (1) 모바일·모니터 한도를 넘는 65³ 크기, (2) Photoshop에서 내보낸 손상된 TITLE 헤더, (3) UTF-16 인코딩 또는 RGB 행 누락입니다. 이 도구는 세 가지 모두 자동 감지하고 수정합니다."}},{"@type":"Question","name":"1D .cube LUT를 3D .cube LUT로 변환할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. LUT_1D_SIZE가 포함된 1D 톤 커브 파일을 올리면 모든 카메라와 편집기에서 호환되는 표준 33³(또는 17³) 3D .cube 테이블로 자동 확장합니다."}},{"@type":"Question","name":"리샘플링할 때 DOMAIN_MIN과 DOMAIN_MAX는 어떻게 처리되나요?","acceptedAnswer":{"@type":"Answer","text":"LUT_3D_INPUT_RANGE나 커스텀 DOMAIN_MIN/MAX 같은 비표준 입력 범위는 표준 0.0~1.0 도메인으로 수학적으로 재매핑되어 어느 환경에서나 동일한 색감을 보장합니다."}},{"@type":"Question","name":"iPhone용 LUT 카메라에 넣기 전에 65³ 파일을 미리 변환해야 하나요?","acceptedAnswer":{"@type":"Answer","text":"LUT 카메라도 가져오기 시 기기 내에서 자동으로 33³로 리샘플링합니다. 이 무료 웹 도구는 PC에서 파일을 사전 점검·정리하거나 팀원과 가벼운 33³ .cube를 공유할 때 매우 유용합니다."}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/ko/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ko/tools/lut-preview/" class="active">무료 LUT 도구</a>
+          <a href="/LUTCamera/ko/support/">도움말 및 지원</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/tools/cube-resizer/">English</option><option value="/LUTCamera/zh-hans/tools/cube-resizer/">简体中文</option><option value="/LUTCamera/zh-hant/tools/cube-resizer/">繁體中文</option><option value="/LUTCamera/ja/tools/cube-resizer/">日本語</option><option value="/LUTCamera/ko/tools/cube-resizer/" selected>한국어</option><option value="/LUTCamera/fr/tools/cube-resizer/">Français</option><option value="/LUTCamera/es/tools/cube-resizer/">Español (España)</option><option value="/LUTCamera/es-mx/tools/cube-resizer/">Español (México)</option><option value="/LUTCamera/de/tools/cube-resizer/">Deutsch</option><option value="/LUTCamera/pt-br/tools/cube-resizer/">Português (Brasil)</option><option value="/LUTCamera/it/tools/cube-resizer/">Italiano</option><option value="/LUTCamera/ru/tools/cube-resizer/">Русский</option><option value="/LUTCamera/ar/tools/cube-resizer/">العربية</option><option value="/LUTCamera/th/tools/cube-resizer/">ไทย</option><option value="/LUTCamera/nl/tools/cube-resizer/">Nederlands</option><option value="/LUTCamera/vi/tools/cube-resizer/">Tiếng Việt</option><option value="/LUTCamera/id/tools/cube-resizer/">Bahasa Indonesia</option><option value="/LUTCamera/tr/tools/cube-resizer/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/ko/">LUT Camera</a> ›
+        <span>65포인트 → 33포인트 LUT 변환</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100% 브라우저 로컬 처리 · 서버 업로드 없음</span>
+        <h1>65포인트 → 33포인트 .cube LUT 변환 및 검증기</h1>
+        <p>약 8 MB의 65³ .cube LUT를 모바일 표준 33³(약 1 MB) 또는 17³로 줄이고, 깨진 헤더 정리, 1D LUT의 3D 변환, 최대 색상 오차 확인까지 100% 로컬에서 처리합니다.</p>
+      </section>
+
+      <section id="lut-resizer-tool" data-sample="/LUTCamera/assets/sample-photo.jpg">
+        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "적용 중인 LUT: {name} (33³ · 100% 로컬 처리)", "photoLoaded": "사진 불러옴: {name} (기기에만 유지됨)", "lutLoaded": "사용자 LUT 불러옴: {name} — 100% 로컬 처리", "fileTooLarge": "파일이 브라우저 최대 용량(25 MB)을 초과합니다.", "unsupportedLut": ".cube 또는 Adobe .xmp 파일을 선택해 주세요.", "photoErr": "이미지를 디코딩할 수 없습니다. JPEG, PNG 또는 WebP 파일을 사용해 주세요.", "parseErr": "파일 분석 실패: ", "xmpOk": "Adobe RGBTable({size}³) 로컬 디코딩 완료 — 표준 .cube로 내보낼 수 있습니다", "xmpSliderErr": "이 .xmp 파일은 Lightroom 슬라이더 프리셋({n}개 슬라이더 조정)으로, 내장 3D RGBTable LUT가 없습니다. crs:RGBTable이 포함된 Adobe 고급 프로필(.xmp)만 무손실로 3D .cube LUT 변환이 가능합니다.", "xmpNoLutErr": "이 .xmp 파일에서 crs:RGBTable 3D LUT를 찾을 수 없습니다.", "cubeOk": "유효한 .cube LUT (RGB {rows}행) — 리샘플링 및 헤더 정리 준비 완료", "rowMismatch": "불완전한 .cube 파일: RGB {expected}행이 필요하지만 {found}행만 발견되었습니다.", "cleanedNotice": "자동 정리 완료: ", "statSourceGrid": "원본 3D 그리드", "statGamma": "내장 감마", "statOutputGrid": "출력 .cube 그리드", "statEstSize": "예상 .cube 용량", "statInput": "입력 그리드", "statInputSize": "원본 파일 용량", "statOutputSize": "출력 크기 및 용량", "statDelta": "최대 색상 오차"}</script>
+        <input id="rs-file-input" type="file" accept=".cube,text/plain" hidden>
+
+        <div id="rs-error" class="pb-exif-banner warn" hidden style="margin-bottom:14px;"></div>
+
+        <div id="rs-dropzone" class="pb-dropzone" onclick="if(event.target.tagName!=='BUTTON')document.getElementById('rs-file-input').click()">
+          <h2>.cube LUT 파일을 여기에 끌어다 놓으세요 (65³, 33³, 17³, 1D 지원)</h2>
+          <p>헤더 검증, Photoshop 오류 TITLE 정리, 리샘플링을 업로드 없이 로컬에서 즉시 처리합니다.</p>
+          <div class="pb-drop-actions">
+            <button type="button" class="button" onclick="document.getElementById('rs-file-input').click()">.cube 파일 선택</button>
+            <button type="button" id="rs-sample-btn" class="button secondary">샘플 65³ .cube 체험 (약 8 MB)</button>
+          </div>
+        </div>
+
+        <div id="rs-workspace" class="pb-workspace" hidden>
+          <div class="pb-stage">
+            <canvas id="rs-canvas"></canvas>
+            <div class="pb-field" style="margin-top:12px;text-align:start;">
+              <label for="rs-split"><span>원본 / 보정 분할 비교</span></label>
+              <input id="rs-split" type="range" min="0" max="100" value="50">
+            </div>
+            <div class="pb-stage-bar">
+              <button type="button" id="rs-another" class="button secondary">다른 파일 불러오기</button>
+              <button type="button" id="rs-download" class="button">표준 .cube 다운로드</button>
+            </div>
+          </div>
+
+          <div class="pb-controls">
+            <div id="rs-status" class="pb-exif-banner ok"></div>
+            <div id="rs-warnings" class="pb-exif-banner warn" hidden></div>
+            <div id="rs-meta" class="lut-stats-grid"></div>
+
+            <div class="pb-field">
+              <label for="rs-target-size">출력 3D 그리드 크기</label>
+              <select id="rs-target-size">
+                <option value="33" selected>33³ (35,937 포인트 · iPhone 및 모니터 권장)</option>
+                <option value="17">17³ (4,913 포인트 · 초경량)</option>
+                <option value="65">65³ (274,625 포인트 · 데스크톱 마스터링)</option>
+              </select>
+            </div>
+
+            <div class="pb-field">
+              <label for="rs-title-input">정리된 LUT 이름 (TITLE 헤더)</label>
+              <input id="rs-title-input" type="text" maxlength="80">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="pb-upsell">
+        <div>
+          <h3>최적화된 33³ .cube를 iPhone에서 60fps 실시간 촬영</h3>
+          <p>가볍게 변환한 33³ .cube 파일을 AirDrop으로 iPhone에 보내 LUT 카메라에 불러오면 Metal 가속 뷰파인더로 48MP HEIC와 12MP RAW DNG를 쾌적하게 촬영할 수 있습니다.</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_tool_resizer&mt=8" target="_blank" rel="noopener">iPhone용 LUT 카메라 받기</a>
+      </aside>
+
+      <article class="card">
+        <h2>65포인트 .cube가 모바일·모니터에서 실패하는 이유와 33³가 최적인 이유</h2>
+
+        <p>65³ <code>.cube</code> LUT는 <strong>274,625행의 RGB 데이터</strong>(약 8 MB 텍스트)를 담아 33³보다 메모리 사용량과 파싱 시간이 8배 큽니다. 그래서 많은 모바일 카메라 앱과 외장 필드 모니터가 65³ 파일을 거부하거나, Photoshop이 내보낸 비표준 <code>TITLE</code> 헤더 및 특수 <code>DOMAIN_MIN/MAX</code> 때문에 오류를 일으킵니다.</p>
+        <ul>
+          <li><strong>용량 87% 절감, 눈에 띄는 색 손실 제로</strong>: 65³ → 33³(35,937 포인트, 약 1 MB) 삼선형 리샘플링 시 최대 채널 오차는 보통 <code>Δ 0.005</code> 미만으로 8-bit·10-bit 화면에서 육안으로 구분할 수 없습니다.</li>
+          <li><strong>헤더 및 1D LUT 자동 복구</strong>: <code>TITLE</code>의 잘못된 따옴표·줄바꿈을 정리하고, <code>LUT_1D_SIZE</code> 커브를 범용 3D <code>.cube</code>로 변환하며, 범위 초과 값을 <code>0.0–1.0</code>으로 깔끔하게 정규화합니다.</li>
+          <li><strong>즉시 행 수 무결성 검사</strong>: 다운로드 중 잘린 파일이나 누락된 RGB 행을 즉시 잡아내 카메라나 편집 프로그램에서 시간을 낭비하지 않도록 돕습니다.</li>
+        </ul>
+        <h2>자주 묻는 질문</h2>
+        <h3>65포인트와 33포인트 .cube LUT 사이에 눈에 보이는 화질 차이가 있나요?</h3>
+        <p>사진 및 필름 색보정에서는 사실상 차이가 없습니다. 실시간 최대 색상 오차(Max Color Delta) 표시에서 확인되듯 65³에서 33³로 변환 시 채널 차이는 보통 0.5% 미만이며 용량은 약 87% 줄어듭니다.</p>
+        <h3>iPhone이나 외장 모니터에서 .cube 파일이 로드되지 않는 이유는 무엇인가요?</h3>
+        <p>대표적인 원인 3가지는 (1) 모바일·모니터 한도를 넘는 65³ 크기, (2) Photoshop에서 내보낸 손상된 TITLE 헤더, (3) UTF-16 인코딩 또는 RGB 행 누락입니다. 이 도구는 세 가지 모두 자동 감지하고 수정합니다.</p>
+        <h3>1D .cube LUT를 3D .cube LUT로 변환할 수 있나요?</h3>
+        <p>네. LUT_1D_SIZE가 포함된 1D 톤 커브 파일을 올리면 모든 카메라와 편집기에서 호환되는 표준 33³(또는 17³) 3D .cube 테이블로 자동 확장합니다.</p>
+        <h3>리샘플링할 때 DOMAIN_MIN과 DOMAIN_MAX는 어떻게 처리되나요?</h3>
+        <p>LUT_3D_INPUT_RANGE나 커스텀 DOMAIN_MIN/MAX 같은 비표준 입력 범위는 표준 0.0~1.0 도메인으로 수학적으로 재매핑되어 어느 환경에서나 동일한 색감을 보장합니다.</p>
+        <h3>iPhone용 LUT 카메라에 넣기 전에 65³ 파일을 미리 변환해야 하나요?</h3>
+        <p>LUT 카메라도 가져오기 시 기기 내에서 자동으로 33³로 리샘플링합니다. 이 무료 웹 도구는 PC에서 파일을 사전 점검·정리하거나 팀원과 가벼운 33³ .cube를 공유할 때 매우 유용합니다.</p>
+      </article>
+
+      <section aria-labelledby="related-tools-title">
+        <div class="section-head">
+          <h2 id="related-tools-title">더 많은 무료 브라우저 LUT 도구</h2>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/ko/tools/lut-preview/"><span class="badge">100% 브라우저 로컬 처리 · 서버 업로드 없음</span><h3>온라인 .cube · .xmp 3D LUT 미리보기</h3><p>소장 중인 .cube 또는 Adobe .xmp LUT나 LUT 카메라의 14가지 필름 룩을 원하는 사진에 바로 적용해 보세요. 실시간 강도 조절, 분할 비교, RGB 히스토그램을 서버 업로드 없이 제공합니다.</p><span class="guide-more">무료 도구 열기 →</span></a>
+        <a class="tool-card" href="/LUTCamera/ko/tools/xmp-to-cube/"><span class="badge">100% 브라우저 로컬 처리 · 서버 업로드 없음</span><h3>Adobe .xmp → .cube 3D LUT 변환기</h3><p>Adobe Camera Raw / Lightroom 고급 프로필(.xmp)의 3D RGBTable을 로컬에서 추출해 iPhone 카메라, DaVinci Resolve, Premiere Pro, Final Cut Pro용 표준 .cube LUT로 변환합니다.</p><span class="guide-more">무료 도구 열기 →</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ko/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a> · <a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
+  </div>
+</body>
+</html>

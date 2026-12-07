@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ko/"},{"@type":"ListItem","position":3,"name":"도움말 및 지원","item":"https://nicerhythm.net/LUTCamera/ko/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 LUT는 어떻게 가져오나요?","acceptedAnswer":{"@type":"Answer","text":"필터 바의 ‘내 LUT’를 탭한 다음 ‘LUT 가져오기’를 탭하고, ‘파일’에서 .cube 파일이나 Adobe 향상된 프로필(.xmp)을 선택하세요(파일당 최대 20MB). 파일은 기기에서 분석되어 33³ 룩업 테이블로 변환되며 업로드되지 않습니다. 가져온 LUT는 필터 바에 표시되고 뷰파인더에 바로 적용됩니다. Lightroom 슬라이더 설정만 담긴 .xmp 프리셋은 3D LUT 테이블이 없어 가져올 수 없습니다. 일반 텍스트가 아니라는 메시지가 뜨는 .cube 파일은 UTF-8 텍스트로 다시 내보내 주세요."}},{"@type":"Question","name":"필터 강도 조절이나 원본 비교는 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"필터를 선택한 뒤 한 번 더 탭하면 강도를 조절할 수 있습니다. 뷰파인더를 길게 누르면 필터 없는 화면을 볼 수 있고, 손을 떼면 돌아옵니다. 외부 LUT는 40–60% 강도에서 가장 자연스러운 경우가 많습니다."}},{"@type":"Question","name":"무료 버전에는 무엇이 있고, Pro는 무엇을 더하나요?","acceptedAnswer":{"@type":"Answer","text":"무료 버전에는 14가지 내장 필터 전체, 24fps 실시간 필터 바, 원본 HEIC 함께 저장, 48MP 촬영, 암실 미리보기, 커스텀 LUT 1개(언제든 교체 가능)가 포함되며 하루 6장까지 촬영할 수 있습니다. 횟수는 기기의 현지 날짜를 따르며 자정에 초기화됩니다. 원본도 함께 저장하면 보정 사진과 원본을 합쳐 1장으로 계산합니다. Pro는 무제한 촬영, 고속 연사(2/3/5/10 fps), RAW DNG 함께 저장, 최대 50개의 커스텀 LUT와 기기 간 iCloud 동기화, 암실 광량 보정 저장을 제공합니다."}},{"@type":"Question","name":"원본이나 RAW도 함께 저장하려면?","acceptedAnswer":{"@type":"Answer","text":"뷰파인더 위쪽의 화질 버튼(‘12MP’ 등으로 표시)을 탭하고 ‘원본 저장’에서 선택하세요: 보정 사진만 저장 : LUT를 적용한 사진만 저장합니다.; 원본 HEIC도 저장 : 필터가 적용되지 않은 원본도 저장합니다. 무료로 쓸 수 있습니다.; RAW DNG도 저장 : Lightroom 같은 앱에서 편집할 수 있는 12MP 표준 DNG도 저장합니다. Pro 기능이며 RAW 촬영을 지원하는 후면 렌즈에서 쓸 수 있습니다."}},{"@type":"Question","name":"48MP 옵션이 없는 이유는?","acceptedAnswer":{"@type":"Answer","text":"48MP는 4800만 화소 촬영을 지원하는 기기와 렌즈에서만 나타납니다. 전면 카메라처럼 지원하지 않는 렌즈에서는 화질 메뉴에 12MP만 표시됩니다."}},{"@type":"Question","name":"최근 찍은 사진과 암실 편집기는 어디에 있나요?","acceptedAnswer":{"@type":"Answer","text":"촬영 후 왼쪽 아래 썸네일을 탭하면 Apple ‘사진’에서 최근 촬영한 사진을 바로 둘러보고, 고정폭 EXIF 정보(초점 거리, 조리개, 셔터 속도, ISO, 해상도)를 확인할 수 있습니다. 오른쪽 위의 슬라이더 아이콘을 탭하면 내장 암실 편집기가 열리며 실시간 RGB 히스토그램, 원탭 선명하게, 6가지 광량 슬라이더, LUT 바로 전환 기능을 사용할 수 있습니다."}},{"@type":"Question","name":"카메라가 열리지 않아요","acceptedAnswer":{"@type":"Answer","text":"설정 › 개인정보 보호 및 보안 › 카메라에서 LUT Camera를 켜 주세요."}},{"@type":"Question","name":"사진 접근 메시지와 함께 저장이 안 돼요","acceptedAnswer":{"@type":"Answer","text":"설정 › 개인정보 보호 및 보안 › 사진 › LUT Camera에서 ‘사진 추가만 허용’ 또는 ‘전체 접근’을 선택하세요. 앱에서 최근 촬영을 삭제하려면 ‘전체 접근’을 선택하세요."}},{"@type":"Question","name":"사진에 위치가 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"기본적으로는 포함되지 않습니다. 앱의 설정 › 카메라에서 ‘촬영 위치’를 켜면 촬영한 사진에 GPS 위치가 기록됩니다. 끄면 위치를 더 이상 가져오지 않습니다."}},{"@type":"Question","name":"색 영역과 내보내기 형식은 무엇을 고르나요?","acceptedAnswer":{"@type":"Answer","text":"앱의 설정 › 카메라에서 ‘색 영역’은 ‘시스템과 동일’(광색역 기기에서는 Display P3) 또는 sRGB를 고를 수 있습니다. 색상 관리가 잘 안 되는 플랫폼에 올린다면 sRGB를 고르세요. ‘내보내기 형식’은 HEIC(파일이 작음) 또는 JPEG(호환성이 높음)입니다."}},{"@type":"Question","name":"앱 언어는 어떻게 바꾸나요?","acceptedAnswer":{"@type":"Answer","text":"앱의 설정 › 언어 › 앱 언어에서 고르거나 ‘시스템 기본값’을 선택하세요."}},{"@type":"Question","name":"휴대폰을 바꾸거나 다시 설치했더니 Pro가 사라졌어요","acceptedAnswer":{"@type":"Answer","text":"구매한 Apple ID로 App Store에 로그인한 다음, 업그레이드 화면에서 ‘구매 복원’을 탭하세요."}},{"@type":"Question","name":"구독은 어떻게 취소하나요?","acceptedAnswer":{"@type":"Answer","text":"설정 › [사용자 이름] › 구독에서 LUT Camera를 선택해 취소하거나, 앱의 설정에서 ‘구독 관리’를 탭하세요. Pro는 현재 기간이 끝날 때까지 유지됩니다."}},{"@type":"Question","name":"환불은 어떻게 요청하나요?","acceptedAnswer":{"@type":"Answer","text":"결제는 Apple이 처리합니다. reportaproblem.apple.com 에서 환불을 요청하세요."}},{"@type":"Question","name":"사진이 업로드되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 모든 처리는 기기에서 이루어집니다. 자세한 내용은 개인정보 처리방침 을 참고하세요."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 LUT는 어떻게 가져오나요?","acceptedAnswer":{"@type":"Answer","text":"필터 바의 ‘내 LUT’를 탭한 다음 ‘LUT 가져오기’를 탭하고, ‘파일’에서 .cube 파일이나 Adobe 향상된 프로필(.xmp)을 선택하세요(파일당 최대 20MB). 파일은 기기에서 분석되어 33³ 룩업 테이블로 변환되며 업로드되지 않습니다. 가져온 LUT는 필터 바에 표시되고 뷰파인더에 바로 적용됩니다. Lightroom 슬라이더 설정만 담긴 .xmp 프리셋은 3D LUT 테이블이 없어 가져올 수 없습니다. 일반 텍스트가 아니라는 메시지가 뜨는 .cube 파일은 UTF-8 텍스트로 다시 내보내 주세요."}},{"@type":"Question","name":"필터 강도 조절이나 원본 비교는 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"필터를 선택한 뒤 한 번 더 탭하면 강도를 조절할 수 있습니다. 뷰파인더를 길게 누르면 필터 없는 화면을 볼 수 있고, 손을 떼면 돌아옵니다. 외부 LUT는 40–60% 강도에서 가장 자연스러운 경우가 많습니다."}},{"@type":"Question","name":"무료 버전에는 무엇이 있고, Pro는 무엇을 더하나요?","acceptedAnswer":{"@type":"Answer","text":"무료 버전에는 14가지 내장 필터 전체, 24fps 실시간 필터 바, 원본 HEIC 함께 저장, 48MP 촬영, 암실 미리보기, 커스텀 LUT 1개(언제든 교체 가능)가 포함되며 하루 6장까지 촬영할 수 있습니다. 횟수는 기기의 현지 날짜를 따르며 자정에 초기화됩니다. 원본도 함께 저장하면 보정 사진과 원본을 합쳐 1장으로 계산합니다. Pro는 무제한 촬영, 고속 연사(2/3/5/10 fps), RAW DNG 함께 저장, 최대 50개의 커스텀 LUT와 기기 간 iCloud 동기화, 암실 광량 보정 저장을 제공합니다."}},{"@type":"Question","name":"원본이나 RAW도 함께 저장하려면?","acceptedAnswer":{"@type":"Answer","text":"뷰파인더 위쪽의 화질 버튼(‘12MP’ 등으로 표시)을 탭하고 ‘원본 저장’에서 선택하세요: 보정 사진만 저장 : LUT를 적용한 사진만 저장합니다. 원본 HEIC도 저장 : 필터가 적용되지 않은 원본도 저장합니다. 무료로 쓸 수 있습니다. RAW DNG도 저장 : Lightroom 같은 앱에서 편집할 수 있는 12MP 표준 DNG도 저장합니다. Pro 기능이며 RAW 촬영을 지원하는 후면 렌즈에서 쓸 수 있습니다."}},{"@type":"Question","name":"48MP 옵션이 없는 이유는?","acceptedAnswer":{"@type":"Answer","text":"48MP는 4800만 화소 촬영을 지원하는 기기와 렌즈에서만 나타납니다. 전면 카메라처럼 지원하지 않는 렌즈에서는 화질 메뉴에 12MP만 표시됩니다."}},{"@type":"Question","name":"최근 찍은 사진과 암실 편집기는 어디에 있나요?","acceptedAnswer":{"@type":"Answer","text":"촬영 후 왼쪽 아래 썸네일을 탭하면 Apple ‘사진’에서 최근 촬영한 사진을 바로 둘러보고, 고정폭 EXIF 정보(초점 거리, 조리개, 셔터 속도, ISO, 해상도)를 확인할 수 있습니다. 오른쪽 위의 슬라이더 아이콘을 탭하면 내장 암실 편집기가 열리며 실시간 RGB 히스토그램, 원탭 선명하게, 6가지 광량 슬라이더, LUT 바로 전환 기능을 사용할 수 있습니다."}},{"@type":"Question","name":"카메라가 열리지 않아요","acceptedAnswer":{"@type":"Answer","text":"설정 › 개인정보 보호 및 보안 › 카메라에서 LUT Camera를 켜 주세요."}},{"@type":"Question","name":"사진 접근 메시지와 함께 저장이 안 돼요","acceptedAnswer":{"@type":"Answer","text":"설정 › 개인정보 보호 및 보안 › 사진 › LUT Camera에서 ‘사진 추가만 허용’ 또는 ‘전체 접근’을 선택하세요. 앱에서 최근 촬영을 삭제하려면 ‘전체 접근’을 선택하세요."}},{"@type":"Question","name":"사진에 위치가 포함되나요?","acceptedAnswer":{"@type":"Answer","text":"기본적으로는 포함되지 않습니다. 앱의 설정 › 카메라에서 ‘촬영 위치’를 켜면 촬영한 사진에 GPS 위치가 기록됩니다. 끄면 위치를 더 이상 가져오지 않습니다."}},{"@type":"Question","name":"색 영역과 내보내기 형식은 무엇을 고르나요?","acceptedAnswer":{"@type":"Answer","text":"앱의 설정 › 카메라에서 ‘색 영역’은 ‘시스템과 동일’(광색역 기기에서는 Display P3) 또는 sRGB를 고를 수 있습니다. 색상 관리가 잘 안 되는 플랫폼에 올린다면 sRGB를 고르세요. ‘내보내기 형식’은 HEIC(파일이 작음) 또는 JPEG(호환성이 높음)입니다."}},{"@type":"Question","name":"앱 언어는 어떻게 바꾸나요?","acceptedAnswer":{"@type":"Answer","text":"앱의 설정 › 언어 › 앱 언어에서 고르거나 ‘시스템 기본값’을 선택하세요."}},{"@type":"Question","name":"휴대폰을 바꾸거나 다시 설치했더니 Pro가 사라졌어요","acceptedAnswer":{"@type":"Answer","text":"구매한 Apple ID로 App Store에 로그인한 다음, 업그레이드 화면에서 ‘구매 복원’을 탭하세요."}},{"@type":"Question","name":"구독은 어떻게 취소하나요?","acceptedAnswer":{"@type":"Answer","text":"설정 › [사용자 이름] › 구독에서 LUT Camera를 선택해 취소하거나, 앱의 설정에서 ‘구독 관리’를 탭하세요. Pro는 현재 기간이 끝날 때까지 유지됩니다."}},{"@type":"Question","name":"환불은 어떻게 요청하나요?","acceptedAnswer":{"@type":"Answer","text":"결제는 Apple이 처리합니다. reportaproblem.apple.com 에서 환불을 요청하세요."}},{"@type":"Question","name":"사진이 업로드되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 모든 처리는 기기에서 이루어집니다. 자세한 내용은 개인정보 처리방침 을 참고하세요."}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/ko/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a>
           <a href="/LUTCamera/ko/support/" class="active">도움말 및 지원</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_support&mt=8" target="_blank" rel="noopener">App Store에서 다운로드</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ko/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/ko/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a> · <a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
   </div>
 </body>
 </html>

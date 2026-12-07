@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kostenloser .cube LUT Resizer (65 auf 33 Punkte) &amp; Validator Online</title>
+  <meta name="description" content="Skaliere 65-Punkt-.cube-LUTs per trilinearer Interpolation auf mobilfreundliche 33³ oder 17³, prüfe Zeilenzahlen, normalisiere DOMAIN_MIN/MAX und bereinige fehlerhafte Photoshop-TITLE-Header lokal.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/de/tools/cube-resizer/">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/tools/cube-resizer/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/cube-resizer/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/tools/cube-resizer/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/tools/cube-resizer/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/tools/cube-resizer/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/tools/cube-resizer/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/tools/cube-resizer/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/tools/cube-resizer/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/tools/cube-resizer/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/tools/cube-resizer/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/tools/cube-resizer/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/tools/cube-resizer/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/tools/cube-resizer/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/tools/cube-resizer/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/tools/cube-resizer/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/tools/cube-resizer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Kostenloser .cube LUT Resizer (65 auf 33 Punkte) &amp; Validator Online">
+  <meta property="og:description" content="Skaliere 65-Punkt-.cube-LUTs per trilinearer Interpolation auf mobilfreundliche 33³ oder 17³, prüfe Zeilenzahlen, normalisiere DOMAIN_MIN/MAX und bereinige fehlerhafte Photoshop-TITLE-Header lokal.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/de/tools/cube-resizer/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kostenloser .cube LUT Resizer (65 auf 33 Punkte) &amp; Validator Online">
+  <meta name="twitter:description" content="Skaliere 65-Punkt-.cube-LUTs per trilinearer Interpolation auf mobilfreundliche 33³ oder 17³, prüfe Zeilenzahlen, normalisiere DOMAIN_MIN/MAX und bereinige fehlerhafte Photoshop-TITLE-Header lokal.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="/LUTCamera/assets/lut-engine.js"></script>
+  <script defer src="/LUTCamera/assets/tool-resizer.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":".cube LUT 65³ → 33³ Resampler & Validator","description":"Skaliere 65-Punkt-.cube-LUTs per trilinearer Interpolation auf mobilfreundliche 33³ oder 17³, prüfe Zeilenzahlen, normalisiere DOMAIN_MIN/MAX und bereinige fehlerhafte Photoshop-TITLE-Header lokal.","url":"https://nicerhythm.net/LUTCamera/de/tools/cube-resizer/","applicationCategory":"PhotographyApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript and HTML5 Canvas","inLanguage":"de","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/de/"},{"@type":"ListItem","position":3,"name":".cube 65³ → 33³ Resizer","item":"https://nicerhythm.net/LUTCamera/de/tools/cube-resizer/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Gibt es einen sichtbaren Qualitätsunterschied zwischen einer 65-Punkt- und 33-Punkt-.cube-LUT?","acceptedAnswer":{"@type":"Answer","text":"Bei Fotografie und Film-Color-Grading nein. Unsere Live-Anzeige für die maximale Farbabweichung zeigt, dass trilineares Resampling von 65³ auf 33³ meist unter 0,5 % Kanalabweichung bleibt und die Dateigröße um ca. 87 % schrumpft."}},{"@type":"Question","name":"Warum lädt meine .cube-Datei nicht auf dem iPhone oder meinem Field-Monitor?","acceptedAnswer":{"@type":"Answer","text":"Die drei häufigsten Ursachen sind: (1) ein zu großes 65³-Gitter oberhalb der Gerätegrenzen, (2) fehlerhafte oder unquotierte TITLE-Header aus Photoshop oder (3) UTF-16-Kodierung bzw. abgeschnittene RGB-Zeilen. Dieses Tool erkennt und behebt alle drei."}},{"@type":"Question","name":"Kann dieses Tool eine 1D-.cube-LUT in eine 3D-.cube-LUT umwandeln?","acceptedAnswer":{"@type":"Answer","text":"Ja. Legst du eine Datei mit LUT_1D_SIZE ab, expandiert der Resampler die drei 1D-Tonwertkurven automatisch in eine universelle 33³- (oder 17³-) 3D-.cube-Tabelle für jede Kamera und jedes Schnittprogramm."}},{"@type":"Question","name":"Was passiert beim Resampling mit DOMAIN_MIN und DOMAIN_MAX?","acceptedAnswer":{"@type":"Answer","text":"Jeder nicht standardmäßige Eingabebereich (wie LUT_3D_INPUT_RANGE oder eigene DOMAIN_MIN/MAX-Werte) wird mathematisch exakt auf den Standardbereich 0.0 bis 1.0 umgerechnet, damit die exportierte .cube überall identisch aussieht."}},{"@type":"Question","name":"Muss ich 65³-Dateien vor dem Import in LUT Camera auf dem iPhone zuerst verkleinern?","acceptedAnswer":{"@type":"Answer","text":"LUT Camera resampelt 65³-Dateien beim Import auf dem Gerät ebenfalls automatisch auf 33³ — mit diesem kostenlosen Web-Tool kannst du sie zusätzlich bequem prüfen, bereinigen und schlanke 33³-.cube-Dateien für Team oder andere Apps exportieren."}}]}</script>
+</head>
+<body>
+  <div class="wrap wide">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/de/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/de/tools/lut-preview/" class="active">Kostenlose LUT-Tools</a>
+          <a href="/LUTCamera/de/support/">Hilfe &amp; Support</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/tools/cube-resizer/">English</option><option value="/LUTCamera/zh-hans/tools/cube-resizer/">简体中文</option><option value="/LUTCamera/zh-hant/tools/cube-resizer/">繁體中文</option><option value="/LUTCamera/ja/tools/cube-resizer/">日本語</option><option value="/LUTCamera/ko/tools/cube-resizer/">한국어</option><option value="/LUTCamera/fr/tools/cube-resizer/">Français</option><option value="/LUTCamera/es/tools/cube-resizer/">Español (España)</option><option value="/LUTCamera/es-mx/tools/cube-resizer/">Español (México)</option><option value="/LUTCamera/de/tools/cube-resizer/" selected>Deutsch</option><option value="/LUTCamera/pt-br/tools/cube-resizer/">Português (Brasil)</option><option value="/LUTCamera/it/tools/cube-resizer/">Italiano</option><option value="/LUTCamera/ru/tools/cube-resizer/">Русский</option><option value="/LUTCamera/ar/tools/cube-resizer/">العربية</option><option value="/LUTCamera/th/tools/cube-resizer/">ไทย</option><option value="/LUTCamera/nl/tools/cube-resizer/">Nederlands</option><option value="/LUTCamera/vi/tools/cube-resizer/">Tiếng Việt</option><option value="/LUTCamera/id/tools/cube-resizer/">Bahasa Indonesia</option><option value="/LUTCamera/tr/tools/cube-resizer/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/de/">LUT Camera</a> ›
+        <span>.cube 65³ → 33³ Resizer</span>
+      </nav>
+
+      <section class="tool-hero">
+        <span class="privacy-pill">100 % lokal im Browser · Null Uploads</span>
+        <h1>.cube LUT 65³ → 33³ Resampler &amp; Validator</h1>
+        <p>Verkleinere schwere 65-Punkt-.cube-LUTs (~8 MB) zu schnellen, mobiltauglichen 33³- (~1 MB) oder 17³-LUTs, repariere defekte Header, konvertiere 1D-LUTs in 3D und prüfe das Farb-Delta — 100 % lokal.</p>
+      </section>
+
+      <section id="lut-resizer-tool" data-sample="/LUTCamera/assets/sample-photo.jpg">
+        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "Aktive LUT: {name} (33³ · 100 % lokal)", "photoLoaded": "Foto geladen: {name} (bleibt auf deinem Gerät)", "lutLoaded": "Eigene LUT geladen: {name} — 100 % lokal", "fileTooLarge": "Datei überschreitet das 25-MB-Browserlimit.", "unsupportedLut": "Bitte wähle eine .cube- oder Adobe-.xmp-Datei.", "photoErr": "Dieses Foto konnte nicht dekodiert werden. Versuche JPEG, PNG oder WebP.", "parseErr": "Datei konnte nicht geparst werden: ", "xmpOk": "Adobe RGBTable ({size}³) lokal dekodiert — bereit für .cube-Export", "xmpSliderErr": "Diese .xmp-Datei ist ein Lightroom-Regler-Preset ({n} Reglerwerte) ohne eingebettete 3D-RGBTable-LUT. Nur Adobe Enhanced Profiles (.xmp mit crs:RGBTable) lassen sich verlustfrei in eine 3D-.cube-LUT umwandeln.", "xmpNoLutErr": "Keine crs:RGBTable-3D-LUT in dieser .xmp-Datei gefunden.", "cubeOk": "Gültige .cube-LUT ({rows} RGB-Zeilen) — bereit zum Resampling & Bereinigen", "rowMismatch": "Unvollständige .cube-Datei: {expected} RGB-Zeilen erwartet, {found} gefunden.", "cleanedNotice": "Automatisch bereinigt: ", "statSourceGrid": "Quell-3D-Gitter", "statGamma": "Eingebettetes Gamma", "statOutputGrid": "Ziel-.cube-Gitter", "statEstSize": "Geschätzte .cube-Größe", "statInput": "Eingabegitter", "statInputSize": "Dateigröße vorher", "statOutputSize": "Ausgabegröße", "statDelta": "Max. Farbabweichung"}</script>
+        <input id="rs-file-input" type="file" accept=".cube,text/plain" hidden>
+
+        <div id="rs-error" class="pb-exif-banner warn" hidden style="margin-bottom:14px;"></div>
+
+        <div id="rs-dropzone" class="pb-dropzone" onclick="if(event.target.tagName!=='BUTTON')document.getElementById('rs-file-input').click()">
+          <h2>Beliebige .cube-LUT hier ablegen (65³, 33³, 17³ oder 1D)</h2>
+          <p>Prüft Header, bereinigt Photoshop-TITLE-Zeilen und resampelt lokal ohne jeden Upload.</p>
+          <div class="pb-drop-actions">
+            <button type="button" class="button" onclick="document.getElementById('rs-file-input').click()">.cube-Datei wählen</button>
+            <button type="button" id="rs-sample-btn" class="button secondary">Beispiel-65³-.cube testen (~8 MB)</button>
+          </div>
+        </div>
+
+        <div id="rs-workspace" class="pb-workspace" hidden>
+          <div class="pb-stage">
+            <canvas id="rs-canvas"></canvas>
+            <div class="pb-field" style="margin-top:12px;text-align:start;">
+              <label for="rs-split"><span>Vorher-/Nachher-Vergleich</span></label>
+              <input id="rs-split" type="range" min="0" max="100" value="50">
+            </div>
+            <div class="pb-stage-bar">
+              <button type="button" id="rs-another" class="button secondary">Andere Datei laden</button>
+              <button type="button" id="rs-download" class="button">Standard-.cube herunterladen</button>
+            </div>
+          </div>
+
+          <div class="pb-controls">
+            <div id="rs-status" class="pb-exif-banner ok"></div>
+            <div id="rs-warnings" class="pb-exif-banner warn" hidden></div>
+            <div id="rs-meta" class="lut-stats-grid"></div>
+
+            <div class="pb-field">
+              <label for="rs-target-size">Ziel-3D-Gittergröße</label>
+              <select id="rs-target-size">
+                <option value="33" selected>33³ (35.937 Pkt. · Ideal für iPhone &amp; Monitore)</option>
+                <option value="17">17³ (4.913 Pkt. · Ultraleicht)</option>
+                <option value="65">65³ (274.625 Pkt. · Desktop-Mastering)</option>
+              </select>
+            </div>
+
+            <div class="pb-field">
+              <label for="rs-title-input">Bereinigter LUT-Titel (TITLE-Header)</label>
+              <input id="rs-title-input" type="text" maxlength="80">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="pb-upsell">
+        <div>
+          <h3>Nutze deine optimierte 33³-.cube live mit 60 fps auf dem iPhone</h3>
+          <p>Sende deine frisch optimierte 33³-.cube-Datei per AirDrop ans iPhone und lade sie in LUT Camera für flüssige Metal-Live-Vorschau mit 48MP HEIC und 12MP RAW DNG.</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_de_tool_resizer&mt=8" target="_blank" rel="noopener">LUT Camera fürs iPhone holen</a>
+      </aside>
+
+      <article class="card">
+        <h2>Warum 65-Punkt-.cube-LUTs auf Smartphones &amp; Monitoren scheitern — und 33³ gewinnt</h2>
+
+        <p>Eine 65³-<code>.cube</code>-LUT umfasst <strong>274.625 RGB-Zeilen</strong> (~8 MB Klartext) — das benötigt 8× mehr Arbeitsspeicher und deutlich längere Ladezeiten auf Smartphones und Field-Monitoren. Viele Apps lehnen 65³-Dateien komplett ab oder stolpern über unsaubere Photoshop-<code>TITLE</code>-Zeilen und abweichende <code>DOMAIN_MIN/MAX</code>-Header.</p>
+        <ul>
+          <li><strong>87 % kleiner, praktisch null Farbverlust</strong>: Trilineares Resampling von 65³ → 33³ (35.937 Punkte, ~1 MB) hält die maximale Kanalabweichung typischerweise unter <code>Δ 0.005</code> — für das menschliche Auge auf 8-Bit- und 10-Bit-Displays völlig unsichtbar.</li>
+          <li><strong>Automatische Header-Reparatur</strong>: Entfernt ungültige Anführungszeichen und Zeilenumbrüche aus <code>TITLE</code>, wandelt <code>LUT_1D_SIZE</code>-Kurven in universelle 3D-<code>.cube</code>-Tabellen um, begrenzt Ausreißer sauber auf <code>0.0–1.0</code> und normalisiert eigene Eingabedomänen.</li>
+          <li><strong>Sofortige Zeilenzahl-Prüfung</strong>: Erkennt abgebrochene Downloads (fehlende Zeilen) sofort, bevor du wertvolle Zeit mit der Fehlersuche an Kamera oder Schnittprogramm verlierst.</li>
+        </ul>
+        <h2>Häufige Fragen</h2>
+        <h3>Gibt es einen sichtbaren Qualitätsunterschied zwischen einer 65-Punkt- und 33-Punkt-.cube-LUT?</h3>
+        <p>Bei Fotografie und Film-Color-Grading nein. Unsere Live-Anzeige für die maximale Farbabweichung zeigt, dass trilineares Resampling von 65³ auf 33³ meist unter 0,5 % Kanalabweichung bleibt und die Dateigröße um ca. 87 % schrumpft.</p>
+        <h3>Warum lädt meine .cube-Datei nicht auf dem iPhone oder meinem Field-Monitor?</h3>
+        <p>Die drei häufigsten Ursachen sind: (1) ein zu großes 65³-Gitter oberhalb der Gerätegrenzen, (2) fehlerhafte oder unquotierte TITLE-Header aus Photoshop oder (3) UTF-16-Kodierung bzw. abgeschnittene RGB-Zeilen. Dieses Tool erkennt und behebt alle drei.</p>
+        <h3>Kann dieses Tool eine 1D-.cube-LUT in eine 3D-.cube-LUT umwandeln?</h3>
+        <p>Ja. Legst du eine Datei mit LUT_1D_SIZE ab, expandiert der Resampler die drei 1D-Tonwertkurven automatisch in eine universelle 33³- (oder 17³-) 3D-.cube-Tabelle für jede Kamera und jedes Schnittprogramm.</p>
+        <h3>Was passiert beim Resampling mit DOMAIN_MIN und DOMAIN_MAX?</h3>
+        <p>Jeder nicht standardmäßige Eingabebereich (wie LUT_3D_INPUT_RANGE oder eigene DOMAIN_MIN/MAX-Werte) wird mathematisch exakt auf den Standardbereich 0.0 bis 1.0 umgerechnet, damit die exportierte .cube überall identisch aussieht.</p>
+        <h3>Muss ich 65³-Dateien vor dem Import in LUT Camera auf dem iPhone zuerst verkleinern?</h3>
+        <p>LUT Camera resampelt 65³-Dateien beim Import auf dem Gerät ebenfalls automatisch auf 33³ — mit diesem kostenlosen Web-Tool kannst du sie zusätzlich bequem prüfen, bereinigen und schlanke 33³-.cube-Dateien für Team oder andere Apps exportieren.</p>
+      </article>
+
+      <section aria-labelledby="related-tools-title">
+        <div class="section-head">
+          <h2 id="related-tools-title">Weitere kostenlose Browser-LUT-Tools</h2>
+        </div>
+        <div class="tool-cards">
+        <a class="tool-card" href="/LUTCamera/de/tools/lut-preview/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>Online .cube &amp; .xmp 3D-LUT-Fotovorschau</h3><p>Prüfe deine eigenen .cube- oder Adobe-.xmp-LUTs — oder teste alle 14 Filmlooks von LUT Camera — auf jedem Foto mit Echtzeit-Intensität, Vorher/Nachher-Vergleich und RGB-Histogramm. Nichts wird hochgeladen.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
+        <a class="tool-card" href="/LUTCamera/de/tools/xmp-to-cube/"><span class="badge">100 % lokal im Browser · Null Uploads</span><h3>Adobe .xmp zu .cube 3D-LUT-Konverter</h3><p>Dekodiere 3D-RGBTables aus Adobe Camera Raw &amp; Lightroom Enhanced Profiles (.xmp) in saubere, universelle .cube-LUTs für iPhone-Kameras, DaVinci Resolve, Premiere Pro und Final Cut Pro — ohne Upload.</p><span class="guide-more">Kostenloses Tool öffnen →</span></a>
+        </div>
+      </section>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/de/">PhotoBorder</a></span><span><a href="/LUTCamera/de/tools/lut-preview/">Kostenlose LUT-Tools</a> · <a href="/LUTCamera/de/support/">Hilfe &amp; Support</a> · <a href="/LUTCamera/de/privacy/">Datenschutzrichtlinie</a> · <a href="/LUTCamera/de/terms/">Pro-Nutzungsbedingungen</a></span></footer>
+  </div>
+</body>
+</html>

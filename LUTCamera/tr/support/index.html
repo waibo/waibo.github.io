@@ -67,11 +67,63 @@
     .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
     .gallery figure { padding: 8px; }
     .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/tr/"},{"@type":"ListItem","position":3,"name":"Yardım ve Destek","item":"https://nicerhythm.net/LUTCamera/tr/support/"}]}</script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kendi LUT’umu nasıl içe aktarırım?","acceptedAnswer":{"@type":"Answer","text":"Filtre şeridinde “LUT’larım”a, ardından “LUT İçe Aktar”a dokunun ve Dosyalar’dan her biri en fazla 20 MB olan bir .cube dosyası veya Adobe Gelişmiş Profili (.xmp) seçin. Dosya aygıtınızda ayrıştırılır ve hiçbir yükleme yapılmadan 33³ arama tablosuna dönüştürülür. Ardından filtre şeridinde görünür ve vizörde canlı olarak çalışır. Yalnızca Lightroom sürgü ayarlarını içeren .xmp ön ayarlarında 3D LUT tablosu bulunmaz ve içe aktarılamazlar. Bir .cube dosyası düz metin değil şeklinde bildirilirse dosyayı UTF-8 metin olarak yeniden dışa aktarın."}},{"@type":"Question","name":"Filtre yoğunluğunu nasıl ayarlarım veya orijinalle nasıl karşılaştırırım?","acceptedAnswer":{"@type":"Answer","text":"Bir filtre seçin, ardından yoğunluğunu ayarlamak için üzerine tekrar dokunun. Filtresiz görüntüyü görmek için vizöre basılı tutun; geri dönmek için parmağınızı bırakın. Harici LUT’lar genellikle %40–60 yoğunlukta en doğal görünümü verir."}},{"@type":"Question","name":"Ücretsiz sürümde neler var, Pro neler ekler?","acceptedAnswer":{"@type":"Answer","text":"Ücretsiz sürüm; 14 yerleşik filtrenin tamamını, 24 fps canlı filtre şeridini, yanında orijinal HEIC kaydetmeyi, 48 MP çekimi, Karanlık Oda önizlemesini ve 1 özel LUT’u (istediğiniz zaman değiştirebilirsiniz) günlük 6 çekim hakkıyla birlikte içerir. Kota aygıtınızın yerel tarihini izler ve gece yarısında sıfırlanır. Orijinali de kaydettiğinizde işlenmiş fotoğraf ile orijinal birlikte tek çekim sayılır. Pro; sınırsız çekim, yüksek hızlı seri çekim (2/3/5/10 fps), yanında RAW DNG kaydetme, aygıtlarınız arasında iCloud eşzamanlamalı 50 adede kadar özel LUT ve Karanlık Oda ışık ayarlarını kaydetme özelliklerini ekler."}},{"@type":"Question","name":"Orijinali veya RAW’ı da nasıl kaydederim?","acceptedAnswer":{"@type":"Answer","text":"Vizörün üstündeki kalite düğmesine dokunun (“12MP” gibi görünür) ve Orijinal kayıt altında bir seçenek belirleyin: Yalnızca işlenmiş fotoğrafı kaydet : yalnızca LUT uygulanmış fotoğrafı kaydeder.; Orijinal HEIC de kaydet : filtresiz bir orijinali de kaydeder. Ücretsizdir.; RAW DNG de kaydet : Lightroom gibi uygulamalarda düzenlemek için 12 MP standart bir DNG dosyası da kaydeder. Pro özelliğidir ve RAW çekimi destekleyen arka lenslerde kullanılabilir."}},{"@type":"Question","name":"Neden 48 MP seçeneği yok?","acceptedAnswer":{"@type":"Answer","text":"48 MP yalnızca 48 megapiksel çekimi destekleyen aygıt ve lenslerde görünür. Ön kamera gibi diğer lenslerde kalite menüsü yalnızca 12MP gösterir."}},{"@type":"Question","name":"Son fotoğraflarımı ve Karanlık Oda düzenleyiciyi nerede bulabilirim?","acceptedAnswer":{"@type":"Answer","text":"Çekimden sonra sol alt köşedeki küçük resme dokunarak son çekimlerinize eş aralıklı EXIF verileriyle (odak uzaklığı, diyafram, enstantane hızı, ISO ve çözünürlük) birlikte doğrudan Apple Fotoğraflar üzerinden göz atabilirsiniz. Canlı RGB histogram, Otomatik Netlik, 6 ışık sürgüsü ve anında LUT değiştirme sunan yerleşik Karanlık Oda düzenleyiciyi açmak için sağ üst köşedeki sürgüler simgesine dokunun."}},{"@type":"Question","name":"Kamera açılmıyor","acceptedAnswer":{"@type":"Answer","text":"Ayarlar › Gizlilik ve Güvenlik › Kamera yoluna gidin ve LUT Camera’yı açın."}},{"@type":"Question","name":"Fotoğraf erişimi mesajıyla kaydetme başarısız oluyor","acceptedAnswer":{"@type":"Answer","text":"Ayarlar › Gizlilik ve Güvenlik › Fotoğraflar › LUT Camera yoluna gidin ve “Yalnızca Fotoğraf Ekle” veya “Tam Erişim” seçeneğini belirleyin. Son çekimleri Uygulama içinden silmek için “Tam Erişim”i seçin."}},{"@type":"Question","name":"Fotoğraflarım konum bilgisi içeriyor mu?","acceptedAnswer":{"@type":"Answer","text":"Varsayılan olarak hayır. Uygulamanın Ayarlar › Kamera bölümünde Konum etiketlemeyi açtığınızda çektiğiniz fotoğraflar GPS konumu içerir. Kapattığınızda Uygulama konumunuzu almayı durdurur."}},{"@type":"Question","name":"Hangi renk uzayını ve dışa aktarma biçimini kullanmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Uygulamanın Ayarlar › Kamera bölümünde Renk uzayı “Sistemle aynı” (geniş renk gamlı aygıtlarda Display P3) veya sRGB olabilir. Fotoğraflarınız renk yönetimi zayıf platformlara gidiyorsa sRGB seçin. Dışa aktarma biçimi HEIC (daha küçük dosyalar) veya JPEG (daha geniş uyumluluk) olabilir."}},{"@type":"Question","name":"Uygulama dilini nasıl değiştiririm?","acceptedAnswer":{"@type":"Answer","text":"Uygulamanın Ayarlar › Dil › Uygulama dili bölümünden seçin veya “Sistem varsayılanı”nı belirleyin."}},{"@type":"Question","name":"Telefon değiştirdikten veya yeniden yükledikten sonra Pro görünmüyor","acceptedAnswer":{"@type":"Answer","text":"Satın alımı yaptığınız Apple Hesabı ile App Store’da oturum açın, ardından yükseltme ekranında “Satın Almaları Geri Yükle”ye dokunun."}},{"@type":"Question","name":"Aboneliğimi nasıl iptal ederim?","acceptedAnswer":{"@type":"Answer","text":"Ayarlar › [adınız] › Abonelikler yoluna gidin, LUT Camera’yı seçip iptal edin veya Uygulamanın Ayarlar bölümünde “Abonelikleri yönet”e dokunun. Pro mevcut dönemin sonuna kadar etkin kalır."}},{"@type":"Question","name":"Nasıl para iadesi talep ederim?","acceptedAnswer":{"@type":"Answer","text":"Ödemeler Apple tarafından işlenir. Para iadesi talep etmek için reportaproblem.apple.com adresini ziyaret edin."}},{"@type":"Question","name":"Fotoğraflarım bir yere yükleniyor mu?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Her şey aygıtınızda işlenir. Ayrıntılar için Gizlilik Politikası ’na bakın."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kendi LUT’umu nasıl içe aktarırım?","acceptedAnswer":{"@type":"Answer","text":"Filtre şeridinde “LUT’larım”a, ardından “LUT İçe Aktar”a dokunun ve Dosyalar’dan her biri en fazla 20 MB olan bir .cube dosyası veya Adobe Gelişmiş Profili (.xmp) seçin. Dosya aygıtınızda ayrıştırılır ve hiçbir yükleme yapılmadan 33³ arama tablosuna dönüştürülür. Ardından filtre şeridinde görünür ve vizörde canlı olarak çalışır. Yalnızca Lightroom sürgü ayarlarını içeren .xmp ön ayarlarında 3D LUT tablosu bulunmaz ve içe aktarılamazlar. Bir .cube dosyası düz metin değil şeklinde bildirilirse dosyayı UTF-8 metin olarak yeniden dışa aktarın."}},{"@type":"Question","name":"Filtre yoğunluğunu nasıl ayarlarım veya orijinalle nasıl karşılaştırırım?","acceptedAnswer":{"@type":"Answer","text":"Bir filtre seçin, ardından yoğunluğunu ayarlamak için üzerine tekrar dokunun. Filtresiz görüntüyü görmek için vizöre basılı tutun; geri dönmek için parmağınızı bırakın. Harici LUT’lar genellikle %40–60 yoğunlukta en doğal görünümü verir."}},{"@type":"Question","name":"Ücretsiz sürümde neler var, Pro neler ekler?","acceptedAnswer":{"@type":"Answer","text":"Ücretsiz sürüm; 14 yerleşik filtrenin tamamını, 24 fps canlı filtre şeridini, yanında orijinal HEIC kaydetmeyi, 48 MP çekimi, Karanlık Oda önizlemesini ve 1 özel LUT’u (istediğiniz zaman değiştirebilirsiniz) günlük 6 çekim hakkıyla birlikte içerir. Kota aygıtınızın yerel tarihini izler ve gece yarısında sıfırlanır. Orijinali de kaydettiğinizde işlenmiş fotoğraf ile orijinal birlikte tek çekim sayılır. Pro; sınırsız çekim, yüksek hızlı seri çekim (2/3/5/10 fps), yanında RAW DNG kaydetme, aygıtlarınız arasında iCloud eşzamanlamalı 50 adede kadar özel LUT ve Karanlık Oda ışık ayarlarını kaydetme özelliklerini ekler."}},{"@type":"Question","name":"Orijinali veya RAW’ı da nasıl kaydederim?","acceptedAnswer":{"@type":"Answer","text":"Vizörün üstündeki kalite düğmesine dokunun (“12MP” gibi görünür) ve Orijinal kayıt altında bir seçenek belirleyin: Yalnızca işlenmiş fotoğrafı kaydet : yalnızca LUT uygulanmış fotoğrafı kaydeder. Orijinal HEIC de kaydet : filtresiz bir orijinali de kaydeder. Ücretsizdir. RAW DNG de kaydet : Lightroom gibi uygulamalarda düzenlemek için 12 MP standart bir DNG dosyası da kaydeder. Pro özelliğidir ve RAW çekimi destekleyen arka lenslerde kullanılabilir."}},{"@type":"Question","name":"Neden 48 MP seçeneği yok?","acceptedAnswer":{"@type":"Answer","text":"48 MP yalnızca 48 megapiksel çekimi destekleyen aygıt ve lenslerde görünür. Ön kamera gibi diğer lenslerde kalite menüsü yalnızca 12MP gösterir."}},{"@type":"Question","name":"Son fotoğraflarımı ve Karanlık Oda düzenleyiciyi nerede bulabilirim?","acceptedAnswer":{"@type":"Answer","text":"Çekimden sonra sol alt köşedeki küçük resme dokunarak son çekimlerinize eş aralıklı EXIF verileriyle (odak uzaklığı, diyafram, enstantane hızı, ISO ve çözünürlük) birlikte doğrudan Apple Fotoğraflar üzerinden göz atabilirsiniz. Canlı RGB histogram, Otomatik Netlik, 6 ışık sürgüsü ve anında LUT değiştirme sunan yerleşik Karanlık Oda düzenleyiciyi açmak için sağ üst köşedeki sürgüler simgesine dokunun."}},{"@type":"Question","name":"Kamera açılmıyor","acceptedAnswer":{"@type":"Answer","text":"Ayarlar › Gizlilik ve Güvenlik › Kamera yoluna gidin ve LUT Camera’yı açın."}},{"@type":"Question","name":"Fotoğraf erişimi mesajıyla kaydetme başarısız oluyor","acceptedAnswer":{"@type":"Answer","text":"Ayarlar › Gizlilik ve Güvenlik › Fotoğraflar › LUT Camera yoluna gidin ve “Yalnızca Fotoğraf Ekle” veya “Tam Erişim” seçeneğini belirleyin. Son çekimleri Uygulama içinden silmek için “Tam Erişim”i seçin."}},{"@type":"Question","name":"Fotoğraflarım konum bilgisi içeriyor mu?","acceptedAnswer":{"@type":"Answer","text":"Varsayılan olarak hayır. Uygulamanın Ayarlar › Kamera bölümünde Konum etiketlemeyi açtığınızda çektiğiniz fotoğraflar GPS konumu içerir. Kapattığınızda Uygulama konumunuzu almayı durdurur."}},{"@type":"Question","name":"Hangi renk uzayını ve dışa aktarma biçimini kullanmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Uygulamanın Ayarlar › Kamera bölümünde Renk uzayı “Sistemle aynı” (geniş renk gamlı aygıtlarda Display P3) veya sRGB olabilir. Fotoğraflarınız renk yönetimi zayıf platformlara gidiyorsa sRGB seçin. Dışa aktarma biçimi HEIC (daha küçük dosyalar) veya JPEG (daha geniş uyumluluk) olabilir."}},{"@type":"Question","name":"Uygulama dilini nasıl değiştiririm?","acceptedAnswer":{"@type":"Answer","text":"Uygulamanın Ayarlar › Dil › Uygulama dili bölümünden seçin veya “Sistem varsayılanı”nı belirleyin."}},{"@type":"Question","name":"Telefon değiştirdikten veya yeniden yükledikten sonra Pro görünmüyor","acceptedAnswer":{"@type":"Answer","text":"Satın alımı yaptığınız Apple Hesabı ile App Store’da oturum açın, ardından yükseltme ekranında “Satın Almaları Geri Yükle”ye dokunun."}},{"@type":"Question","name":"Aboneliğimi nasıl iptal ederim?","acceptedAnswer":{"@type":"Answer","text":"Ayarlar › [adınız] › Abonelikler yoluna gidin, LUT Camera’yı seçip iptal edin veya Uygulamanın Ayarlar bölümünde “Abonelikleri yönet”e dokunun. Pro mevcut dönemin sonuna kadar etkin kalır."}},{"@type":"Question","name":"Nasıl para iadesi talep ederim?","acceptedAnswer":{"@type":"Answer","text":"Ödemeler Apple tarafından işlenir. Para iadesi talep etmek için reportaproblem.apple.com adresini ziyaret edin."}},{"@type":"Question","name":"Fotoğraflarım bir yere yükleniyor mu?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Her şey aygıtınızda işlenir. Ayrıntılar için Gizlilik Politikası ’na bakın."}}]}</script>
 </head>
 <body>
   <div class="wrap">
@@ -79,6 +131,7 @@
       <a class="brand" href="/LUTCamera/tr/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
       <div class="nav-right">
         <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/tr/tools/lut-preview/">Ücretsiz LUT Araçları</a>
           <a href="/LUTCamera/tr/support/" class="active">Yardım ve Destek</a>
           <a href="https://nicerhythm.net/">NiceRhythm</a>
         </nav>
@@ -157,7 +210,7 @@
         <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_tr_support&mt=8" target="_blank" rel="noopener">App Store’dan İndir</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/tr/">PhotoBorder</a></span><span><a href="/LUTCamera/tr/support/">Yardım ve Destek</a> · <a href="/LUTCamera/tr/privacy/">Gizlilik Politikası</a> · <a href="/LUTCamera/tr/terms/">Pro Kullanım Koşulları</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/tr/">PhotoBorder</a></span><span><a href="/LUTCamera/tr/tools/lut-preview/">Ücretsiz LUT Araçları</a> · <a href="/LUTCamera/tr/support/">Yardım ve Destek</a> · <a href="/LUTCamera/tr/privacy/">Gizlilik Politikası</a> · <a href="/LUTCamera/tr/terms/">Pro Kullanım Koşulları</a></span></footer>
   </div>
 </body>
 </html>
