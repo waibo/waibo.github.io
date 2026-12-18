@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>변경 내역 및 릴리스 히스토리 — LUT Camera for iPhone</title>
+  <meta name="description" content="iOS용 LUT Camera 전체 버전 히스토리: v1.0.2 보정 사진 매일 무료 무제한, 일일 원본 HEIC 6장 / RAW 3장 무료 한도, 실시간 노출 제브라, 탭 없는 EV 드래그 및 초점 해제 포함.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ko/changelog/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/changelog/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/changelog/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/changelog/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/changelog/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/changelog/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/changelog/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/changelog/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/changelog/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/changelog/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/changelog/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/changelog/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/changelog/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/changelog/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/changelog/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/changelog/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/changelog/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/changelog/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/changelog/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/changelog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="변경 내역 및 릴리스 히스토리 — LUT Camera for iPhone">
+  <meta property="og:description" content="iOS용 LUT Camera 전체 버전 히스토리: v1.0.2 보정 사진 매일 무료 무제한, 일일 원본 HEIC 6장 / RAW 3장 무료 한도, 실시간 노출 제브라, 탭 없는 EV 드래그 및 초점 해제 포함.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/ko/changelog/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="변경 내역 및 릴리스 히스토리 — LUT Camera for iPhone">
+  <meta name="twitter:description" content="iOS용 LUT Camera 전체 버전 히스토리: v1.0.2 보정 사진 매일 무료 무제한, 일일 원본 HEIC 6장 / RAW 3장 무료 한도, 실시간 노출 제브라, 탭 없는 EV 드래그 및 초점 해제 포함.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ko/"},{"@type":"ListItem","position":3,"name":"변경 내역","item":"https://nicerhythm.net/LUTCamera/ko/changelog/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"변경 내역 및 릴리스 히스토리 — LUT Camera for iPhone","description":"iOS용 LUT Camera 전체 버전 히스토리: v1.0.2 보정 사진 매일 무료 무제한, 일일 원본 HEIC 6장 / RAW 3장 무료 한도, 실시간 노출 제브라, 탭 없는 EV 드래그 및 초점 해제 포함.","url":"https://nicerhythm.net/LUTCamera/ko/changelog/","dateModified":"2026-12-18","inLanguage":"ko"}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/ko/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a>
+          <a href="/LUTCamera/ko/support/">도움말 및 지원</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/changelog/">English</option><option value="/LUTCamera/zh-hans/changelog/">简体中文</option><option value="/LUTCamera/zh-hant/changelog/">繁體中文</option><option value="/LUTCamera/ja/changelog/">日本語</option><option value="/LUTCamera/ko/changelog/" selected>한국어</option><option value="/LUTCamera/fr/changelog/">Français</option><option value="/LUTCamera/es/changelog/">Español (España)</option><option value="/LUTCamera/es-mx/changelog/">Español (México)</option><option value="/LUTCamera/de/changelog/">Deutsch</option><option value="/LUTCamera/pt-br/changelog/">Português (Brasil)</option><option value="/LUTCamera/it/changelog/">Italiano</option><option value="/LUTCamera/ru/changelog/">Русский</option><option value="/LUTCamera/ar/changelog/">العربية</option><option value="/LUTCamera/th/changelog/">ไทย</option><option value="/LUTCamera/nl/changelog/">Nederlands</option><option value="/LUTCamera/vi/changelog/">Tiếng Việt</option><option value="/LUTCamera/id/changelog/">Bahasa Indonesia</option><option value="/LUTCamera/tr/changelog/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/ko/">LUT Camera</a> ›
+        <span>변경 내역</span>
+      </nav>
+      <article class="card">
+        <h1>변경 내역 및 릴리스 히스토리</h1>
+        <p class="meta">App Store에 출시된 LUT Camera의 모든 기능 업데이트와 엔지니어링 개선 사항입니다.</p>
+        <section class="release-card">
+          <div class="release-head"><span class="release-ver">v1.0.2</span><time class="release-date" datetime="2026-12-14">2026-12-14</time></div>
+          <h2>보정 사진 매일 무료 무제한, 실시간 노출 제브라 및 탭 없는 EV</h2>
+          <ul>
+          <li>LUT 보정 사진을 매일 무료로 무제한 촬영할 수 있으며, 하루 무료 원본 HEIC 6장과 12MP Bayer RAW DNG 3장 동시 저장 한도를 제공합니다. 한도가 소진되어도 셔터를 막지 않고 보정 사진만 저장 모드로 매끄럽게 자동 전환됩니다.</li>
+          <li>원본 및 모든 LUT에서 실시간 노출 경고(과다 노출 및 암부 뭉침 제브라)를 지원합니다. Display P3 줄무늬 색상을 원하는 대로 지정할 수 있으며 1초, 2초 자동 사라짐 또는 ‘항상 표시’ 옵션을 제공합니다(미리보기 전용).</li>
+          <li>초점 위치를 옮기지 않고 뷰파인더 아무 곳에서나 세로로 드래그해 ±3.0 EV를 조절할 수 있습니다. 투명한 25눈금 플로팅 광학 눈금자, 3단계 Taptic 햅틱(0.1 EV 눈금, 1.0 EV 구분감, 0.0 EV 단단한 영점), 오른쪽 아래 ‘EV 초기화’ 버튼을 함께 제공합니다.</li>
+          <li>탭하여 초점을 맞춘 뒤 오른쪽 위에 나타나는 ‘초점 해제’ 버튼으로 한 번의 탭만에 연속 자동 초점과 중앙 측광으로 복귀할 수 있습니다.</li>
+          <li>CoreMotion 물리 중력 방향 인식을 도입해 iOS 세로 화면 방향 고정이 켜져 있어도 가로 사진이 바르게 저장되며, 48MP JPEG 내보내기 용량을 약 65% 줄이고 암실의 가로형 강도 슬라이더를 다듬었습니다.</li>
+          </ul>
+        </section>
+        <section class="release-card">
+          <div class="release-head"><span class="release-ver">v1.0.1</span><time class="release-date" datetime="2026-12-10">2026-12-10</time></div>
+          <h2>화면 회전 완성도 향상 및 체험 안내 개선</h2>
+          <ul>
+          <li>‘최근 촬영’에서 가로와 세로 방향을 전환할 때 발생하던 레이아웃 문제를 수정했습니다.</li>
+          <li>실시간 카메라 뷰파인더와 암실 광량 편집기 전반에서 더욱 부드럽고 즉각적인 화면 회전 전환을 제공합니다.</li>
+          <li>월간 및 연간 Pro 요금제 모두에 7일 무료 체험 배지를 명확하게 표시했습니다.</li>
+          </ul>
+        </section>
+        <section class="release-card">
+          <div class="release-head"><span class="release-ver">v1.0.0</span><time class="release-date" datetime="2026-12-06">2026-12-06</time></div>
+          <h2>App Store 첫 정식 출시</h2>
+          <ul>
+          <li>Display P3 실시간 뷰파인더, 24fps 실시간 필터 바, 14가지 내장 필름 룩, 필터별 강도 기억, 길게 눌러 원본 비교를 지원하는 네이티브 Apple Metal 3D LUT 파이프라인을 탑재했습니다.</li>
+          <li>최대 20MB의 .cube 및 Adobe .xmp 향상된 프로필(crs:RGBTable)을 기기 내에서 가져오고, 33³ 바이너리 캐싱과 최대 50개 Pro LUT의 iCloud 동기화를 지원합니다.</li>
+          <li>4:3, 3:2, 16:9, 1:1 비율의 48MP / 12MP 촬영, 35mm 환산 초점 거리를 표시하는 아크 줌 다이얼, 원본 HEIC / 12MP Bayer RAW DNG 동시 저장, Pro 고속 연사(2/3/5/10 fps)를 지원합니다.</li>
+          <li>로컬 중복 사본 없이 Apple ‘사진’과 직접 연동되는 갤러리, 고정폭 EXIF 바, 내장 암실 편집기(5구간 RGB 히스토그램, 원탭 선명하게, 6가지 톤 슬라이더)를 17개 언어로 제공합니다.</li>
+          </ul>
+        </section>
+      </article>
+      <aside class="pb-upsell">
+        <div>
+          <h3>LUT Camera</h3>
+          <p>무료 다운로드 · 완성 사진 매일 무제한 · 원본 HEIC 6장·RAW 3장/일 무료 · Pro 7일 무료 체험</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_changelog&mt=8" target="_blank" rel="noopener">App Store에서 다운로드</a>
+      </aside>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a> · <a href="/LUTCamera/ko/changelog/">변경 내역</a> · <a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
+  </div>
+</body>
+</html>

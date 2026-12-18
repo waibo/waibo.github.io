@@ -1,0 +1,15 @@
+# NiceRhythm — Independent iOS & macOS Photography & Utility Apps
+
+> NiceRhythm builds minimalist, privacy-first, 100% on-device iOS and macOS apps with zero accounts, zero tracking SDKs, and zero server uploads.
+
+## Apps
+- **LUT Camera: Film & RAW (iOS)**: Native Metal real-time 3D LUT & RAW stills camera supporting custom `.cube` and Adobe `.xmp` profiles, 14 built-in film looks, 48MP HEIC / 12MP Bayer RAW DNG dual capture, live exposure zebras, tap-free ±3.0 EV control, and a built-in RGB histogram Darkroom.
+  - Homepage: https://nicerhythm.net/LUTCamera/
+  - Compact AI Index: https://nicerhythm.net/LUTCamera/llms.txt
+  - Full Technical Reference: https://nicerhythm.net/LUTCamera/llms-full.txt
+  - Free Browser LUT Tools: https://nicerhythm.net/LUTCamera/tools/lut-preview/
+  - App Store: https://apps.apple.com/app/id944131067
+- **PhotoBorder (iOS & macOS)**: Gallery white borders, Polaroid frames, and EXIF camera parameter printing (focal length, aperture, shutter speed, ISO) on device.
+  - Homepage: https://nicerhythm.net/PhotoBorder/
+- **LocalTranslate (macOS)**: Lightweight on-device translation utility.
+  - Homepage: https://nicerhythm.net/LocalTranslate/

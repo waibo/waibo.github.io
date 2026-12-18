@@ -7,6 +7,7 @@
   <meta name="description" content="Importa LUT .cube o profili Adobe .xmp dal vivo su iPhone. Foto finali illimitate gratis ogni giorno, 6 HEIC e 3 RAW DNG/giorno gratis, zebre di esposizione live, EV verticale ±3,0 e camera oscura RGB.">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/it/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
@@ -119,10 +120,47 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-14","inLanguage":"it","url":"https://nicerhythm.net/LUTCamera/it/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_it_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/it/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/it/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/it/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/it/darkroom-exif.webp"],"description":"Importa LUT .cube o profili Adobe .xmp dal vivo su iPhone. Foto finali illimitate gratis ogni giorno, 6 HEIC e 3 RAW DNG/giorno gratis, zebre di esposizione live, EV verticale ±3,0 e camera oscura RGB.","featureList":["Le tue LUT dal vivo nel mirino","14 look a pellicola integrati","Salva anche l’originale o il RAW","48 MP, zebra dal vivo ed EV diretto","Dati EXIF ed editor Camera oscura","Tutto sul tuo dispositivo"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-18","inLanguage":"it","url":"https://nicerhythm.net/LUTCamera/it/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_it_home&mt=8","sameAs":["https://apps.apple.com/app/id944131067","https://nicerhythm.net/LUTCamera/"],"softwareHelp":{"@type":"CreativeWork","url":"https://nicerhythm.net/LUTCamera/it/support/"},"releaseNotes":"https://nicerhythm.net/LUTCamera/it/changelog/","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/it/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/it/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/it/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/it/darkroom-exif.webp"],"description":"Importa LUT .cube o profili Adobe .xmp dal vivo su iPhone. Foto finali illimitate gratis ogni giorno, 6 HEIC e 3 RAW DNG/giorno gratis, zebre di esposizione live, EV verticale ±3,0 e camera oscura RGB.","featureList":["Le tue LUT dal vivo nel mirino","14 look a pellicola integrati","Salva anche l’originale o il RAW","48 MP, zebra dal vivo ed EV diretto","Dati EXIF ed editor Camera oscura","Tutto sul tuo dispositivo"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/it/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Come importo una mia LUT?","acceptedAnswer":{"@type":"Answer","text":"Tocca “Le mie LUT” nella barra dei filtri, poi “Importa LUT”, e scegli da File un file .cube o un profilo avanzato Adobe (.xmp), fino a 20 MB ciascuno. Il file viene analizzato sul dispositivo e convertito in una tabella di ricerca 33³, senza caricamenti. Poi compare nella barra dei filtri e si applica dal vivo nel mirino. I preset .xmp che contengono solo cursori di Lightroom non hanno una tabella LUT 3D e non si possono importare. Se un file .cube viene segnalato come non di solo testo, esportalo di nuovo come testo UTF-8."}},{"@type":"Question","name":"Come regolo l’intensità del filtro o confronto con l’originale?","acceptedAnswer":{"@type":"Answer","text":"Seleziona un filtro e toccalo di nuovo per regolarne l’intensità. Tieni premuto il mirino per vedere l’immagine senza filtro; rilascia per tornare. Le LUT esterne spesso rendono meglio tra il 40 e il 60%."}},{"@type":"Question","name":"Cosa è gratuito e cosa aggiunge Pro?","acceptedAnswer":{"@type":"Answer","text":"La versione gratuita include scatti illimitati di foto finali ogni giorno, tutti i 14 filtri integrati, la barra dei filtri dal vivo a 24 fps, lo scatto a 48 MP, gli avvisi di esposizione in tempo reale (zebra), il trascinamento diretto dell’EV senza tocco preliminare, l’anteprima Camera oscura, 1 LUT personalizzata (sostituibile quando vuoi), più 6 salvataggi doppi gratuiti in HEIC originale e 3 in RAW DNG da 12 MP al giorno. Entrambe le quote giornaliere seguono la data locale del dispositivo e si azzerano a mezzanotte; quando una termina, la fotocamera torna in modo fluido a salvare solo la foto finale senza bloccare l’otturatore. Pro aggiunge salvataggi doppi illimitati in HEIC originale e RAW DNG multi-obiettivo, scatto a raffica ad alta velocità (2/3/5/10 fps), fino a 50 LUT personalizzate con sincronizzazione iCloud tra i tuoi dispositivi e il salvataggio delle regolazioni della luce di Camera oscura."}},{"@type":"Question","name":"Come salvo anche l’originale o il RAW?","acceptedAnswer":{"@type":"Answer","text":"Tocca il pulsante della qualità sopra il mirino (mostra ad esempio “48MP” o “12MP”) e scegli in Salvataggio originale: Salva solo la foto finale : salva solo la foto con la LUT applicata. Gratis e illimitato ogni giorno. Salva anche l’HEIC originale : salva anche un HEIC originale senza filtro. Fino a 6 gratis al giorno; illimitato con Pro. Salva anche il RAW DNG : salva anche un DNG standard da 12 MP da modificare in app come Lightroom, sugli obiettivi posteriori che supportano lo scatto RAW. Fino a 3 gratis al giorno; illimitato con Pro."}},{"@type":"Question","name":"Dove trovo le foto recenti e l’editor Camera oscura?","acceptedAnswer":{"@type":"Answer","text":"Dopo lo scatto, tocca la miniatura in basso a sinistra per sfogliare gli scatti recenti direttamente da Foto di Apple, completi di dati EXIF a spaziatura fissa (lunghezza focale, diaframma, tempo di posa, ISO e risoluzione). Tocca l’icona dei cursori in alto a destra per aprire l’editor Camera oscura integrato con istogramma RGB dal vivo, Chiarezza automatica, 6 cursori per la luce e cambio LUT integrato."}},{"@type":"Question","name":"Come funzionano le zebra di esposizione dal vivo, il trascinamento EV senza tocco preliminare e “Annulla AF”?","acceptedAnswer":{"@type":"Answer","text":"Attiva Avvisi di esposizione in Impostazioni › Fotocamera o dalla barra superiore per vedere in anteprima in tempo reale le zebra di sovraesposizione (strisce rosse) e delle ombre chiuse (strisce blu), con colori personalizzabili e modalità di dissolvenza automatica di 1 s, 2 s o “Mostra sempre” — visibili solo nel mirino e mai salvate nelle foto. Scorri verticalmente in qualsiasi punto del mirino per regolare ±3,0 EV senza spostare il punto di messa a fuoco, percepisci un discreto feedback aptico ogni 0,1 EV sul righello ottico flottante, tocca “Reset EV” in basso a destra per azzerare, oppure tocca “Annulla AF” in alto a destra dopo la messa a fuoco al tocco per tornare all’autofocus continuo."}}]}</script>
 </head>
@@ -162,6 +200,21 @@
         <figure><img src="/LUTCamera/assets/gallery/it/raw-heic.webp" alt="Salva lo scatto finito insieme all&#x27;HEIC originale o al RAW DNG Bayer da 12 MP" loading="lazy" width="420" height="913"><figcaption>HEIC 48 MP + RAW DNG 12 MP</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/it/darkroom-exif.webp" alt="Scatti recenti con dati EXIF, istogramma RGB dal vivo e 6 cursori luce" loading="lazy" width="420" height="913"><figcaption>Dati EXIF e camera oscura</figcaption></figure>
         </div>
+      </section>
+
+      <section class="geo-card" aria-labelledby="specs-title">
+        <h2 id="specs-title">LUT Camera in breve</h2>
+        <p class="geo-tldr">LUT Camera è una fotocamera a pellicola e RAW per iOS (iOS 16.0+) 100% sul dispositivo che applica dal vivo nel mirino le tue LUT 3D .cube e i profili avanzati Adobe .xmp tramite Apple Metal, con foto finali gratuite e illimitate, 6 salvataggi doppi gratuiti in HEIC originale e 3 in RAW DNG Bayer da 12 MP al giorno, zebra di esposizione in tempo reale e controllo ±3,0 EV senza tocco preliminare.</p>
+        <table class="geo-specs">
+          <tbody>
+            <tr><th scope="row">Piattaforma e dispositivi</th><td>iOS 16.0+ · iPhone, iPad e iPhone Duo</td></tr>
+            <tr><th scope="row">Quota giornaliera gratuita</th><td>Foto finali con LUT illimitate · 6 HEIC originali + 3 RAW DNG da 12 MP/giorno · 1 LUT personalizzata · Zebra dal vivo e anteprima Camera oscura</td></tr>
+            <tr><th scope="row">LUT Camera Pro</th><td>HEIC originali e RAW DNG multi-obiettivo illimitati · Raffica 2/3/5/10 fps · 50 LUT personalizzate con sincronizzazione iCloud · Esportazione Camera oscura (0,99 $/mese o 8,99 $/anno con prova di 7 giorni, oppure 19,99 $ a vita)</td></tr>
+            <tr><th scope="row">Formati LUT supportati</th><td>.cube 1D/3D standard (fino a 20 MB, cache binaria 33³) e profili avanzati .xmp di Adobe Camera Raw / Lightroom (crs:RGBTable)</td></tr>
+            <tr><th scope="row">Esposizione e ottica</th><td>Zebra di sovraesposizione e ombre in tempo reale (1 s/2 s/“Mostra sempre”) · Trascinamento diretto ±3,0 EV con feedback aptico da 0,1 EV · “Annulla AF” · HEIC/JPEG da 48 MP · Orizzontale tramite gravità</td></tr>
+            <tr><th scope="row">Garanzia sulla privacy</th><td>100% sul dispositivo · Nessun account · Nessun SDK di analisi o pubblicità · Nessun server · Luogo disattivato per impostazione predefinita</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="tools-title">
@@ -215,7 +268,7 @@
         <a class="button secondary" href="https://nicerhythm.net/PhotoBorder/">Scopri PhotoBorder →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/it/tools/lut-preview/">Strumenti LUT gratuiti</a> · <a href="/LUTCamera/it/support/">Aiuto e supporto</a> · <a href="/LUTCamera/it/privacy/">Informativa sulla privacy</a> · <a href="/LUTCamera/it/terms/">Termini di Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/it/tools/lut-preview/">Strumenti LUT gratuiti</a> · <a href="/LUTCamera/it/changelog/">Novità</a> · <a href="/LUTCamera/it/support/">Aiuto e supporto</a> · <a href="/LUTCamera/it/privacy/">Informativa sulla privacy</a> · <a href="/LUTCamera/it/terms/">Termini di Pro</a></span></footer>
   </div>
 </body>
 </html>

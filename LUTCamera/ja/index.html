@@ -7,6 +7,7 @@
   <meta name="description" content="自分の .cube LUT や Adobe .xmp を iPhone でリアルタイム適用。仕上がり写真は毎日無制限無料、オリジナル HEIC 6枚・RAW DNG 3枚/日も無料体験。リアルタイム露出ゼブラ、縦スワイプ EV、暗室 RGB ヒストグラム搭載。">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ja/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
@@ -119,10 +120,47 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-14","inLanguage":"ja","url":"https://nicerhythm.net/LUTCamera/ja/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ja_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ja/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/darkroom-exif.webp"],"description":"自分の .cube LUT や Adobe .xmp を iPhone でリアルタイム適用。仕上がり写真は毎日無制限無料、オリジナル HEIC 6枚・RAW DNG 3枚/日も無料体験。リアルタイム露出ゼブラ、縦スワイプ EV、暗室 RGB ヒストグラム搭載。","featureList":["自分の LUT をそのままファインダーに","14 種類の内蔵フィルムルック","オリジナルや RAW も同時に保存","48MP、リアルタイムゼブラ＆直感 EV","EXIF 表示と暗室エディタ","すべてデバイス上で処理"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-18","inLanguage":"ja","url":"https://nicerhythm.net/LUTCamera/ja/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ja_home&mt=8","sameAs":["https://apps.apple.com/app/id944131067","https://nicerhythm.net/LUTCamera/"],"softwareHelp":{"@type":"CreativeWork","url":"https://nicerhythm.net/LUTCamera/ja/support/"},"releaseNotes":"https://nicerhythm.net/LUTCamera/ja/changelog/","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ja/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ja/darkroom-exif.webp"],"description":"自分の .cube LUT や Adobe .xmp を iPhone でリアルタイム適用。仕上がり写真は毎日無制限無料、オリジナル HEIC 6枚・RAW DNG 3枚/日も無料体験。リアルタイム露出ゼブラ、縦スワイプ EV、暗室 RGB ヒストグラム搭載。","featureList":["自分の LUT をそのままファインダーに","14 種類の内蔵フィルムルック","オリジナルや RAW も同時に保存","48MP、リアルタイムゼブラ＆直感 EV","EXIF 表示と暗室エディタ","すべてデバイス上で処理"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ja/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"自分の LUT を読み込むには？","acceptedAnswer":{"@type":"Answer","text":"フィルタバーの「マイ LUT」をタップし、「LUT を読み込む」から「ファイル」で .cube ファイルまたは Adobe 拡張プロファイル（.xmp）を選びます（1 ファイル 20 MB まで）。ファイルはデバイス上で解析されて 33³ のルックアップテーブルに変換され、アップロードはされません。読み込んだ LUT はフィルタバーに表示され、ファインダーにそのまま反映されます。 Lightroom のスライダー設定だけを含む .xmp プリセットには 3D LUT テーブルがないため読み込めません。「プレーンテキストではありません」と表示される .cube ファイルは、UTF-8 テキストとして書き出し直してください。"}},{"@type":"Question","name":"フィルタの強さの調整や、元の画との比較は？","acceptedAnswer":{"@type":"Answer","text":"フィルタを選んだあと、もう一度タップすると強さを調整できます。ファインダーを長押しするとフィルタなしの画を確認でき、指を離すと元に戻ります。外部の LUT は 40〜60% くらいの強さが自然に見えることが多いです。"}},{"@type":"Question","name":"無料版でできることと、Pro で増えることは？","acceptedAnswer":{"@type":"Answer","text":"無料版では、仕上がり写真の毎日無制限の撮影に加え、14 種類すべての内蔵フィルタ、24fps ライブフィルタバー、48MP 撮影、リアルタイム露出警告（ゼブラ）、タップ不要の EV ドラッグ、暗室プレビュー、カスタム LUT 1 個（いつでも入れ替え可能）が使え、さらに 1 日あたり無料の HEIC 原本同時保存 6 枚と 12MP RAW DNG 同時保存 3 枚が含まれます。いずれの 1 日の無料枠もデバイスのローカル日付に従い午前 0 時にリセットされ、上限に達するとシャッターを止めることなく自動的に仕上がり写真のみへスムーズに切り替わります。 Pro では、HEIC 原本とマルチレンズ RAW DNG の無制限同時保存、高速連写（2/3/5/10 枚/秒）、最大 50 個のカスタム LUT とデバイス間の iCloud 同期、暗室でのライト調整の保存が追加されます。"}},{"@type":"Question","name":"オリジナルや RAW も保存するには？","acceptedAnswer":{"@type":"Answer","text":"ファインダー上部の画質ボタン（「48MP」や「12MP」などと表示）をタップし、「オリジナルの保存」から選びます： 仕上がり写真のみ保存 ：LUT を適用した写真だけを保存します。毎日無料で無制限です。 HEIC 原本も保存 ：フィルタなしの HEIC 原本も保存します。無料版は 1 日 6 枚まで、Pro なら無制限です。 RAW DNG も保存 ：RAW 撮影に対応する背面レンズで、Lightroom などで編集できる 12MP の標準 DNG も保存します。無料版は 1 日 3 枚まで、Pro なら無制限です。"}},{"@type":"Question","name":"最近撮った写真や暗室エディタはどこにありますか？","acceptedAnswer":{"@type":"Answer","text":"撮影後、左下のサムネールをタップすると、Apple「写真」から最近の撮影を直接見返せます。焦点距離、絞り、シャッタースピード、ISO、解像度などの EXIF 情報も等幅フォントで表示されます。右上のスライダーアイコンをタップすると内蔵の暗室エディタが開き、リアルタイム RGB ヒストグラム、ワンタップ透明感、6 つのライト調整スライダー、LUT の切り替えが使えます。"}},{"@type":"Question","name":"リアルタイム露出警告（ゼブラ）、タップ不要の EV ドラッグ、AF解除の使い方は？","acceptedAnswer":{"@type":"Answer","text":"アプリの「設定 › カメラ」またはファインダー上部のバーから「露出警告」をオンにすると、白飛び（赤い縞）と黒つぶれ（青い縞）のゼブラをリアルタイムでプレビューできます。縞の色はカスタマイズでき、1 秒・2 秒の自動フェードアウトまたは「常時表示」モードを選べます（ファインダーのプレビューにのみ表示され、写真には保存されません）。ファインダー上のどこでも上下にスワイプすると、フォーカス位置を動かさずに ±3.0 EV を調整でき、フローティング光学目盛りで 0.1 EV ごとの繊細な触覚フィードバックが得られます。右下の「EV リセット」をタップすると 0 に戻せ、タップしてフォーカスした後に右上の「AF解除」をタップするとコンティニュアスオートフォーカスに戻ります。"}}]}</script>
 </head>
@@ -162,6 +200,21 @@
         <figure><img src="/LUTCamera/assets/gallery/ja/raw-heic.webp" alt="LUT 適用後の写真と同時にオリジナル HEIC または 12MP Bayer RAW DNG を保存" loading="lazy" width="420" height="913"><figcaption>48MP HEIC・12MP RAW DNG 同時保存</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ja/darkroom-exif.webp" alt="撮影データ EXIF 表示、リアルタイム RGB ヒストグラム、6 つの暗室ライト調整スライダー" loading="lazy" width="420" height="913"><figcaption>EXIF 情報と暗室トーン補正</figcaption></figure>
         </div>
+      </section>
+
+      <section class="geo-card" aria-labelledby="specs-title">
+        <h2 id="specs-title">LUT Camera 主な仕様一覧</h2>
+        <p class="geo-tldr">LUT Camera は 100% デバイス上で完結する iOS 向けフィルム＆RAW スチルカメラ（iOS 16.0+）です。Apple Metal によりカスタム .cube 3D LUT や Adobe .xmp 拡張プロファイルをファインダーでリアルタイム描画し、仕上がり写真は毎日無料で無制限、1 日あたり無料の HEIC 原本 6 枚と 12MP Bayer RAW DNG 3 枚の同時保存、リアルタイム露出ゼブラ、タップ不要の ±3.0 EV コントロールを備えています。</p>
+        <table class="geo-specs">
+          <tbody>
+            <tr><th scope="row">対応環境・デバイス</th><td>iOS 16.0+ · iPhone、iPad、iPhone Duo に対応</td></tr>
+            <tr><th scope="row">無料版の 1 日枠</th><td>LUT 仕上がり写真 毎日無制限 · HEIC 原本 6 枚 + 12MP RAW DNG 3 枚/日 · カスタム LUT 1 個 · リアルタイムゼブラ＆暗室プレビュー</td></tr>
+            <tr><th scope="row">LUT Camera Pro</th><td>HEIC 原本＆マルチレンズ RAW DNG 無制限 · 2/3/5/10 枚/秒の高速連写 · カスタム LUT 50 個（iCloud 同期）· 暗室書き出し（$0.99/月・$8.99/年 7 日間無料トライアル付き、買い切り $19.99）</td></tr>
+            <tr><th scope="row">対応 LUT 形式</th><td>標準 1D/3D .cube（最大 20 MB、33³ バイナリキャッシュ）および Adobe Camera Raw / Lightroom .xmp 拡張プロファイル（crs:RGBTable）</td></tr>
+            <tr><th scope="row">露出アシスト・光学制御</th><td>リアルタイム白飛び／黒つぶれゼブラ（1秒／2秒／常時表示）· タップ不要の ±3.0 EV 縦ドラッグ（0.1 EV 触覚）· AF解除 · 48MP HEIC/JPEG · 重力連動の横向き保存</td></tr>
+            <tr><th scope="row">プライバシー保証</th><td>100% デバイス上処理 · アカウント不要 · 解析／広告 SDK なし · 独自サーバなし · 撮影場所は初期設定オフ</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="tools-title">
@@ -215,7 +268,7 @@
         <a class="button secondary" href="https://nicerhythm.net/PhotoBorder/">PhotoBorder を見る →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ja/tools/lut-preview/">無料 LUT ツール</a> · <a href="/LUTCamera/ja/support/">ヘルプとサポート</a> · <a href="/LUTCamera/ja/privacy/">プライバシーポリシー</a> · <a href="/LUTCamera/ja/terms/">Pro 利用規約</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ja/tools/lut-preview/">無料 LUT ツール</a> · <a href="/LUTCamera/ja/changelog/">更新履歴</a> · <a href="/LUTCamera/ja/support/">ヘルプとサポート</a> · <a href="/LUTCamera/ja/privacy/">プライバシーポリシー</a> · <a href="/LUTCamera/ja/terms/">Pro 利用規約</a></span></footer>
   </div>
 </body>
 </html>

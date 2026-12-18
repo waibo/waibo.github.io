@@ -7,6 +7,7 @@
   <meta name="description" content=".cube LUT와 Adobe .xmp 프로필을 iPhone 뷰파인더에서 실시간 적용. 완성 사진 매일 무제한 무료, 원본 HEIC 6장·RAW DNG 3장/일 무료 체험, 실시간 노출 지브라·세로 드래그 EV·암실 RGB 히스토그램 지원.">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ko/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
@@ -119,10 +120,47 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-14","inLanguage":"ko","url":"https://nicerhythm.net/LUTCamera/ko/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ko/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/darkroom-exif.webp"],"description":".cube LUT와 Adobe .xmp 프로필을 iPhone 뷰파인더에서 실시간 적용. 완성 사진 매일 무제한 무료, 원본 HEIC 6장·RAW DNG 3장/일 무료 체험, 실시간 노출 지브라·세로 드래그 EV·암실 RGB 히스토그램 지원.","featureList":["내 LUT를 뷰파인더에서 바로","14가지 내장 필름 룩","원본이나 RAW도 함께 저장","48MP, 실시간 제브라 & 바로 EV 조절","EXIF 정보 & 암실 편집기","모든 처리는 기기에서"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-18","inLanguage":"ko","url":"https://nicerhythm.net/LUTCamera/ko/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ko_home&mt=8","sameAs":["https://apps.apple.com/app/id944131067","https://nicerhythm.net/LUTCamera/"],"softwareHelp":{"@type":"CreativeWork","url":"https://nicerhythm.net/LUTCamera/ko/support/"},"releaseNotes":"https://nicerhythm.net/LUTCamera/ko/changelog/","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ko/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ko/darkroom-exif.webp"],"description":".cube LUT와 Adobe .xmp 프로필을 iPhone 뷰파인더에서 실시간 적용. 완성 사진 매일 무제한 무료, 원본 HEIC 6장·RAW DNG 3장/일 무료 체험, 실시간 노출 지브라·세로 드래그 EV·암실 RGB 히스토그램 지원.","featureList":["내 LUT를 뷰파인더에서 바로","14가지 내장 필름 룩","원본이나 RAW도 함께 저장","48MP, 실시간 제브라 & 바로 EV 조절","EXIF 정보 & 암실 편집기","모든 처리는 기기에서"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ko/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 LUT는 어떻게 가져오나요?","acceptedAnswer":{"@type":"Answer","text":"필터 바의 ‘내 LUT’를 탭한 다음 ‘LUT 가져오기’를 탭하고, ‘파일’에서 .cube 파일이나 Adobe 향상된 프로필(.xmp)을 선택하세요(파일당 최대 20MB). 파일은 기기에서 분석되어 33³ 룩업 테이블로 변환되며 업로드되지 않습니다. 가져온 LUT는 필터 바에 표시되고 뷰파인더에 바로 적용됩니다. Lightroom 슬라이더 설정만 담긴 .xmp 프리셋은 3D LUT 테이블이 없어 가져올 수 없습니다. 일반 텍스트가 아니라는 메시지가 뜨는 .cube 파일은 UTF-8 텍스트로 다시 내보내 주세요."}},{"@type":"Question","name":"필터 강도 조절이나 원본 비교는 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"필터를 선택한 뒤 한 번 더 탭하면 강도를 조절할 수 있습니다. 뷰파인더를 길게 누르면 필터 없는 화면을 볼 수 있고, 손을 떼면 돌아옵니다. 외부 LUT는 40–60% 강도에서 가장 자연스러운 경우가 많습니다."}},{"@type":"Question","name":"무료 버전에는 무엇이 있고, Pro는 무엇을 더하나요?","acceptedAnswer":{"@type":"Answer","text":"무료 버전에는 매일 무제한 보정 사진 촬영, 14가지 내장 필터 전체, 24fps 실시간 필터 바, 48MP 촬영, 실시간 노출 경고(제브라), 탭 없는 EV 드래그, 암실 미리보기, 커스텀 LUT 1개(언제든 교체 가능)가 포함되며, 하루에 무료 원본 HEIC 동시 저장 6장과 12MP RAW DNG 동시 저장 3장도 제공됩니다. 두 일일 한도는 기기의 현지 날짜를 따르며 자정에 초기화되고, 한도가 소진되어도 셔터를 막지 않고 보정 사진만 저장 모드로 매끄럽게 자동 전환됩니다. Pro는 무제한 원본 HEIC 및 멀티 렌즈 RAW DNG 동시 저장, 고속 연사(2/3/5/10 fps), 최대 50개의 커스텀 LUT와 기기 간 iCloud 동기화, 암실 광량 보정 저장을 제공합니다."}},{"@type":"Question","name":"원본이나 RAW도 함께 저장하려면?","acceptedAnswer":{"@type":"Answer","text":"뷰파인더 위쪽의 화질 버튼(‘48MP’ 또는 ‘12MP’ 등으로 표시)을 탭하고 ‘원본 저장’에서 선택하세요: 보정 사진만 저장 : LUT를 적용한 사진만 저장합니다. 매일 무료로 무제한 이용할 수 있습니다. 원본 HEIC도 저장 : 필터가 적용되지 않은 원본 HEIC도 함께 저장합니다. 하루 최대 6장 무료이며 Pro에서는 무제한입니다. RAW DNG도 저장 : RAW 촬영을 지원하는 후면 렌즈에서 Lightroom 같은 앱으로 편집할 수 있는 12MP 표준 DNG도 함께 저장합니다. 하루 최대 3장 무료이며 Pro에서는 무제한입니다."}},{"@type":"Question","name":"최근 찍은 사진과 암실 편집기는 어디에 있나요?","acceptedAnswer":{"@type":"Answer","text":"촬영 후 왼쪽 아래 썸네일을 탭하면 Apple ‘사진’에서 최근 촬영한 사진을 바로 둘러보고, 고정폭 EXIF 정보(초점 거리, 조리개, 셔터 속도, ISO, 해상도)를 확인할 수 있습니다. 오른쪽 위의 슬라이더 아이콘을 탭하면 내장 암실 편집기가 열리며 실시간 RGB 히스토그램, 원탭 선명하게, 6가지 광량 슬라이더, LUT 바로 전환 기능을 사용할 수 있습니다."}},{"@type":"Question","name":"실시간 노출 경고(제브라), 탭 없는 EV 드래그, 초점 해제는 어떻게 사용하나요?","acceptedAnswer":{"@type":"Answer","text":"앱의 설정 › 카메라 또는 뷰파인더 상단 바에서 ‘노출 경고’를 켜면 과다 노출(빨간 줄무늬)과 암부 뭉침(파란 줄무늬) 제브라를 실시간으로 미리 볼 수 있습니다. 줄무늬 색상을 원하는 대로 바꾸고 1초·2초 자동 사라짐 또는 ‘항상 표시’ 모드를 선택할 수 있으며, 뷰파인더 미리보기에만 표시되고 사진에는 절대 저장되지 않습니다. 뷰파인더 아무 곳이나 위아래로 스와이프하면 초점 위치를 옮기지 않고 ±3.0 EV를 조절할 수 있고, 플로팅 광학 눈금자에서 0.1 EV마다 섬세한 햅틱 피드백을 느낄 수 있습니다. 오른쪽 아래의 ‘EV 초기화’를 탭하면 0으로 돌아가며, 탭하여 초점을 맞춘 뒤 오른쪽 위의 ‘초점 해제’를 탭하면 연속 자동 초점으로 즉시 복귀합니다."}}]}</script>
 </head>
@@ -162,6 +200,21 @@
         <figure><img src="/LUTCamera/assets/gallery/ko/raw-heic.webp" alt="완성 사진과 함께 원본 HEIC 또는 12MP Bayer RAW DNG 동시 저장 메뉴" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ko/darkroom-exif.webp" alt="EXIF 촬영 정보, 실시간 RGB 히스토그램 및 6가지 암실 조명 슬라이더" loading="lazy" width="420" height="913"><figcaption>EXIF 정보 및 암실 보정</figcaption></figure>
         </div>
+      </section>
+
+      <section class="geo-card" aria-labelledby="specs-title">
+        <h2 id="specs-title">LUT Camera 한눈에 보기</h2>
+        <p class="geo-tldr">LUT Camera는 100% 기기 내에서 작동하는 iOS 필름 및 RAW 스틸 카메라(iOS 16.0+)입니다. Apple Metal로 커스텀 .cube 3D LUT와 Adobe .xmp 향상된 프로필을 뷰파인더에 실시간 렌더링하며, 보정 사진 매일 무료 무제한, 하루 무료 원본 HEIC 6장 및 12MP Bayer RAW DNG 3장 동시 저장, 실시간 노출 제브라, 탭 없는 ±3.0 EV 조절을 제공합니다.</p>
+        <table class="geo-specs">
+          <tbody>
+            <tr><th scope="row">플랫폼 및 기기</th><td>iOS 16.0+ · iPhone, iPad, iPhone Duo 지원</td></tr>
+            <tr><th scope="row">무료 일일 한도</th><td>LUT 보정 사진 매일 무제한 · 원본 HEIC 6장 + 12MP RAW DNG 3장/일 · 커스텀 LUT 1개 · 실시간 제브라 및 암실 미리보기</td></tr>
+            <tr><th scope="row">LUT Camera Pro</th><td>무제한 원본 HEIC 및 멀티 렌즈 RAW DNG · 2/3/5/10 fps 고속 연사 · 커스텀 LUT 50개(iCloud 동기화) · 암실 저장($0.99/월 또는 $8.99/년 7일 무료 체험, 평생 이용권 $19.99)</td></tr>
+            <tr><th scope="row">지원 LUT 형식</th><td>표준 1D/3D .cube(최대 20MB, 33³ 바이너리 캐시) 및 Adobe Camera Raw / Lightroom .xmp 향상된 프로필(crs:RGBTable)</td></tr>
+            <tr><th scope="row">노출 보조 및 광학 제어</th><td>실시간 과노출/암부 제브라(1초/2초/항상 표시) · 0.1 EV 햅틱 탭 없는 ±3.0 EV 드래그 · 초점 해제 · 48MP HEIC/JPEG · 중력 감지 가로 저장</td></tr>
+            <tr><th scope="row">개인정보 보호 보장</th><td>100% 기기 내 처리 · 계정 없음 · 분석/광고 SDK 없음 · 서버 없음 · 촬영 위치 기본 꺼짐</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="tools-title">
@@ -215,7 +268,7 @@
         <a class="button secondary" href="https://nicerhythm.net/PhotoBorder/">PhotoBorder 보기 →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a> · <a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ko/tools/lut-preview/">무료 LUT 도구</a> · <a href="/LUTCamera/ko/changelog/">변경 내역</a> · <a href="/LUTCamera/ko/support/">도움말 및 지원</a> · <a href="/LUTCamera/ko/privacy/">개인정보 처리방침</a> · <a href="/LUTCamera/ko/terms/">Pro 이용약관</a></span></footer>
   </div>
 </body>
 </html>

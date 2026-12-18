@@ -1,4 +1,38 @@
+# NiceRhythm robots.txt
+# Machine-readable AI indexes:
+#   https://nicerhythm.net/llms.txt
+#   https://nicerhythm.net/LUTCamera/llms.txt
+#   https://nicerhythm.net/LUTCamera/llms-full.txt
+
 User-agent: *
+Allow: /
+Disallow: /site-src/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /site-src/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /site-src/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /site-src/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /site-src/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /site-src/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /site-src/
+
+User-agent: Applebot-Extended
 Allow: /
 Disallow: /site-src/
 

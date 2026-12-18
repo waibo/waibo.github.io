@@ -7,6 +7,7 @@
   <meta name="description" content="在浏览器本地直接给照片套用自定义 .cube 或 Adobe .xmp 3D LUT，支持 0–100% 强度滑杆、原图分屏对比、实时 RGB 直方图及 14 款胶片风格试用，零上传保护隐私。">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/tools/lut-preview/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/tools/lut-preview/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/tools/lut-preview/">
@@ -119,6 +120,43 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="/LUTCamera/assets/lut-engine.js"></script>
@@ -240,7 +278,7 @@
         </div>
       </section>
     </main>
-    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a> · <a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
+    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a> · <a href="/LUTCamera/zh-hans/changelog/">更新日志</a> · <a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
   </div>
 </body>
 </html>

@@ -7,6 +7,7 @@
   <meta name="description" content="นำเข้าไฟล์ .cube หรือ Adobe .xmp แล้วดูสีฟิล์มสดบน iPhone ถ่ายภาพสำเร็จฟรีไม่จำกัดทุกวัน พร้อมฟรี HEIC ต้นฉบับวันละ 6 ภาพและ RAW DNG 3 ภาพ มีแถบเตือนแสงโอเวอร์ ปัดปรับ EV และห้องมืด RGB ประมวลผลในเครื่อง 100%">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/th/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
@@ -119,10 +120,47 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-14","inLanguage":"th","url":"https://nicerhythm.net/LUTCamera/th/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_th_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/th/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/th/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/th/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/th/darkroom-exif.webp"],"description":"นำเข้าไฟล์ .cube หรือ Adobe .xmp แล้วดูสีฟิล์มสดบน iPhone ถ่ายภาพสำเร็จฟรีไม่จำกัดทุกวัน พร้อมฟรี HEIC ต้นฉบับวันละ 6 ภาพและ RAW DNG 3 ภาพ มีแถบเตือนแสงโอเวอร์ ปัดปรับ EV และห้องมืด RGB ประมวลผลในเครื่อง 100%","featureList":["LUT ของคุณ เห็นสดในช่องมองภาพ","โทนฟิล์มในตัว 14 แบบ","บันทึกต้นฉบับหรือ RAW ไปพร้อมกัน","48MP ลายม้าลายสด และปรับ EV ทันที","ข้อมูล EXIF และเครื่องมือแต่งภาพห้องมืด","ทุกอย่างอยู่บนอุปกรณ์ของคุณ"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-18","inLanguage":"th","url":"https://nicerhythm.net/LUTCamera/th/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_th_home&mt=8","sameAs":["https://apps.apple.com/app/id944131067","https://nicerhythm.net/LUTCamera/"],"softwareHelp":{"@type":"CreativeWork","url":"https://nicerhythm.net/LUTCamera/th/support/"},"releaseNotes":"https://nicerhythm.net/LUTCamera/th/changelog/","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/th/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/th/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/th/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/th/darkroom-exif.webp"],"description":"นำเข้าไฟล์ .cube หรือ Adobe .xmp แล้วดูสีฟิล์มสดบน iPhone ถ่ายภาพสำเร็จฟรีไม่จำกัดทุกวัน พร้อมฟรี HEIC ต้นฉบับวันละ 6 ภาพและ RAW DNG 3 ภาพ มีแถบเตือนแสงโอเวอร์ ปัดปรับ EV และห้องมืด RGB ประมวลผลในเครื่อง 100%","featureList":["LUT ของคุณ เห็นสดในช่องมองภาพ","โทนฟิล์มในตัว 14 แบบ","บันทึกต้นฉบับหรือ RAW ไปพร้อมกัน","48MP ลายม้าลายสด และปรับ EV ทันที","ข้อมูล EXIF และเครื่องมือแต่งภาพห้องมืด","ทุกอย่างอยู่บนอุปกรณ์ของคุณ"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/th/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"นำเข้า LUT ของตัวเองอย่างไร","acceptedAnswer":{"@type":"Answer","text":"แตะ “LUT ของฉัน” ในแถบฟิลเตอร์ แล้วแตะ “นำเข้า LUT” จากนั้นเลือกไฟล์ .cube หรือโปรไฟล์ขั้นสูงของ Adobe (.xmp) จากแอปไฟล์ ขนาดไม่เกิน 20 MB ต่อไฟล์ ไฟล์จะถูกประมวลผลบนอุปกรณ์และแปลงเป็นตาราง 33³ โดยไม่มีการอัปโหลด จากนั้นจะปรากฏในแถบฟิลเตอร์และใช้งานแบบสดในช่องมองภาพ พรีเซ็ต .xmp ที่มีเพียงค่าแถบเลื่อนของ Lightroom ไม่มีตาราง 3D LUT จึงนำเข้าไม่ได้ หากไฟล์ .cube แจ้งว่าไม่ใช่ข้อความธรรมดา ให้ส่งออกใหม่เป็นข้อความ UTF-8"}},{"@type":"Question","name":"ปรับความเข้มของฟิลเตอร์หรือเทียบกับต้นฉบับอย่างไร","acceptedAnswer":{"@type":"Answer","text":"เลือกฟิลเตอร์แล้วแตะอีกครั้งเพื่อปรับความเข้ม แตะค้างที่ช่องมองภาพเพื่อดูภาพแบบไม่ใส่ฟิลเตอร์ ปล่อยนิ้วเพื่อกลับ LUT จากภายนอกมักดูเป็นธรรมชาติที่สุดที่ความเข้ม 40–60%"}},{"@type":"Question","name":"เวอร์ชันฟรีมีอะไร และ Pro เพิ่มอะไร","acceptedAnswer":{"@type":"Answer","text":"เวอร์ชันฟรีถ่ายภาพสำเร็จได้ไม่จำกัดทุกวัน พร้อมฟิลเตอร์ในตัวครบทั้ง 14 แบบ แถบฟิลเตอร์สด 24fps การถ่าย 48MP การเตือนค่าแสงแบบเรียลไทม์ (ลายม้าลาย) การลากปรับ EV โดยไม่ต้องแตะ การดูตัวอย่างห้องมืด LUT ที่กำหนดเอง 1 รายการ (เปลี่ยนได้ทุกเมื่อ) รวมถึงสิทธิ์บันทึกควบคู่ฟรีวันละ 6 ภาพสำหรับ HEIC ต้นฉบับ และวันละ 3 ภาพสำหรับ RAW DNG 12MP โควตารายวันทั้งสองนับตามวันที่ท้องถิ่นของอุปกรณ์และรีเซ็ตตอนเที่ยงคืน และเมื่อโควตาใดหมดลง กล้องจะสลับกลับเป็นบันทึกเฉพาะภาพสำเร็จอย่างราบรื่นโดยไม่ขัดจังหวะชัตเตอร์ Pro เพิ่มการบันทึกควบคู่ HEIC ต้นฉบับและ RAW DNG หลายเลนส์แบบไม่จำกัด การถ่ายภาพต่อเนื่องความเร็วสูง (2/3/5/10 fps) LUT ที่กำหนดเองได้สูงสุด 50 รายการพร้อมซิงค์ระหว่างอุปกรณ์ของคุณผ่าน iCloud และการบันทึกการปรับแสงในห้องมืด"}},{"@type":"Question","name":"บันทึกต้นฉบับหรือ RAW ไปพร้อมกันอย่างไร","acceptedAnswer":{"@type":"Answer","text":"แตะปุ่มคุณภาพเหนือช่องมองภาพ (แสดงเช่น “48MP” หรือ “12MP”) แล้วเลือกในหัวข้อ “บันทึกต้นฉบับ”: บันทึกเฉพาะภาพสำเร็จ : บันทึกเฉพาะภาพที่ใส่ LUT แล้ว ฟรีและไม่จำกัดทุกวัน บันทึก HEIC ต้นฉบับด้วย : บันทึก HEIC ต้นฉบับที่ไม่ใส่ฟิลเตอร์เพิ่มอีกภาพ ฟรีสูงสุดวันละ 6 ภาพ ไม่จำกัดด้วย Pro บันทึก RAW DNG ด้วย : บันทึก DNG มาตรฐาน 12MP เพิ่มอีกไฟล์สำหรับแต่งต่อในแอปอย่าง Lightroom บนเลนส์หลังที่รองรับการถ่าย RAW ฟรีสูงสุดวันละ 3 ภาพ ไม่จำกัดด้วย Pro"}},{"@type":"Question","name":"ดูภาพล่าสุดและเปิดเครื่องมือแต่งภาพห้องมืดได้ที่ไหน","acceptedAnswer":{"@type":"Answer","text":"หลังถ่าย แตะภาพย่อที่มุมซ้ายล่างเพื่อดูภาพที่ถ่ายล่าสุดโดยตรงจากแอปรูปภาพของ Apple พร้อมข้อมูล EXIF แบบฟอนต์ความกว้างคงที่ (ทางยาวโฟกัส รูรับแสง ความเร็วชัตเตอร์ ISO และความละเอียด) แตะไอคอนแถบเลื่อนที่มุมขวาบนเพื่อเปิดเครื่องมือแต่งภาพห้องมืดในตัวที่มีฮิสโตแกรม RGB เรียลไทม์ ใสขึ้นในคลิกเดียว แถบเลื่อนแสง 6 รายการ และการสลับ LUT ได้ทันที"}},{"@type":"Question","name":"ลายม้าลายเตือนค่าแสงแบบเรียลไทม์ การลากปรับ EV โดยไม่ต้องแตะ และการยกเลิกโฟกัสใช้งานอย่างไร","acceptedAnswer":{"@type":"Answer","text":"เปิด “การเตือนค่าแสง” ในการตั้งค่า › กล้อง ของแอป หรือจากแถบด้านบน เพื่อดูตัวอย่างลายม้าลายของส่วนที่สว่างเกินไป (แถบสีแดง) และเงามืดที่เสียรายละเอียด (แถบสีน้ำเงิน) แบบเรียลไทม์ ปรับสีแถบได้ตามต้องการ พร้อมโหมดจางหายอัตโนมัติใน 1 วินาที 2 วินาที หรือโหมด “แสดงตลอดเวลา” โดยจะแสดงเฉพาะในช่องมองภาพเท่านั้นและไม่บันทึกลงในรูปถ่าย ปัดขึ้นหรือลงที่ใดก็ได้บนช่องมองภาพเพื่อปรับค่าแสง ±3.0 EV โดยไม่ย้ายจุดโฟกัส พร้อมแรงสั่นเบาๆ ทุก 0.1 EV บนสเกลแบบลอย แตะ “รีเซ็ต EV” ที่มุมขวาล่างเพื่อรีเซ็ตเป็นศูนย์ หรือแตะ “ยกเลิกโฟกัส” ที่มุมขวาบนหลังแตะโฟกัสเพื่อกลับไปใช้โฟกัสอัตโนมัติแบบต่อเนื่อง"}}]}</script>
 </head>
@@ -162,6 +200,21 @@
         <figure><img src="/LUTCamera/assets/gallery/th/raw-heic.webp" alt="บันทึกภาพสำเร็จพร้อมไฟล์ HEIC ต้นฉบับหรือ 12MP Bayer RAW DNG ในช็อตเดียว" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/th/darkroom-exif.webp" alt="ดูภาพล่าสุดพร้อมค่า EXIF ฮิสโตแกรม RGB แบบเรียลไทม์ และสไลเดอร์ปรับแสง 6 รายการ" loading="lazy" width="420" height="913"><figcaption>ข้อมูล EXIF และห้องมืดปรับแสง</figcaption></figure>
         </div>
+      </section>
+
+      <section class="geo-card" aria-labelledby="specs-title">
+        <h2 id="specs-title">ภาพรวม LUT Camera</h2>
+        <p class="geo-tldr">LUT Camera คือกล้องฟิล์มและภาพนิ่ง RAW สำหรับ iOS (iOS 16.0+) ที่ประมวลผลบนอุปกรณ์ 100% เรนเดอร์ไฟล์ 3D LUT .cube และโปรไฟล์ขั้นสูง .xmp ของ Adobe แบบสดในช่องมองภาพผ่าน Apple Metal ถ่ายภาพสำเร็จได้ฟรีไม่จำกัดทุกวัน พร้อมสิทธิ์บันทึกควบคู่ฟรีวันละ 6 ภาพ HEIC ต้นฉบับ และ 3 ภาพ Bayer RAW DNG 12MP มีลายม้าลายเตือนค่าแสงแบบเรียลไทม์ และปรับค่าแสง ±3.0 EV โดยไม่ต้องแตะหน้าจอ</p>
+        <table class="geo-specs">
+          <tbody>
+            <tr><th scope="row">แพลตฟอร์มและอุปกรณ์</th><td>iOS 16.0+ · รองรับ iPhone, iPad และ iPhone Duo</td></tr>
+            <tr><th scope="row">สิทธิ์ใช้งานฟรีรายวัน</th><td>ภาพสำเร็จใส่ LUT ไม่จำกัดทุกวัน · HEIC ต้นฉบับ 6 ภาพ + RAW DNG 12MP 3 ภาพ/วัน · LUT ที่กำหนดเอง 1 รายการ · ลายม้าลายสดและดูตัวอย่างห้องมืด</td></tr>
+            <tr><th scope="row">LUT Camera Pro</th><td>บันทึก HEIC ต้นฉบับและ RAW DNG หลายเลนส์ไม่จำกัด · ถ่ายต่อเนื่อง 2/3/5/10 fps · LUT ที่กำหนดเอง 50 รายการพร้อมซิงค์ iCloud · ส่งออกห้องมืด ($0.99/เดือน หรือ $8.99/ปี ทดลองใช้ฟรี 7 วัน หรือซื้อขาด $19.99)</td></tr>
+            <tr><th scope="row">รูปแบบ LUT ที่รองรับ</th><td>ไฟล์มาตรฐาน 1D/3D .cube (สูงสุด 20 MB, แคชไบนารี 33³) และโปรไฟล์ขั้นสูง .xmp ของ Adobe Camera Raw / Lightroom (crs:RGBTable)</td></tr>
+            <tr><th scope="row">ตัวช่วยวัดแสงและออปติก</th><td>ลายม้าลายเตือนแสงจ้า/เงามืดแบบเรียลไทม์ (1 วินาที/2 วินาที/แสดงตลอดเวลา) · ลากปรับ ±3.0 EV โดยไม่ต้องแตะพร้อมแรงสั่นทุก 0.1 EV · ยกเลิกโฟกัส · 48MP HEIC/JPEG · ตรวจจับแนวนอนด้วยแรงโน้มถ่วง</td></tr>
+            <tr><th scope="row">คำมั่นด้านความเป็นส่วนตัว</th><td>ประมวลผลบนอุปกรณ์ 100% · ไม่มีบัญชี · ไม่มี SDK วิเคราะห์หรือโฆษณา · ไม่มีเซิร์ฟเวอร์ · ปิดตำแหน่งภาพไว้เป็นค่าเริ่มต้น</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="tools-title">
@@ -215,7 +268,7 @@
         <a class="button secondary" href="https://nicerhythm.net/PhotoBorder/">ดู PhotoBorder →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/th/tools/lut-preview/">เครื่องมือ LUT ฟรี</a> · <a href="/LUTCamera/th/support/">ความช่วยเหลือและการสนับสนุน</a> · <a href="/LUTCamera/th/privacy/">นโยบายความเป็นส่วนตัว</a> · <a href="/LUTCamera/th/terms/">ข้อกำหนดการให้บริการ Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/th/tools/lut-preview/">เครื่องมือ LUT ฟรี</a> · <a href="/LUTCamera/th/changelog/">บันทึกการเปลี่ยนแปลง</a> · <a href="/LUTCamera/th/support/">ความช่วยเหลือและการสนับสนุน</a> · <a href="/LUTCamera/th/privacy/">นโยบายความเป็นส่วนตัว</a> · <a href="/LUTCamera/th/terms/">ข้อกำหนดการให้บริการ Pro</a></span></footer>
   </div>
 </body>
 </html>

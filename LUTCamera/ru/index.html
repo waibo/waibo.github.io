@@ -7,6 +7,7 @@
   <meta name="description" content="Импортируйте .cube LUT или профили Adobe .xmp вживую на iPhone. Безлимитные готовые фото бесплатно каждый день, 6 HEIC и 3 RAW DNG/день бесплатно, зебра экспозиции в реальном времени, вертикальный EV и фотолаборатория.">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/ru/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
@@ -119,10 +120,47 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-14","inLanguage":"ru","url":"https://nicerhythm.net/LUTCamera/ru/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ru_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ru/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/darkroom-exif.webp"],"description":"Импортируйте .cube LUT или профили Adobe .xmp вживую на iPhone. Безлимитные готовые фото бесплатно каждый день, 6 HEIC и 3 RAW DNG/день бесплатно, зебра экспозиции в реальном времени, вертикальный EV и фотолаборатория.","featureList":["Ваши LUT прямо в видоискателе","14 встроенных плёночных стилей","Сохраняйте также оригинал или RAW","48 Мп, живая зебра и прямое EV","Данные EXIF и редактор «Фотолаборатория»","Всё на вашем устройстве"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-18","inLanguage":"ru","url":"https://nicerhythm.net/LUTCamera/ru/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_ru_home&mt=8","sameAs":["https://apps.apple.com/app/id944131067","https://nicerhythm.net/LUTCamera/"],"softwareHelp":{"@type":"CreativeWork","url":"https://nicerhythm.net/LUTCamera/ru/support/"},"releaseNotes":"https://nicerhythm.net/LUTCamera/ru/changelog/","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/ru/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/ru/darkroom-exif.webp"],"description":"Импортируйте .cube LUT или профили Adobe .xmp вживую на iPhone. Безлимитные готовые фото бесплатно каждый день, 6 HEIC и 3 RAW DNG/день бесплатно, зебра экспозиции в реальном времени, вертикальный EV и фотолаборатория.","featureList":["Ваши LUT прямо в видоискателе","14 встроенных плёночных стилей","Сохраняйте также оригинал или RAW","48 Мп, живая зебра и прямое EV","Данные EXIF и редактор «Фотолаборатория»","Всё на вашем устройстве"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/ru/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Как импортировать свой LUT?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь «Мои LUT» на панели фильтров, затем «Импорт LUT» и выберите в «Файлах» файл .cube или расширенный профиль Adobe (.xmp) размером до 20 МБ. Файл обрабатывается на устройстве и преобразуется в таблицу 33³ без загрузки куда-либо. После этого он появляется на панели фильтров и сразу работает в видоискателе. Пресеты .xmp, содержащие только ползунки Lightroom, не имеют 3D-таблицы LUT и не импортируются. Если о файле .cube сообщается, что это не обычный текст, экспортируйте его заново как текст UTF-8."}},{"@type":"Question","name":"Как настроить силу фильтра или сравнить с оригиналом?","acceptedAnswer":{"@type":"Answer","text":"Выберите фильтр и коснитесь его ещё раз, чтобы настроить силу. Удерживайте видоискатель, чтобы увидеть изображение без фильтра; отпустите, чтобы вернуться. Сторонние LUT обычно выглядят естественнее всего на 40–60 %."}},{"@type":"Question","name":"Что доступно бесплатно и что добавляет Pro?","acceptedAnswer":{"@type":"Answer","text":"Бесплатная версия включает неограниченное число готовых снимков каждый день, все 14 встроенных фильтров, живую ленту фильтров на 24 кадра/с, съёмку в 48 Мп, предупреждения об экспозиции (зебру) в реальном времени, регулировку EV жестом без касания, предпросмотр в «Фотолаборатории», 1 собственный LUT (его можно заменить в любой момент), а также 6 бесплатных двойных сохранений оригинала HEIC и 3 бесплатных двойных сохранения 12-мегапиксельного RAW DNG в день. Оба дневных лимита работают по местной дате устройства и сбрасываются в полночь — а когда любой из них заканчивается, камера плавно переключается на сохранение только готового снимка, не блокируя затвор. Pro добавляет безлимитное двойное сохранение оригиналов HEIC и RAW DNG с разных объективов, скоростную серийную съёмку (2/3/5/10 кадров/с), до 50 собственных LUT с синхронизацией между вашими устройствами через iCloud и сохранение коррекции света в «Фотолаборатории»."}},{"@type":"Question","name":"Как сохранять также оригинал или RAW?","acceptedAnswer":{"@type":"Answer","text":"Коснитесь кнопки качества над видоискателем (на ней отображается, например, «48MP» или «12MP») и выберите в разделе «Сохранение оригинала»: Сохранять только обработанный снимок : сохраняется только снимок с применённым LUT. Бесплатно и без ограничений каждый день. Сохранять также оригинал HEIC : дополнительно сохраняется оригинал HEIC без фильтра. До 6 бесплатно в день; без ограничений с Pro. Сохранять также RAW DNG : дополнительно сохраняется стандартный DNG на 12 Мп для обработки в приложениях вроде Lightroom — на тыловых объективах с поддержкой RAW. До 3 бесплатно в день; без ограничений с Pro."}},{"@type":"Question","name":"Где найти последние снимки и редактор «Фотолаборатория»?","acceptedAnswer":{"@type":"Answer","text":"После съёмки коснитесь миниатюры в левом нижнем углу, чтобы просматривать последние снимки прямо из «Фото» Apple с моноширинными параметрами EXIF (фокусное расстояние, диафрагма, выдержка, ISO и разрешение). Коснитесь значка ползунков в правом верхнем углу, чтобы открыть встроенный редактор «Фотолаборатория» с живой RGB-гистограммой, «Автопрозрачностью», 6 ползунками света и мгновенным переключением LUT."}},{"@type":"Question","name":"Как работают живая зебра экспозиции, регулировка EV жестом без касания и «Сброс AF»?","acceptedAnswer":{"@type":"Answer","text":"Включите «Предупреждения об экспозиции» в «Настройки» › «Камера» или на верхней панели, чтобы в реальном времени видеть зебру пересветов (красные полосы) и провалов в тенях (синие полосы) с настраиваемыми цветами и режимами автозатухания через 1 с, 2 с или «Показывать всегда» — они видны только в видоискателе и никогда не сохраняются на снимках. Проведите вертикально в любом месте видоискателя, чтобы настроить ±3,0 EV без смещения точки фокуса, ощущайте мягкий тактильный отклик каждые 0,1 EV на плавающей оптической шкале, коснитесь «Сброс EV» в правом нижнем углу для обнуления или «Сброс AF» в правом верхнем углу после фокусировки касанием, чтобы вернуться к непрерывному автофокусу."}}]}</script>
 </head>
@@ -162,6 +200,21 @@
         <figure><img src="/LUTCamera/assets/gallery/ru/raw-heic.webp" alt="Одновременное сохранение готового кадра, исходного HEIC или 12 Мп Bayer RAW DNG" loading="lazy" width="420" height="913"><figcaption>48 Мп HEIC + 12 Мп RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/ru/darkroom-exif.webp" alt="Просмотр недавних кадров с EXIF, живой RGB-гистограммой и 6 ползунками света" loading="lazy" width="420" height="913"><figcaption>EXIF и коррекция света</figcaption></figure>
         </div>
+      </section>
+
+      <section class="geo-card" aria-labelledby="specs-title">
+        <h2 id="specs-title">LUT Camera вкратце</h2>
+        <p class="geo-tldr">LUT Camera — это плёночная и RAW-камера для iOS (iOS 16.0+), работающая на 100% на устройстве: она применяет собственные 3D LUT (.cube) и расширенные профили Adobe (.xmp) прямо в видоискателе через нативный конвейер Apple Metal, предлагает бесплатные безлимитные готовые снимки каждый день, 6 бесплатных двойных сохранений оригинала HEIC и 3 — 12-мегапиксельного Bayer RAW DNG в день, живую зебру экспозиции и регулировку ±3,0 EV жестом без касания.</p>
+        <table class="geo-specs">
+          <tbody>
+            <tr><th scope="row">Платформа и устройства</th><td>iOS 16.0+ · iPhone, iPad и iPhone Duo</td></tr>
+            <tr><th scope="row">Бесплатно каждый день</th><td>Безлимитные готовые снимки с LUT · 6 оригиналов HEIC + 3 12 Мп RAW DNG в день · 1 собственный LUT · Живая зебра и предпросмотр в «Фотолаборатории»</td></tr>
+            <tr><th scope="row">LUT Camera Pro</th><td>Безлимитные оригиналы HEIC и RAW DNG с разных объективов · Серийная съёмка 2/3/5/10 кадров/с · 50 собственных LUT с синхронизацией iCloud · Сохранение в «Фотолаборатории» ($0,99/мес. или $8,99/год с 7-дневным пробным периодом, либо $19,99 навсегда)</td></tr>
+            <tr><th scope="row">Поддерживаемые форматы LUT</th><td>Стандартные 1D/3D .cube (до 20 МБ, бинарный кэш 33³) и расширенные профили Adobe Camera Raw / Lightroom .xmp (crs:RGBTable)</td></tr>
+            <tr><th scope="row">Экспозиция и оптика</th><td>Живая зебра пересветов и теней (1 с / 2 с / «Показывать всегда») · Жест ±3,0 EV без касания с тактильным откликом 0,1 EV · «Сброс AF» · 48 Мп HEIC/JPEG · Горизонтальная ориентация по гравитации</td></tr>
+            <tr><th scope="row">Гарантия конфиденциальности</th><td>100% на устройстве · Без аккаунтов · Без аналитики и рекламных SDK · Без серверов · «Место» выключено по умолчанию</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="tools-title">
@@ -215,7 +268,7 @@
         <a class="button secondary" href="https://nicerhythm.net/PhotoBorder/">Открыть PhotoBorder →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a> · <a href="/LUTCamera/ru/support/">Помощь и поддержка</a> · <a href="/LUTCamera/ru/privacy/">Политика конфиденциальности</a> · <a href="/LUTCamera/ru/terms/">Условия Pro</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/ru/tools/lut-preview/">Бесплатные LUT-инструменты</a> · <a href="/LUTCamera/ru/changelog/">История изменений</a> · <a href="/LUTCamera/ru/support/">Помощь и поддержка</a> · <a href="/LUTCamera/ru/privacy/">Политика конфиденциальности</a> · <a href="/LUTCamera/ru/terms/">Условия Pro</a></span></footer>
   </div>
 </body>
 </html>

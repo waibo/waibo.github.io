@@ -7,6 +7,7 @@
   <meta name="description" content=".cube LUT veya Adobe .xmp profillerini iPhone vizöründe canlı görün. Her gün sınırsız ücretsiz işlenmiş fotoğraf, günde 6 HEIC ve 3 RAW DNG ücretsiz, canlı pozlama zebrası, dikey ±3,0 EV kaydırma ve RGB karanlık oda.">
   <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
   <link rel="canonical" href="https://nicerhythm.net/LUTCamera/tr/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
   <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/">
   <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/">
   <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/">
@@ -119,10 +120,47 @@
     }
     .lut-text-btn:hover { color: var(--accent); }
     .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
   </style>
   <script defer src="/LUTCamera/assets/site.js"></script>
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-14","inLanguage":"tr","url":"https://nicerhythm.net/LUTCamera/tr/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_tr_home&mt=8","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/tr/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/tr/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/tr/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/tr/darkroom-exif.webp"],"description":".cube LUT veya Adobe .xmp profillerini iPhone vizöründe canlı görün. Her gün sınırsız ücretsiz işlenmiş fotoğraf, günde 6 HEIC ve 3 RAW DNG ücretsiz, canlı pozlama zebrası, dikey ±3,0 EV kaydırma ve RGB karanlık oda.","featureList":["LUT’larınız vizörde canlı","14 yerleşik film görünümü","Orijinali veya RAW’ı da kaydedin","48 MP, canlı zebra ve doğrudan EV","EXIF verileri ve Karanlık Oda düzenleyici","Her şey aygıtınızda"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"LUT Camera","alternateName":"LUT Camera: Film & RAW","applicationCategory":"PhotographyApplication","operatingSystem":"iOS 16.0+","softwareVersion":"1.0.2","dateModified":"2026-12-18","inLanguage":"tr","url":"https://nicerhythm.net/LUTCamera/tr/","downloadUrl":"https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_tr_home&mt=8","sameAs":["https://apps.apple.com/app/id944131067","https://nicerhythm.net/LUTCamera/"],"softwareHelp":{"@type":"CreativeWork","url":"https://nicerhythm.net/LUTCamera/tr/support/"},"releaseNotes":"https://nicerhythm.net/LUTCamera/tr/changelog/","image":"https://nicerhythm.net/LUTCamera/app-icon.png","screenshot":["https://nicerhythm.net/LUTCamera/assets/gallery/tr/live-lut.webp","https://nicerhythm.net/LUTCamera/assets/gallery/tr/film-looks.webp","https://nicerhythm.net/LUTCamera/assets/gallery/tr/raw-heic.webp","https://nicerhythm.net/LUTCamera/assets/gallery/tr/darkroom-exif.webp"],"description":".cube LUT veya Adobe .xmp profillerini iPhone vizöründe canlı görün. Her gün sınırsız ücretsiz işlenmiş fotoğraf, günde 6 HEIC ve 3 RAW DNG ücretsiz, canlı pozlama zebrası, dikey ±3,0 EV kaydırma ve RGB karanlık oda.","featureList":["LUT’larınız vizörde canlı","14 yerleşik film görünümü","Orijinali veya RAW’ı da kaydedin","48 MP, canlı zebra ve doğrudan EV","EXIF verileri ve Karanlık Oda düzenleyici","Her şey aygıtınızda"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Monthly (7-day free trial)","price":"0.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Yearly (7-day free trial)","price":"8.99","priceCurrency":"USD"},{"@type":"Offer","name":"LUT Camera Pro Lifetime","price":"19.99","priceCurrency":"USD"}],"author":{"@type":"Organization","name":"NiceRhythm","url":"https://nicerhythm.net/"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/tr/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kendi LUT’umu nasıl içe aktarırım?","acceptedAnswer":{"@type":"Answer","text":"Filtre şeridinde “LUT’larım”a, ardından “LUT İçe Aktar”a dokunun ve Dosyalar’dan her biri en fazla 20 MB olan bir .cube dosyası veya Adobe Gelişmiş Profili (.xmp) seçin. Dosya aygıtınızda ayrıştırılır ve hiçbir yükleme yapılmadan 33³ arama tablosuna dönüştürülür. Ardından filtre şeridinde görünür ve vizörde canlı olarak çalışır. Yalnızca Lightroom sürgü ayarlarını içeren .xmp ön ayarlarında 3D LUT tablosu bulunmaz ve içe aktarılamazlar. Bir .cube dosyası düz metin değil şeklinde bildirilirse dosyayı UTF-8 metin olarak yeniden dışa aktarın."}},{"@type":"Question","name":"Filtre yoğunluğunu nasıl ayarlarım veya orijinalle nasıl karşılaştırırım?","acceptedAnswer":{"@type":"Answer","text":"Bir filtre seçin, ardından yoğunluğunu ayarlamak için üzerine tekrar dokunun. Filtresiz görüntüyü görmek için vizöre basılı tutun; geri dönmek için parmağınızı bırakın. Harici LUT’lar genellikle %40–60 yoğunlukta en doğal görünümü verir."}},{"@type":"Question","name":"Ücretsiz sürümde neler var, Pro neler ekler?","acceptedAnswer":{"@type":"Answer","text":"Ücretsiz sürüm; her gün sınırsız işlenmiş fotoğraf çekimi, 14 yerleşik filtrenin tamamını, 24 fps canlı filtre şeridini, 48 MP çekimi, gerçek zamanlı pozlama uyarılarını (zebralar), dokunmadan EV sürüklemeyi, Karanlık Oda önizlemesini, 1 özel LUT’u (istediğiniz zaman değiştirebilirsiniz) ve ayrıca günde 6 ücretsiz orijinal HEIC çift kaydı ile 3 ücretsiz 12 MP RAW DNG çift kaydını içerir. Her iki günlük hak da aygıtınızın yerel tarihini izler ve gece yarısında sıfırlanır — ikisinden biri dolduğunda kamera, deklanşörü engellemeden sorunsuzca yalnızca işlenmiş fotoğrafa geçer. Pro; sınırsız orijinal HEIC ve çoklu lens RAW DNG çift kaydı, yüksek hızlı seri çekim (2/3/5/10 fps), aygıtlarınız arasında iCloud eşzamanlamalı 50 adede kadar özel LUT ve Karanlık Oda ışık ayarlarını kaydetme özelliklerini ekler."}},{"@type":"Question","name":"Orijinali veya RAW’ı da nasıl kaydederim?","acceptedAnswer":{"@type":"Answer","text":"Vizörün üstündeki kalite düğmesine dokunun (“48MP” veya “12MP” gibi görünür) ve Orijinal kayıt altında bir seçenek belirleyin: Yalnızca işlenmiş fotoğrafı kaydet : yalnızca LUT uygulanmış fotoğrafı kaydeder. Her gün ücretsiz ve sınırsızdır. Orijinal HEIC de kaydet : filtresiz bir orijinal HEIC de kaydeder. Günde en fazla 6 ücretsiz; Pro ile sınırsızdır. RAW DNG de kaydet : RAW çekimi destekleyen arka lenslerde, Lightroom gibi uygulamalarda düzenlemek için 12 MP standart bir DNG dosyası da kaydeder. Günde en fazla 3 ücretsiz; Pro ile sınırsızdır."}},{"@type":"Question","name":"Son fotoğraflarımı ve Karanlık Oda düzenleyiciyi nerede bulabilirim?","acceptedAnswer":{"@type":"Answer","text":"Çekimden sonra sol alt köşedeki küçük resme dokunarak son çekimlerinize eş aralıklı EXIF verileriyle (odak uzaklığı, diyafram, enstantane hızı, ISO ve çözünürlük) birlikte doğrudan Apple Fotoğraflar üzerinden göz atabilirsiniz. Canlı RGB histogram, Otomatik Netlik, 6 ışık sürgüsü ve anında LUT değiştirme sunan yerleşik Karanlık Oda düzenleyiciyi açmak için sağ üst köşedeki sürgüler simgesine dokunun."}},{"@type":"Question","name":"Canlı pozlama zebraları, dokunmadan EV sürükleme ve “Odağı iptal et” nasıl çalışır?","acceptedAnswer":{"@type":"Answer","text":"Özelleştirilebilir renklerle ve 1 sn, 2 sn otomatik kaybolma veya “Her zaman göster” modlarıyla gerçek zamanlı aşırı pozlama (kırmızı çizgiler) ve ayrıntısız gölge (mavi çizgiler) zebralarını önizlemek için Ayarlar › Kamera bölümünden veya üst çubuktan “Pozlama uyarıları”nı açın — yalnızca vizörde görünür, fotoğraflarınıza asla kaydedilmez. Odak noktanızı kaydırmadan ±3,0 EV ayarlamak için vizörün herhangi bir yerinde dikey olarak kaydırın, yüzer optik cetvelde 0,1 EV’lik ince dokunsal geri bildirimi hissedin, sıfırlamak için sağ alt köşedeki “EV sıfırla”ya dokunun ya da dokunarak odaklandıktan sonra sürekli otomatik odağa dönmek için sağ üst köşedeki “Odağı iptal et”e dokunun."}}]}</script>
 </head>
@@ -162,6 +200,21 @@
         <figure><img src="/LUTCamera/assets/gallery/tr/raw-heic.webp" alt="İşlenmiş fotoğrafla birlikte orijinal HEIC veya 12MP Bayer RAW DNG kaydetme menüsü" loading="lazy" width="420" height="913"><figcaption>48MP HEIC + 12MP RAW DNG</figcaption></figure>
         <figure><img src="/LUTCamera/assets/gallery/tr/darkroom-exif.webp" alt="EXIF çekim verileri, canlı RGB histogram ve 6 ışık sürgüsüyle karanlık oda düzenleyici" loading="lazy" width="420" height="913"><figcaption>EXIF verileri ve karanlık oda</figcaption></figure>
         </div>
+      </section>
+
+      <section class="geo-card" aria-labelledby="specs-title">
+        <h2 id="specs-title">Bir Bakışta LUT Camera</h2>
+        <p class="geo-tldr">LUT Camera, Apple Metal aracılığıyla özel .cube 3D LUT dosyalarını ve Adobe Gelişmiş Profillerini (.xmp) vizörde canlı olarak işleyen, %100 aygıt içi çalışan bir iOS film ve RAW fotoğraf kamerasıdır (iOS 16.0+); günlük ücretsiz sınırsız işlenmiş fotoğraf, günde 6 ücretsiz orijinal HEIC ve 3 ücretsiz 12 MP Bayer RAW DNG çift kaydı, gerçek zamanlı pozlama zebraları ve dokunmadan ±3,0 EV kontrolü sunar.</p>
+        <table class="geo-specs">
+          <tbody>
+            <tr><th scope="row">Platform ve Aygıtlar</th><td>iOS 16.0+ · iPhone, iPad ve iPhone Duo</td></tr>
+            <tr><th scope="row">Ücretsiz Günlük Haklar</th><td>Sınırsız işlenmiş LUT fotoğrafı · Günde 6 orijinal HEIC + 3 adet 12 MP RAW DNG · 1 özel LUT · Canlı zebralar ve Karanlık Oda önizlemesi</td></tr>
+            <tr><th scope="row">LUT Camera Pro</th><td>Sınırsız orijinal HEIC ve çoklu lens RAW DNG · 2/3/5/10 fps seri çekim · iCloud eşzamanlamalı 50 özel LUT · Karanlık Oda dışa aktarma (7 günlük ücretsiz denemeyle $0,99/ay veya $8,99/yıl ya da $19,99 ömür boyu)</td></tr>
+            <tr><th scope="row">Desteklenen LUT Biçimleri</th><td>Standart 1D/3D .cube (20 MB’a kadar, 33³ ikili önbellek) ve Adobe Camera Raw / Lightroom .xmp Gelişmiş Profilleri (crs:RGBTable)</td></tr>
+            <tr><th scope="row">Pozlama ve Optik</th><td>Gerçek zamanlı aşırı pozlama ve gölge zebraları (1 sn/2 sn/“Her zaman göster”) · 0,1 EV dokunsal geri bildirimli dokunmadan ±3,0 EV sürükleme · “Odağı iptal et” · 48 MP HEIC/JPEG · Yerçekimi duyarlı yatay çekim</td></tr>
+            <tr><th scope="row">Gizlilik Garantisi</th><td>%100 aygıt içi · Hesap yok · Analiz veya reklam SDK’sı yok · Sunucu yok · Konum etiketleme varsayılan olarak kapalı</td></tr>
+          </tbody>
+        </table>
       </section>
 
       <section aria-labelledby="tools-title">
@@ -215,7 +268,7 @@
         <a class="button secondary" href="https://nicerhythm.net/PhotoBorder/">PhotoBorder&#x27;ı Keşfet →</a>
       </aside>
     </main>
-    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/tr/tools/lut-preview/">Ücretsiz LUT Araçları</a> · <a href="/LUTCamera/tr/support/">Yardım ve Destek</a> · <a href="/LUTCamera/tr/privacy/">Gizlilik Politikası</a> · <a href="/LUTCamera/tr/terms/">Pro Kullanım Koşulları</a></span></footer>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/tr/tools/lut-preview/">Ücretsiz LUT Araçları</a> · <a href="/LUTCamera/tr/changelog/">Değişiklik Günlüğü</a> · <a href="/LUTCamera/tr/support/">Yardım ve Destek</a> · <a href="/LUTCamera/tr/privacy/">Gizlilik Politikası</a> · <a href="/LUTCamera/tr/terms/">Pro Kullanım Koşulları</a></span></footer>
   </div>
 </body>
 </html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nhật ký thay đổi &amp; Lịch sử phiên bản — LUT Camera cho iPhone</title>
+  <meta name="description" content="Lịch sử phiên bản đầy đủ của LUT Camera trên iOS, bao gồm v1.0.2 chụp ảnh thành phẩm không giới hạn miễn phí, hạn mức ngày 6 HEIC / 3 RAW, sọc vằn phơi sáng trực tiếp, kéo EV không cần chạm và Huỷ lấy nét.">
+  <meta name="google-site-verification" content="y2EExum5O2TlZmv-odlHE0eJ7SC21WIg0gavEGLhMS0">
+  <link rel="canonical" href="https://nicerhythm.net/LUTCamera/vi/changelog/">
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="https://nicerhythm.net/LUTCamera/llms.txt">
+  <link rel="alternate" hreflang="en" href="https://nicerhythm.net/LUTCamera/changelog/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://nicerhythm.net/LUTCamera/zh-hans/changelog/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://nicerhythm.net/LUTCamera/zh-hant/changelog/">
+  <link rel="alternate" hreflang="ja" href="https://nicerhythm.net/LUTCamera/ja/changelog/">
+  <link rel="alternate" hreflang="ko" href="https://nicerhythm.net/LUTCamera/ko/changelog/">
+  <link rel="alternate" hreflang="fr" href="https://nicerhythm.net/LUTCamera/fr/changelog/">
+  <link rel="alternate" hreflang="es" href="https://nicerhythm.net/LUTCamera/es/changelog/">
+  <link rel="alternate" hreflang="es-MX" href="https://nicerhythm.net/LUTCamera/es-mx/changelog/">
+  <link rel="alternate" hreflang="de" href="https://nicerhythm.net/LUTCamera/de/changelog/">
+  <link rel="alternate" hreflang="pt-BR" href="https://nicerhythm.net/LUTCamera/pt-br/changelog/">
+  <link rel="alternate" hreflang="it" href="https://nicerhythm.net/LUTCamera/it/changelog/">
+  <link rel="alternate" hreflang="ru" href="https://nicerhythm.net/LUTCamera/ru/changelog/">
+  <link rel="alternate" hreflang="ar" href="https://nicerhythm.net/LUTCamera/ar/changelog/">
+  <link rel="alternate" hreflang="th" href="https://nicerhythm.net/LUTCamera/th/changelog/">
+  <link rel="alternate" hreflang="nl" href="https://nicerhythm.net/LUTCamera/nl/changelog/">
+  <link rel="alternate" hreflang="vi" href="https://nicerhythm.net/LUTCamera/vi/changelog/">
+  <link rel="alternate" hreflang="id" href="https://nicerhythm.net/LUTCamera/id/changelog/">
+  <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/changelog/">
+  <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/changelog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:title" content="Nhật ký thay đổi &amp; Lịch sử phiên bản — LUT Camera cho iPhone">
+  <meta property="og:description" content="Lịch sử phiên bản đầy đủ của LUT Camera trên iOS, bao gồm v1.0.2 chụp ảnh thành phẩm không giới hạn miễn phí, hạn mức ngày 6 HEIC / 3 RAW, sọc vằn phơi sáng trực tiếp, kéo EV không cần chạm và Huỷ lấy nét.">
+  <meta property="og:url" content="https://nicerhythm.net/LUTCamera/vi/changelog/">
+  <meta property="og:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nhật ký thay đổi &amp; Lịch sử phiên bản — LUT Camera cho iPhone">
+  <meta name="twitter:description" content="Lịch sử phiên bản đầy đủ của LUT Camera trên iOS, bao gồm v1.0.2 chụp ảnh thành phẩm không giới hạn miễn phí, hạn mức ngày 6 HEIC / 3 RAW, sọc vằn phơi sáng trực tiếp, kéo EV không cần chạm và Huỷ lấy nét.">
+  <meta name="twitter:image" content="https://nicerhythm.net/LUTCamera/assets/og-cover.jpg">
+  <link rel="icon" href="/LUTCamera/app-icon.png">
+  <link rel="apple-touch-icon" href="/LUTCamera/app-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <style>
+    .trial-note { margin: 14px auto 0; color: var(--muted); font-size: 14px; max-width: 620px; }
+    .lut-faq { display: grid; gap: 10px; margin: 16px 0 18px; }
+    .lut-faq details {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 18px;
+    }
+    .lut-faq summary {
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .lut-faq summary::-webkit-details-marker { display: none; }
+    .lut-faq summary::after { content: "+"; color: var(--accent); font-size: 20px; line-height: 1; flex-shrink: 0; }
+    .lut-faq details[open] summary::after { content: "−"; }
+    .lut-faq details p { margin: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.65; }
+    .lut-faq-more { text-align: center; margin: 8px 0 24px; font-size: 15px; font-weight: 500; }
+    .gallery figure { padding: 8px; }
+    .gallery img { border-radius: 12px; }
+    .lut-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+    .lut-chip {
+      border: 1px solid var(--line);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font: inherit;
+      font-size: 12.5px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+    .lut-chip:hover { border-color: var(--accent); }
+    .lut-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .lut-hist-box {
+      background: #141311;
+      border-radius: 10px;
+      padding: 8px 10px 4px;
+      border: 1px solid var(--line);
+    }
+    .lut-hist-box canvas { width: 100%; height: 64px; display: block; }
+    .lut-stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .lut-stat {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+    .lut-stat span { font-size: 12px; color: var(--muted); }
+    .lut-stat strong { font-size: 14px; color: var(--text); }
+    .lut-btn-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .lut-btn-row .button { padding: 9px 16px; font-size: 14px; }
+    .lut-text-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+      padding: 4px 0;
+      text-align: start;
+      text-decoration: underline;
+    }
+    .lut-text-btn:hover { color: var(--accent); }
+    .lut-drop-wrap.drag .pb-stage { border-color: var(--accent); background: var(--accent-soft); }
+    .geo-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin: 28px 0 12px;
+    }
+    .geo-card h2 { margin: 0 0 10px; font-size: 20px; }
+    .geo-tldr { margin: 0 0 16px; color: var(--text); font-size: 15px; line-height: 1.65; }
+    .geo-specs { width: 100%; border-collapse: collapse; font-size: 14px; }
+    .geo-specs th, .geo-specs td {
+      text-align: start;
+      padding: 10px 12px;
+      border-top: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.55;
+    }
+    .geo-specs th { width: 26%; color: var(--muted); font-weight: 600; white-space: nowrap; }
+    .geo-specs td { color: var(--text); }
+    .release-card { border-top: 1px solid var(--line); padding-top: 20px; margin-top: 20px; }
+    .release-card:first-of-type { border-top: none; padding-top: 4px; margin-top: 12px; }
+    .release-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 8px; }
+    .release-ver {
+      display: inline-block;
+      padding: 2px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .release-date { color: var(--muted); font-size: 13px; }
+    @media (max-width: 640px) {
+      .geo-specs th, .geo-specs td { display: block; width: 100%; padding: 6px 0; }
+      .geo-specs th { border-top: 1px solid var(--line); padding-top: 10px; }
+      .geo-specs td { border-top: none; padding-bottom: 10px; }
+    }
+  </style>
+  <script defer src="/LUTCamera/assets/site.js"></script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"09022b117e8e47c5990260512d175960"}'></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"NiceRhythm","item":"https://nicerhythm.net/"},{"@type":"ListItem","position":2,"name":"LUT Camera","item":"https://nicerhythm.net/LUTCamera/vi/"},{"@type":"ListItem","position":3,"name":"Nhật ký thay đổi","item":"https://nicerhythm.net/LUTCamera/vi/changelog/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Nhật ký thay đổi & Lịch sử phiên bản — LUT Camera cho iPhone","description":"Lịch sử phiên bản đầy đủ của LUT Camera trên iOS, bao gồm v1.0.2 chụp ảnh thành phẩm không giới hạn miễn phí, hạn mức ngày 6 HEIC / 3 RAW, sọc vằn phơi sáng trực tiếp, kéo EV không cần chạm và Huỷ lấy nét.","url":"https://nicerhythm.net/LUTCamera/vi/changelog/","dateModified":"2026-12-18","inLanguage":"vi"}</script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="site">
+      <a class="brand" href="/LUTCamera/vi/"><img src="/LUTCamera/app-icon.png" alt="LUT Camera" width="28" height="28"><span>LUT Camera</span></a>
+      <div class="nav-right">
+        <nav class="top-links" aria-label="Primary">
+          <a href="/LUTCamera/vi/tools/lut-preview/">Công cụ LUT miễn phí</a>
+          <a href="/LUTCamera/vi/support/">Trợ giúp &amp; Hỗ trợ</a>
+          <a href="https://nicerhythm.net/">NiceRhythm</a>
+        </nav>
+        <select id="lut-lang-select" name="lang" class="lang-select" aria-label="Language"><option value="/LUTCamera/changelog/">English</option><option value="/LUTCamera/zh-hans/changelog/">简体中文</option><option value="/LUTCamera/zh-hant/changelog/">繁體中文</option><option value="/LUTCamera/ja/changelog/">日本語</option><option value="/LUTCamera/ko/changelog/">한국어</option><option value="/LUTCamera/fr/changelog/">Français</option><option value="/LUTCamera/es/changelog/">Español (España)</option><option value="/LUTCamera/es-mx/changelog/">Español (México)</option><option value="/LUTCamera/de/changelog/">Deutsch</option><option value="/LUTCamera/pt-br/changelog/">Português (Brasil)</option><option value="/LUTCamera/it/changelog/">Italiano</option><option value="/LUTCamera/ru/changelog/">Русский</option><option value="/LUTCamera/ar/changelog/">العربية</option><option value="/LUTCamera/th/changelog/">ไทย</option><option value="/LUTCamera/nl/changelog/">Nederlands</option><option value="/LUTCamera/vi/changelog/" selected>Tiếng Việt</option><option value="/LUTCamera/id/changelog/">Bahasa Indonesia</option><option value="/LUTCamera/tr/changelog/">Türkçe</option></select>
+      </div>
+    </header>
+    <main>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="https://nicerhythm.net/">NiceRhythm</a> ›
+        <a href="/LUTCamera/vi/">LUT Camera</a> ›
+        <span>Nhật ký thay đổi</span>
+      </nav>
+      <article class="card">
+        <h1>Nhật ký thay đổi &amp; Lịch sử phiên bản</h1>
+        <p class="meta">Mọi bản cập nhật tính năng và cải tiến kỹ thuật của LUT Camera phát hành trên App Store.</p>
+        <section class="release-card">
+          <div class="release-head"><span class="release-ver">v1.0.2</span><time class="release-date" datetime="2026-12-14">2026-12-14</time></div>
+          <h2>Ảnh thành phẩm miễn phí không giới hạn, Sọc vằn phơi sáng trực tiếp &amp; Kéo EV không cần chạm</h2>
+          <ul>
+          <li>Chụp ảnh thành phẩm áp LUT miễn phí không giới hạn mỗi ngày—kèm hai hạn mức miễn phí hằng ngày gồm 6 ảnh HEIC gốc và 3 ảnh Bayer RAW DNG 12MP lưu song song, tự động chuyển mượt về chỉ lưu ảnh thành phẩm khi hết lượt để nút chụp không bao giờ bị chặn.</li>
+          <li>Cảnh báo cắt sáng theo thời gian thực (sọc vằn cháy sáng và vùng tối mất chi tiết) trên ảnh Gốc lẫn mọi LUT, tùy chỉnh màu sọc Display P3 cùng các chế độ tự mờ sau 1 giây, 2 giây hoặc “Luôn hiển thị” (chỉ hiện khi xem trước).</li>
+          <li>Kéo dọc không cần chạm để chỉnh ±3.0 EV ở bất kỳ đâu trên khung ngắm mà không làm dịch chuyển điểm lấy nét, đi kèm thước quang học nổi trong suốt 25 vạch, phản hồi rung Taptic 3 cấp độ (nấc 0.1 EV, khấc 1.0 EV, điểm 0.0 EV dứt khoát) và nút “Đặt lại EV” ở góc dưới bên phải.</li>
+          <li>Thêm nút “Huỷ lấy nét” ở góc trên bên phải sau khi chạm lấy nét để khôi phục lấy nét tự động liên tục và đo sáng trung tâm chỉ với một chạm.</li>
+          <li>Nhận diện hướng trọng lực vật lý bằng CoreMotion giúp ảnh chụp ngang luôn lưu đúng chiều ngay cả khi bật Khóa hướng dọc của iOS, giảm ~65% dung lượng tệp JPEG 48MP xuất ra và tinh chỉnh thanh trượt cường độ nằm ngang trong Phòng tối.</li>
+          </ul>
+        </section>
+        <section class="release-card">
+          <div class="release-head"><span class="release-ver">v1.0.1</span><time class="release-date" datetime="2026-12-10">2026-12-10</time></div>
+          <h2>Hoàn thiện xoay màn hình &amp; Hiển thị dùng thử rõ ràng</h2>
+          <ul>
+          <li>Khắc phục lỗi bố cục khi xoay chuyển giữa chế độ ngang và dọc trong mục Ảnh vừa chụp.</li>
+          <li>Chuyển hướng xoay mượt mà và tức thì hơn trên khung ngắm camera trực tiếp cũng như trình chỉnh ánh sáng Phòng tối.</li>
+          <li>Hiển thị rõ ràng huy hiệu dùng thử miễn phí 7 ngày trên cả gói Pro tháng và gói Pro năm.</li>
+          </ul>
+        </section>
+        <section class="release-card">
+          <div class="release-head"><span class="release-ver">v1.0.0</span><time class="release-date" datetime="2026-12-06">2026-12-06</time></div>
+          <h2>Phát hành lần đầu trên App Store</h2>
+          <ul>
+          <li>Quy trình Apple Metal 3D LUT gốc với khung ngắm trực tiếp Display P3, thanh lọc trực tiếp 24fps, 14 màu phim tích hợp sẵn, ghi nhớ cường độ riêng cho từng bộ lọc và nhấn giữ để so sánh.</li>
+          <li>Trình nhập trực tiếp trên thiết bị cho tệp .cube và Cấu hình nâng cao .xmp của Adobe (crs:RGBTable) lên đến 20 MB với bộ nhớ đệm nhị phân 33³ và đồng bộ iCloud cho tối đa 50 LUT Pro.</li>
+          <li>Chụp 48MP / 12MP với các tỷ lệ khung hình 4:3, 3:2, 16:9 và 1:1, vòng thu phóng hình cung hiển thị tiêu cự quy đổi 35mm, lưu song song HEIC / Bayer RAW DNG 12MP và chụp liên tiếp tốc độ cao Pro (2/3/5/10 ảnh/giây).</li>
+          <li>Thư viện kết nối trực tiếp với Apple Ảnh (không tạo bản sao cục bộ trùng lặp) kèm thanh EXIF chữ đơn cách và trình chỉnh sửa Phòng tối tích hợp (biểu đồ RGB 5 vùng, Độ trong tự động và 6 thanh trượt tông sáng) hỗ trợ 17 ngôn ngữ.</li>
+          </ul>
+        </section>
+      </article>
+      <aside class="pb-upsell">
+        <div>
+          <h3>LUT Camera</h3>
+          <p>Chụp ảnh thành phẩm miễn phí không giới hạn · Miễn phí 6 HEIC &amp; 3 RAW DNG/ngày · Pro dùng thử 7 ngày</p>
+        </div>
+        <a class="button" href="https://apps.apple.com/app/apple-store/id944131067?pt=1155883&ct=lut_vi_changelog&mt=8" target="_blank" rel="noopener">Tải trên App Store</a>
+      </aside>
+    </main>
+    <footer class="site"><span>© 2026 LUT Camera · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://nicerhythm.net/PhotoBorder/">PhotoBorder</a></span><span><a href="/LUTCamera/vi/tools/lut-preview/">Công cụ LUT miễn phí</a> · <a href="/LUTCamera/vi/changelog/">Nhật ký thay đổi</a> · <a href="/LUTCamera/vi/support/">Trợ giúp &amp; Hỗ trợ</a> · <a href="/LUTCamera/vi/privacy/">Chính sách quyền riêng tư</a> · <a href="/LUTCamera/vi/terms/">Điều khoản dịch vụ Pro</a></span></footer>
+  </div>
+</body>
+</html>

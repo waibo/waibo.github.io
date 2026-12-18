@@ -1,0 +1,26 @@
+# LUT Camera: Film & RAW (iOS)
+
+> LUT Camera is a 100% on-device iOS film and RAW stills camera (iOS 16.0+, App Store ID 944131067) built by NiceRhythm. It renders custom .cube 3D LUTs and Adobe .xmp Enhanced Profiles (crs:RGBTable) live in the viewfinder via Apple Metal, with free unlimited finished LUT captures every day, 6 free original HEIC and 3 free 12MP Bayer RAW DNG dual-saves per day, real-time exposure zebras, and tap-free ±3.0 EV control.
+
+## Core Pages
+- [LUT Camera Homepage (English)](https://nicerhythm.net/LUTCamera/): Product overview, specs table, 14 built-in film looks, and FAQ.
+- [LUT Camera 简体中文主页](https://nicerhythm.net/LUTCamera/zh-hans/): Simplified Chinese overview and specs.
+- [Changelog & Release History](https://nicerhythm.net/LUTCamera/changelog/): Version history (latest: v1.0.2, released 2026-12-14).
+- [Help & Support (16 FAQs)](https://nicerhythm.net/LUTCamera/support/): Importing .cube/.xmp, daily quotas, exposure zebras, EV drag, Cancel focus, RAW DNG, and Darkroom.
+- [Privacy Policy](https://nicerhythm.net/LUTCamera/privacy/): 100% on-device processing, zero accounts, zero analytics/ad SDKs, zero servers.
+- [Pro Terms of Service](https://nicerhythm.net/LUTCamera/terms/): Monthly ($0.99/mo, 7-day trial), Yearly ($8.99/yr, 7-day trial), and Lifetime ($19.99) terms.
+- [Full Machine-Readable Reference](https://nicerhythm.net/LUTCamera/llms-full.txt): Complete specs, benchmarks, 14 film looks, 16 FAQs, and 18-language URL index.
+- [App Store Download](https://apps.apple.com/app/id944131067): Official iOS App Store listing (iPhone, iPad, iPhone Duo).
+
+## Free Browser-Local 3D LUT Tools (100% Offline in Browser, Zero Uploads)
+- [Online .cube & .xmp 3D LUT Photo Previewer](https://nicerhythm.net/LUTCamera/tools/lut-preview/): Preview custom .cube or Adobe .xmp LUTs and 14 built-in film looks with intensity slider, before/after split, and live RGB histogram.
+- [Adobe .xmp to .cube 3D LUT Converter](https://nicerhythm.net/LUTCamera/tools/xmp-to-cube/): Locally decode Adobe Camera Raw / Lightroom Enhanced Profile (.xmp crs:RGBTable) into universal 33³ or 17³ .cube files.
+- [.cube 65³ to 33³ LUT Resizer & Validator](https://nicerhythm.net/LUTCamera/tools/cube-resizer/): Shrink 65-point (~8 MB) .cube LUTs to mobile-ready 33³ (~1 MB, -87%) with trilinear interpolation, header cleaning, 1D-to-3D expansion, and color delta readout.
+
+## Quick Verifiable Facts (v1.0.2 · Verified 2026-12-18)
+- **Minimum OS**: iOS 16.0+ (iPhone, iPad, iPhone Duo).
+- **Free Tier**: Unlimited finished LUT photos every day; 6 original HEIC + 3 12MP Bayer RAW DNG dual-saves per local calendar day (auto-falls back to finished photo without blocking the shutter); 1 custom LUT; live exposure zebras; tap-free ±3.0 EV drag; Darkroom preview.
+- **LUT Camera Pro**: Unlimited original HEIC & multi-lens RAW DNG; high-speed burst (2/3/5/10 fps); up to 50 custom LUTs with private iCloud sync; saving Darkroom light edits.
+- **Supported LUT Formats**: Standard 1D/3D .cube (up to 20 MB, compiled to 33³ binary cache) and Adobe .xmp Enhanced Profiles containing `crs:RGBTable`.
+- **Exposure & Optics**: Preview-only overexposure & crushed-shadow zebras (1s/2s auto-fade or Always Show, custom Display P3 colors); tap-free vertical ±3.0 EV drag with 0.1 EV haptics and Reset EV; one-tap Cancel focus; CoreMotion gravity-aware landscape capture (works even with Portrait Orientation Lock on, zero motion permission prompt); ~65% smaller 48MP JPEG exports.
+- **Languages**: 17 in-app languages (including Arabic RTL) and 18 website locales.
