@@ -31,12 +31,16 @@
     var resetBtn = document.getElementById("lp-reset-sample");
     var upsellBanner = document.getElementById("lp-result-cta");
 
+    function filterLabel(key, fallback) {
+      return (i18n.filterNames && i18n.filterNames[key]) || fallback;
+    }
+
     var fullImage = null;
     var previewSrc = null;
     var previewDst = null;
-    var currentCube = E.bakeRecipe("tealOrange", 33);
-    var currentKey = "tealOrange";
-    var currentName = "Teal & Orange";
+    var currentCube = E.bakeRecipe("vivid", 33);
+    var currentKey = "vivid";
+    var currentName = filterLabel("vivid", "Vivid Slide");
     var holdingOriginal = false;
 
     function setStatus(msg, isError) {
@@ -97,14 +101,15 @@
     function renderPresetChips() {
       presetsWrap.innerHTML = "";
       E.BUILTIN_FILTERS.forEach(function (f) {
+        var label = filterLabel(f.key, f.name);
         var btn = document.createElement("button");
         btn.type = "button";
         btn.className = "lut-chip" + (f.key === currentKey ? " active" : "");
-        btn.textContent = f.name;
+        btn.textContent = label;
         btn.addEventListener("click", function () {
           currentKey = f.key;
           currentCube = E.bakeRecipe(f.key, 33);
-          currentName = f.name;
+          currentName = label;
           renderPresetChips();
           setStatus((i18n.readyStatus || "Active LUT: {name} (33³ · 100% local)").replace("{name}", currentName), false);
           renderPreview();

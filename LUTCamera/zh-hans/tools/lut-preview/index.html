@@ -28,7 +28,7 @@
   <link rel="alternate" hreflang="tr" href="https://nicerhythm.net/LUTCamera/tr/tools/lut-preview/">
   <link rel="alternate" hreflang="x-default" href="https://nicerhythm.net/LUTCamera/tools/lut-preview/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="LUT Camera">
+  <meta property="og:site_name" content="LUT 相机">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:title" content="免费在线 .cube / .xmp 3D LUT 照片预览器（零上传本地处理）— LUT 相机">
   <meta property="og:description" content="在浏览器本地直接给照片套用自定义 .cube 或 Adobe .xmp 3D LUT，支持 0–100% 强度滑杆、原图分屏对比、实时 RGB 直方图及 14 款胶片风格试用，零上传保护隐私。">
@@ -193,7 +193,7 @@
       </section>
 
       <section id="lut-preview-tool" class="lut-drop-wrap" data-sample="/LUTCamera/assets/sample-photo.jpg">
-        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "当前 LUT：{name}（33³ · 100% 本地计算）", "photoLoaded": "已载入照片：{name}（仅存于本机内存）", "lutLoaded": "已载入自定义 LUT：{name} — 100% 本地解析", "fileTooLarge": "文件超过 25 MB 浏览器上限。", "unsupportedLut": "请选择 .cube 或 Adobe .xmp 文件。", "photoErr": "无法解码该图片，请尝试 JPEG、PNG 或 WebP。", "parseErr": "文件解析失败：", "xmpOk": "已本地解码 Adobe RGBTable（{size}³），可立即导出标准 .cube", "xmpSliderErr": "该 .xmp 文件是 Lightroom 滑块预设（包含 {n} 项调色滑块），内部没有嵌入 3D RGBTable LUT 表。仅含 crs:RGBTable 的 Adobe 增强配置文件（Enhanced Profile）可无损转换为 3D .cube LUT。", "xmpNoLutErr": "该 .xmp 文件中未找到 crs:RGBTable 3D 查找表。", "cubeOk": "校验通过：有效 .cube LUT（共 {rows} 行 RGB 数据），可立即降采样或清洗导出", "rowMismatch": ".cube 文件数据残缺：应有 {expected} 行 RGB 数据，实际仅找到 {found} 行。", "cleanedNotice": "已自动清洗修复：", "statSourceGrid": "原始 3D 网格", "statGamma": "内嵌 Gamma", "statOutputGrid": "输出 .cube 网格", "statEstSize": "预估 .cube 体积", "statInput": "输入网格", "statInputSize": "原文件体积", "statOutputSize": "输出网格与体积", "statDelta": "最大色彩误差"}</script>
+        <script id="lut-tool-i18n" type="application/json">{"readyStatus": "当前 LUT：{name}（33³ · 100% 本地计算）", "photoLoaded": "已载入照片：{name}（仅存于本机内存）", "lutLoaded": "已载入自定义 LUT：{name} — 100% 本地解析", "fileTooLarge": "文件超过 25 MB 浏览器上限。", "unsupportedLut": "请选择 .cube 或 Adobe .xmp 文件。", "photoErr": "无法解码该图片，请尝试 JPEG、PNG 或 WebP。", "parseErr": "文件解析失败：", "xmpOk": "已本地解码 Adobe RGBTable（{size}³），可立即导出标准 .cube", "xmpSliderErr": "该 .xmp 文件是 Lightroom 滑块预设（包含 {n} 项调色滑块），内部没有嵌入 3D RGBTable LUT 表。仅含 crs:RGBTable 的 Adobe 增强配置文件（Enhanced Profile）可无损转换为 3D .cube LUT。", "xmpNoLutErr": "该 .xmp 文件中未找到 crs:RGBTable 3D 查找表。", "cubeOk": "校验通过：有效 .cube LUT（共 {rows} 行 RGB 数据），可立即降采样或清洗导出", "rowMismatch": ".cube 文件数据残缺：应有 {expected} 行 RGB 数据，实际仅找到 {found} 行。", "cleanedNotice": "已自动清洗修复：", "statSourceGrid": "原始 3D 网格", "statGamma": "内嵌 Gamma", "statOutputGrid": "输出 .cube 网格", "statEstSize": "预估 .cube 体积", "statInput": "输入网格", "statInputSize": "原文件体积", "statOutputSize": "输出网格与体积", "statDelta": "最大色彩误差", "filterNames": {"vivid": "鲜艳正片", "airy": "日系清新", "tealOrange": "青橙", "warm": "暖阳", "cool": "清冷", "soft": "柔和", "portrait": "人像胶片", "faded": "褪色复古", "golden": "金色时光", "documentary": "纪实", "moody": "暗调", "monoClassic": "黑白经典", "monoContrast": "黑白高反差", "monoWarm": "暖调单色"}}</script>
         <input id="lp-photo-input" type="file" accept="image/*" hidden>
         <input id="lp-lut-input" type="file" accept=".cube,.xmp,text/plain,application/xml" hidden>
 
@@ -252,7 +252,7 @@
         <p>3D LUT（三维色彩查找表）通过三维立方网格（常见 17³、33³ 或 65³）配合三线性插值，将每个像素的输入 RGB 精确映射到目标胶片色彩。本工具将 <strong>LUT 相机（iOS）</strong> 的核心 3D LUT 算法完整移植到浏览器 HTML5 Canvas，所有照片和 LUT 文件仅在你本机内存中运算，绝不上传至任何服务器。</p>
         <ul>
           <li><strong>同时支持 .cube 与 Adobe .xmp</strong>：直接拖入标准 1D/3D <code>.cube</code> 文件，或 Lightroom / Camera Raw 导出的增强配置文件（内含 <code>crs:RGBTable</code> 的 <code>.xmp</code>）。</li>
-          <li><strong>内置 14 款胶片配方</strong>：一键试看青橙、人像胶片、鲜艳正片、日系清新、纪实、暗调及三款黑白风格，直观对比不同胶片影调。</li>
+          <li><strong>内置 14 款胶片配方</strong>：一键试看鲜艳正片、日系清新、青橙、暖阳、人像胶片、金色时光、纪实、暗调及三款黑白风格，直观对比不同胶片影调。</li>
           <li><strong>实时 RGB 直方图与按住对比</strong>：长按预览画面或拖动分屏滑块即可对比原图与成片，确认肤色与高光自然后再导出高清 JPEG。</li>
         </ul>
         <h2>常见问题解答</h2>
@@ -278,7 +278,7 @@
         </div>
       </section>
     </main>
-    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/">PhotoBorder</a></span><span><a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a> · <a href="/LUTCamera/zh-hans/changelog/">更新日志</a> · <a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
+    <footer class="site"><span>© 2026 LUT 相机 · <a href="https://nicerhythm.net/">NiceRhythm</a> · <a href="https://photoborder.net/zh-hans/">PhotoBorder</a> · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">津ICP备2026016088号-2A</a></span><span><a href="/LUTCamera/zh-hans/tools/lut-preview/">免费 LUT 工具</a> · <a href="/LUTCamera/zh-hans/support/">帮助与支持</a> · <a href="/LUTCamera/zh-hans/privacy/">隐私政策</a> · <a href="/LUTCamera/zh-hans/terms/">Pro 服务条款</a></span></footer>
   </div>
 </body>
 </html>

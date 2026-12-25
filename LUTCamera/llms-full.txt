@@ -1,20 +1,21 @@
 # LUT Camera: Film & RAW — Full Technical & Product Reference
 
-Last verified: 2026-12-18
+Last verified: 2026-12-25
 Canonical URL: https://nicerhythm.net/LUTCamera/
 App Store ID: 944131067 (https://apps.apple.com/app/id944131067)
-Latest Version: 1.0.2 (iOS 16.0+ · iPhone, iPad, iPhone Duo)
+Latest Version: 1.0.5 (iOS 16.0+ · iPhone, iPad, iPhone Duo · All 175 App Store territories)
 Developer: NiceRhythm (https://nicerhythm.net/)
 
 ## 1. Executive Summary
-LUT Camera is a 100% on-device iOS film and RAW stills camera (iOS 16.0+) that renders custom .cube 3D LUTs and Adobe .xmp Enhanced Profiles live in the viewfinder via Apple Metal, with free unlimited finished photos, 6 free original HEIC & 3 free 12MP Bayer RAW DNG dual-saves per day, real-time exposure zebras, and tap-free ±3.0 EV control.
+LUT Camera is a 100% on-device iOS film and RAW stills camera (iOS 16.0+, v1.0.5) that renders custom .cube 3D LUTs and Adobe .xmp Enhanced Profiles live in a clean, gradient-free viewfinder via Apple Metal, with symmetric dual optical rails (filter strength with per-filter iCloud sync on the left, ±3.0 EV on the right), continuous focus tracking, 48MP zero-shutter-lag capture, iOS 18+ Control Center / Lock Screen quick capture, free unlimited finished photos, and 6 free original HEIC & 3 free 12MP Bayer RAW DNG dual-saves per day.
 
 ## 2. Free vs LUT Camera Pro Comparison
 | Capability | Free Tier | LUT Camera Pro |
 | :--- | :--- | :--- |
 | Finished LUT photos (48MP/12MP) | Unlimited every day | Unlimited every day |
-| 14 built-in film looks | All 14 included | All 14 included |
-| Live exposure zebras & tap-free ±3.0 EV drag | Included (1s/2s/Always Show, custom colors, 0.1 EV haptics) | Included |
+| 14 built-in film looks | All 14 included (80% default, per-filter iCloud strength sync) | All 14 included (80% default, per-filter iCloud strength sync) |
+| Dual optical rails (Strength & ±3.0 EV) & live zebras | Included (haptics, 1s/2s/Always Show zebras, custom colors) | Included |
+| iOS 18+ Control Center / Lock Screen / Action Button control | Included | Included |
 | Also save original HEIC | 6 free per local calendar day (resets at midnight; smooth fallback) | Unlimited |
 | Also save 12MP Bayer RAW DNG | 3 free per local calendar day on supported rear lenses | Unlimited + multi-lens RAW selection |
 | Custom .cube & Adobe .xmp LUTs | 1 custom LUT (replaceable anytime) | Up to 50 custom LUTs + custom order + iCloud sync |
@@ -23,50 +24,32 @@ LUT Camera is a 100% on-device iOS film and RAW stills camera (iOS 16.0+) that r
 | Pricing (USD) | $0 | $0.99/mo (7-day trial), $8.99/yr (7-day trial), or $19.99 Lifetime |
 
 ## 3. Technical Architecture & Verifiable Benchmarks
-- **Metal 3D LUT Pipeline**: Real-time Display P3 live viewfinder + 24fps live filter strip; custom `.cube` and `.xmp` files up to 20 MB are parsed on-device into `33³` lookup tables with persistent binary caching.
+- **Metal 3D LUT Pipeline**: Clean gradient-free Display P3 live viewfinder + 24fps live filter strip; custom `.cube` and `.xmp` files up to 20 MB are parsed on-device into `33³` lookup tables with persistent binary caching.
+- **Symmetric Dual Optical Rails & iCloud Strength Sync**: Vertical drag along the leading edge adjusts LUT strength (`0–100%`, `80%` initial default, 3-tier haptics at 2% / 10% / 80%, per-filter values synced across devices via `NSUbiquitousKeyValueStore` even on the free tier); vertical drag along the trailing edge adjusts `±3.0 EV` exposure compensation (0.1 EV haptics, bottom-right Reset EV). Rails automatically move into side black bars in landscape / 1:1 when space allows, and mirror in Arabic RTL.
+- **Continuous Point-Tracking Focus & Zero Shutter Lag**: Tap-to-focus places a persistent reticle that continuously re-tracks the tapped subject point across scene changes until manually cancelled or lens switch, paired with a fixed top-right `[Lock | Cancel focus]` dual-zone capsule. Pre-warmed 48MP sensor format + iOS 17+ Zero Shutter Lag (ZSL) + Responsive Capture + 3-slot parallel capture pipeline eliminate shutter lag without greying out the shutter button, while preserving 48MP preference across 2× zoom.
+- **iOS 18+ System Capture Control**: Native `ControlWidget` with custom 6-blade aperture symbol (`LUTCameraAperture`) for Control Center, Lock Screen quick actions, iPhone Action Button, and Shortcuts—auto-dismisses previous sheets to open straight into the live viewfinder.
 - **Adobe .xmp Decoding**: Supports Adobe Camera Raw / Lightroom Enhanced Profiles containing `crs:RGBTable` (`crs:Table_<ID>` little-endian ASCII85 + zlib deflate + 16-bit modular delta RGB table). Standard Lightroom develop presets containing only slider numbers do not embed a 3D LUT table.
-- **14 Built-In Film Looks**: Teal & Orange, Airy, Vivid Slide, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody, Black & White, High Contrast B&W, Warm Mono.
-- **48MP & Aspect Ratios**: 48MP on supported rear lenses (optimized JPEG/HEIC encoding cuts 48MP JPEG file sizes by ~65%), 12MP on other lenses; 4:3, 3:2, 16:9, and 1:1 aspect ratios; arc zoom dial with 35mm-equivalent focal length readout.
-- **Gravity-Aware Landscape Capture**: Uses CoreMotion accelerometer strictly on-device while the camera is foregrounded so landscape captures save upright even when iOS Portrait Orientation Lock is enabled (requires no extra motion permission prompt).
-- **Zero-Duplicate Photos Library Integration**: Recent captures link directly to Apple Photos using a lightweight local index—zero duplicate copies wasting device storage.
-- **100% Privacy**: No accounts, no analytics, no advertising or tracking SDKs, no developer backend servers. GPS location tagging is off by default.
+- **14 Built-In Film Looks (1.0.5 Order)**: Vivid Slide, Airy, Teal & Orange, Sunlit, Crisp, Soft, Portrait Film, Faded, Golden Hour, Documentary, Moody, Black & White, B&W Contrast, Warm Mono.
+- **48MP, Unified Orientation Layout & Gravity Awareness**: 48MP on supported rear lenses (~65% smaller optimized JPEG/HEIC exports), 12MP on other lenses; 4:3, 3:2, 16:9, and 1:1 aspect ratios; unified portrait & landscape control architecture across iPhone, iPad, and iPhone Duo; CoreMotion physical gravity orientation (upright landscape photos even with iOS Portrait Orientation Lock on, zero motion permission prompt).
+- **Zero-Duplicate Photos Library Integration & 100% Privacy**: Recent captures link directly to Apple Photos using a lightweight local index—zero duplicate copies, no accounts, no analytics/ad SDKs, no developer servers. GPS location tagging is off by default.
 
 ## 4. Free Browser-Local 3D LUT Tools (Zero Server Uploads)
 1. **Online .cube & .xmp 3D LUT Photo Previewer**: https://nicerhythm.net/LUTCamera/tools/lut-preview/
-   - Runs trilinear 3D LUT math locally via JavaScript + HTML5 Canvas. Supports 1D/3D `.cube`, Adobe `.xmp` Enhanced Profiles, all 14 LUT Camera film looks, 0–100% intensity, before/after split, hold-to-compare, and live RGB histogram.
+   - Runs trilinear 3D LUT math locally via JavaScript + HTML5 Canvas. Supports 1D/3D `.cube`, Adobe `.xmp` Enhanced Profiles, all 14 LUT Camera film looks (localized across 18 locales), 0–100% intensity (80% default), before/after split, hold-to-compare, and live RGB histogram.
 2. **Adobe .xmp to .cube 3D LUT Converter**: https://nicerhythm.net/LUTCamera/tools/xmp-to-cube/
    - Losslessly extracts 16-bit `crs:RGBTable` LUTs from Adobe `.xmp` Enhanced Profiles into standard `33³` or `17³` `.cube` files for iPhone cameras, DaVinci Resolve, Premiere Pro, and Final Cut Pro.
 3. **.cube 65³ → 33³ LUT Resizer & Validator**: https://nicerhythm.net/LUTCamera/tools/cube-resizer/
    - Resamples heavy 65-point `.cube` files (~8 MB, 274,625 points) down to mobile-standard `33³` (~1 MB, 35,937 points, ~87% smaller) or `17³`, cleans malformed Photoshop TITLE headers, normalizes DOMAIN_MIN/MAX, expands 1D LUTs to 3D, and reports max color delta.
 
-## 5. Release History
-### v1.0.2 (2026-12-14) — Free Unlimited Finished Photos, Live Exposure Zebras & Tap-Free EV
-- Unlimited finished LUT photo captures every day for free—plus dual daily free allowances of 6 original HEIC and 3 12MP Bayer RAW DNG dual-saves with smooth auto-fallback so the shutter never blocks.
-- Real-time exposure clipping warnings (overexposure & crushed-shadow zebras) across Original and all LUTs, with customizable Display P3 stripe colors and 1s, 2s auto-fade, or Always Show options (preview only).
-- Tap-free vertical EV drag (±3.0 EV) anywhere on the viewfinder without moving the focus point, paired with a transparent 25-tick floating optical ruler, 3-tier Taptic haptics (0.1 EV ticks, 1.0 EV detents, 0.0 EV rigid zero), and a semantic bottom-right Reset EV button.
-- Top-right Cancel focus button after tap-to-focus to restore continuous autofocus and centered metering in one tap.
-- CoreMotion physical gravity orientation so landscape shots save upright even with iOS Portrait Orientation Lock enabled, ~65% smaller 48MP JPEG exports, and a refined horizontal darkroom strength slider.
-
-### v1.0.1 (2026-12-10) — Orientation Polish & Trial Clarity
-- Fixed a layout issue when rotating between landscape and portrait in Recent Captures.
-- Smoother, instant orientation transitions across the live camera viewfinder and Darkroom light editor.
-- Displayed the 7-day free trial badge clearly on both Monthly and Yearly Pro plans.
-
-### v1.0.0 (2026-12-06) — Initial App Store Release
-- Native Apple Metal 3D LUT pipeline with Display P3 live viewfinder, 24fps live filter strip, 14 built-in film looks, per-filter strength memory, and hold-to-compare.
-- On-device .cube and Adobe .xmp Enhanced Profile (crs:RGBTable) importer up to 20 MB with 33³ binary caching and iCloud sync for up to 50 Pro LUTs.
-- 48MP / 12MP capture in 4:3, 3:2, 16:9, and 1:1 aspect ratios, arc zoom dial with 35mm-equivalent focal length readout, dual HEIC / 12MP Bayer RAW DNG capture, and Pro high-speed burst (2/3/5/10 fps).
-- Direct Apple Photos gallery (zero duplicate local copies) with monospaced EXIF bar and built-in Darkroom editor (5-zone RGB histogram, Auto Clarity, and 6 tone sliders) in 17 languages.
-
-## 6. Frequently Asked Questions (All 16)
+## 5. Frequently Asked Questions (All 17)
 ### Q1. How do I import my own LUT?
 Tap “My LUTs” in the filter strip, then “Import LUT”, and pick a .cube file or an Adobe Enhanced Profile (.xmp) from Files, up to 20 MB each. The file is parsed on your device and converted to a 33³ lookup table, with no uploads. It then appears in the filter strip and works live in the viewfinder. .xmp presets that only contain Lightroom slider settings have no 3D LUT table and can’t be imported. If a .cube file is reported as not plain text, re-export it as UTF-8 text.
 
 ### Q2. How do I set filter strength or compare with the original?
-Select a filter, then tap it again to adjust its strength. Touch and hold the viewfinder to see the unfiltered view; let go to return. External LUTs often look most natural at 40–60% strength.
+With any built-in or custom LUT selected, swipe vertically along the optical strength rail on the left edge of the viewfinder to adjust intensity from 0% to 100% (new filters start at 80% with tactile haptics at 2%, 10%, and 80%). Each filter remembers its own strength and syncs it automatically across your devices via iCloud—even on the free version. Touch and hold the center of the viewfinder to compare with the unfiltered original; let go to return.
 
 ### Q3. What’s free, and what does Pro add?
-The free version includes unlimited finished photo captures every day, all 14 built-in filters, 24fps live filter strip, 48MP capture, real-time exposure warnings (zebras), tap-free EV drag, Darkroom preview, 1 custom LUT (replace it anytime), plus 6 free original HEIC dual-saves and 3 free 12MP RAW DNG dual-saves per day. Both daily allowances follow your device’s local date and reset at midnight—and when either runs out, the camera smoothly switches back to finished photo only without blocking the shutter. Pro adds unlimited original HEIC and multi-lens RAW DNG dual-saves, high-speed burst (2/3/5/10 fps), up to 50 custom LUTs with iCloud sync across your devices, and saving Darkroom light adjustments.
+The free version includes unlimited finished photo captures every day, all 14 built-in filters with per-filter iCloud strength sync, 24fps live filter strip, zero-shutter-lag 48MP capture, dual optical strength and ±3.0 EV rails, real-time exposure warnings (zebras), iOS 18+ Control Center / Lock Screen quick capture, Darkroom preview, 1 custom LUT (replace it anytime), plus 6 free original HEIC dual-saves and 3 free 12MP RAW DNG dual-saves per day. Both daily allowances follow your device’s local date and reset at midnight—and when either runs out, the camera smoothly switches back to finished photo only without blocking the shutter. Pro adds unlimited original HEIC and multi-lens RAW DNG dual-saves, high-speed burst (2/3/5/10 fps), up to 50 custom LUTs with iCloud sync across your devices, and saving Darkroom light adjustments.
 
 ### Q4. How do I save the original or RAW too?
 Tap the quality button above the viewfinder (it shows something like “48MP” or “12MP”) and choose under Original capture: Save finished photo only : saves just the photo with your LUT applied. Free and unlimited every day. Also save original HEIC : also saves an unfiltered original HEIC. Up to 6 free per day; unlimited with Pro. Also save RAW DNG : also saves a 12MP standard DNG for editing in apps like Lightroom, on rear lenses that support RAW capture. Up to 3 free per day; unlimited with Pro.
@@ -104,25 +87,28 @@ Payments are handled by Apple. Visit reportaproblem.apple.com to request a refun
 ### Q15. Are my photos uploaded?
 No. Everything is processed on your device. See the Privacy Policy .
 
-### Q16. How do live exposure zebras, tap-free EV drag, and Cancel focus work?
-Enable Exposure Warnings in Settings › Camera or from the top bar to preview real-time overexposure (red stripes) and crushed-shadow (blue stripes) zebras with customizable colors and 1s, 2s auto-fade, or Always Show modes—visible in the viewfinder only, never saved into your photos. Swipe vertically anywhere on the viewfinder to adjust ±3.0 EV without moving your focus point, feel subtle 0.1 EV haptics on the floating optical ruler, tap Reset EV in the bottom-right corner to zero out, or tap Cancel focus in the top-right corner after tap-to-focus to return to continuous autofocus.
+### Q16. How do live exposure zebras, the dual optical rails, and continuous focus tracking work?
+Enable Exposure Warnings in Settings › Camera or from the top bar to preview real-time overexposure (red stripes) and crushed-shadow (blue stripes) zebras with customizable colors and 1s, 2s auto-fade, or Always Show modes—visible in the viewfinder only, never saved into your photos. Two symmetric optical rails sit along the viewfinder edges (stepping cleanly into the side black bars in landscape or 1:1): drag the left rail to adjust filter strength and the right rail to adjust ±3.0 EV with 0.1 EV haptics and a bottom-right Reset EV pill. Tap anywhere to focus and keep a persistent reticle that continuously follows that point across scene changes until you cancel it; use the top-right dual-zone capsule to lock AE/AF or tap “Cancel focus” to return to full-frame continuous autofocus.
 
-## 7. Supported Website Locales (18 Languages × 8 Pages = 144 URLs)
-- `en` (English): https://nicerhythm.net/LUTCamera/
-- `zh-Hans` (简体中文): https://nicerhythm.net/LUTCamera/zh-hans/
-- `zh-Hant` (繁體中文): https://nicerhythm.net/LUTCamera/zh-hant/
-- `ja` (日本語): https://nicerhythm.net/LUTCamera/ja/
-- `ko` (한국어): https://nicerhythm.net/LUTCamera/ko/
-- `fr` (Français): https://nicerhythm.net/LUTCamera/fr/
-- `es` (Español (España)): https://nicerhythm.net/LUTCamera/es/
-- `es-MX` (Español (México)): https://nicerhythm.net/LUTCamera/es-mx/
-- `de` (Deutsch): https://nicerhythm.net/LUTCamera/de/
-- `pt-BR` (Português (Brasil)): https://nicerhythm.net/LUTCamera/pt-br/
-- `it` (Italiano): https://nicerhythm.net/LUTCamera/it/
-- `ru` (Русский): https://nicerhythm.net/LUTCamera/ru/
-- `ar` (العربية): https://nicerhythm.net/LUTCamera/ar/
-- `th` (ไทย): https://nicerhythm.net/LUTCamera/th/
-- `nl` (Nederlands): https://nicerhythm.net/LUTCamera/nl/
-- `vi` (Tiếng Việt): https://nicerhythm.net/LUTCamera/vi/
-- `id` (Bahasa Indonesia): https://nicerhythm.net/LUTCamera/id/
-- `tr` (Türkçe): https://nicerhythm.net/LUTCamera/tr/
+### Q17. How do I launch LUT Camera instantly from the Lock Screen, Control Center, or Action Button?
+On iOS 18 or later, edit Control Center or your Lock Screen quick controls (or open Settings › Action Button / the Shortcuts app) and add the LUT Camera capture control featuring the 6-blade aperture icon. Tapping it automatically dismisses any previously open panel or Recent Captures view and takes you straight to the live viewfinder ready to shoot.
+
+## 6. Supported Website Locales (18 Languages × 7 Pages = 126 URLs · Version History on App Store)
+- `en` (English — LUT Camera): https://nicerhythm.net/LUTCamera/
+- `zh-Hans` (简体中文 — LUT 相机): https://nicerhythm.net/LUTCamera/zh-hans/
+- `zh-Hant` (繁體中文 — LUT 相機): https://nicerhythm.net/LUTCamera/zh-hant/
+- `ja` (日本語 — LUT カメラ): https://nicerhythm.net/LUTCamera/ja/
+- `ko` (한국어 — LUT 카메라): https://nicerhythm.net/LUTCamera/ko/
+- `fr` (Français — LUT Caméra): https://nicerhythm.net/LUTCamera/fr/
+- `es` (Español (España) — LUT Cámara): https://nicerhythm.net/LUTCamera/es/
+- `es-MX` (Español (México) — LUT Cámara): https://nicerhythm.net/LUTCamera/es-mx/
+- `de` (Deutsch — LUT Kamera): https://nicerhythm.net/LUTCamera/de/
+- `pt-BR` (Português (Brasil) — LUT Câmera): https://nicerhythm.net/LUTCamera/pt-br/
+- `it` (Italiano — LUT Fotocamera): https://nicerhythm.net/LUTCamera/it/
+- `ru` (Русский — LUT Камера): https://nicerhythm.net/LUTCamera/ru/
+- `ar` (العربية — كاميرا LUT): https://nicerhythm.net/LUTCamera/ar/
+- `th` (ไทย — กล้อง LUT): https://nicerhythm.net/LUTCamera/th/
+- `nl` (Nederlands — LUT Camera): https://nicerhythm.net/LUTCamera/nl/
+- `vi` (Tiếng Việt — LUT Camera): https://nicerhythm.net/LUTCamera/vi/
+- `id` (Bahasa Indonesia — LUT Kamera): https://nicerhythm.net/LUTCamera/id/
+- `tr` (Türkçe — LUT Kamera): https://nicerhythm.net/LUTCamera/tr/

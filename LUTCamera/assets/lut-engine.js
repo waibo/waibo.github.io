@@ -42,13 +42,13 @@
   }
 
   var BUILTIN_FILTERS = [
-    { key: "tealOrange", name: "Teal & Orange", recipe: makeRecipe({ contrast: 0.25, saturation: 0.06, tealOrange: 1, shadowTone: [0.1, 0.45, 0.55], shadowAmount: 0.12, highlightTone: [1, 0.75, 0.5], highlightAmount: 0.08 }) },
-    { key: "portrait", name: "Portrait Film", recipe: makeRecipe({ temperature: 0.2, tint: 0.04, contrast: 0.05, fade: 0.02, rolloff: 0.03, saturation: -0.03, vibrance: 0.1, greenSaturation: -0.35, greenShift: 0.08, toe: 0.3, shoulder: 0.45, shadowTone: [0.35, 0.45, 0.5], shadowAmount: 0.05, highlightTone: [1, 0.9, 0.75], highlightAmount: 0.07 }) },
-    { key: "airy", name: "Airy", recipe: makeRecipe({ temperature: -0.15, brightness: 0.24, contrast: -0.14, fade: 0.015, saturation: -0.05, greenShift: 0.16, shoulder: 0.3, shadowTone: [0.4, 0.6, 0.65], shadowAmount: 0.07 }) },
     { key: "vivid", name: "Vivid Slide", recipe: makeRecipe({ temperature: 0.05, contrast: 0.35, saturation: 0.3, vibrance: 0.2, blueShift: -0.04, crush: 0.03, toe: 0.3, shoulder: 0.25 }) },
+    { key: "airy", name: "Airy", recipe: makeRecipe({ temperature: -0.15, brightness: 0.24, contrast: -0.14, fade: 0.015, saturation: -0.05, greenShift: 0.16, shoulder: 0.3, shadowTone: [0.4, 0.6, 0.65], shadowAmount: 0.07 }) },
+    { key: "tealOrange", name: "Teal & Orange", recipe: makeRecipe({ contrast: 0.25, saturation: 0.06, tealOrange: 1, shadowTone: [0.1, 0.45, 0.55], shadowAmount: 0.12, highlightTone: [1, 0.75, 0.5], highlightAmount: 0.08 }) },
     { key: "warm", name: "Sunlit", recipe: makeRecipe({ temperature: 0.45, tint: 0.05, contrast: 0.08, fade: 0.02, vibrance: 0.15, highlightTone: [1, 0.85, 0.6], highlightAmount: 0.06 }) },
     { key: "cool", name: "Crisp", recipe: makeRecipe({ temperature: -0.4, contrast: 0.15, saturation: -0.05, vibrance: 0.1, shadowTone: [0.2, 0.4, 0.6], shadowAmount: 0.08 }) },
     { key: "soft", name: "Soft", recipe: makeRecipe({ temperature: 0.12, brightness: 0.08, contrast: -0.22, fade: 0.02, rolloff: 0.02, saturation: -0.08, shoulder: 0.6, highlightTone: [1, 0.92, 0.82], highlightAmount: 0.05 }) },
+    { key: "portrait", name: "Portrait Film", recipe: makeRecipe({ temperature: 0.2, tint: 0.04, contrast: 0.05, fade: 0.02, rolloff: 0.03, saturation: -0.03, vibrance: 0.1, greenSaturation: -0.35, greenShift: 0.08, toe: 0.3, shoulder: 0.45, shadowTone: [0.35, 0.45, 0.5], shadowAmount: 0.05, highlightTone: [1, 0.9, 0.75], highlightAmount: 0.07 }) },
     { key: "faded", name: "Faded", recipe: makeRecipe({ temperature: 0.18, tint: 0.1, contrast: -0.08, fade: 0.09, rolloff: 0.05, saturation: -0.22, toe: 0.3, shoulder: 0.4, shadowTone: [0.45, 0.35, 0.5], shadowAmount: 0.14, highlightTone: [1, 0.92, 0.75], highlightAmount: 0.14 }) },
     { key: "golden", name: "Golden Hour", recipe: makeRecipe({ temperature: 0.5, tint: -0.02, contrast: 0.1, fade: 0.03, vibrance: 0.2, shoulder: 0.3, shadowTone: [0.5, 0.35, 0.3], shadowAmount: 0.05, highlightTone: [1, 0.88, 0.35], highlightAmount: 0.12 }) },
     { key: "documentary", name: "Documentary", recipe: makeRecipe({ temperature: -0.06, contrast: 0.43, fade: 0.02, saturation: -0.37, greenSaturation: -0.3, greenShift: -0.18, toe: 0.5, shadowTone: [0.25, 0.4, 0.45], shadowAmount: 0.1, highlightTone: [1, 0.9, 0.7], highlightAmount: 0.06 }) },

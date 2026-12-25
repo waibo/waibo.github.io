@@ -3,13 +3,15 @@
 > NiceRhythm builds minimalist, privacy-first, 100% on-device iOS and macOS apps with zero accounts, zero tracking SDKs, and zero server uploads.
 
 ## Apps
-- **LUT Camera: Film & RAW (iOS)**: Native Metal real-time 3D LUT & RAW stills camera supporting custom `.cube` and Adobe `.xmp` profiles, 14 built-in film looks, 48MP HEIC / 12MP Bayer RAW DNG dual capture, live exposure zebras, tap-free ±3.0 EV control, and a built-in RGB histogram Darkroom.
+- **LUT Camera: Film & RAW (iOS, v1.0.5)**: Native Metal real-time 3D LUT & RAW stills camera supporting custom `.cube` and Adobe `.xmp` Enhanced Profiles, 14 built-in film looks, 48MP zero-shutter-lag HEIC / 12MP Bayer RAW DNG dual capture, symmetric dual optical rails (filter strength with per-filter iCloud sync + ±3.0 EV compensation), continuous focus tracking, live exposure zebras, iOS 18+ Control Center / Lock Screen quick capture, and a built-in RGB histogram Darkroom.
   - Homepage: https://nicerhythm.net/LUTCamera/
   - Compact AI Index: https://nicerhythm.net/LUTCamera/llms.txt
   - Full Technical Reference: https://nicerhythm.net/LUTCamera/llms-full.txt
   - Free Browser LUT Tools: https://nicerhythm.net/LUTCamera/tools/lut-preview/
   - App Store: https://apps.apple.com/app/id944131067
-- **PhotoBorder (iOS & macOS)**: Gallery white borders, Polaroid frames, and EXIF camera parameter printing (focal length, aperture, shutter speed, ISO) on device.
-  - Homepage: https://nicerhythm.net/PhotoBorder/
+- **PhotoBorder (iOS & macOS, v1.0.20)**: Gallery white borders, Polaroid & handcrafted instant frames, 16-bit camera RAW development, custom `.cube` / `.xmp` LUT filters, exact-pixel export, free non-destructive crop/straighten/rotate, and automatic EXIF camera parameter printing (brand, lens, focal length, aperture, shutter speed, ISO) on device.
+  - Homepage: https://photoborder.net/
+  - Compact AI Index: https://photoborder.net/llms.txt
+  - App Store: https://apps.apple.com/app/id6801197127
 - **LocalTranslate (macOS)**: Lightweight on-device translation utility.
   - Homepage: https://nicerhythm.net/LocalTranslate/
