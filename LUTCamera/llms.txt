@@ -17,7 +17,7 @@
 - [.cube 65³ to 33³ LUT Resizer & Validator](https://nicerhythm.net/LUTCamera/tools/cube-resizer/): Shrink 65-point (~8 MB) .cube LUTs to mobile-ready 33³ (~1 MB, -87%) with trilinear interpolation, header cleaning, 1D-to-3D expansion, and color delta readout.
 
 ## Quick Verifiable Facts (v1.0.5 · Verified 2026-12-25)
-- **Minimum OS & Availability**: iOS 16.0+ (iPhone, iPad, iPhone Duo) · All 175 App Store territories (China Mainland ICP filing: `津ICP备2026016088号-2A`).
+- **Minimum OS & Availability**: iOS 16.0+ (iPhone, iPad, iPhone Duo) · All 175 App Store territories.
 - **Free Tier**: Unlimited finished LUT photos every day; 6 original HEIC + 3 12MP Bayer RAW DNG dual-saves per local calendar day (auto-falls back to finished photo without blocking the shutter); 1 custom LUT; dual optical strength & ±3.0 EV rails with per-filter iCloud strength sync; live exposure zebras; iOS 18+ Control Center / Lock Screen quick capture; Darkroom preview.
 - **LUT Camera Pro**: Unlimited original HEIC & multi-lens RAW DNG; high-speed burst (2/3/5/10 fps); up to 50 custom LUTs with private iCloud sync; saving Darkroom light edits ($0.99/mo or $8.99/yr with 7-day trial, or $19.99 Lifetime).
 - **Supported LUT Formats**: Standard 1D/3D .cube (up to 20 MB, compiled to 33³ binary cache) and Adobe .xmp Enhanced Profiles containing `crs:RGBTable`.
